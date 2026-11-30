@@ -3,17 +3,17 @@
   "record_id": "acb772e8-2198-48cc-bc7a-0c2925587d08",
   "root": "W7221004111",
   "status": "ok",
-  "checked_at": "2026-10-18T12:28:23.167567+00:00",
+  "checked_at": "2026-11-30T00:45:19.651262+00:00",
   "coverage": {
-    "references_found": 28,
+    "references_found": 29,
     "citing_found": 0,
     "reference_limit": 100,
     "citing_limit": 30,
     "display_limit": 41,
     "references_status": "ok",
     "citing_status": "ok",
-    "candidates_resolved": 28,
-    "displayed": 28
+    "candidates_resolved": 29,
+    "displayed": 29
   },
   "issues": [],
   "refresh_failed": false,
@@ -36,8 +36,13 @@
       "venue_abbr": "OE",
       "rank_label": "CIE T2 · 2023",
       "keywords": [
-        "fiber optic sensing",
-        "secure optical communication"
+        "integrated sensing and communication",
+        "optical fibers",
+        "physical layer security",
+        "quantum noise stream cipher",
+        "distributed vibration sensing",
+        "strain sensing",
+        "frequency offset compensation"
       ],
       "url": "https://doi.org/10.1364/oe.613578",
       "cited_by_count": 0,
@@ -47,41 +52,6 @@
       "reading_url": "items/acb772e8-2198-48cc-bc7a-0c2925587d08.html",
       "summary": "该研究提出并实验演示光纤传感与安全通信融合方案：量子噪声流密码保护载荷符号，对称三角线性调频（STLFM）波形同时用于通信训练和分布式传感探测。相较重复QPSK训练序列，在7% HD-FEC门限下，200 Gbit/s、100 km仿真的接收功率增益为1.49 dB，10 Gbit/s、10.1 km概念验证实验的增益为1 dB。实验重建了沿10.1 km光纤分布的振动信号，空间分辨率为3.9 m。摘要还报告了窃听者误码率、掩蔽信号数量及检测失败概率评估，用于支持载荷保密性改善的判断。",
       "summary_basis": "本站解读 · abstract-only"
-    },
-    {
-      "id": "W4412827639",
-      "doi": "10.3788/aos250882",
-      "title": "光纤通信传感一体化研究进展（特邀）",
-      "authors": [
-        "何海军 He Haijun",
-        "Xihua Zou",
-        "蒲正宇 Pu Zhengyu",
-        "汪叶梦 Wang Yemeng",
-        "潘炜 Pan Wei",
-        "闫连山 Yan Lianshan"
-      ],
-      "year": 2025,
-      "venue": "光学学报",
-      "venue_abbr": "光学学报",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "optical fiber communication",
-        "fiber optic sensing",
-        "integrated sensing and communication",
-        "fiber optic sensors"
-      ],
-      "url": "https://doi.org/10.3788/aos250882",
-      "cited_by_count": 7,
-      "importance": 0.685,
-      "score_basis": {
-        "topic_overlap": 0.522,
-        "shared_references": 8,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
     },
     {
       "id": "W4322486451",
@@ -113,51 +83,12 @@
         "eavesdropping resistance"
       ],
       "url": "https://doi.org/10.1364/oe.484431",
-      "cited_by_count": 33,
-      "importance": 0.6025,
+      "cited_by_count": 35,
+      "importance": 0.6459,
       "score_basis": {
-        "topic_overlap": 0.25,
+        "topic_overlap": 0.346,
         "shared_references": 5,
         "local_citations": 2
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4407086529",
-      "doi": "10.1364/ol.550108",
-      "title": "Integration of communication and distributed sensing over optical supervisory channel using live QPSK streams",
-      "authors": [
-        "Maoqi Liu",
-        "Jingchuan Wang",
-        "Chen Liu",
-        "Changyuan Yu",
-        "Chao Lu"
-      ],
-      "year": 2025,
-      "venue": "Optics Letters",
-      "venue_abbr": "OL",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "distributed acoustic sensing",
-        "QPSK",
-        "wavelength division multiplexing",
-        "link monitoring",
-        "backscattering signal",
-        "duty cycle",
-        "matched filter",
-        "fiber optic sensing",
-        "spectral efficiency"
-      ],
-      "url": "https://doi.org/10.1364/ol.550108",
-      "cited_by_count": 15,
-      "importance": 0.5772,
-      "score_basis": {
-        "topic_overlap": 0.349,
-        "shared_references": 4,
-        "local_citations": 1
       },
       "role": "reference",
       "reading_url": null,
@@ -188,10 +119,10 @@
         "end-to-end encryption"
       ],
       "url": "https://doi.org/10.1364/ol.553692",
-      "cited_by_count": 6,
-      "importance": 0.5677,
+      "cited_by_count": 8,
+      "importance": 0.633,
       "score_basis": {
-        "topic_overlap": 0.262,
+        "topic_overlap": 0.407,
         "shared_references": 5,
         "local_citations": 0
       },
@@ -234,10 +165,10 @@
         "pipeline safety monitoring"
       ],
       "url": "https://doi.org/10.1038/s41377-022-01067-1",
-      "cited_by_count": 224,
-      "importance": 0.5559,
+      "cited_by_count": 266,
+      "importance": 0.6,
       "score_basis": {
-        "topic_overlap": 0.28,
+        "topic_overlap": 0.378,
         "shared_references": 3,
         "local_citations": 4
       },
@@ -271,12 +202,88 @@
         "long-haul optical transmission"
       ],
       "url": "https://doi.org/10.1364/oe.489043",
-      "cited_by_count": 27,
-      "importance": 0.5225,
+      "cited_by_count": 28,
+      "importance": 0.5757,
       "score_basis": {
-        "topic_overlap": 0.117,
+        "topic_overlap": 0.235,
         "shared_references": 6,
         "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4407086529",
+      "doi": "10.1364/ol.550108",
+      "title": "Integration of communication and distributed sensing over optical supervisory channel using live QPSK streams",
+      "authors": [
+        "Maoqi Liu",
+        "Jingchuan Wang",
+        "Chen Liu",
+        "Changyuan Yu",
+        "Chao Lu"
+      ],
+      "year": 2025,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "distributed acoustic sensing",
+        "QPSK",
+        "wavelength division multiplexing",
+        "link monitoring",
+        "backscattering signal",
+        "duty cycle",
+        "matched filter",
+        "optical signal-to-noise ratio",
+        "quality factor",
+        "channel power",
+        "spectral efficiency"
+      ],
+      "url": "https://doi.org/10.1364/ol.550108",
+      "cited_by_count": 19,
+      "importance": 0.5575,
+      "score_basis": {
+        "topic_overlap": 0.306,
+        "shared_references": 4,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4412827639",
+      "doi": "10.3788/aos250882",
+      "title": "光纤通信传感一体化研究进展（特邀）",
+      "authors": [
+        "何海军 He Haijun",
+        "Xihua Zou",
+        "蒲正宇 Pu Zhengyu",
+        "汪叶梦 Wang Yemeng",
+        "潘炜 Pan Wei",
+        "闫连山 Yan Lianshan"
+      ],
+      "year": 2025,
+      "venue": "光学学报",
+      "venue_abbr": "光学学报",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "optical fiber communication",
+        "fiber optic sensing",
+        "integrated sensing and communication",
+        "fiber optic sensors"
+      ],
+      "url": "https://doi.org/10.3788/aos250882",
+      "cited_by_count": 9,
+      "importance": 0.5534,
+      "score_basis": {
+        "topic_overlap": 0.23,
+        "shared_references": 8,
+        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -314,10 +321,42 @@
         "high-speed optical transmission"
       ],
       "url": "https://doi.org/10.1364/oe.497616",
-      "cited_by_count": 34,
-      "importance": 0.5159,
+      "cited_by_count": 35,
+      "importance": 0.5412,
       "score_basis": {
-        "topic_overlap": 0.28,
+        "topic_overlap": 0.336,
+        "shared_references": 3,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3135624924",
+      "doi": "10.1364/oe.418302",
+      "title": "Ultra-long-haul digital coherent PSK Y-00 quantum stream cipher transmission system",
+      "authors": [
+        "Ken Tanizawa",
+        "Fumio Futami"
+      ],
+      "year": 2021,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "physical layer encryption",
+        "phase-shift keying",
+        "high-order modulation",
+        "soft-decision forward error correction",
+        "optical security"
+      ],
+      "url": "https://doi.org/10.1364/oe.418302",
+      "cited_by_count": 54,
+      "importance": 0.5378,
+      "score_basis": {
+        "topic_overlap": 0.328,
         "shared_references": 3,
         "local_citations": 2
       },
@@ -357,10 +396,10 @@
         "spectral efficiency"
       ],
       "url": "https://doi.org/10.1364/ol.524132",
-      "cited_by_count": 29,
-      "importance": 0.5051,
+      "cited_by_count": 30,
+      "importance": 0.5243,
       "score_basis": {
-        "topic_overlap": 0.256,
+        "topic_overlap": 0.298,
         "shared_references": 3,
         "local_citations": 2
       },
@@ -393,44 +432,12 @@
         "160 Gb/s transmission"
       ],
       "url": "https://doi.org/10.1364/oe.405390",
-      "cited_by_count": 61,
-      "importance": 0.4989,
+      "cited_by_count": 67,
+      "importance": 0.5216,
       "score_basis": {
-        "topic_overlap": 0.264,
+        "topic_overlap": 0.315,
         "shared_references": 2,
         "local_citations": 4
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W3135624924",
-      "doi": "10.1364/oe.418302",
-      "title": "Ultra-long-haul digital coherent PSK Y-00 quantum stream cipher transmission system",
-      "authors": [
-        "Ken Tanizawa",
-        "Fumio Futami"
-      ],
-      "year": 2021,
-      "venue": "Optics Express",
-      "venue_abbr": "OE",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "physical layer encryption",
-        "phase-shift keying",
-        "high-order modulation",
-        "soft-decision forward error correction",
-        "optical security"
-      ],
-      "url": "https://doi.org/10.1364/oe.418302",
-      "cited_by_count": 48,
-      "importance": 0.495,
-      "score_basis": {
-        "topic_overlap": 0.233,
-        "shared_references": 3,
-        "local_citations": 2
       },
       "role": "reference",
       "reading_url": null,
@@ -466,10 +473,10 @@
         "data masking"
       ],
       "url": "https://doi.org/10.1364/oe.24.000652",
-      "cited_by_count": 51,
-      "importance": 0.4717,
+      "cited_by_count": 53,
+      "importance": 0.494,
       "score_basis": {
-        "topic_overlap": 0.27,
+        "topic_overlap": 0.32,
         "shared_references": 1,
         "local_citations": 5
       },
@@ -491,19 +498,205 @@
       "venue_abbr": "OE",
       "rank_label": "CIE T2 · 2023",
       "keywords": [
-        "differential phase-shift keying",
+        "physical layer security",
+        "dual polarization",
+        "QPSK",
+        "phase randomization",
         "coherent light",
-        "single-channel transmission",
+        "fiber optic transmission",
         "standard single-mode fiber",
-        "long-haul optical transmission"
+        "long-haul transmission"
       ],
       "url": "https://doi.org/10.1364/oe.27.025357",
-      "cited_by_count": 18,
-      "importance": 0.4451,
+      "cited_by_count": 20,
+      "importance": 0.4838,
       "score_basis": {
-        "topic_overlap": 0.256,
+        "topic_overlap": 0.342,
         "shared_references": 1,
         "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4414325375",
+      "doi": "10.1364/cleo_at.2025.jps200_123",
+      "title": "Fiber Nonlinearity Limits of QAM/PSK Y-00 Quantum Stream Cipher in WDM Transmission System",
+      "authors": [
+        "Ryosuke MATSUMOTO",
+        "Ken Tanizawa",
+        "Satoshi Suda",
+        "Fumio Futami"
+      ],
+      "year": 2025,
+      "venue": "Conference on Lasers and Electro-Optics",
+      "venue_abbr": "CLEO",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "fiber nonlinearity",
+        "WDM transmission",
+        "DP-QPSK"
+      ],
+      "url": "https://doi.org/10.1364/cleo_at.2025.jps200_123",
+      "cited_by_count": 1,
+      "importance": 0.4453,
+      "score_basis": {
+        "topic_overlap": 0.323,
+        "shared_references": 2,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3049542935",
+      "doi": "10.1109/jlt.2020.3016693",
+      "title": "10 Tbit/s QAM Quantum Noise Stream Cipher Coherent Transmission Over 160 Km",
+      "authors": [
+        "Masato Yoshida",
+        "Takashi Kan",
+        "Keisuke Kasai",
+        "Toshihiko Hirooka",
+        "Masataka Nakazawa"
+      ],
+      "year": 2020,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "quantum noise stream cipher",
+        "coherent optical transmission",
+        "128-QAM",
+        "injection locking",
+        "wavelength division multiplexing",
+        "polarization multiplexing",
+        "high spectral efficiency"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2020.3016693",
+      "cited_by_count": 44,
+      "importance": 0.4441,
+      "score_basis": {
+        "topic_overlap": 0.187,
+        "shared_references": 2,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1993603519",
+      "doi": "10.1364/oe.22.004098",
+      "title": "QAM quantum stream cipher using digital coherent optical transmission",
+      "authors": [
+        "Masataka Nakazawa",
+        "Masato Yoshida",
+        "Toshihiko Hirooka",
+        "Keisuke Kasai"
+      ],
+      "year": 2014,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "quadrature amplitude modulation",
+        "quantum noise",
+        "eavesdropping resistance",
+        "16-QAM"
+      ],
+      "url": "https://doi.org/10.1364/oe.22.004098",
+      "cited_by_count": 91,
+      "importance": 0.444,
+      "score_basis": {
+        "topic_overlap": 0.32,
+        "shared_references": 0,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4308730369",
+      "doi": "10.1364/ol.473502",
+      "title": "Simultaneous distributed acoustic sensing and communication over a two-mode fiber",
+      "authors": [
+        "Juan M. Marin",
+        "Islam A. Ashry",
+        "Omar Alkhazragi",
+        "Abderrahmen Trichili",
+        "Tien Khee Ng",
+        "Boon Siew Ooi"
+      ],
+      "year": 2022,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "distributed acoustic sensing",
+        "two-mode fiber",
+        "optical fiber communication",
+        "photonic lantern",
+        "Rayleigh backscattering",
+        "vibration sensing",
+        "OFDM",
+        "on-off keying",
+        "signal-to-noise ratio",
+        "bit error rate"
+      ],
+      "url": "https://doi.org/10.1364/ol.473502",
+      "cited_by_count": 37,
+      "importance": 0.4412,
+      "score_basis": {
+        "topic_overlap": 0.336,
+        "shared_references": 1,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4205783990",
+      "doi": "10.3390/s22020588",
+      "title": "Physical Layer Components Security Risks in Optical Fiber Infrastructures",
+      "authors": [
+        "Vladimir Spurny",
+        "Petr Münster",
+        "Adrián Tomašov",
+        "Tomáš Horváth",
+        "Edvin Škaljo"
+      ],
+      "year": 2022,
+      "venue": "Sensors",
+      "venue_abbr": "Sensors",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "physical layer security",
+        "optical distribution network",
+        "wavelength division multiplexing",
+        "crosstalk",
+        "multiplexer",
+        "back reflection",
+        "point-to-multipoint networks",
+        "point-to-point networks",
+        "risk assessment",
+        "risk minimization"
+      ],
+      "url": "https://doi.org/10.3390/s22020588",
+      "cited_by_count": 49,
+      "importance": 0.435,
+      "score_basis": {
+        "topic_overlap": 0.3,
+        "shared_references": 2,
+        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -541,10 +734,10 @@
         "field trials"
       ],
       "url": "https://doi.org/10.1109/jlt.2019.2935422",
-      "cited_by_count": 211,
-      "importance": 0.4363,
+      "cited_by_count": 231,
+      "importance": 0.4335,
       "score_basis": {
-        "topic_overlap": 0.303,
+        "topic_overlap": 0.297,
         "shared_references": 0,
         "local_citations": 5
       },
@@ -554,141 +747,37 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W4308730369",
-      "doi": "10.1364/ol.473502",
-      "title": "Simultaneous distributed acoustic sensing and communication over a two-mode fiber",
+      "id": "W2101030244",
+      "doi": "10.1109/tifs.2011.2141990",
+      "title": "Optical Layer Security in Fiber-Optic Networks",
       "authors": [
-        "Juan M. Marin",
-        "Islam Ashry",
-        "Omar Alkhazragi",
-        "Abderrahmen Trichili",
-        "Tien Khee Ng",
-        "Boon Siew Ooi"
+        "Mable P. Fok",
+        "Zhexing Wang",
+        "Yanhua Deng",
+        "Paul R. Prucnal"
       ],
-      "year": 2022,
-      "venue": "Optics Letters",
-      "venue_abbr": "OL",
-      "rank_label": "CIE T2 · 2023",
+      "year": 2011,
+      "venue": "IEEE Transactions on Information Forensics and Security",
+      "venue_abbr": "IEEE Transactions on Information Forensics and Security",
+      "rank_label": "未匹配 CIE 2023",
       "keywords": [
-        "distributed acoustic sensing",
-        "two-mode fiber",
-        "photonic lantern",
-        "Rayleigh backscattering",
-        "OFDM transmission",
-        "on-off keying",
-        "vibration sensing",
-        "signal-to-noise ratio",
-        "bit error rate"
+        "optical network security",
+        "physical layer security",
+        "jamming attacks",
+        "eavesdropping",
+        "interception",
+        "optical encryption",
+        "optical code division multiple access",
+        "optical steganography",
+        "anti-jamming"
       ],
-      "url": "https://doi.org/10.1364/ol.473502",
-      "cited_by_count": 35,
-      "importance": 0.4263,
+      "url": "https://doi.org/10.1109/tifs.2011.2141990",
+      "cited_by_count": 398,
+      "importance": 0.3984,
       "score_basis": {
-        "topic_overlap": 0.303,
-        "shared_references": 1,
-        "local_citations": 2
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4414325375",
-      "doi": "10.1364/cleo_at.2025.jps200_123",
-      "title": "Fiber Nonlinearity Limits of QAM/PSK Y-00 Quantum Stream Cipher in WDM Transmission System",
-      "authors": [
-        "Ryosuke MATSUMOTO",
-        "Ken Tanizawa",
-        "Satoshi Suda",
-        "Fumio Futami"
-      ],
-      "year": 2025,
-      "venue": "刊会待核实",
-      "venue_abbr": "待核实",
-      "rank_label": "等级待核实",
-      "keywords": [
-        "fiber nonlinearity",
-        "WDM transmission",
-        "DP-QPSK"
-      ],
-      "url": "https://doi.org/10.1364/cleo_at.2025.jps200_123",
-      "cited_by_count": 1,
-      "importance": 0.4213,
-      "score_basis": {
-        "topic_overlap": 0.269,
-        "shared_references": 2,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W3049542935",
-      "doi": "10.1109/jlt.2020.3016693",
-      "title": "10 Tbit/s QAM Quantum Noise Stream Cipher Coherent Transmission Over 160 Km",
-      "authors": [
-        "Masato Yoshida",
-        "Takashi Kan",
-        "Keisuke Kasai",
-        "Toshihiko Hirooka",
-        "Masataka Nakazawa"
-      ],
-      "year": 2020,
-      "venue": "Journal of Lightwave Technology",
-      "venue_abbr": "JLT",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "quantum noise stream cipher",
-        "coherent optical transmission",
-        "128-QAM",
-        "injection locking",
-        "wavelength division multiplexing",
-        "polarization multiplexing",
-        "high spectral efficiency"
-      ],
-      "url": "https://doi.org/10.1109/jlt.2020.3016693",
-      "cited_by_count": 42,
-      "importance": 0.4125,
-      "score_basis": {
-        "topic_overlap": 0.117,
-        "shared_references": 2,
+        "topic_overlap": 0.308,
+        "shared_references": 0,
         "local_citations": 3
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W1993603519",
-      "doi": "10.1364/oe.22.004098",
-      "title": "QAM quantum stream cipher using digital coherent optical transmission",
-      "authors": [
-        "Masataka Nakazawa",
-        "Masato Yoshida",
-        "Toshihiko Hirooka",
-        "Keisuke Kasai"
-      ],
-      "year": 2014,
-      "venue": "Optics Express",
-      "venue_abbr": "OE",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "quadrature amplitude modulation",
-        "quantum noise",
-        "eavesdropping resistance",
-        "16-QAM"
-      ],
-      "url": "https://doi.org/10.1364/oe.22.004098",
-      "cited_by_count": 88,
-      "importance": 0.405,
-      "score_basis": {
-        "topic_overlap": 0.233,
-        "shared_references": 0,
-        "local_citations": 5
       },
       "role": "reference",
       "reading_url": null,
@@ -725,50 +814,12 @@
         "network traffic monitoring"
       ],
       "url": "https://doi.org/10.1364/jocn.439175",
-      "cited_by_count": 106,
-      "importance": 0.3901,
+      "cited_by_count": 139,
+      "importance": 0.3894,
       "score_basis": {
-        "topic_overlap": 0.289,
+        "topic_overlap": 0.287,
         "shared_references": 0,
         "local_citations": 3
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2101030244",
-      "doi": "10.1109/tifs.2011.2141990",
-      "title": "Optical Layer Security in Fiber-Optic Networks",
-      "authors": [
-        "Mable P. Fok",
-        "Zhexing Wang",
-        "Yanhua Deng",
-        "Paul R. Prucnal"
-      ],
-      "year": 2011,
-      "venue": "IEEE Transactions on Information Forensics and Security",
-      "venue_abbr": "IEEE Transactions on Information Forensics and Security",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "optical network security",
-        "physical layer security",
-        "jamming attacks",
-        "eavesdropping",
-        "interception",
-        "optical encryption",
-        "optical code division multiple access",
-        "optical steganography",
-        "anti-jamming"
-      ],
-      "url": "https://doi.org/10.1109/tifs.2011.2141990",
-      "cited_by_count": 370,
-      "importance": 0.3704,
-      "score_basis": {
-        "topic_overlap": 0.29,
-        "shared_references": 0,
-        "local_citations": 2
       },
       "role": "reference",
       "reading_url": null,
@@ -782,7 +833,7 @@
       "authors": [
         "Peter J. Winzer",
         "David T. Neilson",
-        "ANDREW R. CHRAPLYVY"
+        "Andrew R. Chraplyvy"
       ],
       "year": 2018,
       "venue": "Optics Express",
@@ -793,16 +844,15 @@
         "optical transport networks",
         "optical switching",
         "spatial multiplexing",
-        "integrated photonics",
         "digital signal processing",
         "optical node architecture",
         "device scaling"
       ],
       "url": "https://doi.org/10.1364/oe.26.024190",
-      "cited_by_count": 967,
-      "importance": 0.325,
+      "cited_by_count": 1150,
+      "importance": 0.3596,
       "score_basis": {
-        "topic_overlap": 0.189,
+        "topic_overlap": 0.266,
         "shared_references": 0,
         "local_citations": 2
       },
@@ -812,82 +862,30 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W4205783990",
-      "doi": "10.3390/s22020588",
-      "title": "Physical Layer Components Security Risks in Optical Fiber Infrastructures",
+      "id": "W1517962134",
+      "doi": "10.5772/29836",
+      "title": "Physical-Layer Attacks in Transparent Optical Networks",
       "authors": [
-        "Vladimir Spurny",
-        "Petr Münster",
-        "Adrián Tomašov",
-        "Tomáš Horváth",
-        "Edvin Škaljo"
+        "Marija Furdek",
+        "Nina Skorin‐Kapov"
       ],
-      "year": 2022,
-      "venue": "Sensors",
-      "venue_abbr": "Sensors",
+      "year": 2012,
+      "venue": "InTech eBooks",
+      "venue_abbr": "InTech eBooks",
       "rank_label": "未匹配 CIE 2023",
       "keywords": [
-        "physical layer security",
-        "optical distribution network",
-        "wavelength division multiplexing",
-        "crosstalk",
-        "multiplexer",
-        "back reflection",
-        "point-to-multipoint networks",
-        "point-to-point networks",
-        "risk assessment",
-        "risk minimization"
+        "all-optical networks",
+        "physical layer attacks",
+        "network security",
+        "quality of service"
       ],
-      "url": "https://doi.org/10.3390/s22020588",
-      "cited_by_count": 36,
-      "importance": 0.3129,
+      "url": "https://doi.org/10.5772/29836",
+      "cited_by_count": 23,
+      "importance": 0.3538,
       "score_basis": {
-        "topic_overlap": 0.14,
+        "topic_overlap": 0.186,
         "shared_references": 1,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2493307253",
-      "doi": "10.3390/s16081164",
-      "title": "Distributed Fiber-Optic Sensors for Vibration Detection",
-      "authors": [
-        "Xin Liu",
-        "Baoquan Jin",
-        "Qing Bai",
-        "Yu Wang",
-        "Dong Wang",
-        "Yuncai Wang"
-      ],
-      "year": 2016,
-      "venue": "Sensors",
-      "venue_abbr": "Sensors",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "distributed fiber optic sensors",
-        "vibration sensing",
-        "interferometric detection",
-        "Sagnac interferometer",
-        "Mach-Zehnder interferometer",
-        "Michelson interferometer",
-        "phase-sensitive optical time-domain reflectometry",
-        "polarization optical time-domain reflectometry",
-        "optical frequency domain reflectometry",
-        "structural health monitoring",
-        "perimeter security",
-        "electromagnetic interference immunity"
-      ],
-      "url": "https://doi.org/10.3390/s16081164",
-      "cited_by_count": 252,
-      "importance": 0.2799,
-      "score_basis": {
-        "topic_overlap": 0.178,
-        "shared_references": 0,
-        "local_citations": 0
+        "local_citations": 1
       },
       "role": "reference",
       "reading_url": null,
@@ -922,48 +920,10 @@
         "Gardner algorithm"
       ],
       "url": "https://doi.org/10.1364/ol.523842",
-      "cited_by_count": 13,
-      "importance": 0.2525,
+      "cited_by_count": 14,
+      "importance": 0.3245,
       "score_basis": {
-        "topic_overlap": 0.117,
-        "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4407366139",
-      "doi": "10.1002/sat.1553",
-      "title": "Review and Analysis of Digital Signal Processing Algorithms for Coherent Optical Satellite Links",
-      "authors": [
-        "Carl Valjus",
-        "Raphael Wolf",
-        "Juraj Poliak"
-      ],
-      "year": 2025,
-      "venue": "International Journal of Satellite Communications and Networking",
-      "venue_abbr": "International Journal of Satellite Communications and Networking",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "digital signal processing algorithms",
-        "wavelength division multiplexing",
-        "polarization multiplexing",
-        "clock recovery",
-        "equalization",
-        "polarization demultiplexing",
-        "soft-decision forward error correction",
-        "radiation mitigation",
-        "CMOS optical receiver",
-        "satellite networks"
-      ],
-      "url": "https://doi.org/10.1002/sat.1553",
-      "cited_by_count": 5,
-      "importance": 0.2525,
-      "score_basis": {
-        "topic_overlap": 0.117,
+        "topic_overlap": 0.277,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -996,47 +956,9 @@
       ],
       "url": "https://doi.org/10.1364/oe.588211",
       "cited_by_count": 11,
-      "importance": 0.2525,
+      "importance": 0.3136,
       "score_basis": {
-        "topic_overlap": 0.117,
-        "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W3194620979",
-      "doi": "10.1109/jsac.2022.3156632",
-      "title": "Integrated Sensing and Communications: Toward Dual-Functional Wireless Networks for 6G and Beyond",
-      "authors": [
-        "Fan Liu",
-        "Yuanhao Cui",
-        "Christos Masouros",
-        "Jie Xu",
-        "Tony Xiao Han",
-        "Yonina C. Eldar",
-        "Stefano Buzzi"
-      ],
-      "year": 2022,
-      "venue": "IEEE Journal on Selected Areas in Communications",
-      "venue_abbr": "JSAC",
-      "rank_label": "CIE T1 · 2023",
-      "keywords": [
-        "integrated sensing and communication",
-        "6G",
-        "radio access network",
-        "sensing-communication trade-off",
-        "sensing-assisted communication",
-        "cross-layer design"
-      ],
-      "url": "https://doi.org/10.1109/jsac.2022.3156632",
-      "cited_by_count": 3803,
-      "importance": 0.2244,
-      "score_basis": {
-        "topic_overlap": 0.054,
+        "topic_overlap": 0.252,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -1077,10 +999,128 @@
         "wireless communication standards"
       ],
       "url": "https://doi.org/10.1109/mcomstd.0007.2300043",
-      "cited_by_count": 177,
-      "importance": 0.2217,
+      "cited_by_count": 266,
+      "importance": 0.28,
       "score_basis": {
-        "topic_overlap": 0.048,
+        "topic_overlap": 0.067,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4407366139",
+      "doi": "10.1002/sat.1553",
+      "title": "Review and Analysis of Digital Signal Processing Algorithms for Coherent Optical Satellite Links",
+      "authors": [
+        "Carl Valjus",
+        "Raphael Wolf",
+        "Juraj Poliak"
+      ],
+      "year": 2025,
+      "venue": "International Journal of Satellite Communications and Networking",
+      "venue_abbr": "International Journal of Satellite Communications and Networking",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "digital signal processing algorithms",
+        "wavelength division multiplexing",
+        "polarization multiplexing",
+        "clock recovery",
+        "equalization",
+        "polarization demultiplexing",
+        "radiation mitigation",
+        "soft-decision forward error correction",
+        "CMOS integrated circuit"
+      ],
+      "url": "https://doi.org/10.1002/sat.1553",
+      "cited_by_count": 10,
+      "importance": 0.2587,
+      "score_basis": {
+        "topic_overlap": 0.13,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3194620979",
+      "doi": "10.1109/jsac.2022.3156632",
+      "title": "Integrated Sensing and Communications: Toward Dual-Functional Wireless Networks for 6G and Beyond",
+      "authors": [
+        "Fan Liu",
+        "Yuanhao Cui",
+        "Christos Masouros",
+        "Jie Xu",
+        "Tony Xiao Han",
+        "Yonina C. Eldar",
+        "Stefano Buzzi"
+      ],
+      "year": 2022,
+      "venue": "IEEE Journal on Selected Areas in Communications",
+      "venue_abbr": "JSAC",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "integrated sensing and communication",
+        "6G",
+        "radio access network",
+        "sensing-communication trade-off",
+        "sensing-assisted communication",
+        "cross-layer design"
+      ],
+      "url": "https://doi.org/10.1109/jsac.2022.3156632",
+      "cited_by_count": 5121,
+      "importance": 0.2525,
+      "score_basis": {
+        "topic_overlap": 0.072,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2493307253",
+      "doi": "10.3390/s16081164",
+      "title": "Distributed Fiber-Optic Sensors for Vibration Detection",
+      "authors": [
+        "Xin Liu",
+        "Baoquan Jin",
+        "Qing Bai",
+        "Yu Wang",
+        "Dong Wang",
+        "Yuncai Wang"
+      ],
+      "year": 2016,
+      "venue": "Sensors",
+      "venue_abbr": "Sensors",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "distributed fiber optic sensors",
+        "vibration sensing",
+        "interferometric detection",
+        "Sagnac interferometer",
+        "Mach-Zehnder interferometer",
+        "Michelson interferometer",
+        "phase-sensitive optical time-domain reflectometry",
+        "polarization optical time-domain reflectometry",
+        "optical frequency domain reflectometry",
+        "structural health monitoring",
+        "perimeter security",
+        "electromagnetic interference immunity"
+      ],
+      "url": "https://doi.org/10.3390/s16081164",
+      "cited_by_count": 291,
+      "importance": 0.2408,
+      "score_basis": {
+        "topic_overlap": 0.091,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -1117,10 +1157,10 @@
         "autonomous driving"
       ],
       "url": "https://doi.org/10.1109/mvt.2019.2921162",
-      "cited_by_count": 693,
-      "importance": 0.2122,
+      "cited_by_count": 843,
+      "importance": 0.2077,
       "score_basis": {
-        "topic_overlap": 0.027,
+        "topic_overlap": 0.017,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -1131,6 +1171,16 @@
     }
   ],
   "edges": [
+    {
+      "from": "W1517962134",
+      "to": "W2101030244",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W1517962134"
+        }
+      ]
+    },
     {
       "from": "W2227233408",
       "to": "W1993603519",
@@ -1218,6 +1268,16 @@
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W3135624924"
+        }
+      ]
+    },
+    {
+      "from": "W4205783990",
+      "to": "W1517962134",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4205783990"
         }
       ]
     },
@@ -1442,6 +1502,16 @@
       ]
     },
     {
+      "from": "W4396852905",
+      "to": "W3194620979",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4396852905"
+        }
+      ]
+    },
+    {
       "from": "W4407086529",
       "to": "W2968734351",
       "sources": [
@@ -1628,6 +1698,16 @@
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W4414325375"
+        }
+      ]
+    },
+    {
+      "from": "W7221004111",
+      "to": "W1517962134",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221004111"
         }
       ]
     },

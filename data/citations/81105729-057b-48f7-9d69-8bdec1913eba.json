@@ -3,17 +3,17 @@
   "record_id": "81105729-057b-48f7-9d69-8bdec1913eba",
   "root": "W7163169635",
   "status": "ok",
-  "checked_at": "2026-10-18T12:28:30.872229+00:00",
+  "checked_at": "2026-12-01T00:45:33.875843+00:00",
   "coverage": {
     "references_found": 1,
-    "citing_found": 0,
+    "citing_found": 2,
     "reference_limit": 100,
     "citing_limit": 30,
     "display_limit": 41,
     "references_status": "ok",
     "citing_status": "ok",
-    "candidates_resolved": 1,
-    "displayed": 1
+    "candidates_resolved": 3,
+    "displayed": 3
   },
   "issues": [],
   "refresh_failed": false,
@@ -53,7 +53,7 @@
         "single-mode fiber"
       ],
       "url": "https://doi.org/10.1364/ofc.2026.th4b.6",
-      "cited_by_count": 0,
+      "cited_by_count": 2,
       "importance": 1,
       "score_basis": {},
       "role": "root",
@@ -62,12 +62,81 @@
       "summary_basis": "本站解读 · abstract-only"
     },
     {
+      "id": "W7221034057",
+      "doi": "10.1364/jocn.607662",
+      "title": "OpenROADM: introduction and latest developments",
+      "authors": [
+        "Balagangadhar G. Bathula",
+        "Qingyun Liu",
+        "Olivier Renais",
+        "Yoshiaki Sone",
+        "Werner Weiershausen",
+        "Dirk Breuer",
+        "Lynn E. Nelson"
+      ],
+      "year": 2026,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "optical transport networks",
+        "interoperability",
+        "wavelength-selective switching",
+        "industry standards"
+      ],
+      "url": "https://doi.org/10.1364/jocn.607662",
+      "cited_by_count": 0,
+      "importance": 0.3239,
+      "score_basis": {
+        "topic_overlap": 0.275,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "citing",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7236367995",
+      "doi": "10.1364/eceoc.2026.mo4_p_75",
+      "title": "Impact of Statistical LCoS-induced PDL in WDM Networks Equipped with Multirail Amplifiers and 800ZR+ Interfaces",
+      "authors": [
+        "Nicola Rossi",
+        "Thierry Zami",
+        "B. Lavigne"
+      ],
+      "year": 2026,
+      "venue": "European Conference on Optical Communication",
+      "venue_abbr": "ECOC",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "polarization-dependent loss",
+        "wavelength division multiplexing",
+        "OSNR penalty",
+        "network capacity",
+        "spectral equalization"
+      ],
+      "url": "https://doi.org/10.1364/eceoc.2026.mo4_p_75",
+      "cited_by_count": 0,
+      "importance": 0.305,
+      "score_basis": {
+        "topic_overlap": 0.233,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "citing",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
       "id": "W1680923748",
       "doi": "10.1109/tit.2016.2610433",
       "title": "Optimal Quantization for Distribution Synthesis",
       "authors": [
-        "Georg Bocherer",
-        "Bernhard C. Geiger"
+        "Georg Böcherer",
+        "Bernhard Claus Geiger"
       ],
       "year": 2016,
       "venue": "IEEE Transactions on Information Theory",
@@ -82,7 +151,7 @@
         "approximation error bounds"
       ],
       "url": "https://doi.org/10.1109/tit.2016.2610433",
-      "cited_by_count": 53,
+      "cited_by_count": 66,
       "importance": 0.2167,
       "score_basis": {
         "topic_overlap": 0.037,
@@ -103,6 +172,26 @@
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W7163169635"
+        }
+      ]
+    },
+    {
+      "from": "W7221034057",
+      "to": "W7163169635",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221034057"
+        }
+      ]
+    },
+    {
+      "from": "W7236367995",
+      "to": "W7163169635",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7236367995"
         }
       ]
     }

@@ -6,9 +6,291 @@
       "title": "从链路到算力互连",
       "description": "关注传输容量、链路预算与互连代价。",
       "question": "容量与距离是否在相同功率和带宽条件下比较？",
-      "count": 70,
-      "latest": "2026-11-30",
+      "count": 71,
+      "latest": "2026-12-02",
       "items": [
+        {
+          "schema_version": 1,
+          "record_id": "5cf5c241-593d-4eb9-8d2d-97cea7368433",
+          "revision": 2,
+          "is_demo": false,
+          "kind": "paper",
+          "title": "Monolithic 16‐Channel WDM‐MDM Hybrid Multiplexing Transmitter on Lithium Tantalate on Insulator",
+          "authors": [
+            "Weihan Wang",
+            "Fei Huang",
+            "Weike Zhao",
+            "Mingyu Zhu",
+            "Aoyun Gao",
+            "Zexu Wang",
+            "Tingdong Zhang",
+            "Xinmin Yao",
+            "Yiwei Xie",
+            "Zejie Yu",
+            "Daoxin Dai"
+          ],
+          "doi": "10.1002/lpor.72292",
+          "venue": "Laser & Photonics Reviews",
+          "venue_info": {
+            "catalog_version": "optical-venues-2026-10-22-v2",
+            "id": "4d348a50e2c95ba5",
+            "name": "Laser & Photonics Reviews",
+            "original_name": "Laser & Photonics Reviews",
+            "abbr": "LPR",
+            "kind": "journal",
+            "match_status": "matched",
+            "aliases": [
+              "Laser & Photonics Reviews",
+              "LPR",
+              "Laser & Photonics Review",
+              "Laser Photonics Rev."
+            ],
+            "rank_scheme": "cie-electronics-communications-2023",
+            "rank_source": "中国电子学会 2023",
+            "rank_version": "2023",
+            "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
+            "rank_grade": null,
+            "rank_label": "未匹配 CIE 2023",
+            "rank_order": 99,
+            "focus_tier": "P1",
+            "focus_label": "知流 P1 · 前沿重点",
+            "focus_order": 1,
+            "hust_grade": null,
+            "hust_rule_grade": null,
+            "hust_status": "unverified",
+            "hust_label": "院规待核 · 2020",
+            "hust_note": "需补近三年中科院大类分区证据，按最高等级匹配。",
+            "hust_source": "",
+            "hust_page": null,
+            "hust_year": 2020,
+            "hust_order": 99,
+            "exchange_grade": null,
+            "exchange_year": null,
+            "exchange_code": "",
+            "exchange_page": null,
+            "exchange_label": "",
+            "exchange_source": ""
+          },
+          "published_at": "2026-12-02",
+          "topics": [
+            "光通信与光互连"
+          ],
+          "summary_zh": "论文在绝缘体上钽酸锂（LTOI）平台实验展示了16通道波分／模分混合发射机。器件将四个4通道波分子发射机与一个支持TE₀至TE₃模式的4通道模式复用器集成。波长复用器的标称通道间隔为400 GHz，插入损耗为1 dB，通道间串扰低于−23 dB。模式复用器的单器件插入损耗约为0.2 dB，模式间串扰低于−20 dB。作者在TE₀和TE₂通道上逐一完成128 Gbaud OOK和PAM4单通道测量，并将单通道PAM4比特率外推至全部16通道，估算总容量约为4 Tbps。",
+          "title_zh": "绝缘体上钽酸锂单片集成16通道波分／模分发射机",
+          "missing_evidence": [
+            "现有材料仅含摘要，缺少全文中的实验条件和误码性能数据。",
+            "摘要只报告TE₀和TE₂通道的逐通道测量，缺少16通道并发传输的实测证据。"
+          ],
+          "facts": [
+            {
+              "locator": "abstract",
+              "source_url": "https://doi.org/10.1002/lpor.72292",
+              "text": "论文在绝缘体上钽酸锂（LTOI）平台实验展示了16通道波分／模分混合发射机。器件将四个4通道波分子发射机与一个支持TE₀至TE₃模式的4通道模式复用器集成。波长复用器的标称通道间隔为400 GHz，插入损耗为1 dB，通道间串扰低于−23 dB。模式复用器的单器件插入损耗约为0.2 dB，模式间串扰低于−20 dB。作者在TE₀和TE₂通道上逐一完成128 Gbaud OOK和PAM4单通道测量，并将单通道PAM4比特率外推至全部16通道，估算总容量约为4 Tbps。"
+            }
+          ],
+          "ai_inference": [
+            "该集成架构可为高密度片上光互连提供设计参考。后续可通过全通道并发传输测试，评估波长与模式串扰对链路性能的共同影响。"
+          ],
+          "metrics": [],
+          "evidence_status": "abstract-only",
+          "source_url": "https://doi.org/10.1002/lpor.72292",
+          "related_ids": [],
+          "relevance_class": "enabling",
+          "reading_level": "B",
+          "news_priority": null,
+          "review_note": "AI 审核通过 · 摘要范围 · 2026-12-04T00:38:24.332367+00:00",
+          "attributes": {
+            "schema": "paperflow.paper-attributes/v1",
+            "id": "5cf5c241-593d-4eb9-8d2d-97cea7368433",
+            "work_key": "doi:10.1002/lpor.72292",
+            "identifiers": {
+              "doi": "10.1002/lpor.72292",
+              "arxiv": null,
+              "paper_code": null,
+              "issn": [
+                "1863-8880",
+                "1863-8899"
+              ]
+            },
+            "bibliography": {
+              "title": "Monolithic 16‐Channel WDM‐MDM Hybrid Multiplexing Transmitter on Lithium Tantalate on Insulator",
+              "type": "journal-article",
+              "venue_id": "4d348a50e2c95ba5",
+              "venue_name": "Laser & Photonics Reviews",
+              "venue_abbr": "LPR",
+              "date": "2026-12-02",
+              "date_precision": "day",
+              "year": 2026,
+              "volume": null,
+              "issue": null,
+              "pages": null,
+              "article_number": "e72292",
+              "publisher": "Wiley",
+              "language": "en",
+              "published_online": "2026-12-02",
+              "published_print": null
+            },
+            "authors": [
+              "Weihan Wang",
+              "Fei Huang",
+              "Weike Zhao",
+              "Mingyu Zhu",
+              "Aoyun Gao",
+              "Zexu Wang",
+              "Tingdong Zhang",
+              "Xinmin Yao",
+              "Yiwei Xie",
+              "Zejie Yu",
+              "Daoxin Dai"
+            ],
+            "first_author": "Weihan Wang",
+            "author_count": 11,
+            "contributors": [
+              {
+                "name": "Weihan Wang",
+                "orcid": "https://orcid.org/0009-0006-5745-518X",
+                "affiliations": [
+                  "State Key Laboratory of Extreme Photonics and Instrumentation Center for Optical &amp; Electromagnetic Research College of Optical Science and Engineering International Research Center for Advanced Photonics Zhejiang University Hangzhou China"
+                ]
+              },
+              {
+                "name": "Fei Huang",
+                "orcid": null,
+                "affiliations": [
+                  "State Key Laboratory of Extreme Photonics and Instrumentation Center for Optical &amp; Electromagnetic Research College of Optical Science and Engineering International Research Center for Advanced Photonics Zhejiang University Hangzhou China"
+                ]
+              },
+              {
+                "name": "Weike Zhao",
+                "orcid": "https://orcid.org/0000-0002-8810-8045",
+                "affiliations": [
+                  "State Key Laboratory of Extreme Photonics and Instrumentation Center for Optical &amp; Electromagnetic Research College of Optical Science and Engineering International Research Center for Advanced Photonics Zhejiang University Hangzhou China"
+                ]
+              },
+              {
+                "name": "Mingyu Zhu",
+                "orcid": null,
+                "affiliations": [
+                  "State Key Laboratory of Extreme Photonics and Instrumentation Center for Optical &amp; Electromagnetic Research College of Optical Science and Engineering International Research Center for Advanced Photonics Zhejiang University Hangzhou China"
+                ]
+              },
+              {
+                "name": "Aoyun Gao",
+                "orcid": null,
+                "affiliations": [
+                  "State Key Laboratory of Extreme Photonics and Instrumentation Center for Optical &amp; Electromagnetic Research College of Optical Science and Engineering International Research Center for Advanced Photonics Zhejiang University Hangzhou China"
+                ]
+              },
+              {
+                "name": "Zexu Wang",
+                "orcid": null,
+                "affiliations": [
+                  "State Key Laboratory of Extreme Photonics and Instrumentation Center for Optical &amp; Electromagnetic Research College of Optical Science and Engineering International Research Center for Advanced Photonics Zhejiang University Hangzhou China"
+                ]
+              },
+              {
+                "name": "Tingdong Zhang",
+                "orcid": null,
+                "affiliations": [
+                  "State Key Laboratory of Extreme Photonics and Instrumentation Center for Optical &amp; Electromagnetic Research College of Optical Science and Engineering International Research Center for Advanced Photonics Zhejiang University Hangzhou China"
+                ]
+              },
+              {
+                "name": "Xinmin Yao",
+                "orcid": null,
+                "affiliations": [
+                  "State Key Laboratory of Extreme Photonics and Instrumentation Center for Optical &amp; Electromagnetic Research College of Optical Science and Engineering International Research Center for Advanced Photonics Zhejiang University Hangzhou China"
+                ]
+              },
+              {
+                "name": "Yiwei Xie",
+                "orcid": "https://orcid.org/0000-0002-5054-4917",
+                "affiliations": [
+                  "State Key Laboratory of Extreme Photonics and Instrumentation Center for Optical &amp; Electromagnetic Research College of Optical Science and Engineering International Research Center for Advanced Photonics Zhejiang University Hangzhou China"
+                ]
+              },
+              {
+                "name": "Zejie Yu",
+                "orcid": "https://orcid.org/0000-0002-3067-3965",
+                "affiliations": [
+                  "State Key Laboratory of Extreme Photonics and Instrumentation Center for Optical &amp; Electromagnetic Research College of Optical Science and Engineering International Research Center for Advanced Photonics Zhejiang University Hangzhou China"
+                ]
+              },
+              {
+                "name": "Daoxin Dai",
+                "orcid": "https://orcid.org/0000-0002-2769-3009",
+                "affiliations": [
+                  "State Key Laboratory of Extreme Photonics and Instrumentation Center for Optical &amp; Electromagnetic Research College of Optical Science and Engineering International Research Center for Advanced Photonics Zhejiang University Hangzhou China",
+                  "China Jiliang University Hangzhou China",
+                  "Intelligent Optics &amp; Photonics Research Center Jiaxing Research Institute Zhejiang University Jiaxing China"
+                ]
+              }
+            ],
+            "content": {
+              "author_keywords": [],
+              "source_subjects": [],
+              "topic_tags": [
+                "WDM"
+              ],
+              "directions": [
+                "光通信与光互连"
+              ],
+              "direction_basis": "title-session-rule",
+              "tag_basis": "title-session-rule"
+            },
+            "conference": {
+              "session": null,
+              "presentation_type": null
+            },
+            "ratings": {
+              "cie": null,
+              "cie_year": 2023,
+              "hust_reference": null,
+              "hust_confirmed": null,
+              "hust_status": "unverified",
+              "hust_year": 2020,
+              "exchange": null,
+              "exchange_year": null,
+              "focus": "P1"
+            },
+            "reading": {
+              "priority": "B",
+              "relevance": "enabling",
+              "evidence": "abstract-only"
+            },
+            "access": {
+              "oa_status": "unknown",
+              "licenses": [
+                {
+                  "start": "2026-12-02",
+                  "url": "http://onlinelibrary.wiley.com/termsAndConditions#vor",
+                  "version": "vor"
+                },
+                {
+                  "start": "2026-12-02",
+                  "url": "http://doi.wiley.com/10.1002/tdm_license_1.1",
+                  "version": "tdm"
+                }
+              ]
+            },
+            "citation_counts": {
+              "references": 46,
+              "cited_by": 0,
+              "source": "Crossref",
+              "observed_at": "2026-12-04T00:19:29.081300+00:00"
+            },
+            "provenance": {
+              "source_url": "https://doi.org/10.1002/lpor.72292",
+              "normalizer": "paper-attributes-v1",
+              "metadata_source": "https://api.crossref.org/works/10.1002/lpor.72292",
+              "metadata_observed_at": "2026-12-04T00:19:29.081300+00:00",
+              "missing": [
+                "author_keywords",
+                "open_access"
+              ]
+            }
+          }
+        },
         {
           "schema_version": 1,
           "record_id": "e53e727f-4043-4aad-8dc7-2de815cf321b",
@@ -367,243 +649,6 @@
               ]
             }
           }
-        },
-        {
-          "schema_version": 1,
-          "record_id": "ebaceefc-cd55-41a5-996c-1aaa1c1c6859",
-          "revision": 2,
-          "is_demo": false,
-          "kind": "paper",
-          "title": "Dynamically reconfigurable cylindrical vector beam multiplexing using ferroelectric liquid crystal devices for optical interconnects",
-          "authors": [
-            "Juncheng Fang",
-            "Zaiqun Wu",
-            "Ying Li",
-            "Ruitao Wu",
-            "Ting Lei",
-            "Luping Du",
-            "Xiaocong Yuan"
-          ],
-          "doi": "10.1117/1.apn.6.1.016012",
-          "venue": "Advanced Photonics Nexus",
-          "venue_info": {
-            "catalog_version": "optical-venues-2026-10-22-v2",
-            "id": "2669d25c7319eb77",
-            "name": "Advanced Photonics Nexus",
-            "original_name": "Advanced Photonics Nexus",
-            "abbr": "Adv. Photonics Nexus",
-            "kind": "journal",
-            "match_status": "matched",
-            "aliases": [
-              "Advanced Photonics Nexus",
-              "Adv. Photonics Nexus",
-              "APN"
-            ],
-            "rank_scheme": "cie-electronics-communications-2023",
-            "rank_source": "中国电子学会 2023",
-            "rank_version": "2023",
-            "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
-            "rank_grade": null,
-            "rank_label": "未匹配 CIE 2023",
-            "rank_order": 99,
-            "focus_tier": "P2",
-            "focus_label": "知流 P2 · 领域核心",
-            "focus_order": 2,
-            "hust_grade": null,
-            "hust_rule_grade": null,
-            "hust_status": "unverified",
-            "hust_label": "院规待核 · 2020",
-            "hust_note": "需补近三年中科院大类分区证据，按最高等级匹配。",
-            "hust_source": "",
-            "hust_page": null,
-            "hust_year": 2020,
-            "hust_order": 99,
-            "exchange_grade": null,
-            "exchange_year": null,
-            "exchange_code": "",
-            "exchange_page": null,
-            "exchange_label": "",
-            "exchange_source": ""
-          },
-          "published_at": "2026-11-24",
-          "topics": [
-            "光通信与光互连"
-          ],
-          "summary_zh": "据论文摘要，作者利用具有微秒级电切换速度的铁电液晶 Q 板和可变延迟器，实现了径向和方位角偏振柱矢量光束的动态生成、复用与解复用。自由空间链路实验通过四个同轴柱矢量光束信道分别传输 10 Gbit/s 的开关键控信号，并演示了电控信道切换。实测信道间串扰低于 −13 dB，误码率低于前向纠错门限。",
-          "title_zh": "铁电液晶实现可重构柱矢量光束复用",
-          "missing_evidence": [
-            "所给材料仅含摘要，缺少实验配置、前向纠错门限具体值和端到端信道切换时延。",
-            "摘要报告的是自由空间链路实验，未提供光纤链路验证。"
-          ],
-          "facts": [
-            {
-              "locator": "abstract",
-              "source_url": "https://doi.org/10.1117/1.apn.6.1.016012",
-              "text": "据论文摘要，作者利用具有微秒级电切换速度的铁电液晶 Q 板和可变延迟器，实现了径向和方位角偏振柱矢量光束的动态生成、复用与解复用。自由空间链路实验通过四个同轴柱矢量光束信道分别传输 10 Gbit/s 的开关键控信号，并演示了电控信道切换。实测信道间串扰低于 −13 dB，误码率低于前向纠错门限。"
-            }
-          ],
-          "ai_inference": [
-            "可将铁电液晶电控模式切换用作可重构光互连的候选方案，进一步考察其在光纤耦合和链路重配置条件下的表现。"
-          ],
-          "metrics": [],
-          "evidence_status": "abstract-only",
-          "source_url": "https://doi.org/10.1117/1.apn.6.1.016012",
-          "related_ids": [],
-          "relevance_class": "enabling",
-          "reading_level": "B",
-          "news_priority": null,
-          "review_note": "AI 审核通过 · 摘要范围 · 2026-11-25T00:35:17.246930+00:00",
-          "attributes": {
-            "schema": "paperflow.paper-attributes/v1",
-            "id": "ebaceefc-cd55-41a5-996c-1aaa1c1c6859",
-            "work_key": "doi:10.1117/1.apn.6.1.016012",
-            "identifiers": {
-              "doi": "10.1117/1.apn.6.1.016012",
-              "arxiv": null,
-              "paper_code": null,
-              "issn": [
-                "2791-1519"
-              ]
-            },
-            "bibliography": {
-              "title": "Dynamically reconfigurable cylindrical vector beam multiplexing using ferroelectric liquid crystal devices for optical interconnects",
-              "type": "journal-article",
-              "venue_id": "2669d25c7319eb77",
-              "venue_name": "Advanced Photonics Nexus",
-              "venue_abbr": "Adv. Photonics Nexus",
-              "date": "2026-11-24",
-              "date_precision": "day",
-              "year": 2026,
-              "volume": "6",
-              "issue": "01",
-              "pages": "1-11",
-              "article_number": null,
-              "publisher": "SPIE-Intl Soc Optical Eng",
-              "language": null,
-              "published_online": null,
-              "published_print": "2026-11-24"
-            },
-            "authors": [
-              "Juncheng Fang",
-              "Zaiqun Wu",
-              "Ying Li",
-              "Ruitao Wu",
-              "Ting Lei",
-              "Luping Du",
-              "Xiaocong Yuan"
-            ],
-            "first_author": "Juncheng Fang",
-            "author_count": 7,
-            "contributors": [
-              {
-                "name": "Juncheng Fang",
-                "orcid": "https://orcid.org/0000-0003-3424-521X",
-                "affiliations": [
-                  "Shenzhen University, Institute of Microscale Optoelectronics & State Key Laboratory of Radio Frequency Heterogeneous Integration, Nanophotonics Research Center, Shenzhen Key Laboratory of Micro-Scale Optical Information Technology, Shenzhen, China"
-                ]
-              },
-              {
-                "name": "Zaiqun Wu",
-                "orcid": null,
-                "affiliations": [
-                  "Baise University, College of Information Engineering, Baise, China"
-                ]
-              },
-              {
-                "name": "Ying Li",
-                "orcid": null,
-                "affiliations": [
-                  "Shenzhen University, Institute of Microscale Optoelectronics & State Key Laboratory of Radio Frequency Heterogeneous Integration, Nanophotonics Research Center, Shenzhen Key Laboratory of Micro-Scale Optical Information Technology, Shenzhen, China"
-                ]
-              },
-              {
-                "name": "Ruitao Wu",
-                "orcid": null,
-                "affiliations": [
-                  "Shenzhen University, Institute of Microscale Optoelectronics & State Key Laboratory of Radio Frequency Heterogeneous Integration, Nanophotonics Research Center, Shenzhen Key Laboratory of Micro-Scale Optical Information Technology, Shenzhen, China"
-                ]
-              },
-              {
-                "name": "Ting Lei",
-                "orcid": null,
-                "affiliations": [
-                  "Shenzhen University, Institute of Microscale Optoelectronics & State Key Laboratory of Radio Frequency Heterogeneous Integration, Nanophotonics Research Center, Shenzhen Key Laboratory of Micro-Scale Optical Information Technology, Shenzhen, China"
-                ]
-              },
-              {
-                "name": "Luping Du",
-                "orcid": null,
-                "affiliations": [
-                  "Shenzhen University, Institute of Microscale Optoelectronics & State Key Laboratory of Radio Frequency Heterogeneous Integration, Nanophotonics Research Center, Shenzhen Key Laboratory of Micro-Scale Optical Information Technology, Shenzhen, China"
-                ]
-              },
-              {
-                "name": "Xiaocong Yuan",
-                "orcid": null,
-                "affiliations": [
-                  "Shenzhen University, Institute of Microscale Optoelectronics & State Key Laboratory of Radio Frequency Heterogeneous Integration, Nanophotonics Research Center, Shenzhen Key Laboratory of Micro-Scale Optical Information Technology, Shenzhen, China"
-                ]
-              }
-            ],
-            "content": {
-              "author_keywords": [],
-              "source_subjects": [],
-              "topic_tags": [
-                "光互连"
-              ],
-              "directions": [
-                "光通信与光互连"
-              ],
-              "direction_basis": "title-session-rule",
-              "tag_basis": "title-session-rule"
-            },
-            "conference": {
-              "session": null,
-              "presentation_type": null
-            },
-            "ratings": {
-              "cie": null,
-              "cie_year": 2023,
-              "hust_reference": null,
-              "hust_confirmed": null,
-              "hust_status": "unverified",
-              "hust_year": 2020,
-              "exchange": null,
-              "exchange_year": null,
-              "focus": "P2"
-            },
-            "reading": {
-              "priority": "B",
-              "relevance": "enabling",
-              "evidence": "abstract-only"
-            },
-            "access": {
-              "oa_status": "unknown",
-              "licenses": [
-                {
-                  "start": "2026-11-24",
-                  "url": "https://creativecommons.org/licenses/by/4.0/",
-                  "version": "vor"
-                }
-              ]
-            },
-            "citation_counts": {
-              "references": 0,
-              "cited_by": 0,
-              "source": "Crossref",
-              "observed_at": "2026-11-25T00:21:55.308845+00:00"
-            },
-            "provenance": {
-              "source_url": "https://doi.org/10.1117/1.apn.6.1.016012",
-              "normalizer": "paper-attributes-v1",
-              "metadata_source": "https://api.crossref.org/works/10.1117/1.apn.6.1.016012",
-              "metadata_observed_at": "2026-11-25T00:21:55.308845+00:00",
-              "missing": [
-                "author_keywords",
-                "open_access"
-              ]
-            }
-          }
         }
       ]
     },
@@ -612,7 +657,7 @@
       "title": "从器件到系统可用性",
       "description": "关注硅光、调制器、微环与集成平台。",
       "question": "器件性能能否在损耗、驱动和制造约束下转化为系统收益？",
-      "count": 112,
+      "count": 113,
       "latest": "2026-11-30",
       "items": [
         {
@@ -3272,7 +3317,7 @@
       "title": "从单链路到网络协同",
       "description": "关注资源分配、控制与业务可靠性。",
       "question": "仿真增益是否包含控制开销、故障与真实业务变化？",
-      "count": 35,
+      "count": 36,
       "latest": "2026-11-24",
       "items": [
         {
@@ -4592,7 +4637,7 @@
       "title": "探索量子网络边界",
       "description": "关注量子链路、纠缠分发与经典网络共存。",
       "question": "速率、保真度与距离是否在可比条件下报告？",
-      "count": 28,
+      "count": 27,
       "latest": "2026-12-01",
       "items": [
         {
@@ -7094,10 +7139,10 @@
       ]
     }
   ],
-  "unclassified": 142,
+  "unclassified": 146,
   "evidence_counts": {
-    "abstract+pdf-link": 147,
-    "abstract-only": 371,
+    "abstract+pdf-link": 149,
+    "abstract-only": 375,
     "official-announcement": 2
   }
 }

@@ -3,17 +3,17 @@
   "record_id": "972c013f-d24e-4f56-93b5-71610327dc15",
   "root": "W7220945216",
   "status": "ok",
-  "checked_at": "2026-10-18T12:28:45.899712+00:00",
+  "checked_at": "2026-12-06T00:43:51.480981+00:00",
   "coverage": {
-    "references_found": 33,
+    "references_found": 34,
     "citing_found": 0,
     "reference_limit": 100,
     "citing_limit": 30,
     "display_limit": 41,
     "references_status": "ok",
     "citing_status": "ok",
-    "candidates_resolved": 33,
-    "displayed": 33
+    "candidates_resolved": 34,
+    "displayed": 34
   },
   "issues": [],
   "refresh_failed": false,
@@ -23,11 +23,11 @@
       "doi": "10.1364/oe.614298",
       "title": "Thermo-optically tunable Bragg soliton-effect compression in on-chip silicon nitride gratings",
       "authors": [
-        "XUCHANG WANG",
+        "Xuchang Wang",
         "Amdad Chowdury",
         "Ju Won Choi",
         "Benjamin J. Eggleton",
-        "Dawn Tan"
+        "Dawn T. H. Tan"
       ],
       "year": 2026,
       "venue": "Optics Express",
@@ -35,12 +35,13 @@
       "rank_label": "CIE T2 · 2023",
       "keywords": [
         "Bragg solitons",
-        "soliton self-compression",
+        "temporal pulse compression",
         "thermo-optic tuning",
         "silicon nitride gratings",
         "integrated photonics",
-        "optical waveguides",
-        "nonlinear optics"
+        "soliton dynamics",
+        "tunable pulse width",
+        "nonlinear signal processing"
       ],
       "url": "https://doi.org/10.1364/oe.614298",
       "cited_by_count": 0,
@@ -79,54 +80,12 @@
         "nonlinear optical properties"
       ],
       "url": "https://doi.org/10.1002/lpor.201900114",
-      "cited_by_count": 55,
-      "importance": 0.7428,
+      "cited_by_count": 58,
+      "importance": 0.7348,
       "score_basis": {
-        "topic_overlap": 0.428,
+        "topic_overlap": 0.411,
         "shared_references": 5,
         "local_citations": 5
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W3127027003",
-      "doi": "10.1364/prj.411073",
-      "title": "Thermo-optically tunable spectral broadening in a nonlinear ultra-silicon-rich nitride Bragg grating",
-      "authors": [
-        "Yanmei Cao",
-        "Ezgi Şahin",
-        "Ju Won Choi",
-        "Peng Fei Xing",
-        "George F. R. Chen",
-        "D. K. T. Ng",
-        "Benjamin J. Eggleton",
-        "Dawn T. H. Tan"
-      ],
-      "year": 2021,
-      "venue": "Photonics Research",
-      "venue_abbr": "PR",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "thermo-optic tuning",
-        "spectral broadening",
-        "silicon-rich silicon nitride",
-        "Bragg gratings",
-        "soliton compression",
-        "self-phase modulation",
-        "apodized gratings",
-        "temperature tuning",
-        "generalized nonlinear Schrödinger equation"
-      ],
-      "url": "https://doi.org/10.1364/prj.411073",
-      "cited_by_count": 31,
-      "importance": 0.7302,
-      "score_basis": {
-        "topic_overlap": 0.489,
-        "shared_references": 13,
-        "local_citations": 3
       },
       "role": "reference",
       "reading_url": null,
@@ -163,11 +122,53 @@
         "nonlinear pulse propagation"
       ],
       "url": "https://doi.org/10.1515/nanoph-2022-0623",
-      "cited_by_count": 9,
-      "importance": 0.6703,
+      "cited_by_count": 10,
+      "importance": 0.7275,
       "score_basis": {
-        "topic_overlap": 0.356,
+        "topic_overlap": 0.483,
         "shared_references": 6,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3127027003",
+      "doi": "10.1364/prj.411073",
+      "title": "Thermo-optically tunable spectral broadening in a nonlinear ultra-silicon-rich nitride Bragg grating",
+      "authors": [
+        "Yanmei Cao",
+        "Ezgi Şahin",
+        "Ju Won Choi",
+        "Peng Fei Xing",
+        "George F. R. Chen",
+        "D. K. T. Ng",
+        "Benjamin J. Eggleton",
+        "Dawn T. H. Tan"
+      ],
+      "year": 2021,
+      "venue": "Photonics Research",
+      "venue_abbr": "PR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "thermo-optic tuning",
+        "spectral broadening",
+        "silicon-rich silicon nitride",
+        "Bragg gratings",
+        "soliton compression",
+        "self-phase modulation",
+        "apodized gratings",
+        "temperature tuning",
+        "generalized nonlinear Schrödinger equation"
+      ],
+      "url": "https://doi.org/10.1364/prj.411073",
+      "cited_by_count": 32,
+      "importance": 0.7099,
+      "score_basis": {
+        "topic_overlap": 0.444,
+        "shared_references": 13,
         "local_citations": 3
       },
       "role": "reference",
@@ -194,10 +195,10 @@
         "optical processing"
       ],
       "url": "https://doi.org/10.1002/lpor.202300373",
-      "cited_by_count": 10,
-      "importance": 0.6238,
+      "cited_by_count": 12,
+      "importance": 0.6312,
       "score_basis": {
-        "topic_overlap": 0.342,
+        "topic_overlap": 0.358,
         "shared_references": 8,
         "local_citations": 1
       },
@@ -235,9 +236,9 @@
       ],
       "url": "https://doi.org/10.1515/nanoph-2025-0481",
       "cited_by_count": 1,
-      "importance": 0.5945,
+      "importance": 0.6,
       "score_basis": {
-        "topic_overlap": 0.321,
+        "topic_overlap": 0.333,
         "shared_references": 7,
         "local_citations": 0
       },
@@ -276,84 +277,12 @@
         "third-order dispersion"
       ],
       "url": "https://doi.org/10.1364/optica.496026",
-      "cited_by_count": 22,
-      "importance": 0.5456,
+      "cited_by_count": 26,
+      "importance": 0.5835,
       "score_basis": {
-        "topic_overlap": 0.279,
+        "topic_overlap": 0.363,
         "shared_references": 4,
         "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2026828050",
-      "doi": "10.1103/physrevlett.76.1627",
-      "title": "Bragg Grating Solitons",
-      "authors": [
-        "Benjamin J. Eggleton",
-        "R. E. Slusher",
-        "C. Martijn de Sterke",
-        "Peter A. Krug",
-        "John E. Sipe"
-      ],
-      "year": 1996,
-      "venue": "Physical Review Letters",
-      "venue_abbr": "Physical Review Letters",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "fiber Bragg grating",
-        "solitons",
-        "nonlinear pulse compression",
-        "self-phase modulation",
-        "photonic band gap",
-        "negative dispersion",
-        "material dispersion",
-        "slow light",
-        "nonlinear propagation"
-      ],
-      "url": "https://doi.org/10.1103/physrevlett.76.1627",
-      "cited_by_count": 678,
-      "importance": 0.498,
-      "score_basis": {
-        "topic_overlap": 0.329,
-        "shared_references": 1,
-        "local_citations": 5
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2970002363",
-      "doi": "10.3390/mi10090569",
-      "title": "Active On-Chip Dispersion Control Using a Tunable Silicon Bragg Grating",
-      "authors": [
-        "Charalambos Klitis",
-        "Marc Sorel",
-        "Michael John Strain"
-      ],
-      "year": 2019,
-      "venue": "Micromachines",
-      "venue_abbr": "Micromachines",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "thermo-optic effect",
-        "refractive index modulation",
-        "temperature gradient",
-        "dispersion compensation",
-        "on-chip photonic devices"
-      ],
-      "url": "https://doi.org/10.3390/mi10090569",
-      "cited_by_count": 23,
-      "importance": 0.4665,
-      "score_basis": {
-        "topic_overlap": 0.259,
-        "shared_references": 3,
-        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -388,11 +317,147 @@
         "spectral broadening"
       ],
       "url": "https://doi.org/10.1515/nanoph-2022-0026",
-      "cited_by_count": 12,
-      "importance": 0.4531,
+      "cited_by_count": 13,
+      "importance": 0.5112,
       "score_basis": {
-        "topic_overlap": 0.207,
+        "topic_overlap": 0.336,
         "shared_references": 2,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2026828050",
+      "doi": "10.1103/physrevlett.76.1627",
+      "title": "Bragg Grating Solitons",
+      "authors": [
+        "Benjamin J. Eggleton",
+        "R. E. Slusher",
+        "C. Martijn de Sterke",
+        "Peter A. Krug",
+        "John E. Sipe"
+      ],
+      "year": 1996,
+      "venue": "Physical Review Letters",
+      "venue_abbr": "Physical Review Letters",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "fiber Bragg grating",
+        "solitons",
+        "nonlinear pulse compression",
+        "self-phase modulation",
+        "photonic band gap",
+        "negative dispersion",
+        "material dispersion",
+        "slow light",
+        "nonlinear propagation"
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.76.1627",
+      "cited_by_count": 717,
+      "importance": 0.4945,
+      "score_basis": {
+        "topic_overlap": 0.321,
+        "shared_references": 1,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2055574160",
+      "doi": "10.1063/1.95580",
+      "title": "Pulse compression in optical fiber filters",
+      "authors": [
+        "Herbert G. Winful"
+      ],
+      "year": 1985,
+      "venue": "Applied Physics Letters",
+      "venue_abbr": "Appl. Phys. Lett.",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "optical pulse compression",
+        "negative dispersion",
+        "fiber Bragg grating"
+      ],
+      "url": "https://doi.org/10.1063/1.95580",
+      "cited_by_count": 250,
+      "importance": 0.4363,
+      "score_basis": {
+        "topic_overlap": 0.303,
+        "shared_references": 0,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1969540630",
+      "doi": "10.1364/oe.3.000465",
+      "title": "Nonlinear pulse reflections from chirped fiber gratings",
+      "authors": [
+        "Richard E. Slusher",
+        "Benjamin J. Eggleton",
+        "Thomas A. Strasser",
+        "C. Martijn de Sterke"
+      ],
+      "year": 1998,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "chirped fiber grating",
+        "optical solitons",
+        "fundamental solitons",
+        "pulse splitting",
+        "fiber Bragg grating",
+        "pulse narrowing"
+      ],
+      "url": "https://doi.org/10.1364/oe.3.000465",
+      "cited_by_count": 26,
+      "importance": 0.4238,
+      "score_basis": {
+        "topic_overlap": 0.342,
+        "shared_references": 1,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2069608110",
+      "doi": "10.1364/josab.15.002979",
+      "title": "Adiabatic Bragg soliton compression in nonuniform grating structures",
+      "authors": [
+        "Gadi Lenz",
+        "Benjamin J. Eggleton"
+      ],
+      "year": 1998,
+      "venue": "Journal of the Optical Society of America B",
+      "venue_abbr": "Journal of the Optical Society of America B",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "Bragg solitons",
+        "fiber Bragg grating",
+        "nonuniform gratings",
+        "dispersion engineering",
+        "optical pulse compression",
+        "dispersion profile"
+      ],
+      "url": "https://doi.org/10.1364/josab.15.002979",
+      "cited_by_count": 39,
+      "importance": 0.4216,
+      "score_basis": {
+        "topic_overlap": 0.359,
+        "shared_references": 0,
         "local_citations": 3
       },
       "role": "reference",
@@ -420,12 +485,156 @@
         "integrated photonics"
       ],
       "url": "https://doi.org/10.1038/s41467-018-03738-3",
-      "cited_by_count": 172,
-      "importance": 0.4368,
+      "cited_by_count": 197,
+      "importance": 0.4109,
       "score_basis": {
-        "topic_overlap": 0.215,
+        "topic_overlap": 0.158,
         "shared_references": 2,
         "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2970002363",
+      "doi": "10.3390/mi10090569",
+      "title": "Active On-Chip Dispersion Control Using a Tunable Silicon Bragg Grating",
+      "authors": [
+        "Charalambos Klitis",
+        "Marc Sorel",
+        "Michael John Strain"
+      ],
+      "year": 2019,
+      "venue": "Micromachines",
+      "venue_abbr": "Micromachines",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "thermo-optic effect",
+        "refractive index modulation",
+        "temperature gradient",
+        "dispersion compensation",
+        "on-chip photonic devices"
+      ],
+      "url": "https://doi.org/10.3390/mi10090569",
+      "cited_by_count": 28,
+      "importance": 0.4085,
+      "score_basis": {
+        "topic_overlap": 0.13,
+        "shared_references": 3,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2099882559",
+      "doi": "10.1080/014680300300001725",
+      "title": "Optical Pulse Compression Schemes That Use Nonlinear Bragg Gratings",
+      "authors": [
+        "Gadi Lenz",
+        "G. Lenz",
+        "N. M. Litc"
+      ],
+      "year": 2000,
+      "venue": "Fiber & Integrated Optics",
+      "venue_abbr": "Fiber & Integrated Optics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "optical pulse compression",
+        "fiber Bragg grating",
+        "picosecond pulses",
+        "soliton compression",
+        "photonic band gap",
+        "soliton trains",
+        "high repetition rate pulses"
+      ],
+      "url": "https://doi.org/10.1080/014680300300001725",
+      "cited_by_count": 26,
+      "importance": 0.4024,
+      "score_basis": {
+        "topic_overlap": 0.339,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2606151386",
+      "doi": "10.1063/1.4982157",
+      "title": "Large, scalable dispersion engineering using cladding-modulated Bragg gratings on a silicon chip",
+      "authors": [
+        "Ezgi Şahin",
+        "Kelvin J. A. Ooi",
+        "Ching Eng Png",
+        "Dawn T. H. Tan"
+      ],
+      "year": 2017,
+      "venue": "Applied Physics Letters",
+      "venue_abbr": "Appl. Phys. Lett.",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "dispersion engineering",
+        "one-dimensional photonic crystals",
+        "silicon photonics",
+        "anomalous dispersion",
+        "normal dispersion",
+        "group delay dispersion",
+        "apodization",
+        "waveguide dispersion"
+      ],
+      "url": "https://doi.org/10.1063/1.4982157",
+      "cited_by_count": 138,
+      "importance": 0.37,
+      "score_basis": {
+        "topic_overlap": 0.2,
+        "shared_references": 0,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2328828405",
+      "doi": "10.1364/oe.24.007449",
+      "title": "All-fiber tunable laser based on an acousto-optic tunable filter and a tapered fiber",
+      "authors": [
+        "Ligang Huang",
+        "Xiaobo Song",
+        "Pengfa Chang",
+        "Weihua Peng",
+        "Wending Zhang",
+        "Feng Gao",
+        "Bo Fang",
+        "Guoquan Zhang",
+        "Jingjun Xu"
+      ],
+      "year": 2016,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "acousto-optic tunable filter",
+        "tapered fiber",
+        "wavelength tuning",
+        "nonlinear cavity",
+        "signal-to-noise ratio"
+      ],
+      "url": "https://doi.org/10.1364/oe.24.007449",
+      "cited_by_count": 36,
+      "importance": 0.3693,
+      "score_basis": {
+        "topic_overlap": 0.332,
+        "shared_references": 0,
+        "local_citations": 1
       },
       "role": "reference",
       "reading_url": null,
@@ -464,49 +673,12 @@
         "integrated optical waveguides"
       ],
       "url": "https://doi.org/10.1364/oe.23.025295",
-      "cited_by_count": 57,
-      "importance": 0.4273,
+      "cited_by_count": 68,
+      "importance": 0.3606,
       "score_basis": {
-        "topic_overlap": 0.239,
+        "topic_overlap": 0.09,
         "shared_references": 2,
         "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2606151386",
-      "doi": "10.1063/1.4982157",
-      "title": "Large, scalable dispersion engineering using cladding-modulated Bragg gratings on a silicon chip",
-      "authors": [
-        "E. Sahin",
-        "Kelvin J. A. Ooi",
-        "Ching Eng Png",
-        "Dawn T. H. Tan"
-      ],
-      "year": 2017,
-      "venue": "Applied Physics Letters",
-      "venue_abbr": "Appl. Phys. Lett.",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "dispersion engineering",
-        "one-dimensional photonic crystals",
-        "silicon photonics",
-        "anomalous dispersion",
-        "normal dispersion",
-        "group delay dispersion",
-        "apodization",
-        "waveguide dispersion"
-      ],
-      "url": "https://doi.org/10.1063/1.4982157",
-      "cited_by_count": 108,
-      "importance": 0.4256,
-      "score_basis": {
-        "topic_overlap": 0.324,
-        "shared_references": 0,
-        "local_citations": 4
       },
       "role": "reference",
       "reading_url": null,
@@ -543,41 +715,12 @@
         "extinction ratio"
       ],
       "url": "https://doi.org/10.1364/oe.19.006462",
-      "cited_by_count": 132,
-      "importance": 0.395,
+      "cited_by_count": 149,
+      "importance": 0.3409,
       "score_basis": {
-        "topic_overlap": 0.167,
+        "topic_overlap": 0.046,
         "shared_references": 2,
         "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2055574160",
-      "doi": "10.1063/1.95580",
-      "title": "Pulse compression in optical fiber filters",
-      "authors": [
-        "Herbert G. Winful"
-      ],
-      "year": 1985,
-      "venue": "Applied Physics Letters",
-      "venue_abbr": "Appl. Phys. Lett.",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "optical pulse compression",
-        "negative dispersion",
-        "fiber Bragg grating"
-      ],
-      "url": "https://doi.org/10.1063/1.95580",
-      "cited_by_count": 227,
-      "importance": 0.375,
-      "score_basis": {
-        "topic_overlap": 0.167,
-        "shared_references": 0,
-        "local_citations": 5
       },
       "role": "reference",
       "reading_url": null,
@@ -604,145 +747,12 @@
         "extinction ratio"
       ],
       "url": "https://doi.org/10.1364/ol.34.002557",
-      "cited_by_count": 51,
-      "importance": 0.3669,
+      "cited_by_count": 53,
+      "importance": 0.3125,
       "score_basis": {
-        "topic_overlap": 0.171,
+        "topic_overlap": 0.05,
         "shared_references": 1,
         "local_citations": 2
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W1969540630",
-      "doi": "10.1364/oe.3.000465",
-      "title": "Nonlinear pulse reflections from chirped fiber gratings",
-      "authors": [
-        "Richard E. Slusher",
-        "Benjamin J. Eggleton",
-        "Thomas A. Strasser",
-        "C. Martijn de Sterke"
-      ],
-      "year": 1998,
-      "venue": "Optics Express",
-      "venue_abbr": "OE",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "chirped fiber grating",
-        "optical solitons",
-        "fundamental solitons",
-        "pulse splitting",
-        "fiber Bragg grating",
-        "pulse narrowing"
-      ],
-      "url": "https://doi.org/10.1364/oe.3.000465",
-      "cited_by_count": 24,
-      "importance": 0.3643,
-      "score_basis": {
-        "topic_overlap": 0.21,
-        "shared_references": 1,
-        "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2069608110",
-      "doi": "10.1364/josab.15.002979",
-      "title": "Adiabatic Bragg soliton compression in nonuniform grating structures",
-      "authors": [
-        "Gadi Lenz",
-        "Benjamin J. Eggleton"
-      ],
-      "year": 1998,
-      "venue": "Journal of the Optical Society of America B",
-      "venue_abbr": "Journal of the Optical Society of America B",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "Bragg solitons",
-        "fiber Bragg grating",
-        "nonuniform gratings",
-        "dispersion engineering",
-        "optical pulse compression",
-        "dispersion profile"
-      ],
-      "url": "https://doi.org/10.1364/josab.15.002979",
-      "cited_by_count": 35,
-      "importance": 0.3629,
-      "score_basis": {
-        "topic_overlap": 0.229,
-        "shared_references": 0,
-        "local_citations": 3
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4388903547",
-      "doi": "10.1117/1.ap.5.6.066005",
-      "title": "On-chip digitally tunable positive/negative dispersion controller using bidirectional chirped multimode waveguide gratings",
-      "authors": [
-        "Shujun Liu",
-        "Ruitao Ma",
-        "Zejie Yu",
-        "Yaocheng Shi",
-        "Daoxin Dai A"
-      ],
-      "year": 2023,
-      "venue": "Advanced Photonics",
-      "venue_abbr": "Adv. Photonics",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "silicon photonics",
-        "cascaded gratings"
-      ],
-      "url": "https://doi.org/10.1117/1.ap.5.6.066005",
-      "cited_by_count": 13,
-      "importance": 0.3513,
-      "score_basis": {
-        "topic_overlap": 0.225,
-        "shared_references": 1,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2099882559",
-      "doi": "10.1080/014680300300001725",
-      "title": "Optical Pulse Compression Schemes That Use Nonlinear Bragg Gratings",
-      "authors": [
-        "Gadi Lenz"
-      ],
-      "year": 2000,
-      "venue": "Fiber & Integrated Optics",
-      "venue_abbr": "Fiber & Integrated Optics",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "optical pulse compression",
-        "fiber Bragg grating",
-        "picosecond pulses",
-        "soliton compression",
-        "photonic band gap",
-        "soliton trains",
-        "high repetition rate pulses"
-      ],
-      "url": "https://doi.org/10.1080/014680300300001725",
-      "cited_by_count": 24,
-      "importance": 0.3443,
-      "score_basis": {
-        "topic_overlap": 0.21,
-        "shared_references": 1,
-        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -771,12 +781,115 @@
         "optical signal processing"
       ],
       "url": "https://doi.org/10.1364/ol.32.003361",
-      "cited_by_count": 183,
-      "importance": 0.3417,
+      "cited_by_count": 194,
+      "importance": 0.3072,
       "score_basis": {
-        "topic_overlap": 0.182,
+        "topic_overlap": 0.105,
         "shared_references": 0,
         "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4388903547",
+      "doi": "10.1117/1.ap.5.6.066005",
+      "title": "On-chip digitally tunable positive/negative dispersion controller using bidirectional chirped multimode waveguide gratings",
+      "authors": [
+        "Shujun Liu",
+        "Ruitao Ma",
+        "Zejie Yu",
+        "Yaocheng Shi",
+        "Daoxin Dai"
+      ],
+      "year": 2023,
+      "venue": "Advanced Photonics",
+      "venue_abbr": "Adv. Photonics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "silicon photonics",
+        "cascaded gratings"
+      ],
+      "url": "https://doi.org/10.1117/1.ap.5.6.066005",
+      "cited_by_count": 19,
+      "importance": 0.2943,
+      "score_basis": {
+        "topic_overlap": 0.098,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2051661898",
+      "doi": "10.1364/ol.16.000387",
+      "title": "Acoustically tuned erbium-doped fiber ring laser",
+      "authors": [
+        "David A. Smith",
+        "Mari W. Maeda",
+        "J. J. Johnson",
+        "Jay S. Patel",
+        "Mansoor A. Saifi",
+        "A. Von Lehman"
+      ],
+      "year": 1991,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "erbium-doped fiber ring laser",
+        "acousto-optic tunable filter",
+        "continuous wavelength tuning",
+        "narrow-linewidth laser",
+        "erbium-doped fiber amplifier",
+        "frequency shift compensation",
+        "single longitudinal mode",
+        "wavelength hopping",
+        "wavelength switching"
+      ],
+      "url": "https://doi.org/10.1364/ol.16.000387",
+      "cited_by_count": 70,
+      "importance": 0.292,
+      "score_basis": {
+        "topic_overlap": 0.16,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2028093392",
+      "doi": "10.1016/j.optlastec.2003.12.016",
+      "title": "Wideband tunable linear-cavity fiber laser source using strain-induced chirped fiber Bragg grating",
+      "authors": [
+        "Jianliang Yang",
+        "Swee Chuan Tjin",
+        "Nam Quoc Ngo"
+      ],
+      "year": 2004,
+      "venue": "Optics & Laser Technology",
+      "venue_abbr": "Opt. Laser Technol.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "tunable fiber laser",
+        "erbium-ytterbium co-doped fiber",
+        "simply supported beams"
+      ],
+      "url": "https://doi.org/10.1016/j.optlastec.2003.12.016",
+      "cited_by_count": 9,
+      "importance": 0.2875,
+      "score_basis": {
+        "topic_overlap": 0.15,
+        "shared_references": 0,
+        "local_citations": 1
       },
       "role": "reference",
       "reading_url": null,
@@ -810,10 +923,10 @@
         "quality factor"
       ],
       "url": "https://doi.org/10.1364/oe.16.012987",
-      "cited_by_count": 488,
-      "importance": 0.3404,
+      "cited_by_count": 564,
+      "importance": 0.2791,
       "score_basis": {
-        "topic_overlap": 0.179,
+        "topic_overlap": 0.042,
         "shared_references": 0,
         "local_citations": 3
       },
@@ -851,12 +964,84 @@
         "coherent optical frequency domain reflectometry"
       ],
       "url": "https://doi.org/10.1364/oe.19.024090",
-      "cited_by_count": 417,
-      "importance": 0.3383,
+      "cited_by_count": 487,
+      "importance": 0.2771,
       "score_basis": {
-        "topic_overlap": 0.152,
+        "topic_overlap": 0.016,
         "shared_references": 1,
         "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2061152628",
+      "doi": "10.1063/1.124085",
+      "title": "Distributed on-fiber thin film heaters for Bragg gratings with adjustable chirp",
+      "authors": [
+        "John A. Rogers",
+        "Benjamin J. Eggleton",
+        "Janet R. Pedrazzani",
+        "Thomas A. Strasser"
+      ],
+      "year": 1999,
+      "venue": "Applied Physics Letters",
+      "venue_abbr": "Appl. Phys. Lett.",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "fiber Bragg grating",
+        "distributed heating",
+        "temperature gradient",
+        "thermal diffusion",
+        "film thickness profile",
+        "finite element analysis"
+      ],
+      "url": "https://doi.org/10.1063/1.124085",
+      "cited_by_count": 61,
+      "importance": 0.2668,
+      "score_basis": {
+        "topic_overlap": 0.148,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2083791524",
+      "doi": "10.1364/oe.20.015547",
+      "title": "Narrow-band waveguide Bragg gratings on SOI wafers with CMOS-compatible fabrication process",
+      "authors": [
+        "Xu Wang",
+        "Wei Shi",
+        "Han Yun",
+        "Samantha M. Grist",
+        "Nicolas A. F. Jaeger",
+        "Lukas Chrostowski"
+      ],
+      "year": 2012,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "Bragg gratings",
+        "silicon-on-insulator",
+        "ridge waveguide",
+        "coupling coefficient",
+        "CMOS-compatible fabrication",
+        "wavelength division multiplexing filter"
+      ],
+      "url": "https://doi.org/10.1364/oe.20.015547",
+      "cited_by_count": 287,
+      "importance": 0.2619,
+      "score_basis": {
+        "topic_overlap": 0.049,
+        "shared_references": 0,
+        "local_citations": 2
       },
       "role": "reference",
       "reading_url": null,
@@ -894,130 +1079,12 @@
         "nonlinear optical devices"
       ],
       "url": "https://doi.org/10.1364/oe.16.001280",
-      "cited_by_count": 92,
-      "importance": 0.3227,
+      "cited_by_count": 101,
+      "importance": 0.2604,
       "score_basis": {
-        "topic_overlap": 0.273,
+        "topic_overlap": 0.134,
         "shared_references": 0,
         "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2083791524",
-      "doi": "10.1364/oe.20.015547",
-      "title": "Narrow-band waveguide Bragg gratings on SOI wafers with CMOS-compatible fabrication process",
-      "authors": [
-        "Xu Wang",
-        "Wei Shi",
-        "Han Yun",
-        "Samantha M. Grist",
-        "Nicolas A. F. Jaeger",
-        "Lukas Chrostowski"
-      ],
-      "year": 2012,
-      "venue": "Optics Express",
-      "venue_abbr": "OE",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "Bragg gratings",
-        "silicon-on-insulator",
-        "ridge waveguide",
-        "coupling coefficient",
-        "CMOS-compatible fabrication",
-        "wavelength division multiplexing filter"
-      ],
-      "url": "https://doi.org/10.1364/oe.20.015547",
-      "cited_by_count": 242,
-      "importance": 0.3162,
-      "score_basis": {
-        "topic_overlap": 0.169,
-        "shared_references": 0,
-        "local_citations": 2
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2169561975",
-      "doi": "10.1364/oe.19.003163",
-      "title": "Ultra-low-loss high-aspect-ratio Si_3N_4 waveguides",
-      "authors": [
-        "Jared F. Bauters",
-        "Martijn J. R. Heck",
-        "Demis D. John",
-        "Daoxin Dai A",
-        "Ming-Chun Tien",
-        "Jon S. Barton",
-        "Arne Leinse",
-        "René Heideman",
-        "Daniel J. Blumenthal",
-        "John Edward Bowers"
-      ],
-      "year": 2011,
-      "venue": "Optics Express",
-      "venue_abbr": "OE",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "silicon nitride waveguides",
-        "low-loss waveguides",
-        "low-pressure chemical vapor deposition",
-        "bending loss",
-        "ring resonator",
-        "optical frequency domain reflectometry",
-        "integrated photonics"
-      ],
-      "url": "https://doi.org/10.1364/oe.19.003163",
-      "cited_by_count": 490,
-      "importance": 0.3131,
-      "score_basis": {
-        "topic_overlap": 0.207,
-        "shared_references": 0,
-        "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2328828405",
-      "doi": "10.1364/oe.24.007449",
-      "title": "All-fiber tunable laser based on an acousto-optic tunable filter and a tapered fiber",
-      "authors": [
-        "Ligang Huang",
-        "Xiaobo Song",
-        "Pengfa Chang",
-        "Weihua Peng",
-        "Wending Zhang",
-        "Feng Gao",
-        "Bo Fang",
-        "Guoquan Zhang",
-        "Jingjun Xu"
-      ],
-      "year": 2016,
-      "venue": "Optics Express",
-      "venue_abbr": "OE",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "acousto-optic tunable filter",
-        "tapered fiber",
-        "wavelength tuning",
-        "nonlinear cavity",
-        "signal-to-noise ratio"
-      ],
-      "url": "https://doi.org/10.1364/oe.24.007449",
-      "cited_by_count": 35,
-      "importance": 0.3102,
-      "score_basis": {
-        "topic_overlap": 0.201,
-        "shared_references": 0,
-        "local_citations": 1
       },
       "role": "reference",
       "reading_url": null,
@@ -1048,10 +1115,10 @@
         "optical extinction"
       ],
       "url": "https://doi.org/10.1109/68.766769",
-      "cited_by_count": 161,
-      "importance": 0.3069,
+      "cited_by_count": 186,
+      "importance": 0.2516,
       "score_basis": {
-        "topic_overlap": 0.193,
+        "topic_overlap": 0.07,
         "shared_references": 0,
         "local_citations": 1
       },
@@ -1061,34 +1128,39 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W2056154504",
-      "doi": "10.1364/ao.38.001752",
-      "title": "Effect of fabrication errors in channel waveguide Bragg gratings",
+      "id": "W2169561975",
+      "doi": "10.1364/oe.19.003163",
+      "title": "Ultra-low-loss high-aspect-ratio Si_3N_4 waveguides",
       "authors": [
-        "Giuseppe Coppola",
-        "Andrea Irace",
-        "Antonello Cutolo",
-        "Mario Iodice"
+        "Jared F. Bauters",
+        "Martijn J. R. Heck",
+        "Demis D. John",
+        "Daoxin Dai",
+        "Ming-Chun Tien",
+        "Jon S. Barton",
+        "Arne Leinse",
+        "René Heideman",
+        "Daniel J. Blumenthal",
+        "John Edward Bowers"
       ],
-      "year": 1999,
-      "venue": "Applied Optics",
-      "venue_abbr": "Applied Optics",
-      "rank_label": "未匹配 CIE 2023",
+      "year": 2011,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
       "keywords": [
-        "Bragg gratings",
-        "channel waveguides",
-        "manufacturing errors",
-        "stitching errors",
-        "effective index method",
-        "coupled mode theory",
-        "spectral performance",
-        "ridge waveguide"
+        "silicon nitride waveguides",
+        "low-loss waveguides",
+        "low-pressure chemical vapor deposition",
+        "bending loss",
+        "ring resonator",
+        "optical frequency domain reflectometry",
+        "integrated photonics"
       ],
-      "url": "https://doi.org/10.1364/ao.38.001752",
-      "cited_by_count": 20,
-      "importance": 0.3059,
+      "url": "https://doi.org/10.1364/oe.19.003163",
+      "cited_by_count": 591,
+      "importance": 0.2493,
       "score_basis": {
-        "topic_overlap": 0.191,
+        "topic_overlap": 0.065,
         "shared_references": 0,
         "local_citations": 1
       },
@@ -1120,12 +1192,84 @@
         "correlation length"
       ],
       "url": "https://doi.org/10.1109/jlt.2011.2173556",
-      "cited_by_count": 53,
-      "importance": 0.3018,
+      "cited_by_count": 60,
+      "importance": 0.2466,
       "score_basis": {
-        "topic_overlap": 0.182,
+        "topic_overlap": 0.059,
         "shared_references": 0,
         "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2056154504",
+      "doi": "10.1364/ao.38.001752",
+      "title": "Effect of fabrication errors in channel waveguide Bragg gratings",
+      "authors": [
+        "Giuseppe Coppola",
+        "Andrea Irace",
+        "Antonello Cutolo",
+        "Mario Iodice"
+      ],
+      "year": 1999,
+      "venue": "Applied Optics",
+      "venue_abbr": "AO",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "Bragg gratings",
+        "channel waveguides",
+        "manufacturing errors",
+        "stitching errors",
+        "effective index method",
+        "coupled mode theory",
+        "spectral performance",
+        "ridge waveguide"
+      ],
+      "url": "https://doi.org/10.1364/ao.38.001752",
+      "cited_by_count": 20,
+      "importance": 0.2425,
+      "score_basis": {
+        "topic_overlap": 0.05,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2061331698",
+      "doi": "10.1364/iprsn.2012.itu2b.6",
+      "title": "An Integratable Electrically Tunable Dispersion Trimming",
+      "authors": [
+        "Kambiz Jamshidi",
+        "St. Meister",
+        "Bülent A. Franke",
+        "Aws Al-Saadi",
+        "Sebastian Kupijai",
+        "Thomas Schneider"
+      ],
+      "year": 2012,
+      "venue": "OSA Advanced Photonics Congress",
+      "venue_abbr": "OSA Advanced Photonics Congress",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "CMOS-compatible integration",
+        "optical dispersion compensation",
+        "variable dispersion",
+        "integrated photonics"
+      ],
+      "url": "https://doi.org/10.1364/iprsn.2012.itu2b.6",
+      "cited_by_count": 2,
+      "importance": 0.2274,
+      "score_basis": {
+        "topic_overlap": 0.061,
+        "shared_references": 0,
+        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -1158,117 +1302,11 @@
       ],
       "url": "https://doi.org/10.1364/ol.433458",
       "cited_by_count": 16,
-      "importance": 0.275,
-      "score_basis": {
-        "topic_overlap": 0.167,
-        "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2061152628",
-      "doi": "10.1063/1.124085",
-      "title": "Distributed on-fiber thin film heaters for Bragg gratings with adjustable chirp",
-      "authors": [
-        "John A. Rogers",
-        "Benjamin J. Eggleton",
-        "Janet R. Pedrazzani",
-        "Thomas A. Strasser"
-      ],
-      "year": 1999,
-      "venue": "Applied Physics Letters",
-      "venue_abbr": "Appl. Phys. Lett.",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "fiber Bragg grating",
-        "distributed heating",
-        "temperature gradient",
-        "thermal diffusion",
-        "film thickness profile",
-        "finite element analysis"
-      ],
-      "url": "https://doi.org/10.1063/1.124085",
-      "cited_by_count": 58,
-      "importance": 0.2679,
-      "score_basis": {
-        "topic_overlap": 0.151,
-        "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2051661898",
-      "doi": "10.1364/ol.16.000387",
-      "title": "Acoustically tuned erbium-doped fiber ring laser",
-      "authors": [
-        "David A. Smith",
-        "Mari W. Maeda",
-        "J. J. Johnson",
-        "Jay S. Patel",
-        "Mansoor A. Saifi",
-        "A. Von Lehman"
-      ],
-      "year": 1991,
-      "venue": "Optics Letters",
-      "venue_abbr": "OL",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "erbium-doped fiber ring laser",
-        "acousto-optic tunable filter",
-        "continuous wavelength tuning",
-        "narrow-linewidth laser",
-        "erbium-doped fiber amplifier",
-        "frequency shift compensation",
-        "single longitudinal mode",
-        "wavelength hopping",
-        "wavelength switching"
-      ],
-      "url": "https://doi.org/10.1364/ol.16.000387",
-      "cited_by_count": 65,
-      "importance": 0.2409,
+      "importance": 0.2209,
       "score_basis": {
         "topic_overlap": 0.046,
         "shared_references": 0,
-        "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2028093392",
-      "doi": "10.1016/j.optlastec.2003.12.016",
-      "title": "Wideband tunable linear-cavity fiber laser source using strain-induced chirped fiber Bragg grating",
-      "authors": [
-        "Jianliang Yang",
-        "Swee Chuan Tjin",
-        "Nam Quoc Ngo"
-      ],
-      "year": 2004,
-      "venue": "Optics & Laser Technology",
-      "venue_abbr": "Opt. Laser Technol.",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "tunable fiber laser",
-        "erbium-ytterbium co-doped fiber",
-        "simply supported beams"
-      ],
-      "url": "https://doi.org/10.1016/j.optlastec.2003.12.016",
-      "cited_by_count": 9,
-      "importance": 0.2363,
-      "score_basis": {
-        "topic_overlap": 0.036,
-        "shared_references": 0,
-        "local_citations": 1
+        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -1990,6 +2028,16 @@
     {
       "from": "W7220945216",
       "to": "W2061152628",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220945216"
+        }
+      ]
+    },
+    {
+      "from": "W7220945216",
+      "to": "W2061331698",
       "sources": [
         {
           "provider": "OpenAlex",

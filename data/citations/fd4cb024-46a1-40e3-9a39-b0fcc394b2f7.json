@@ -2,19 +2,18 @@
   "schema": "paperflow.citation-graph/v1",
   "record_id": "fd4cb024-46a1-40e3-9a39-b0fcc394b2f7",
   "root": "W7164862810",
-  "status": "empty",
-  "checked_at": "2026-10-18T12:28:47.572546+00:00",
+  "status": "ok",
+  "checked_at": "2026-12-06T00:43:51.922177+00:00",
   "coverage": {
-    "references_found": 0,
-    "citing_found": 0,
+    "references_found": 41,
+    "citing_found": 1,
     "reference_limit": 100,
     "citing_limit": 30,
     "display_limit": 41,
-    "references_status": "ok",
+    "references_status": "partial",
     "citing_status": "ok",
-    "references_without_doi": 0,
-    "candidates_resolved": 0,
-    "displayed": 0
+    "candidates_resolved": 41,
+    "displayed": 40
   },
   "issues": [],
   "refresh_failed": false,
@@ -22,10 +21,10 @@
     {
       "id": "W7164862810",
       "doi": "10.1364/oe.608534",
-      "title": "Nonlinear pluggable optics: Digital signal processing-free Intensity Modulated Direct Detection links using analog photonic Next Generation Reservoir Computing",
+      "title": "Nonlinear pluggable optics: digital signal processing-free intensity modulated direct detection links using analog photonic next generation reservoir computing",
       "authors": [
         "Nicholas Cox",
-        "Joseph Murray",
+        "Joseph B. Murray",
         "Ross T. Schermer",
         "Shuo S. Pang",
         "Christopher Long",
@@ -40,22 +39,3210 @@
       "rank_label": "CIE T2 · 2023",
       "keywords": [
         "intensity modulation and direct detection",
-        "photonic integrated circuits",
         "optical transceivers",
         "chromatic dispersion",
         "Kerr nonlinearity",
         "PAM-4",
-        "optical sampling"
+        "optical sampling",
+        "photonic integrated circuits"
       ],
       "url": "https://doi.org/10.1364/oe.608534",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "importance": 1,
       "score_basis": {},
       "role": "root",
       "reading_url": "items/fd4cb024-46a1-40e3-9a39-b0fcc394b2f7.html",
       "summary": "该研究提出非线性可插拔光收发器，采用面向光子集成电路的模拟光子下一代储备池计算架构，补偿电域失真、色散及克尔非线性。在50 GBd PAM-4链路仿真中，该方案扩展了线性可插拔光学方案的传输距离，并优于所比较的DSP方案。摘要指出，该架构可在无需本振的条件下利用光相位信息，并在无需高带宽电子器件的条件下实现高于符号率的光学采样。",
       "summary_basis": "本站解读 · abstract-only"
+    },
+    {
+      "id": "W2883238013",
+      "doi": "10.1109/access.2019.2905422",
+      "title": "PAM-4 Transmission at 1550 nm Using Photonic Reservoir Computing Post-Processing",
+      "authors": [
+        "Apostolos Argyris",
+        "Julián Bueno",
+        "Ingo Fischer"
+      ],
+      "year": 2019,
+      "venue": "IEEE Access",
+      "venue_abbr": "IEEE Access",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "photonic reservoir computing",
+        "PAM-4",
+        "post-processing",
+        "multilevel modulation",
+        "nonlinear fiber transmission",
+        "direct detection",
+        "56 Gb/s",
+        "112 Gb/s",
+        "hard-decision forward error correction",
+        "bit error rate"
+      ],
+      "url": "https://doi.org/10.1109/access.2019.2905422",
+      "cited_by_count": 60,
+      "importance": 0.7517,
+      "score_basis": {
+        "topic_overlap": 0.493,
+        "shared_references": 8,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2761550419",
+      "doi": "10.1038/s41598-018-26927-y",
+      "title": "Photonic machine learning implementation for signal recovery in optical communications",
+      "authors": [
+        "Apostolos Argyris",
+        "Julián Bueno",
+        "Ingo Fischer"
+      ],
+      "year": 2018,
+      "venue": "Scientific Reports",
+      "venue_abbr": "Sci. Rep.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "photonic reservoir computing",
+        "nonlinear transient response",
+        "optical communication",
+        "bit error rate reduction",
+        "pattern recognition"
+      ],
+      "url": "https://doi.org/10.1038/s41598-018-26927-y",
+      "cited_by_count": 212,
+      "importance": 0.7423,
+      "score_basis": {
+        "topic_overlap": 0.427,
+        "shared_references": 6,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7155414674",
+      "doi": "10.1364/prj.603644",
+      "title": "Baudrate- and reach-flexible all-optical equalization with a co-packaged photonic reservoir and receiver",
+      "authors": [
+        "Sarah Masaad",
+        "Jakob Declercq",
+        "Stijn Sackesyn",
+        "Ruben van Assche",
+        "Hasan Salmanian",
+        "Andrzej Połatyński",
+        "Dimitrios Chatzitheocharis",
+        "Konstantinos Vyrsokinos",
+        "Tatiana Buriakova",
+        "Christophe Caillaud",
+        "Stylianos Sygletos",
+        "Xin Yin",
+        "Peter Bienstman"
+      ],
+      "year": 2026,
+      "venue": "Photonics Research",
+      "venue_abbr": "PR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "intensity modulation and direct detection",
+        "chromatic dispersion",
+        "intersymbol interference",
+        "frequency-selective fading",
+        "integrated photonics"
+      ],
+      "url": "https://doi.org/10.1364/prj.603644",
+      "cited_by_count": 3,
+      "importance": 0.6917,
+      "score_basis": {
+        "topic_overlap": 0.493,
+        "shared_references": 7,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": "items/ea0a5bc3-c6b3-4211-a45b-94c1a6b77c8c.html",
+      "summary": "该实验研究面向强度调制直接检测光纤链路，采用16节点空间复用光子储备池、片上可编程读出及共封装接收前端。摘要报告，在C波段标准单模光纤上，仅通过重新训练读出层，即可适配覆盖10–46 Gbaud和10–250 km的实验工况；相较所用数字信号处理均衡基线，误码率最高改善4个数量级。",
+      "summary_basis": "本站解读 · abstract-only"
+    },
+    {
+      "id": "W2917396710",
+      "doi": "10.1109/jlt.2019.2900568",
+      "title": "A Neuromorphic Silicon Photonics Nonlinear Equalizer For Optical Communications With Intensity Modulation and Direct Detection",
+      "authors": [
+        "Andrew Katumba",
+        "Xin Liang Yin",
+        "Joni Dambre",
+        "Peter Bienstman"
+      ],
+      "year": 2019,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "nonlinear equalizer",
+        "reservoir computing",
+        "intensity modulation and direct detection",
+        "optical information processing",
+        "short-reach optical links",
+        "distributed feedback lasers",
+        "forward error correction",
+        "40 Gb/s optical communication"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2019.2900568",
+      "cited_by_count": 71,
+      "importance": 0.6762,
+      "score_basis": {
+        "topic_overlap": 0.369,
+        "shared_references": 7,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2317647934",
+      "doi": "10.1038/srep22381",
+      "title": "Fully analogue photonic reservoir computer",
+      "authors": [
+        "François Duport",
+        "Anteo Smerieri",
+        "Akram Akrout",
+        "Marc Haelterman",
+        "Serge Massar"
+      ],
+      "year": 2016,
+      "venue": "Scientific Reports",
+      "venue_abbr": "Sci. Rep.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "reservoir computing",
+        "optical signal processing"
+      ],
+      "url": "https://doi.org/10.1038/srep22381",
+      "cited_by_count": 231,
+      "importance": 0.6497,
+      "score_basis": {
+        "topic_overlap": 0.222,
+        "shared_references": 5,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4405894884",
+      "doi": "10.1038/s41467-024-55172-3",
+      "title": "Ultrafast silicon photonic reservoir computing engine delivering over 200 TOPS",
+      "authors": [
+        "Dongliang Wang",
+        "Yikun Nie",
+        "Gaolei Hu",
+        "Hon Ki Tsang",
+        "Chaoran Huang"
+      ],
+      "year": 2024,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "reservoir computing",
+        "silicon photonics",
+        "optical computing",
+        "nonlinear optical properties",
+        "high-speed signal processing"
+      ],
+      "url": "https://doi.org/10.1038/s41467-024-55172-3",
+      "cited_by_count": 156,
+      "importance": 0.6275,
+      "score_basis": {
+        "topic_overlap": 0.217,
+        "shared_references": 7,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7167891407",
+      "doi": "10.1109/jlt.2026.3712478",
+      "title": "Node-Reduction Through Joint Optimization of Input and Readout Layers in Photonic Reservoir Equalization",
+      "authors": [
+        "Ruben van Assche",
+        "Sarah Masaad",
+        "Peter Bienstman"
+      ],
+      "year": 2026,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "photonic reservoir computing",
+        "optical communication",
+        "bit error rate",
+        "Volterra filter",
+        "feed-forward equalizer"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2026.3712478",
+      "cited_by_count": 1,
+      "importance": 0.6266,
+      "score_basis": {
+        "topic_overlap": 0.392,
+        "shared_references": 8,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4408777754",
+      "doi": "10.1063/5.0248952",
+      "title": "Photonic frequency multiplexed next-generation reservoir computer",
+      "authors": [
+        "Nicholas Cox",
+        "Joseph B. Murray",
+        "Joseph D. Hart",
+        "Brandon Redding"
+      ],
+      "year": 2025,
+      "venue": "APL Photonics",
+      "venue_abbr": "APL Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "reservoir computing",
+        "frequency multiplexing",
+        "optical frequency combs",
+        "dispersive fiber",
+        "Mach-Zehnder interferometer",
+        "real-time inference",
+        "nonlinear channel equalization",
+        "feature vectors",
+        "decision layer",
+        "optical signal processing"
+      ],
+      "url": "https://doi.org/10.1063/5.0248952",
+      "cited_by_count": 11,
+      "importance": 0.6248,
+      "score_basis": {
+        "topic_overlap": 0.344,
+        "shared_references": 15,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4400243295",
+      "doi": "10.1063/5.0212158",
+      "title": "Photonic next-generation reservoir computer based on distributed feedback in optical fiber",
+      "authors": [
+        "Nicholas Cox",
+        "Joseph B. Murray",
+        "Joseph D. Hart",
+        "Brandon Redding"
+      ],
+      "year": 2024,
+      "venue": "Chaos An Interdisciplinary Journal of Nonlinear Science",
+      "venue_abbr": "Chaos An Interdisciplinary Journal of Nonlinear Science",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "reservoir computing",
+        "distributed feedback",
+        "optical fibers",
+        "Rayleigh backscattering",
+        "nonlinear optical mixing",
+        "time series forecasting",
+        "Rössler system",
+        "Lorenz system",
+        "Kuramoto-Sivashinsky equation",
+        "high-dimensional dynamical systems",
+        "low latency",
+        "low power consumption"
+      ],
+      "url": "https://doi.org/10.1063/5.0212158",
+      "cited_by_count": 21,
+      "importance": 0.6156,
+      "score_basis": {
+        "topic_overlap": 0.19,
+        "shared_references": 10,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4412510894",
+      "doi": "10.1038/s41377-025-01927-6",
+      "title": "Optical next generation reservoir computing",
+      "authors": [
+        "Hao Wang",
+        "Jianqi Hu",
+        "YoonSeok Baek",
+        "Kohei Tsuchiyama",
+        "Malo Joly",
+        "Qiang Liu",
+        "Sylvain Gigan"
+      ],
+      "year": 2025,
+      "venue": "Light: Science & Applications",
+      "venue_abbr": "LSA",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "optical reservoir computing",
+        "light scattering",
+        "random media",
+        "polynomial features",
+        "Lorenz-63",
+        "chaotic time series",
+        "time series forecasting",
+        "ergodic properties",
+        "physical reservoir computing"
+      ],
+      "url": "https://doi.org/10.1038/s41377-025-01927-6",
+      "cited_by_count": 64,
+      "importance": 0.6104,
+      "score_basis": {
+        "topic_overlap": 0.179,
+        "shared_references": 8,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2969247433",
+      "doi": "10.1109/jstqe.2019.2936947",
+      "title": "Comparison of Photonic Reservoir Computing Systems for Fiber Transmission Equalization",
+      "authors": [
+        "Apostolos Argyris",
+        "Javier Cantero",
+        "M. Galletero",
+        "Ernesto Pereda",
+        "Cláudio R. Mirasso",
+        "Ingo Fischer",
+        "Miguel C. Soriano"
+      ],
+      "year": 2019,
+      "venue": "IEEE Journal of Selected Topics in Quantum Electronics",
+      "venue_abbr": "JSTQE",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "photonic reservoir computing",
+        "optically injected lasers",
+        "Mach-Zehnder modulator",
+        "nonlinear signal distortion",
+        "bit error rate reduction",
+        "reservoir size"
+      ],
+      "url": "https://doi.org/10.1109/jstqe.2019.2936947",
+      "cited_by_count": 56,
+      "importance": 0.6075,
+      "score_basis": {
+        "topic_overlap": 0.306,
+        "shared_references": 8,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2509987864",
+      "doi": "10.1109/tnnls.2016.2598655",
+      "title": "Online Training of an Opto-Electronic Reservoir Computer Applied to Real-Time Channel Equalization",
+      "authors": [
+        "Piotr Antonik",
+        "François Duport",
+        "Michiel Hermans",
+        "Anteo Smerieri",
+        "Marc Haelterman",
+        "Serge Massar"
+      ],
+      "year": 2016,
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+      "venue_abbr": "IEEE Transactions on Neural Networks and Learning Systems",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "reservoir computing",
+        "online learning",
+        "gradient descent",
+        "FPGA",
+        "channel equalization",
+        "nonlinear channel distortion",
+        "wireless communication",
+        "bio-inspired computing",
+        "analog hardware"
+      ],
+      "url": "https://doi.org/10.1109/tnnls.2016.2598655",
+      "cited_by_count": 99,
+      "importance": 0.6069,
+      "score_basis": {
+        "topic_overlap": 0.171,
+        "shared_references": 5,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7164324895",
+      "doi": "10.1126/science.ady5344",
+      "title": "An all-optical signal processor enabling terabit-per-second real-time equalization",
+      "authors": [
+        "Benshan Wang",
+        "Qiarong Xiao",
+        "Tengji Xu",
+        "F Li",
+        "Shaojie Liu",
+        "Qiuqiang Kong",
+        "Jianji Dong",
+        "Junwen Zhang",
+        "Chaoran Huang"
+      ],
+      "year": 2026,
+      "venue": "Science",
+      "venue_abbr": "Science",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "all-optical signal processing",
+        "optical equalization",
+        "deep reservoirs",
+        "wavelength division multiplexing",
+        "chromatic dispersion compensation",
+        "fiber nonlinearity"
+      ],
+      "url": "https://doi.org/10.1126/science.ady5344",
+      "cited_by_count": 17,
+      "importance": 0.5582,
+      "score_basis": {
+        "topic_overlap": 0.307,
+        "shared_references": 4,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2021890002",
+      "doi": "10.1364/oe.20.022783",
+      "title": "All-optical reservoir computing",
+      "authors": [
+        "François Duport",
+        "Bendix Schneider",
+        "Anteo Smerieri",
+        "Marc Haelterman",
+        "Serge Massar"
+      ],
+      "year": 2012,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "reservoir computing",
+        "all-optical computing",
+        "semiconductor optical amplifier",
+        "nonlinear optical properties",
+        "delay loop",
+        "optical information processing"
+      ],
+      "url": "https://doi.org/10.1364/oe.20.022783",
+      "cited_by_count": 617,
+      "importance": 0.5359,
+      "score_basis": {
+        "topic_overlap": 0.191,
+        "shared_references": 3,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7155068855",
+      "doi": "10.1016/j.optlastec.2026.115343",
+      "title": "Parallel optical next-generation reservoir computing based on multi-channel speckle fields",
+      "authors": [
+        "Yifan Wang",
+        "Dongye Xu",
+        "Zehui Lu",
+        "Wei Shin Lin",
+        "Shaoxiang Duan",
+        "Hao Zhang",
+        "Haifeng Liu",
+        "Bo Liu"
+      ],
+      "year": 2026,
+      "venue": "Optics & Laser Technology",
+      "venue_abbr": "Opt. Laser Technol.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "optical reservoir computing",
+        "speckle field",
+        "turbid media",
+        "spatial light modulator",
+        "chaotic time series prediction"
+      ],
+      "url": "https://doi.org/10.1016/j.optlastec.2026.115343",
+      "cited_by_count": 3,
+      "importance": 0.5297,
+      "score_basis": {
+        "topic_overlap": 0.177,
+        "shared_references": 6,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2029939668",
+      "doi": "10.1038/ncomms4541",
+      "title": "Experimental demonstration of reservoir computing on a silicon photonics chip",
+      "authors": [
+        "Kristof Vandoorne",
+        "Pauline Mechet",
+        "Thomas Van Vaerenbergh",
+        "Martin Fiers",
+        "Geert I. Morthier",
+        "David Verstraeten",
+        "Benjamin Schrauwen",
+        "Joni Dambre",
+        "Peter Bienstman"
+      ],
+      "year": 2014,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "reservoir computing",
+        "silicon photonics",
+        "integrated photonics",
+        "Boolean operations",
+        "spoken digit recognition",
+        "optical neural networks",
+        "energy-efficient computing"
+      ],
+      "url": "https://doi.org/10.1038/ncomms4541",
+      "cited_by_count": 1057,
+      "importance": 0.5234,
+      "score_basis": {
+        "topic_overlap": 0.163,
+        "shared_references": 3,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2113132555",
+      "doi": "10.1038/srep00287",
+      "title": "Optoelectronic Reservoir Computing",
+      "authors": [
+        "Yvan Paquot",
+        "François Duport",
+        "Anteo Smerieri",
+        "Joni Dambre",
+        "Benjamin Schrauwen",
+        "Marc Haelterman",
+        "Serge Massar"
+      ],
+      "year": 2012,
+      "venue": "Scientific Reports",
+      "venue_abbr": "Sci. Rep.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "reservoir computing",
+        "optoelectronic implementation",
+        "delay lines",
+        "time series processing",
+        "nonlinear channel equalization",
+        "speech recognition",
+        "real-time data processing"
+      ],
+      "url": "https://doi.org/10.1038/srep00287",
+      "cited_by_count": 1000,
+      "importance": 0.4818,
+      "score_basis": {
+        "topic_overlap": 0.182,
+        "shared_references": 2,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7223945088",
+      "doi": "10.48550/arxiv.2610.35546",
+      "title": "Optical Speckle Patterns as Nonlinear Feature Maps for Photonic Machine Learning",
+      "authors": [
+        "Kiia Arola",
+        "Mikko J. Huttunen"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "venue_abbr": "arXiv",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "optical computing",
+        "reservoir computing",
+        "cosine similarity",
+        "refractive index contrast",
+        "image classification",
+        "texture images",
+        "energy-efficient hardware"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2610.35546",
+      "cited_by_count": 0,
+      "importance": 0.4779,
+      "score_basis": {
+        "topic_overlap": 0.173,
+        "shared_references": 4,
+        "local_citations": 0
+      },
+      "role": "citing",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2907161212",
+      "doi": "10.1109/jlt.2018.2890118",
+      "title": "On the Complexity Reduction of the Second-Order Volterra Nonlinear Equalizer for IM/DD Systems",
+      "authors": [
+        "Nikolaos-Panteleimon Pandelis Diamantopoulos",
+        "Hidetaka Nishi",
+        "Wataru Kobayashi",
+        "Koji Takeda",
+        "Takaaki Kakitsuka",
+        "Shinji Matsuo"
+      ],
+      "year": 2018,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "intensity modulation and direct detection",
+        "computational complexity reduction",
+        "nonlinear signal distortion",
+        "PAM-4",
+        "single-sideband modulation",
+        "electro-absorption modulated laser",
+        "distributed feedback lasers",
+        "performance-complexity tradeoff",
+        "long-haul optical transmission"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2018.2890118",
+      "cited_by_count": 128,
+      "importance": 0.4618,
+      "score_basis": {
+        "topic_overlap": 0.337,
+        "shared_references": 1,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4415088162",
+      "doi": "10.1063/5.0302319",
+      "title": "Next-generation reservoir computing for dynamical inference",
+      "authors": [
+        "Rok Cestnik",
+        "Erik A. Martens"
+      ],
+      "year": 2026,
+      "venue": "Chaos An Interdisciplinary Journal of Nonlinear Science",
+      "venue_abbr": "Chaos An Interdisciplinary Journal of Nonlinear Science",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "time series modeling",
+        "dynamical systems",
+        "attractor reconstruction",
+        "time-delay embedding",
+        "nonlinear projection",
+        "surrogate models",
+        "digital twin"
+      ],
+      "url": "https://doi.org/10.1063/5.0302319",
+      "cited_by_count": 12,
+      "importance": 0.4443,
+      "score_basis": {
+        "topic_overlap": 0.21,
+        "shared_references": 3,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4308145831",
+      "doi": "10.1063/5.0116784",
+      "title": "Learning unseen coexisting attractors",
+      "authors": [
+        "Daniel J. Gauthier",
+        "Ingo Fischer",
+        "André Röhm"
+      ],
+      "year": 2022,
+      "venue": "Chaos An Interdisciplinary Journal of Nonlinear Science",
+      "venue_abbr": "Chaos An Interdisciplinary Journal of Nonlinear Science",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "reservoir computing",
+        "dynamical systems",
+        "coexisting attractors",
+        "basins of attraction",
+        "surrogate models",
+        "time scales",
+        "attractor geometry",
+        "training data efficiency"
+      ],
+      "url": "https://doi.org/10.1063/5.0116784",
+      "cited_by_count": 39,
+      "importance": 0.4355,
+      "score_basis": {
+        "topic_overlap": 0.146,
+        "shared_references": 3,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3170977978",
+      "doi": "10.1038/s41467-021-25801-2",
+      "title": "Next generation reservoir computing",
+      "authors": [
+        "Daniel J. Gauthier",
+        "Erik M. Bollt",
+        "Aaron Griffith",
+        "Wendson A. S. Barbosa"
+      ],
+      "year": 2021,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "reservoir computing",
+        "recurrent neural networks",
+        "time series forecasting",
+        "dynamical systems",
+        "training data requirements",
+        "interpretability"
+      ],
+      "url": "https://doi.org/10.1038/s41467-021-25801-2",
+      "cited_by_count": 864,
+      "importance": 0.4317,
+      "score_basis": {
+        "topic_overlap": 0.182,
+        "shared_references": 1,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1977664984",
+      "doi": "10.1038/ncomms1476",
+      "title": "Information processing using a single dynamical node as complex system",
+      "authors": [
+        "Lennert Appeltant",
+        "Miguel C. Soriano",
+        "Guy Van der Sande",
+        "Jan Danckaert",
+        "Serge Massar",
+        "Joni Dambre",
+        "Benjamin Schrauwen",
+        "Cláudio R. Mirasso",
+        "Ingo Fischer"
+      ],
+      "year": 2011,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "reservoir computing",
+        "delayed feedback",
+        "electronic implementation",
+        "speech recognition",
+        "time series forecasting",
+        "information processing",
+        "neuromorphic computing"
+      ],
+      "url": "https://doi.org/10.1038/ncomms1476",
+      "cited_by_count": 2027,
+      "importance": 0.4224,
+      "score_basis": {
+        "topic_overlap": 0.161,
+        "shared_references": 1,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3031968934",
+      "doi": "10.1364/oe.394961",
+      "title": "Low-complexity nonlinear equalizer based on absolute operation for C-band IM/DD systems",
+      "authors": [
+        "Yukui Yu",
+        "Tianwai Bo",
+        "Yi Che",
+        "Daeho Kim",
+        "Hoon Kim"
+      ],
+      "year": 2020,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "intensity modulation and direct detection",
+        "nonlinear equalizer",
+        "chromatic dispersion",
+        "C-band",
+        "PAM-4",
+        "directly modulated lasers",
+        "electro-absorption modulated laser",
+        "implementation complexity"
+      ],
+      "url": "https://doi.org/10.1364/oe.394961",
+      "cited_by_count": 27,
+      "importance": 0.4192,
+      "score_basis": {
+        "topic_overlap": 0.376,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4200216476",
+      "doi": "10.1016/j.optcom.2021.127762",
+      "title": "Low complexity Volterra nonlinear equalizer based on weight sharing for 50 Gb/s PAM4 IM/DD transmission with 10G-class optics",
+      "authors": [
+        "Qianwu Zhang",
+        "Shuaihang Duan",
+        "Zicong Wang",
+        "Bingyao Cao",
+        "Yating Wu",
+        "Jian Chen",
+        "Min Wang"
+      ],
+      "year": 2021,
+      "venue": "Optics Communications",
+      "venue_abbr": "Opt. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "parameter sharing",
+        "K-means clustering",
+        "PAM-4",
+        "intensity modulation and direct detection",
+        "50 Gb/s transmission",
+        "one-hot encoding",
+        "low computational complexity",
+        "equalization",
+        "bandwidth constraints",
+        "sensitivity enhancement"
+      ],
+      "url": "https://doi.org/10.1016/j.optcom.2021.127762",
+      "cited_by_count": 17,
+      "importance": 0.3959,
+      "score_basis": {
+        "topic_overlap": 0.324,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2790998419",
+      "doi": "10.1364/ol.43.001495",
+      "title": "Digital chromatic dispersion pre-management enabled single-lane 112 Gb/s PAM-4 signal transmission over 80 km SSMF",
+      "authors": [
+        "Songnian Fu",
+        "Chen Chen",
+        "Fan Gao",
+        "Xiaolei Li",
+        "Lei Deng",
+        "Ming Tang",
+        "Deming Liu"
+      ],
+      "year": 2018,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "PAM-4",
+        "112 Gb/s",
+        "standard single-mode fiber",
+        "self-phase modulation",
+        "nonlinear impairment mitigation",
+        "long-haul optical transmission",
+        "forward error correction threshold"
+      ],
+      "url": "https://doi.org/10.1364/ol.43.001495",
+      "cited_by_count": 15,
+      "importance": 0.386,
+      "score_basis": {
+        "topic_overlap": 0.324,
+        "shared_references": 0,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2530066810",
+      "doi": "10.1109/jlt.2016.2617283",
+      "title": "Evaluation of Real-Time 8 × 56.25 Gb/s (400G) PAM-4 for Inter-Data Center Application Over 80 km of SSMF at 1550 nm",
+      "authors": [
+        "Nicklas Eiselt",
+        "Jinlong Wei",
+        "Helmut Grießer",
+        "Annika Dochhan",
+        "Michael Eiselt",
+        "Jörg-Peter Elbers",
+        "Juan José Vegas Olmos",
+        "Idelfonso Tafur Monroy"
+      ],
+      "year": 2016,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "PAM-4",
+        "standard single-mode fiber",
+        "chromatic dispersion tolerance",
+        "optical dispersion compensation",
+        "electronic equalization",
+        "intensity modulation and direct detection",
+        "forward error correction threshold",
+        "amplified spontaneous emission noise",
+        "C-band",
+        "1550 nm",
+        "long-haul optical transmission"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2016.2617283",
+      "cited_by_count": 73,
+      "importance": 0.3797,
+      "score_basis": {
+        "topic_overlap": 0.31,
+        "shared_references": 0,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2118706537",
+      "doi": "10.1126/science.1091277",
+      "title": "Harnessing Nonlinearity: Predicting Chaotic Systems and Saving Energy in Wireless Communication",
+      "authors": [
+        "Herbert Jaeger",
+        "Harald Haas"
+      ],
+      "year": 2004,
+      "venue": "Science",
+      "venue_abbr": "Science",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "echo state networks",
+        "chaotic time series prediction",
+        "recurrent neural networks",
+        "channel equalization",
+        "wireless communication",
+        "energy efficiency",
+        "reservoir computing"
+      ],
+      "url": "https://doi.org/10.1126/science.1091277",
+      "cited_by_count": 4487,
+      "importance": 0.3712,
+      "score_basis": {
+        "topic_overlap": 0.158,
+        "shared_references": 0,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7162671850",
+      "doi": "10.1109/jlt.2026.3697988",
+      "title": "Data Center Switch Power Consumption Comparison Between Co-Packaged Optics and Pluggable Transceivers",
+      "authors": [
+        "Alan Evans"
+      ],
+      "year": 2026,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "co-packaged optics",
+        "data center switches",
+        "power consumption",
+        "energy efficiency",
+        "heat dissipation",
+        "SerDes",
+        "digital signal processing",
+        "optical transceivers"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2026.3697988",
+      "cited_by_count": 5,
+      "importance": 0.3443,
+      "score_basis": {
+        "topic_overlap": 0.21,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4399038478",
+      "doi": "10.1038/s41467-024-48099-2",
+      "title": "Integrated photonic encoder for low power and high-speed image processing",
+      "authors": [
+        "Xiao Wang",
+        "Brandon Redding",
+        "Nicholas J. Karl",
+        "Christopher M. Long",
+        "Zheyuan Zhu",
+        "James Skowronek",
+        "Shuo Pang",
+        "David J. Brady",
+        "Raktim Sarma"
+      ],
+      "year": 2024,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "silicon photonics",
+        "random projections",
+        "disordered photonic structures",
+        "ultra-high resolution imaging",
+        "low-power image processing",
+        "neural network image reconstruction"
+      ],
+      "url": "https://doi.org/10.1038/s41467-024-48099-2",
+      "cited_by_count": 54,
+      "importance": 0.3416,
+      "score_basis": {
+        "topic_overlap": 0.159,
+        "shared_references": 1,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3168038410",
+      "doi": "10.1109/jlt.2021.3089901",
+      "title": "Low Power DSP-Based Transceivers for Data Center Optical Fiber Communications (Invited Tutorial)",
+      "authors": [
+        "Radhakrishnan Nagarajan",
+        "Ilya Lyubomirsky",
+        "Oscar E. Agazzi"
+      ],
+      "year": 2021,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "data center optical interconnects",
+        "low power design",
+        "coherent optical communication",
+        "direct detection",
+        "modulation schemes",
+        "baud rate",
+        "optical link design",
+        "forward error correction",
+        "signal shaping",
+        "dispersion compensation"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2021.3089901",
+      "cited_by_count": 160,
+      "importance": 0.3401,
+      "score_basis": {
+        "topic_overlap": 0.311,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4400724728",
+      "doi": "10.1016/j.optlastec.2024.111418",
+      "title": "400 Gb/s CWDM-4 PAM-4 data transmission over 20 km optical fiber using direct modulated laser and KP-4 FEC limit",
+      "authors": [
+        "Son Thai Le",
+        "Hung Nguyen Tan"
+      ],
+      "year": 2024,
+      "venue": "Optics & Laser Technology",
+      "venue_abbr": "Opt. Laser Technol.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "PAM-4",
+        "directly modulated lasers",
+        "chirp",
+        "400 Gb/s transmission",
+        "100 Gb/s optical communication",
+        "long-reach transmission"
+      ],
+      "url": "https://doi.org/10.1016/j.optlastec.2024.111418",
+      "cited_by_count": 4,
+      "importance": 0.3249,
+      "score_basis": {
+        "topic_overlap": 0.278,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2148442893",
+      "doi": "10.1109/22.618444",
+      "title": "Overcoming chromatic-dispersion effects in fiber-wireless systems incorporating external modulators",
+      "authors": [
+        "George H. E. Smith",
+        "Dalma Novak",
+        "Zabir Ahmed"
+      ],
+      "year": 1997,
+      "venue": "IEEE Transactions on Microwave Theory and Techniques",
+      "venue_abbr": "IEEE Transactions on Microwave Theory and Techniques",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "fiber chromatic dispersion",
+        "external modulator",
+        "dual-electrode Mach-Zehnder modulator",
+        "single-sideband modulation",
+        "standard single-mode fiber"
+      ],
+      "url": "https://doi.org/10.1109/22.618444",
+      "cited_by_count": 818,
+      "importance": 0.3245,
+      "score_basis": {
+        "topic_overlap": 0.277,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4407937795",
+      "doi": "10.1109/jlt.2025.3545691",
+      "title": "Beyond 800 Gb/s Transmission Demonstration Using Carrierless Phase Retrieval Reception",
+      "authors": [
+        "Hanzi Huang",
+        "Haoshuo Chen",
+        "Qian Hu",
+        "Di Che",
+        "Yetian Huang",
+        "Brian Stern",
+        "Nicolas K. Fontaine",
+        "Mikael Mazur",
+        "Lauren Dallachiesa",
+        "Roland R. Ryf",
+        "Zhengxuan Li",
+        "Yingxiong Song"
+      ],
+      "year": 2025,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "probabilistically shaped modulation",
+        "64-QAM",
+        "256-QAM",
+        "dual-polarization modulation",
+        "coherent optical transmission",
+        "direct detection",
+        "data center interconnects",
+        "metropolitan optical networks"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2025.3545691",
+      "cited_by_count": 6,
+      "importance": 0.3233,
+      "score_basis": {
+        "topic_overlap": 0.274,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2809490473",
+      "doi": "10.1016/j.optcom.2018.06.039",
+      "title": "Full-duplex broadcast RoF-WDM-PON with self-coherent detection and photonic frequency up/down-conversion using SSB pilot-carrier",
+      "authors": [
+        "Qi Ding",
+        "Muguang Wang",
+        "Hongqian Mu",
+        "Yu Tang",
+        "Jing Zhang",
+        "Beilei Wu",
+        "Tangjun Li"
+      ],
+      "year": 2018,
+      "venue": "Optics Communications",
+      "venue_abbr": "Opt. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "radio-over-fiber",
+        "wavelength division multiplexing",
+        "passive optical networks",
+        "full-duplex communication",
+        "self-coherent detection",
+        "polarization multiplexing",
+        "homodyne detection",
+        "heterodyne detection",
+        "millimeter wave",
+        "16-QAM",
+        "differential phase-shift keying"
+      ],
+      "url": "https://doi.org/10.1016/j.optcom.2018.06.039",
+      "cited_by_count": 18,
+      "importance": 0.3146,
+      "score_basis": {
+        "topic_overlap": 0.255,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4408722241",
+      "doi": "10.1117/12.3040270",
+      "title": "Photonic next-generation reservoir computing using optical fiber",
+      "authors": [
+        "Nicholas Cox",
+        "Joseph B. Murray",
+        "Joseph D. Hart",
+        "Raktim Sarma",
+        "Sean Pang",
+        "Brandon Redding"
+      ],
+      "year": 2025,
+      "venue": "AI and Optical Data Sciences",
+      "venue_abbr": "AI and Optical Data Sciences",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "reservoir computing",
+        "optical fibers",
+        "optical computing",
+        "optical neural networks"
+      ],
+      "url": "https://doi.org/10.1117/12.3040270",
+      "cited_by_count": 2,
+      "importance": 0.2982,
+      "score_basis": {
+        "topic_overlap": 0.218,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2793526576",
+      "doi": "10.1109/jlt.2018.2799965",
+      "title": "Ultralow-Power (1.59 mW/Gbps), 56-Gbps PAM4 Operation of Si Photonic Transmitter Integrating Segmented PIN Mach–Zehnder Modulator and 28-nm CMOS Driver",
+      "authors": [
+        "Shinsuke Tanaka",
+        "Takasi Simoyama",
+        "Tsuyoshi Aoki",
+        "Toshihiko Mori",
+        "Shigeaki Sekiguchi",
+        "Seok–Hwan Jeong",
+        "Tatsuya Usuki",
+        "Yu Tanaka",
+        "Ken Morito"
+      ],
+      "year": 2018,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "PAM-4",
+        "modulation bandwidth",
+        "power efficiency",
+        "bit error rate",
+        "optical interconnects"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2018.2799965",
+      "cited_by_count": 64,
+      "importance": 0.2708,
+      "score_basis": {
+        "topic_overlap": 0.157,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4408712329",
+      "doi": "10.1038/s41566-025-01633-0",
+      "title": "Three-dimensional photonic integration for ultra-low-energy, high-bandwidth interchip data links",
+      "authors": [
+        "Stuart Daudlin",
+        "Anthony J. Rizzo",
+        "Sunwoo Lee",
+        "Devesh Khilwani",
+        "Christine Ou",
+        "Songli Wang",
+        "Asher Novick",
+        "Vignesh Gopal",
+        "Michael J. Cullen",
+        "Robert Parsons",
+        "Kaylx Jang",
+        "Alyosha Christopher Molnar",
+        "K. Bergman"
+      ],
+      "year": 2025,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "photonic transceivers",
+        "300 mm wafer fabrication"
+      ],
+      "url": "https://doi.org/10.1038/s41566-025-01633-0",
+      "cited_by_count": 202,
+      "importance": 0.2614,
+      "score_basis": {
+        "topic_overlap": 0.048,
+        "shared_references": 0,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2060508161",
+      "doi": "10.1364/oe.15.017106",
+      "title": "Ultra-compact, low RF power, 10 Gb/s silicon Mach-Zehnder modulator",
+      "authors": [
+        "William M. J. Green",
+        "Michael J. Rooks",
+        "Lidija Sekaric",
+        "Yurii A. Vlasov"
+      ],
+      "year": 2007,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "silicon Mach-Zehnder modulator",
+        "electro-optic modulation",
+        "silicon PIN diodes",
+        "modulation efficiency",
+        "silicon photonics"
+      ],
+      "url": "https://doi.org/10.1364/oe.15.017106",
+      "cited_by_count": 836,
+      "importance": 0.2595,
+      "score_basis": {
+        "topic_overlap": 0.132,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3033198413",
+      "doi": "10.1002/admt.201901153",
+      "title": "Silicon Photonic Platform for Passive Waveguide Devices: Materials, Fabrication, and Applications",
+      "authors": [
+        "Yikai Su",
+        "Yong Zhang",
+        "Ciyuan Qiu",
+        "Xuhan Guo",
+        "Lu Sun"
+      ],
+      "year": 2020,
+      "venue": "Advanced Materials Technologies",
+      "venue_abbr": "Adv. Mater. Technol.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "silicon photonics",
+        "silicon nitride",
+        "silica",
+        "graphene",
+        "hybrid integration",
+        "CMOS-compatible fabrication",
+        "tunable optical filter",
+        "polarization beam splitter",
+        "polarization rotator",
+        "mode conversion",
+        "optical multiplexing",
+        "wavelength filtering"
+      ],
+      "url": "https://doi.org/10.1002/admt.201901153",
+      "cited_by_count": 257,
+      "importance": 0.2053,
+      "score_basis": {
+        "topic_overlap": 0.012,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "W1977664984",
+      "to": "W2118706537",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W1977664984"
+        }
+      ]
+    },
+    {
+      "from": "W2021890002",
+      "to": "W1977664984",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2021890002"
+        }
+      ]
+    },
+    {
+      "from": "W2021890002",
+      "to": "W2113132555",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2021890002"
+        }
+      ]
+    },
+    {
+      "from": "W2021890002",
+      "to": "W2118706537",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2021890002"
+        }
+      ]
+    },
+    {
+      "from": "W2029939668",
+      "to": "W1977664984",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2029939668"
+        }
+      ]
+    },
+    {
+      "from": "W2029939668",
+      "to": "W2021890002",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2029939668"
+        }
+      ]
+    },
+    {
+      "from": "W2029939668",
+      "to": "W2118706537",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2029939668"
+        }
+      ]
+    },
+    {
+      "from": "W2113132555",
+      "to": "W1977664984",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2113132555"
+        }
+      ]
+    },
+    {
+      "from": "W2113132555",
+      "to": "W2118706537",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2113132555"
+        }
+      ]
+    },
+    {
+      "from": "W2317647934",
+      "to": "W1977664984",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2317647934"
+        }
+      ]
+    },
+    {
+      "from": "W2317647934",
+      "to": "W2021890002",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2317647934"
+        }
+      ]
+    },
+    {
+      "from": "W2317647934",
+      "to": "W2029939668",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2317647934"
+        }
+      ]
+    },
+    {
+      "from": "W2317647934",
+      "to": "W2113132555",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2317647934"
+        }
+      ]
+    },
+    {
+      "from": "W2317647934",
+      "to": "W2118706537",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2317647934"
+        }
+      ]
+    },
+    {
+      "from": "W2509987864",
+      "to": "W1977664984",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2509987864"
+        }
+      ]
+    },
+    {
+      "from": "W2509987864",
+      "to": "W2021890002",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2509987864"
+        }
+      ]
+    },
+    {
+      "from": "W2509987864",
+      "to": "W2029939668",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2509987864"
+        }
+      ]
+    },
+    {
+      "from": "W2509987864",
+      "to": "W2113132555",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2509987864"
+        }
+      ]
+    },
+    {
+      "from": "W2509987864",
+      "to": "W2118706537",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2509987864"
+        }
+      ]
+    },
+    {
+      "from": "W2761550419",
+      "to": "W1977664984",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2761550419"
+        }
+      ]
+    },
+    {
+      "from": "W2761550419",
+      "to": "W2029939668",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2761550419"
+        }
+      ]
+    },
+    {
+      "from": "W2761550419",
+      "to": "W2113132555",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2761550419"
+        }
+      ]
+    },
+    {
+      "from": "W2761550419",
+      "to": "W2118706537",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2761550419"
+        }
+      ]
+    },
+    {
+      "from": "W2761550419",
+      "to": "W2317647934",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2761550419"
+        }
+      ]
+    },
+    {
+      "from": "W2761550419",
+      "to": "W2509987864",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2761550419"
+        }
+      ]
+    },
+    {
+      "from": "W2883238013",
+      "to": "W1977664984",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2883238013"
+        }
+      ]
+    },
+    {
+      "from": "W2883238013",
+      "to": "W2029939668",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2883238013"
+        }
+      ]
+    },
+    {
+      "from": "W2883238013",
+      "to": "W2113132555",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2883238013"
+        }
+      ]
+    },
+    {
+      "from": "W2883238013",
+      "to": "W2118706537",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2883238013"
+        }
+      ]
+    },
+    {
+      "from": "W2883238013",
+      "to": "W2509987864",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2883238013"
+        }
+      ]
+    },
+    {
+      "from": "W2883238013",
+      "to": "W2530066810",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2883238013"
+        }
+      ]
+    },
+    {
+      "from": "W2883238013",
+      "to": "W2761550419",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2883238013"
+        }
+      ]
+    },
+    {
+      "from": "W2883238013",
+      "to": "W2790998419",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2883238013"
+        }
+      ]
+    },
+    {
+      "from": "W2907161212",
+      "to": "W2530066810",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2907161212"
+        }
+      ]
+    },
+    {
+      "from": "W2917396710",
+      "to": "W1977664984",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2917396710"
+        }
+      ]
+    },
+    {
+      "from": "W2917396710",
+      "to": "W2021890002",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2917396710"
+        }
+      ]
+    },
+    {
+      "from": "W2917396710",
+      "to": "W2029939668",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2917396710"
+        }
+      ]
+    },
+    {
+      "from": "W2917396710",
+      "to": "W2113132555",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2917396710"
+        }
+      ]
+    },
+    {
+      "from": "W2917396710",
+      "to": "W2118706537",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2917396710"
+        }
+      ]
+    },
+    {
+      "from": "W2917396710",
+      "to": "W2761550419",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2917396710"
+        }
+      ]
+    },
+    {
+      "from": "W2917396710",
+      "to": "W2790998419",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2917396710"
+        }
+      ]
+    },
+    {
+      "from": "W2969247433",
+      "to": "W1977664984",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2969247433"
+        }
+      ]
+    },
+    {
+      "from": "W2969247433",
+      "to": "W2021890002",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2969247433"
+        }
+      ]
+    },
+    {
+      "from": "W2969247433",
+      "to": "W2029939668",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2969247433"
+        }
+      ]
+    },
+    {
+      "from": "W2969247433",
+      "to": "W2113132555",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2969247433"
+        }
+      ]
+    },
+    {
+      "from": "W2969247433",
+      "to": "W2118706537",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2969247433"
+        }
+      ]
+    },
+    {
+      "from": "W2969247433",
+      "to": "W2317647934",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2969247433"
+        }
+      ]
+    },
+    {
+      "from": "W2969247433",
+      "to": "W2761550419",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2969247433"
+        }
+      ]
+    },
+    {
+      "from": "W2969247433",
+      "to": "W2883238013",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2969247433"
+        }
+      ]
+    },
+    {
+      "from": "W3031968934",
+      "to": "W2907161212",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3031968934"
+        }
+      ]
+    },
+    {
+      "from": "W3170977978",
+      "to": "W2118706537",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3170977978"
+        }
+      ]
+    },
+    {
+      "from": "W4200216476",
+      "to": "W2907161212",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4200216476"
+        }
+      ]
+    },
+    {
+      "from": "W4308145831",
+      "to": "W2029939668",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4308145831"
+        }
+      ]
+    },
+    {
+      "from": "W4308145831",
+      "to": "W2118706537",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4308145831"
+        }
+      ]
+    },
+    {
+      "from": "W4308145831",
+      "to": "W3170977978",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4308145831"
+        }
+      ]
+    },
+    {
+      "from": "W4399038478",
+      "to": "W2029939668",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4399038478"
+        }
+      ]
+    },
+    {
+      "from": "W4400243295",
+      "to": "W1977664984",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4400243295"
+        }
+      ]
+    },
+    {
+      "from": "W4400243295",
+      "to": "W2029939668",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4400243295"
+        }
+      ]
+    },
+    {
+      "from": "W4400243295",
+      "to": "W2113132555",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4400243295"
+        }
+      ]
+    },
+    {
+      "from": "W4400243295",
+      "to": "W2118706537",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4400243295"
+        }
+      ]
+    },
+    {
+      "from": "W4400243295",
+      "to": "W2317647934",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4400243295"
+        }
+      ]
+    },
+    {
+      "from": "W4400243295",
+      "to": "W2509987864",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4400243295"
+        }
+      ]
+    },
+    {
+      "from": "W4400243295",
+      "to": "W2761550419",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4400243295"
+        }
+      ]
+    },
+    {
+      "from": "W4400243295",
+      "to": "W3170977978",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4400243295"
+        }
+      ]
+    },
+    {
+      "from": "W4400243295",
+      "to": "W4308145831",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4400243295"
+        }
+      ]
+    },
+    {
+      "from": "W4400243295",
+      "to": "W4399038478",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4400243295"
+        }
+      ]
+    },
+    {
+      "from": "W4405894884",
+      "to": "W1977664984",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405894884"
+        }
+      ]
+    },
+    {
+      "from": "W4405894884",
+      "to": "W2029939668",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405894884"
+        }
+      ]
+    },
+    {
+      "from": "W4405894884",
+      "to": "W2113132555",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405894884"
+        }
+      ]
+    },
+    {
+      "from": "W4405894884",
+      "to": "W2317647934",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405894884"
+        }
+      ]
+    },
+    {
+      "from": "W4405894884",
+      "to": "W3170977978",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405894884"
+        }
+      ]
+    },
+    {
+      "from": "W4405894884",
+      "to": "W4400243295",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405894884"
+        }
+      ]
+    },
+    {
+      "from": "W4405894884",
+      "to": "W4412510894",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405894884"
+        }
+      ]
+    },
+    {
+      "from": "W4408777754",
+      "to": "W1977664984",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408777754"
+        }
+      ]
+    },
+    {
+      "from": "W4408777754",
+      "to": "W2021890002",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408777754"
+        }
+      ]
+    },
+    {
+      "from": "W4408777754",
+      "to": "W2029939668",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408777754"
+        }
+      ]
+    },
+    {
+      "from": "W4408777754",
+      "to": "W2113132555",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408777754"
+        }
+      ]
+    },
+    {
+      "from": "W4408777754",
+      "to": "W2118706537",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408777754"
+        }
+      ]
+    },
+    {
+      "from": "W4408777754",
+      "to": "W2317647934",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408777754"
+        }
+      ]
+    },
+    {
+      "from": "W4408777754",
+      "to": "W2509987864",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408777754"
+        }
+      ]
+    },
+    {
+      "from": "W4408777754",
+      "to": "W2761550419",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408777754"
+        }
+      ]
+    },
+    {
+      "from": "W4408777754",
+      "to": "W2883238013",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408777754"
+        }
+      ]
+    },
+    {
+      "from": "W4408777754",
+      "to": "W2917396710",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408777754"
+        }
+      ]
+    },
+    {
+      "from": "W4408777754",
+      "to": "W2969247433",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408777754"
+        }
+      ]
+    },
+    {
+      "from": "W4408777754",
+      "to": "W3170977978",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408777754"
+        }
+      ]
+    },
+    {
+      "from": "W4408777754",
+      "to": "W4400243295",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408777754"
+        }
+      ]
+    },
+    {
+      "from": "W4408777754",
+      "to": "W4405894884",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408777754"
+        }
+      ]
+    },
+    {
+      "from": "W4408777754",
+      "to": "W4412510894",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408777754"
+        }
+      ]
+    },
+    {
+      "from": "W4412510894",
+      "to": "W1977664984",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4412510894"
+        }
+      ]
+    },
+    {
+      "from": "W4412510894",
+      "to": "W2029939668",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4412510894"
+        }
+      ]
+    },
+    {
+      "from": "W4412510894",
+      "to": "W2113132555",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4412510894"
+        }
+      ]
+    },
+    {
+      "from": "W4412510894",
+      "to": "W2118706537",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4412510894"
+        }
+      ]
+    },
+    {
+      "from": "W4412510894",
+      "to": "W2317647934",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4412510894"
+        }
+      ]
+    },
+    {
+      "from": "W4412510894",
+      "to": "W3170977978",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4412510894"
+        }
+      ]
+    },
+    {
+      "from": "W4412510894",
+      "to": "W4400243295",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4412510894"
+        }
+      ]
+    },
+    {
+      "from": "W4412510894",
+      "to": "W4405894884",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4412510894"
+        }
+      ]
+    },
+    {
+      "from": "W4415088162",
+      "to": "W1977664984",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4415088162"
+        }
+      ]
+    },
+    {
+      "from": "W4415088162",
+      "to": "W2118706537",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4415088162"
+        }
+      ]
+    },
+    {
+      "from": "W4415088162",
+      "to": "W3170977978",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4415088162"
+        }
+      ]
+    },
+    {
+      "from": "W7155068855",
+      "to": "W2021890002",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7155068855"
+        }
+      ]
+    },
+    {
+      "from": "W7155068855",
+      "to": "W2118706537",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7155068855"
+        }
+      ]
+    },
+    {
+      "from": "W7155068855",
+      "to": "W3170977978",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7155068855"
+        }
+      ]
+    },
+    {
+      "from": "W7155068855",
+      "to": "W4400243295",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7155068855"
+        }
+      ]
+    },
+    {
+      "from": "W7155068855",
+      "to": "W4408777754",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7155068855"
+        }
+      ]
+    },
+    {
+      "from": "W7155068855",
+      "to": "W4412510894",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7155068855"
+        }
+      ]
+    },
+    {
+      "from": "W7155414674",
+      "to": "W1977664984",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7155414674"
+        }
+      ]
+    },
+    {
+      "from": "W7155414674",
+      "to": "W2021890002",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7155414674"
+        }
+      ]
+    },
+    {
+      "from": "W7155414674",
+      "to": "W2029939668",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7155414674"
+        }
+      ]
+    },
+    {
+      "from": "W7155414674",
+      "to": "W2761550419",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7155414674"
+        }
+      ]
+    },
+    {
+      "from": "W7155414674",
+      "to": "W2883238013",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7155414674"
+        }
+      ]
+    },
+    {
+      "from": "W7155414674",
+      "to": "W2917396710",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7155414674"
+        }
+      ]
+    },
+    {
+      "from": "W7162671850",
+      "to": "W4408712329",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7162671850"
+        }
+      ]
+    },
+    {
+      "from": "W7164324895",
+      "to": "W2761550419",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164324895"
+        }
+      ]
+    },
+    {
+      "from": "W7164324895",
+      "to": "W2883238013",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164324895"
+        }
+      ]
+    },
+    {
+      "from": "W7164324895",
+      "to": "W2907161212",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164324895"
+        }
+      ]
+    },
+    {
+      "from": "W7164324895",
+      "to": "W4408712329",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164324895"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W1977664984",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W2021890002",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W2029939668",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W2060508161",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W2113132555",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W2118706537",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W2148442893",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W2317647934",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W2509987864",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W2530066810",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W2761550419",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W2790998419",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W2793526576",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W2809490473",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W2883238013",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W2907161212",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W2917396710",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W2969247433",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W3031968934",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W3033198413",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W3168038410",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W3170977978",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W4200216476",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W4308145831",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W4399038478",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W4400243295",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W4400724728",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W4405894884",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W4407937795",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W4408712329",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W4408722241",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W4408777754",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W4412510894",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W4415088162",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W7155068855",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W7155414674",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W7162671850",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W7164324895",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7164862810",
+      "to": "W7167891407",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7164862810"
+        }
+      ]
+    },
+    {
+      "from": "W7167891407",
+      "to": "W1977664984",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7167891407"
+        }
+      ]
+    },
+    {
+      "from": "W7167891407",
+      "to": "W2029939668",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7167891407"
+        }
+      ]
+    },
+    {
+      "from": "W7167891407",
+      "to": "W2113132555",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7167891407"
+        }
+      ]
+    },
+    {
+      "from": "W7167891407",
+      "to": "W2917396710",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7167891407"
+        }
+      ]
+    },
+    {
+      "from": "W7167891407",
+      "to": "W4405894884",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7167891407"
+        }
+      ]
+    },
+    {
+      "from": "W7167891407",
+      "to": "W7155414674",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7167891407"
+        }
+      ]
+    },
+    {
+      "from": "W7167891407",
+      "to": "W7164324895",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7167891407"
+        }
+      ]
+    },
+    {
+      "from": "W7223945088",
+      "to": "W1977664984",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7223945088"
+        }
+      ]
+    },
+    {
+      "from": "W7223945088",
+      "to": "W2118706537",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7223945088"
+        }
+      ]
+    },
+    {
+      "from": "W7223945088",
+      "to": "W4405894884",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7223945088"
+        }
+      ]
+    },
+    {
+      "from": "W7223945088",
+      "to": "W4412510894",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7223945088"
+        }
+      ]
+    },
+    {
+      "from": "W7223945088",
+      "to": "W7164862810",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7223945088"
+        }
+      ]
+    }
+  ]
 }

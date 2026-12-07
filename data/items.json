@@ -1,6 +1,177 @@
 [
   {
     "schema_version": 1,
+    "record_id": "140692fe-9f14-4e55-bbc3-60718cc316cc",
+    "revision": 4,
+    "is_demo": false,
+    "kind": "paper",
+    "title": "PhaseSync: Look-Ahead Optical Circuit Scheduling for Multi-Job Distributed Training",
+    "authors": [
+      "Teja Nikhil Masabattula",
+      "Naman Soni",
+      "Sidharth Sharma"
+    ],
+    "doi": "10.1145/3843179.3858053",
+    "venue": "ACM CoNEXT Student Workshop",
+    "venue_info": {
+      "catalog_version": "optical-venues-2026-10-22-v2",
+      "id": "bbaa8f2e73597996",
+      "name": "ACM CoNEXT Student Workshop",
+      "original_name": "ACM CoNEXT Student Workshop",
+      "abbr": "ACM CoNEXT Student Workshop",
+      "kind": "journal",
+      "match_status": "unmatched",
+      "aliases": [
+        "ACM CoNEXT Student Workshop",
+        "ACM CoNEXT Student Workshop"
+      ],
+      "rank_scheme": "cie-electronics-communications-2023",
+      "rank_source": "中国电子学会 2023",
+      "rank_version": "2023",
+      "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
+      "rank_grade": null,
+      "rank_label": "未匹配 CIE 2023",
+      "rank_order": 99,
+      "focus_tier": null,
+      "focus_label": "知流关注级未定",
+      "focus_order": 99,
+      "hust_grade": null,
+      "hust_rule_grade": null,
+      "hust_status": "unverified",
+      "hust_label": "院规待核 · 2020",
+      "hust_note": "需补近三年中科院大类分区证据，按最高等级匹配。",
+      "hust_source": "",
+      "hust_page": null,
+      "hust_year": 2020,
+      "hust_order": 99,
+      "exchange_grade": null,
+      "exchange_year": null,
+      "exchange_code": "",
+      "exchange_page": null,
+      "exchange_label": "",
+      "exchange_source": ""
+    },
+    "published_at": "2026-12-06",
+    "topics": [
+      "待分类"
+    ],
+    "summary_zh": "论文提出 PhaseSync，一种基于整数线性规划的事件驱动调度器。该方法针对并行训练作业的集合通信突发重叠所引发的资源争用，按各集合通信对作业进度的估计影响排序，并据此分配光电路。设计目标是减少资源争用、缩短全部作业的完成时间，同时兼顾公平性和网络利用率。",
+    "title_zh": "面向多作业分布式训练的光电路前瞻调度",
+    "missing_evidence": [
+      "所提供材料仅含摘要，缺少全文、仿真或实验设置、对比基线及量化结果。"
+    ],
+    "facts": [
+      {
+        "locator": "abstract",
+        "source_url": "https://doi.org/10.1145/3843179.3858053",
+        "text": "论文提出 PhaseSync，一种基于整数线性规划的事件驱动调度器。该方法针对并行训练作业的集合通信突发重叠所引发的资源争用，按各集合通信对作业进度的估计影响排序，并据此分配光电路。设计目标是减少资源争用、缩短全部作业的完成时间，同时兼顾公平性和网络利用率。"
+      }
+    ],
+    "ai_inference": [
+      "训练阶段的可预测性可作为光电路调度的输入，用于研究能否提前化解并行作业之间的通信争用。"
+    ],
+    "metrics": [],
+    "evidence_status": "abstract-only",
+    "source_url": "https://doi.org/10.1145/3843179.3858053",
+    "related_ids": [],
+    "relevance_class": "direct",
+    "reading_level": "B",
+    "news_priority": null,
+    "review_note": "AI 审核通过 · 摘要范围 · 2026-12-07T00:24:38.954331+00:00",
+    "attributes": {
+      "schema": "paperflow.paper-attributes/v1",
+      "id": "140692fe-9f14-4e55-bbc3-60718cc316cc",
+      "work_key": "doi:10.1145/3843179.3858053",
+      "identifiers": {
+        "doi": "10.1145/3843179.3858053",
+        "arxiv": null,
+        "paper_code": null,
+        "issn": []
+      },
+      "bibliography": {
+        "title": "PhaseSync: Look-Ahead Optical Circuit Scheduling for Multi-Job Distributed Training",
+        "type": "journal-article",
+        "venue_id": "bbaa8f2e73597996",
+        "venue_name": "ACM CoNEXT Student Workshop",
+        "venue_abbr": "ACM CoNEXT Student Workshop",
+        "date": "2026-12-06",
+        "date_precision": "day",
+        "year": 2026,
+        "volume": null,
+        "issue": null,
+        "pages": "39-40",
+        "article_number": null,
+        "publisher": null,
+        "language": null,
+        "published_online": null,
+        "published_print": null
+      },
+      "authors": [
+        "Teja Nikhil Masabattula",
+        "Naman Soni",
+        "Sidharth Sharma"
+      ],
+      "first_author": "Teja Nikhil Masabattula",
+      "author_count": 3,
+      "contributors": [],
+      "content": {
+        "author_keywords": [],
+        "source_subjects": [
+          "Advanced Optical Network Technologies",
+          "Interconnection Networks and Systems",
+          "Software-Defined Networks and 5G"
+        ],
+        "topic_tags": [],
+        "directions": [
+          "待分类"
+        ],
+        "direction_basis": "unclassified",
+        "tag_basis": "title-session-rule"
+      },
+      "conference": {
+        "session": null,
+        "presentation_type": null
+      },
+      "ratings": {
+        "cie": null,
+        "cie_year": 2023,
+        "hust_reference": null,
+        "hust_confirmed": null,
+        "hust_status": "unverified",
+        "hust_year": 2020,
+        "exchange": null,
+        "exchange_year": null,
+        "focus": null
+      },
+      "reading": {
+        "priority": "B",
+        "relevance": "direct",
+        "evidence": "abstract-only"
+      },
+      "access": {
+        "oa_status": "unknown",
+        "licenses": []
+      },
+      "citation_counts": {
+        "references": null,
+        "cited_by": null,
+        "source": null,
+        "observed_at": null
+      },
+      "provenance": {
+        "source_url": "https://doi.org/10.1145/3843179.3858053",
+        "normalizer": "paper-attributes-v1",
+        "metadata_source": null,
+        "metadata_observed_at": null,
+        "missing": [
+          "author_keywords",
+          "open_access"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": 1,
     "record_id": "8bc63951-313c-4e18-9b29-57a3ef6f55f2",
     "revision": 2,
     "is_demo": false,
@@ -340,6 +511,359 @@
         "missing": [
           "author_keywords",
           "venue",
+          "open_access"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": 1,
+    "record_id": "32905f97-b384-44aa-85d0-8d0c5f4ba2ee",
+    "revision": 2,
+    "is_demo": false,
+    "kind": "paper",
+    "title": "Optimising signal strength in laser communication through extremum-seeking control",
+    "authors": [
+      "Patryk Bartkowiak",
+      "Dariusz Pazderski"
+    ],
+    "doi": "10.1038/s41598-026-81277-4",
+    "venue": "Scientific Reports",
+    "venue_info": {
+      "catalog_version": "optical-venues-2026-10-22-v2",
+      "id": "bef6dc2fba258ff6",
+      "name": "Scientific Reports",
+      "original_name": "Scientific Reports",
+      "abbr": "Sci. Rep.",
+      "kind": "journal",
+      "match_status": "matched",
+      "aliases": [
+        "Scientific Reports",
+        "Sci. Rep."
+      ],
+      "rank_scheme": "cie-electronics-communications-2023",
+      "rank_source": "中国电子学会 2023",
+      "rank_version": "2023",
+      "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
+      "rank_grade": null,
+      "rank_label": "未匹配 CIE 2023",
+      "rank_order": 99,
+      "focus_tier": "P3",
+      "focus_label": "知流 P3 · 扩展关注",
+      "focus_order": 3,
+      "hust_grade": null,
+      "hust_rule_grade": null,
+      "hust_status": "unverified",
+      "hust_label": "院规待核 · 2020",
+      "hust_note": "需补近三年中科院大类分区证据，按最高等级匹配。",
+      "hust_source": "",
+      "hust_page": null,
+      "hust_year": 2020,
+      "hust_order": 99,
+      "exchange_grade": null,
+      "exchange_year": null,
+      "exchange_code": "",
+      "exchange_page": null,
+      "exchange_label": "",
+      "exchange_source": ""
+    },
+    "published_at": "2026-12-05",
+    "topics": [
+      "自由空间、可见光与空间光通信"
+    ],
+    "summary_zh": "论文提出一种以最大化接收光强为目标的定位控制方法。在不直接测量光束位置的假设下，该方法沿弹簧状轨迹进行平均，近似估计接收光强函数的梯度，并将其用于反馈控制。作者报告了使用双轴天文支架和一套激光通信设备开展的实验。",
+    "title_zh": "基于极值寻优控制的激光通信对准",
+    "missing_evidence": [
+      "所供摘要未给出定量定位误差、收敛时间、实验距离、扰动条件或基线对比。"
+    ],
+    "facts": [
+      {
+        "locator": "abstract",
+        "source_url": "https://doi.org/10.1038/s41598-026-81277-4",
+        "text": "论文提出一种以最大化接收光强为目标的定位控制方法。在不直接测量光束位置的假设下，该方法沿弹簧状轨迹进行平均，近似估计接收光强函数的梯度，并将其用于反馈控制。作者报告了使用双轴天文支架和一套激光通信设备开展的实验。"
+      }
+    ],
+    "ai_inference": [
+      "可探索在缺少光束位置测量的激光通信终端中，利用接收光强反馈实现对准。"
+    ],
+    "metrics": [],
+    "evidence_status": "abstract-only",
+    "source_url": "https://doi.org/10.1038/s41598-026-81277-4",
+    "related_ids": [],
+    "relevance_class": "direct",
+    "reading_level": "B",
+    "news_priority": null,
+    "review_note": "AI 审核通过 · 摘要范围 · 2026-12-07T00:30:47.906001+00:00",
+    "attributes": {
+      "schema": "paperflow.paper-attributes/v1",
+      "id": "32905f97-b384-44aa-85d0-8d0c5f4ba2ee",
+      "work_key": "doi:10.1038/s41598-026-81277-4",
+      "identifiers": {
+        "doi": "10.1038/s41598-026-81277-4",
+        "arxiv": null,
+        "paper_code": null,
+        "issn": [
+          "2045-2322"
+        ]
+      },
+      "bibliography": {
+        "title": "Optimising signal strength in laser communication through extremum-seeking control",
+        "type": "journal-article",
+        "venue_id": "bef6dc2fba258ff6",
+        "venue_name": "Scientific Reports",
+        "venue_abbr": "Sci. Rep.",
+        "date": "2026-12-05",
+        "date_precision": "day",
+        "year": 2026,
+        "volume": null,
+        "issue": null,
+        "pages": null,
+        "article_number": null,
+        "publisher": null,
+        "language": null,
+        "published_online": null,
+        "published_print": null
+      },
+      "authors": [
+        "Patryk Bartkowiak",
+        "Dariusz Pazderski"
+      ],
+      "first_author": "Patryk Bartkowiak",
+      "author_count": 2,
+      "contributors": [],
+      "content": {
+        "author_keywords": [],
+        "source_subjects": [
+          "Extremum Seeking Control Systems",
+          "Optical Wireless Communication Technologies",
+          "Advanced Control and Stabilization in Aerospace Systems"
+        ],
+        "topic_tags": [
+          "激光器"
+        ],
+        "directions": [
+          "自由空间、可见光与空间光通信"
+        ],
+        "direction_basis": "source-classification",
+        "tag_basis": "title-session-rule"
+      },
+      "conference": {
+        "session": null,
+        "presentation_type": null
+      },
+      "ratings": {
+        "cie": null,
+        "cie_year": 2023,
+        "hust_reference": null,
+        "hust_confirmed": null,
+        "hust_status": "unverified",
+        "hust_year": 2020,
+        "exchange": null,
+        "exchange_year": null,
+        "focus": "P3"
+      },
+      "reading": {
+        "priority": "B",
+        "relevance": "direct",
+        "evidence": "abstract-only"
+      },
+      "access": {
+        "oa_status": "unknown",
+        "licenses": []
+      },
+      "citation_counts": {
+        "references": null,
+        "cited_by": null,
+        "source": null,
+        "observed_at": null
+      },
+      "provenance": {
+        "source_url": "https://doi.org/10.1038/s41598-026-81277-4",
+        "normalizer": "paper-attributes-v1",
+        "metadata_source": null,
+        "metadata_observed_at": null,
+        "missing": [
+          "author_keywords",
+          "open_access"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": 1,
+    "record_id": "94741e21-7c89-491a-a840-f83acb6d61a4",
+    "revision": 2,
+    "is_demo": false,
+    "kind": "paper",
+    "title": "Quantum interference between spectral bandwidth mismatched photons",
+    "authors": [
+      "Jan Krzyżanowski",
+      "Jerzy Szuniewicz",
+      "Sanjay Kapoor",
+      "Filip Sośnicki",
+      "Michał Karpiński"
+    ],
+    "doi": "10.1103/33g5-123c",
+    "venue": "Physical Review Letters",
+    "venue_info": {
+      "catalog_version": "optical-venues-2026-10-22-v2",
+      "id": "1f6cc3b80675474b",
+      "name": "Physical Review Letters",
+      "original_name": "Physical Review Letters",
+      "abbr": "Physical Review Letters",
+      "kind": "journal",
+      "match_status": "unmatched",
+      "aliases": [
+        "Physical Review Letters",
+        "Physical Review Letters"
+      ],
+      "rank_scheme": "cie-electronics-communications-2023",
+      "rank_source": "中国电子学会 2023",
+      "rank_version": "2023",
+      "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
+      "rank_grade": null,
+      "rank_label": "未匹配 CIE 2023",
+      "rank_order": 99,
+      "focus_tier": null,
+      "focus_label": "知流关注级未定",
+      "focus_order": 99,
+      "hust_grade": null,
+      "hust_rule_grade": null,
+      "hust_status": "unverified",
+      "hust_label": "院规待核 · 2020",
+      "hust_note": "需补近三年中科院大类分区证据，按最高等级匹配。",
+      "hust_source": "",
+      "hust_page": null,
+      "hust_year": 2020,
+      "hust_order": 99,
+      "exchange_grade": null,
+      "exchange_year": null,
+      "exchange_code": "",
+      "exchange_page": null,
+      "exchange_label": "",
+      "exchange_source": ""
+    },
+    "published_at": "2026-12-04",
+    "topics": [
+      "待分类"
+    ],
+    "summary_zh": "摘要报告了一项双光子干涉实验。研究人员使用电光时间透镜处理光谱半高全宽分别为 205 GHz 和 40 GHz 的光子，在不使用光谱滤波的情况下，将 Hong–Ou–Mandel（HOM）干涉可见度从（28.0±1.5）% 提升至（68.7±2.0）%。扣除偶然符合计数后，可见度从（31.0±1.7）% 提升至（91.7±2.6）%。实验还同时校正了 ±1.1 nm 的中心波长失配，并保持了非经典干涉可见度。",
+    "title_zh": "电光时间透镜提升带宽失配光子的双光子干涉可见度",
+    "missing_evidence": [
+      "所给材料仅含摘要，缺少装置插入损耗、端到端光子通量和偶然符合计数校正方法的细节。",
+      "摘要未报告量子通信链路或纠缠交换的系统级实验结果。"
+    ],
+    "facts": [
+      {
+        "locator": "abstract",
+        "source_url": "https://doi.org/10.1103/33g5-123c",
+        "text": "摘要报告了一项双光子干涉实验。研究人员使用电光时间透镜处理光谱半高全宽分别为 205 GHz 和 40 GHz 的光子，在不使用光谱滤波的情况下，将 Hong–Ou–Mandel（HOM）干涉可见度从（28.0±1.5）% 提升至（68.7±2.0）%。扣除偶然符合计数后，可见度从（31.0±1.7）% 提升至（91.7±2.6）%。实验还同时校正了 ±1.1 nm 的中心波长失配，并保持了非经典干涉可见度。"
+      }
+    ],
+    "ai_inference": [
+      "电光时间透镜可作为混合量子通信中异构光子源的接口候选，用于研究带宽和中心波长失配对纠缠交换的影响。"
+    ],
+    "metrics": [],
+    "evidence_status": "abstract+pdf-link",
+    "source_url": "https://doi.org/10.1103/33g5-123c",
+    "related_ids": [],
+    "relevance_class": "enabling",
+    "reading_level": "B",
+    "news_priority": null,
+    "review_note": "AI 审核通过 · 摘要范围 · 2026-12-07T00:36:57.036441+00:00",
+    "attributes": {
+      "schema": "paperflow.paper-attributes/v1",
+      "id": "94741e21-7c89-491a-a840-f83acb6d61a4",
+      "work_key": "doi:10.1103/33g5-123c",
+      "identifiers": {
+        "doi": "10.1103/33g5-123c",
+        "arxiv": "2601.12129",
+        "paper_code": null,
+        "issn": [
+          "0031-9007",
+          "1079-7114",
+          "1092-0145"
+        ]
+      },
+      "bibliography": {
+        "title": "Quantum interference between spectral bandwidth mismatched photons",
+        "type": "journal-article",
+        "venue_id": "1f6cc3b80675474b",
+        "venue_name": "Physical Review Letters",
+        "venue_abbr": "Physical Review Letters",
+        "date": "2026-12-04",
+        "date_precision": "day",
+        "year": 2026,
+        "volume": null,
+        "issue": null,
+        "pages": null,
+        "article_number": null,
+        "publisher": null,
+        "language": null,
+        "published_online": null,
+        "published_print": null
+      },
+      "authors": [
+        "Jan Krzyżanowski",
+        "Jerzy Szuniewicz",
+        "Sanjay Kapoor",
+        "Filip Sośnicki",
+        "Michał Karpiński"
+      ],
+      "first_author": "Jan Krzyżanowski",
+      "author_count": 5,
+      "contributors": [],
+      "content": {
+        "author_keywords": [],
+        "source_subjects": [
+          "Quantum Information and Cryptography",
+          "Quantum optics and atomic interactions",
+          "Semiconductor Quantum Structures and Devices"
+        ],
+        "topic_tags": [],
+        "directions": [
+          "待分类"
+        ],
+        "direction_basis": "unclassified",
+        "tag_basis": "title-session-rule"
+      },
+      "conference": {
+        "session": null,
+        "presentation_type": null
+      },
+      "ratings": {
+        "cie": null,
+        "cie_year": 2023,
+        "hust_reference": null,
+        "hust_confirmed": null,
+        "hust_status": "unverified",
+        "hust_year": 2020,
+        "exchange": null,
+        "exchange_year": null,
+        "focus": null
+      },
+      "reading": {
+        "priority": "B",
+        "relevance": "enabling",
+        "evidence": "abstract+pdf-link"
+      },
+      "access": {
+        "oa_status": "unknown",
+        "licenses": []
+      },
+      "citation_counts": {
+        "references": null,
+        "cited_by": null,
+        "source": null,
+        "observed_at": null
+      },
+      "provenance": {
+        "source_url": "https://doi.org/10.1103/33g5-123c",
+        "normalizer": "paper-attributes-v1",
+        "metadata_source": null,
+        "metadata_observed_at": null,
+        "missing": [
+          "author_keywords",
           "open_access"
         ]
       }
@@ -4466,6 +4990,288 @@
   },
   {
     "schema_version": 1,
+    "record_id": "844eedfa-05d4-474d-9e0b-c7e2e1fe18a5",
+    "revision": 2,
+    "is_demo": false,
+    "kind": "paper",
+    "title": "Photodiode-integrated 850-nm oxide-confined VCSEL for data rate beyond 100 Gbps",
+    "authors": [
+      "Tianci Yu",
+      "Bo Yang",
+      "Peng Chen",
+      "Yiming Wang",
+      "Minglu Wang",
+      "Hailong Du",
+      "Chenxi Hao",
+      "Bao Tang",
+      "Liang Xie",
+      "Dieter Bimberg",
+      "Wanhua Zheng",
+      "Anjin Liu"
+    ],
+    "doi": "10.1063/5.0360241",
+    "venue": "Applied Physics Letters",
+    "venue_info": {
+      "catalog_version": "optical-venues-2026-10-22-v2",
+      "id": "b2ec04237afa0fba",
+      "name": "Applied Physics Letters",
+      "original_name": "Applied Physics Letters",
+      "abbr": "Appl. Phys. Lett.",
+      "kind": "journal",
+      "match_status": "matched",
+      "aliases": [
+        "Applied Physics Letters",
+        "Appl. Phys. Lett.",
+        "APL"
+      ],
+      "rank_scheme": "cie-electronics-communications-2023",
+      "rank_source": "中国电子学会 2023",
+      "rank_version": "2023",
+      "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
+      "rank_grade": "T2",
+      "rank_label": "CIE T2 · 2023",
+      "rank_order": 2,
+      "focus_tier": "P3",
+      "focus_label": "知流 P3 · 扩展关注",
+      "focus_order": 3,
+      "hust_grade": null,
+      "hust_rule_grade": null,
+      "hust_status": "unverified",
+      "hust_label": "院规待核 · 2020",
+      "hust_note": "需补近三年中科院大类分区证据，按最高等级匹配。",
+      "hust_source": "",
+      "hust_page": null,
+      "hust_year": 2020,
+      "hust_order": 99,
+      "exchange_grade": null,
+      "exchange_year": null,
+      "exchange_code": "",
+      "exchange_page": null,
+      "exchange_label": "",
+      "exchange_source": ""
+    },
+    "published_at": "2026-11-30",
+    "topics": [
+      "待分类"
+    ],
+    "summary_zh": "研究对单片集成监测光电二极管的 850 nm 氧化限制型 VCSEL 进行了建模、制备和实验表征。光电二极管由嵌入底部分布式布拉格反射镜的未掺杂 GaAs 层形成，在 −1 V 下暗电流低于 1 nA。VCSEL 在 9.5 mA 下的最高调制带宽为 29.2 GHz。实验在 52 Gbps 非归零和 52 Gbaud 四电平脉冲幅度调制传输中均获得了张开的眼图。摘要报告，在所测试条件下，光电二极管反向偏置对 VCSEL 的静态特性、小信号响应和大信号响应影响可忽略。",
+    "title_zh": "集成监测光电二极管的 850 nm 高速 VCSEL",
+    "missing_evidence": [
+      "现有材料仅含摘要，未给出误码率、传输距离、接收条件或前向纠错配置，无法据此评估链路性能或净数据率。"
+    ],
+    "facts": [
+      {
+        "locator": "abstract",
+        "source_url": "https://doi.org/10.1063/5.0360241",
+        "text": "研究对单片集成监测光电二极管的 850 nm 氧化限制型 VCSEL 进行了建模、制备和实验表征。光电二极管由嵌入底部分布式布拉格反射镜的未掺杂 GaAs 层形成，在 −1 V 下暗电流低于 1 nA。VCSEL 在 9.5 mA 下的最高调制带宽为 29.2 GHz。实验在 52 Gbps 非归零和 52 Gbaud 四电平脉冲幅度调制传输中均获得了张开的眼图。摘要报告，在所测试条件下，光电二极管反向偏置对 VCSEL 的静态特性、小信号响应和大信号响应影响可忽略。"
+      }
+    ],
+    "ai_inference": [
+      "将监测光电二极管嵌入底部反射镜的结构可作为共封装光学短距发射端集成功率监测的候选方案。"
+    ],
+    "metrics": [],
+    "evidence_status": "abstract-only",
+    "source_url": "https://doi.org/10.1063/5.0360241",
+    "related_ids": [],
+    "relevance_class": "enabling",
+    "reading_level": "B",
+    "news_priority": null,
+    "review_note": "AI 审核通过 · 摘要范围 · 2026-12-07T00:39:03.034729+00:00",
+    "attributes": {
+      "schema": "paperflow.paper-attributes/v1",
+      "id": "844eedfa-05d4-474d-9e0b-c7e2e1fe18a5",
+      "work_key": "doi:10.1063/5.0360241",
+      "identifiers": {
+        "doi": "10.1063/5.0360241",
+        "arxiv": null,
+        "paper_code": null,
+        "issn": [
+          "0003-6951",
+          "1077-3118"
+        ]
+      },
+      "bibliography": {
+        "title": "Photodiode-integrated 850-nm oxide-confined VCSEL for data rate beyond 100 Gbps",
+        "type": "journal-article",
+        "venue_id": "b2ec04237afa0fba",
+        "venue_name": "Applied Physics Letters",
+        "venue_abbr": "Appl. Phys. Lett.",
+        "date": "2026-11-30",
+        "date_precision": "day",
+        "year": 2026,
+        "volume": "129",
+        "issue": "22",
+        "pages": null,
+        "article_number": "223304",
+        "publisher": "AIP Publishing",
+        "language": "en",
+        "published_online": "2026-12-01",
+        "published_print": "2026-11-30"
+      },
+      "authors": [
+        "Tianci Yu",
+        "Bo Yang",
+        "Peng Chen",
+        "Yiming Wang",
+        "Minglu Wang",
+        "Hailong Du",
+        "Chenxi Hao",
+        "Bao Tang",
+        "Liang Xie",
+        "Dieter Bimberg",
+        "Wanhua Zheng",
+        "Anjin Liu"
+      ],
+      "first_author": "Tianci Yu",
+      "author_count": 12,
+      "contributors": [
+        {
+          "name": "Tianci Yu",
+          "orcid": null,
+          "affiliations": [
+            "State Key Laboratory of Optoelectronic Materials and Devices, Institute of Semiconductors, Chinese Academy of Sciences 1 , Beijing 100083,"
+          ]
+        },
+        {
+          "name": "Bo Yang",
+          "orcid": null,
+          "affiliations": [
+            "State Key Laboratory of Optoelectronic Materials and Devices, Institute of Semiconductors, Chinese Academy of Sciences 1 , Beijing 100083,"
+          ]
+        },
+        {
+          "name": "Peng Chen",
+          "orcid": null,
+          "affiliations": [
+            "State Key Laboratory of Optoelectronic Materials and Devices, Institute of Semiconductors, Chinese Academy of Sciences 1 , Beijing 100083,",
+            "Center of Materials Science and Optoelectronics Engineering, University of Chinese Academy of Sciences 2 , Beijing 100049,"
+          ]
+        },
+        {
+          "name": "Yiming Wang",
+          "orcid": "https://orcid.org/0009-0002-5240-1474",
+          "affiliations": [
+            "State Key Laboratory of Optoelectronic Materials and Devices, Institute of Semiconductors, Chinese Academy of Sciences 1 , Beijing 100083,",
+            "Center of Materials Science and Optoelectronics Engineering, University of Chinese Academy of Sciences 2 , Beijing 100049,"
+          ]
+        },
+        {
+          "name": "Minglu Wang",
+          "orcid": null,
+          "affiliations": [
+            "State Key Laboratory of Optoelectronic Materials and Devices, Institute of Semiconductors, Chinese Academy of Sciences 1 , Beijing 100083,"
+          ]
+        },
+        {
+          "name": "Hailong Du",
+          "orcid": null,
+          "affiliations": [
+            "State Key Laboratory of Optoelectronic Materials and Devices, Institute of Semiconductors, Chinese Academy of Sciences 1 , Beijing 100083,",
+            "Center of Materials Science and Optoelectronics Engineering, University of Chinese Academy of Sciences 2 , Beijing 100049,"
+          ]
+        },
+        {
+          "name": "Chenxi Hao",
+          "orcid": null,
+          "affiliations": [
+            "State Key Laboratory of Optoelectronic Materials and Devices, Institute of Semiconductors, Chinese Academy of Sciences 1 , Beijing 100083,"
+          ]
+        },
+        {
+          "name": "Bao Tang",
+          "orcid": null,
+          "affiliations": [
+            "Accelink Technologies Co., Ltd. 3 , Wuhan 430205,"
+          ]
+        },
+        {
+          "name": "Liang Xie",
+          "orcid": null,
+          "affiliations": [
+            "State Key Laboratory of Optoelectronic Materials and Devices, Institute of Semiconductors, Chinese Academy of Sciences 1 , Beijing 100083,",
+            "Center of Materials Science and Optoelectronics Engineering, University of Chinese Academy of Sciences 2 , Beijing 100049,"
+          ]
+        },
+        {
+          "name": "Dieter Bimberg",
+          "orcid": "https://orcid.org/0000-0003-0364-6897",
+          "affiliations": [
+            "Institute of Physics and Astronomy and Center of Nanophotonics, Technical University Berlin 4 , 10623 Berlin,",
+            "Bimberg Chinese-German Center for Green Photonics, Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences 5 , Changchun 130033,"
+          ]
+        },
+        {
+          "name": "Wanhua Zheng",
+          "orcid": "https://orcid.org/0000-0001-9158-6681",
+          "affiliations": [
+            "Center of Materials Science and Optoelectronics Engineering, University of Chinese Academy of Sciences 2 , Beijing 100049,",
+            "Key Laboratory of Solid-State Optoelectronics Information Technology, Institute of Semiconductors, Chinese Academy of Sciences 6 , Beijing 100083,",
+            "Hangzhou Institute for Advanced Study, University of Chinese Academy of Sciences 7 , Hangzhou 310024,"
+          ]
+        },
+        {
+          "name": "Anjin Liu",
+          "orcid": "https://orcid.org/0000-0002-3442-9476",
+          "affiliations": [
+            "State Key Laboratory of Optoelectronic Materials and Devices, Institute of Semiconductors, Chinese Academy of Sciences 1 , Beijing 100083,",
+            "Center of Materials Science and Optoelectronics Engineering, University of Chinese Academy of Sciences 2 , Beijing 100049,"
+          ]
+        }
+      ],
+      "content": {
+        "author_keywords": [],
+        "source_subjects": [],
+        "topic_tags": [],
+        "directions": [
+          "待分类"
+        ],
+        "direction_basis": "unclassified",
+        "tag_basis": "title-session-rule"
+      },
+      "conference": {
+        "session": null,
+        "presentation_type": null
+      },
+      "ratings": {
+        "cie": "T2",
+        "cie_year": 2023,
+        "hust_reference": null,
+        "hust_confirmed": null,
+        "hust_status": "unverified",
+        "hust_year": 2020,
+        "exchange": null,
+        "exchange_year": null,
+        "focus": "P3"
+      },
+      "reading": {
+        "priority": "B",
+        "relevance": "enabling",
+        "evidence": "abstract-only"
+      },
+      "access": {
+        "oa_status": "unknown",
+        "licenses": []
+      },
+      "citation_counts": {
+        "references": 34,
+        "cited_by": 0,
+        "source": "Crossref",
+        "observed_at": "2026-12-02T00:20:10.018415+00:00"
+      },
+      "provenance": {
+        "source_url": "https://doi.org/10.1063/5.0360241",
+        "normalizer": "paper-attributes-v1",
+        "metadata_source": "https://api.crossref.org/works/10.1063/5.0360241",
+        "metadata_observed_at": "2026-12-02T00:20:10.018415+00:00",
+        "missing": [
+          "author_keywords",
+          "open_access"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": 1,
     "record_id": "578f8561-5eb7-4419-b051-c3ac6c9b5db0",
     "revision": 2,
     "is_demo": false,
@@ -8552,6 +9358,380 @@
         "metadata_observed_at": null,
         "missing": [
           "author_keywords",
+          "open_access"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": 1,
+    "record_id": "5d16f1e3-7605-459c-9dd2-b5c99d919b13",
+    "revision": 2,
+    "is_demo": false,
+    "kind": "preprint",
+    "title": "Beyond 100 GHz Silicon Mach-Zehnder Modulators Enabled by Spatially Selective Optimization",
+    "authors": [
+      "Xingyu Liu",
+      "Fengxin Yu",
+      "Xiao Hu",
+      "Zixuan Cai",
+      "Haibin Zhao",
+      "Haiwen Cai",
+      "Wei Chu"
+    ],
+    "doi": null,
+    "venue": "arXiv",
+    "venue_info": {
+      "catalog_version": "optical-venues-2026-10-22-v2",
+      "id": "43ef3159143b717e",
+      "name": "arXiv",
+      "original_name": "arXiv",
+      "abbr": "arXiv",
+      "kind": "preprint",
+      "match_status": "platform",
+      "aliases": [
+        "arXiv",
+        "arXiv"
+      ],
+      "rank_scheme": "cie-electronics-communications-2023",
+      "rank_source": "中国电子学会 2023",
+      "rank_version": "2023",
+      "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
+      "rank_grade": null,
+      "rank_label": "不适用期刊等级",
+      "rank_order": 99,
+      "focus_tier": null,
+      "focus_label": "知流关注级未定",
+      "focus_order": 99,
+      "hust_grade": null,
+      "hust_rule_grade": null,
+      "hust_status": "not-applicable",
+      "hust_label": "不适用院规等级",
+      "hust_note": "",
+      "hust_source": "",
+      "hust_page": null,
+      "hust_year": 2020,
+      "hust_order": 99,
+      "exchange_grade": null,
+      "exchange_year": null,
+      "exchange_code": "",
+      "exchange_page": null,
+      "exchange_label": "",
+      "exchange_source": ""
+    },
+    "published_at": "2026-11-26",
+    "topics": [
+      "通信光子器件与集成"
+    ],
+    "summary_zh": "预印本摘要报告，研究团队在 300 mm 硅光平台上制作了采用阶梯式平板结接入结构的马赫–曾德尔调制器。该结构在远离光学敏感相移区的位置增大导电截面，以降低结接入电阻。器件长度为 2 mm，直接测得的 3 dB 电光带宽为 104 GHz，半波电压为 7.5 V。实验在 170 GBaud PAM8 下获得开放眼图，对应 510 Gbps。",
+    "title_zh": "阶梯式平板结构实现 104 GHz 硅马赫–曾德尔调制器",
+    "missing_evidence": [
+      "所给材料仅含摘要和链接，缺少正文中的测试条件。",
+      "摘要未报告误码率、净数据速率或链路传输距离。"
+    ],
+    "facts": [
+      {
+        "locator": "abstract",
+        "source_url": "https://arxiv.org/abs/2611.35453v1",
+        "text": "预印本摘要报告，研究团队在 300 mm 硅光平台上制作了采用阶梯式平板结接入结构的马赫–曾德尔调制器。该结构在远离光学敏感相移区的位置增大导电截面，以降低结接入电阻。器件长度为 2 mm，直接测得的 3 dB 电光带宽为 104 GHz，半波电压为 7.5 V。实验在 170 GBaud PAM8 下获得开放眼图，对应 510 Gbps。"
+      }
+    ],
+    "ai_inference": [
+      "对高速硅光互连的调制器设计，可将远离光学敏感区的导电截面作为独立优化变量，检验降低接入电阻对电光带宽的贡献。"
+    ],
+    "metrics": [],
+    "evidence_status": "abstract+pdf-link",
+    "source_url": "https://arxiv.org/abs/2611.35453v1",
+    "related_ids": [],
+    "relevance_class": "enabling",
+    "reading_level": "B",
+    "news_priority": null,
+    "review_note": "AI 审核通过 · 摘要范围 · 2026-12-07T00:41:07.694894+00:00",
+    "attributes": {
+      "schema": "paperflow.paper-attributes/v1",
+      "id": "5d16f1e3-7605-459c-9dd2-b5c99d919b13",
+      "work_key": "arxiv:2611.35453",
+      "identifiers": {
+        "doi": null,
+        "arxiv": "2611.35453",
+        "paper_code": null,
+        "issn": []
+      },
+      "bibliography": {
+        "title": "Beyond 100 GHz Silicon Mach-Zehnder Modulators Enabled by Spatially Selective Optimization",
+        "type": "preprint",
+        "venue_id": "43ef3159143b717e",
+        "venue_name": "arXiv",
+        "venue_abbr": "arXiv",
+        "date": "2026-11-26",
+        "date_precision": "day",
+        "year": 2026,
+        "volume": null,
+        "issue": null,
+        "pages": null,
+        "article_number": null,
+        "publisher": null,
+        "language": null,
+        "published_online": null,
+        "published_print": null
+      },
+      "authors": [
+        "Xingyu Liu",
+        "Fengxin Yu",
+        "Xiao Hu",
+        "Zixuan Cai",
+        "Haibin Zhao",
+        "Haiwen Cai",
+        "Wei Chu"
+      ],
+      "first_author": "Xingyu Liu",
+      "author_count": 7,
+      "contributors": [],
+      "content": {
+        "author_keywords": [],
+        "source_subjects": [
+          "physics.optics"
+        ],
+        "topic_tags": [
+          "调制器"
+        ],
+        "directions": [
+          "通信光子器件与集成"
+        ],
+        "direction_basis": "title-session-rule",
+        "tag_basis": "title-session-rule"
+      },
+      "conference": {
+        "session": null,
+        "presentation_type": null
+      },
+      "ratings": {
+        "cie": null,
+        "cie_year": 2023,
+        "hust_reference": null,
+        "hust_confirmed": null,
+        "hust_status": "not-applicable",
+        "hust_year": 2020,
+        "exchange": null,
+        "exchange_year": null,
+        "focus": null
+      },
+      "reading": {
+        "priority": "B",
+        "relevance": "enabling",
+        "evidence": "abstract+pdf-link"
+      },
+      "access": {
+        "oa_status": "unknown",
+        "licenses": []
+      },
+      "citation_counts": {
+        "references": null,
+        "cited_by": null,
+        "source": null,
+        "observed_at": null
+      },
+      "provenance": {
+        "source_url": "https://arxiv.org/abs/2611.35453v1",
+        "normalizer": "paper-attributes-v1",
+        "metadata_source": null,
+        "metadata_observed_at": null,
+        "missing": [
+          "author_keywords",
+          "doi",
+          "open_access"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": 1,
+    "record_id": "4dfabc8a-30cd-47c0-a28e-926445f53d3a",
+    "revision": 2,
+    "is_demo": false,
+    "kind": "preprint",
+    "title": "Accessing the dynamics of a single spin through the phase of a photonic qubit",
+    "authors": [
+      "Etienne Bargel",
+      "Petr Steindl",
+      "Adrià Medeiros",
+      "Ilse Maillette de Buy Wenniger",
+      "Dario A. Fioretto",
+      "Stephen C. Wein",
+      "Aristide Lemaître",
+      "Isabelle Sagnes",
+      "Maria Maffei",
+      "Alexia Auffèves",
+      "Olivier Krebs",
+      "Loïc Lanco",
+      "Pascale Senellart"
+    ],
+    "doi": null,
+    "venue": "arXiv",
+    "venue_info": {
+      "catalog_version": "optical-venues-2026-10-22-v2",
+      "id": "43ef3159143b717e",
+      "name": "arXiv",
+      "original_name": "arXiv",
+      "abbr": "arXiv",
+      "kind": "preprint",
+      "match_status": "platform",
+      "aliases": [
+        "arXiv",
+        "arXiv"
+      ],
+      "rank_scheme": "cie-electronics-communications-2023",
+      "rank_source": "中国电子学会 2023",
+      "rank_version": "2023",
+      "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
+      "rank_grade": null,
+      "rank_label": "不适用期刊等级",
+      "rank_order": 99,
+      "focus_tier": null,
+      "focus_label": "知流关注级未定",
+      "focus_order": 99,
+      "hust_grade": null,
+      "hust_rule_grade": null,
+      "hust_status": "not-applicable",
+      "hust_label": "不适用院规等级",
+      "hust_note": "",
+      "hust_source": "",
+      "hust_page": null,
+      "hust_year": 2020,
+      "hust_order": 99,
+      "exchange_grade": null,
+      "exchange_year": null,
+      "exchange_code": "",
+      "exchange_page": null,
+      "exchange_label": "",
+      "exchange_source": ""
+    },
+    "published_at": "2026-11-26",
+    "topics": [
+      "待分类"
+    ],
+    "summary_zh": "这篇预印本的摘要报告了一项基于量子点的自旋—光子接口实验。单电子自旋的状态控制单轨光子量子比特的相位。作者通过零差测量读取该相位，观察到自旋在磁场中的进动及超精细相互作用引起的退相干。",
+    "title_zh": "通过光子量子比特的相位读取单电子自旋动力学",
+    "missing_evidence": [
+      "所给材料仅含摘要和链接。摘要未提供可用于评估接口性能的耦合效率或读出保真度数据。",
+      "摘要将新型自旋—光子纠缠列为研究前景，未报告纠缠验证结果。"
+    ],
+    "facts": [
+      {
+        "locator": "abstract",
+        "source_url": "https://arxiv.org/abs/2611.36468v1",
+        "text": "这篇预印本的摘要报告了一项基于量子点的自旋—光子接口实验。单电子自旋的状态控制单轨光子量子比特的相位。作者通过零差测量读取该相位，观察到自旋在磁场中的进动及超精细相互作用引起的退相干。"
+      }
+    ],
+    "ai_inference": [
+      "该接口为量子存储器与光子载体之间的相位编码提供了一种可研究的方案，可进一步评估其在量子通信节点中的适用性。"
+    ],
+    "metrics": [],
+    "evidence_status": "abstract+pdf-link",
+    "source_url": "https://arxiv.org/abs/2611.36468v1",
+    "related_ids": [],
+    "relevance_class": "enabling",
+    "reading_level": "B",
+    "news_priority": null,
+    "review_note": "AI 审核通过 · 摘要范围 · 2026-12-07T00:43:12.891491+00:00",
+    "attributes": {
+      "schema": "paperflow.paper-attributes/v1",
+      "id": "4dfabc8a-30cd-47c0-a28e-926445f53d3a",
+      "work_key": "arxiv:2611.36468",
+      "identifiers": {
+        "doi": null,
+        "arxiv": "2611.36468",
+        "paper_code": null,
+        "issn": []
+      },
+      "bibliography": {
+        "title": "Accessing the dynamics of a single spin through the phase of a photonic qubit",
+        "type": "preprint",
+        "venue_id": "43ef3159143b717e",
+        "venue_name": "arXiv",
+        "venue_abbr": "arXiv",
+        "date": "2026-11-26",
+        "date_precision": "day",
+        "year": 2026,
+        "volume": null,
+        "issue": null,
+        "pages": null,
+        "article_number": null,
+        "publisher": null,
+        "language": null,
+        "published_online": null,
+        "published_print": null
+      },
+      "authors": [
+        "Etienne Bargel",
+        "Petr Steindl",
+        "Adrià Medeiros",
+        "Ilse Maillette de Buy Wenniger",
+        "Dario A. Fioretto",
+        "Stephen C. Wein",
+        "Aristide Lemaître",
+        "Isabelle Sagnes",
+        "Maria Maffei",
+        "Alexia Auffèves",
+        "Olivier Krebs",
+        "Loïc Lanco",
+        "Pascale Senellart"
+      ],
+      "first_author": "Etienne Bargel",
+      "author_count": 13,
+      "contributors": [],
+      "content": {
+        "author_keywords": [],
+        "source_subjects": [
+          "quant-ph",
+          "cond-mat.mes-hall",
+          "physics.optics"
+        ],
+        "topic_tags": [],
+        "directions": [
+          "待分类"
+        ],
+        "direction_basis": "unclassified",
+        "tag_basis": "title-session-rule"
+      },
+      "conference": {
+        "session": null,
+        "presentation_type": null
+      },
+      "ratings": {
+        "cie": null,
+        "cie_year": 2023,
+        "hust_reference": null,
+        "hust_confirmed": null,
+        "hust_status": "not-applicable",
+        "hust_year": 2020,
+        "exchange": null,
+        "exchange_year": null,
+        "focus": null
+      },
+      "reading": {
+        "priority": "B",
+        "relevance": "enabling",
+        "evidence": "abstract+pdf-link"
+      },
+      "access": {
+        "oa_status": "unknown",
+        "licenses": []
+      },
+      "citation_counts": {
+        "references": null,
+        "cited_by": null,
+        "source": null,
+        "observed_at": null
+      },
+      "provenance": {
+        "source_url": "https://arxiv.org/abs/2611.36468v1",
+        "normalizer": "paper-attributes-v1",
+        "metadata_source": null,
+        "metadata_observed_at": null,
+        "missing": [
+          "author_keywords",
+          "doi",
           "open_access"
         ]
       }
@@ -105742,6 +106922,181 @@
         "normalizer": "paper-attributes-v1",
         "metadata_source": "https://api.crossref.org/works/10.1364/ofc.2026.th2a.25",
         "metadata_observed_at": "2026-10-23T00:19:16.787763+00:00",
+        "missing": [
+          "author_keywords",
+          "open_access"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": 1,
+    "record_id": "ea23dc53-a546-41a3-aa34-fa852c84405c",
+    "revision": 2,
+    "is_demo": false,
+    "kind": "paper",
+    "title": "Enhanced Field-of-View Using Integrated Waveguide-Confined Receiving Antenna for Indoor Optical Wireless Communication Systems",
+    "authors": [
+      "Yin-He Jian",
+      "Mikołaj Wolny",
+      "Chia-Yu Lee",
+      "Chi-Wai Chow",
+      "Eduward Tangdiongga"
+    ],
+    "doi": "10.1364/ofc.2026.tu3h.6",
+    "venue": "Optical Fiber Communication Conference",
+    "venue_info": {
+      "catalog_version": "optical-venues-2026-10-22-v2",
+      "id": "edbc4e8daf0dc2fc",
+      "name": "Optical Fiber Communication Conference",
+      "original_name": "Optical Fiber Communication Conference",
+      "abbr": "OFC",
+      "kind": "conference",
+      "match_status": "matched",
+      "aliases": [
+        "Optical Fiber Communication Conference",
+        "OFC",
+        "Optical Fiber Communications Conference and Exhibition",
+        "Optical Fiber Communication Conference and Exhibition",
+        "Optical Fiber Communications Conference"
+      ],
+      "rank_scheme": "cie-electronics-communications-2023",
+      "rank_source": "中国电子学会 2023",
+      "rank_version": "2023",
+      "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
+      "rank_grade": null,
+      "rank_label": "不适用期刊等级",
+      "rank_order": 99,
+      "focus_tier": "P1",
+      "focus_label": "知流 P1 · 前沿重点",
+      "focus_order": 1,
+      "hust_grade": null,
+      "hust_rule_grade": "A",
+      "hust_status": "conditional",
+      "hust_label": "院规 A · 口头待核",
+      "hust_note": "仅口头报告论文，海报不适用；报告形式未知时不认定单篇等级。",
+      "hust_source": "院字[2020]10号文-光学与电子信息学院期刊与会议分类列表（研究生）.pdf",
+      "hust_page": 3,
+      "hust_year": 2020,
+      "hust_order": 3,
+      "exchange_grade": "A",
+      "exchange_year": 2025,
+      "exchange_code": "A1820002",
+      "exchange_page": 1,
+      "exchange_label": "交流目录 A · 2025",
+      "exchange_source": "2025年度研究生重要国际学术会议目录.pdf"
+    },
+    "published_at": "2026",
+    "topics": [
+      "自由空间、可见光与空间光通信"
+    ],
+    "summary_zh": "论文提出一种用于室内光无线通信的集成波导限域接收天线。摘要报告，在窄波束转向系统中，12°角度范围内的功率变化为 5.3 dB，传输速率超过 28.12 Gbps。在超窄波束转向系统中，6 dB 视场为 6.4°，摘要称系统可支持超过 70 Gbps。",
+    "title_zh": "室内光无线通信的宽视场集成波导接收天线",
+    "missing_evidence": [
+      "材料仅含摘要，无法判定所报指标来自实验、仿真或两者结合。",
+      "摘要未交代超过 70 Gbps 对应的角度范围和误码率条件。"
+    ],
+    "facts": [
+      {
+        "locator": "abstract",
+        "source_url": "https://doi.org/10.1364/ofc.2026.tu3h.6",
+        "text": "论文提出一种用于室内光无线通信的集成波导限域接收天线。摘要报告，在窄波束转向系统中，12°角度范围内的功率变化为 5.3 dB，传输速率超过 28.12 Gbps。在超窄波束转向系统中，6 dB 视场为 6.4°，摘要称系统可支持超过 70 Gbps。"
+      }
+    ],
+    "ai_inference": [
+      "评估波束转向接收方案时，可在统一功率下降门限下对照视场，并同时考察视场内的可维持速率。"
+    ],
+    "metrics": [],
+    "evidence_status": "abstract-only",
+    "source_url": "https://doi.org/10.1364/ofc.2026.tu3h.6",
+    "related_ids": [],
+    "relevance_class": "enabling",
+    "reading_level": "C",
+    "news_priority": null,
+    "review_note": "AI 审核通过 · 摘要范围 · 2026-12-07T00:26:42.859356+00:00",
+    "attributes": {
+      "schema": "paperflow.paper-attributes/v1",
+      "id": "ea23dc53-a546-41a3-aa34-fa852c84405c",
+      "work_key": "doi:10.1364/ofc.2026.tu3h.6",
+      "identifiers": {
+        "doi": "10.1364/ofc.2026.tu3h.6",
+        "arxiv": null,
+        "paper_code": null,
+        "issn": []
+      },
+      "bibliography": {
+        "title": "Enhanced Field-of-View Using Integrated Waveguide-Confined Receiving Antenna for Indoor Optical Wireless Communication Systems",
+        "type": "conference-paper",
+        "venue_id": "edbc4e8daf0dc2fc",
+        "venue_name": "Optical Fiber Communication Conference",
+        "venue_abbr": "OFC",
+        "date": "2026",
+        "date_precision": "year",
+        "year": 2026,
+        "volume": null,
+        "issue": null,
+        "pages": null,
+        "article_number": null,
+        "publisher": null,
+        "language": null,
+        "published_online": null,
+        "published_print": null
+      },
+      "authors": [
+        "Yin-He Jian",
+        "Mikołaj Wolny",
+        "Chia-Yu Lee",
+        "Chi-Wai Chow",
+        "Eduward Tangdiongga"
+      ],
+      "first_author": "Yin-He Jian",
+      "author_count": 5,
+      "contributors": [],
+      "content": {
+        "author_keywords": [],
+        "source_subjects": [],
+        "topic_tags": [],
+        "directions": [
+          "自由空间、可见光与空间光通信"
+        ],
+        "direction_basis": "source-classification",
+        "tag_basis": "title-session-rule"
+      },
+      "conference": {
+        "session": null,
+        "presentation_type": null
+      },
+      "ratings": {
+        "cie": null,
+        "cie_year": 2023,
+        "hust_reference": "A",
+        "hust_confirmed": null,
+        "hust_status": "conditional",
+        "hust_year": 2020,
+        "exchange": "A",
+        "exchange_year": 2025,
+        "focus": "P1"
+      },
+      "reading": {
+        "priority": "C",
+        "relevance": "enabling",
+        "evidence": "abstract-only"
+      },
+      "access": {
+        "oa_status": "unknown",
+        "licenses": []
+      },
+      "citation_counts": {
+        "references": null,
+        "cited_by": null,
+        "source": null,
+        "observed_at": null
+      },
+      "provenance": {
+        "source_url": "https://doi.org/10.1364/ofc.2026.tu3h.6",
+        "normalizer": "paper-attributes-v1",
+        "metadata_source": null,
+        "metadata_observed_at": null,
         "missing": [
           "author_keywords",
           "open_access"

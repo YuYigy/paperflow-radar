@@ -3,17 +3,17 @@
   "record_id": "33e18a60-2772-44b7-a74d-2cec5e220e6b",
   "root": "W7163186520",
   "status": "ok",
-  "checked_at": "2026-10-20T00:53:54.208057+00:00",
+  "checked_at": "2026-12-07T00:44:13.598731+00:00",
   "coverage": {
     "references_found": 9,
     "citing_found": 0,
     "reference_limit": 100,
     "citing_limit": 30,
     "display_limit": 41,
-    "references_status": "ok",
+    "references_status": "partial",
     "citing_status": "ok",
-    "candidates_resolved": 9,
-    "displayed": 9
+    "candidates_resolved": 8,
+    "displayed": 8
   },
   "issues": [],
   "refresh_failed": false,
@@ -86,13 +86,14 @@
       "keywords": [
         "PAM-4",
         "intensity modulation and direct detection",
-        "optical interconnects"
+        "optical transmission",
+        "high-order modulation"
       ],
       "url": "https://doi.org/10.1364/ofc.2025.th4b.1",
-      "cited_by_count": 18,
-      "importance": 0.4519,
+      "cited_by_count": 46,
+      "importance": 0.4489,
       "score_basis": {
-        "topic_overlap": 0.56,
+        "topic_overlap": 0.553,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -130,7 +131,7 @@
         "optical interconnects"
       ],
       "url": "https://doi.org/10.1364/ofc.2025.m4k.6",
-      "cited_by_count": 3,
+      "cited_by_count": 4,
       "importance": 0.3868,
       "score_basis": {
         "topic_overlap": 0.415,
@@ -153,8 +154,8 @@
         "Jason Tsung-Yang Liow"
       ],
       "year": 2025,
-      "venue": "IEEE Silicon Photonics Conference (SiPhotonics)",
-      "venue_abbr": "IEEE Silicon Photonics Conference (SiPhotonics)",
+      "venue": "IEEE Silicon Photonics Conference",
+      "venue_abbr": "SiPhotonics",
       "rank_label": "不适用期刊等级",
       "keywords": [
         "silicon photonics",
@@ -164,7 +165,7 @@
         "optical transmitter"
       ],
       "url": "https://doi.org/10.1109/siphotonics64386.2025.10985400",
-      "cited_by_count": 5,
+      "cited_by_count": 6,
       "importance": 0.3598,
       "score_basis": {
         "topic_overlap": 0.355,
@@ -199,7 +200,7 @@
         "error vector magnitude"
       ],
       "url": "https://doi.org/10.1109/ecoc.2015.7341728",
-      "cited_by_count": 9,
+      "cited_by_count": 12,
       "importance": 0.3343,
       "score_basis": {
         "topic_overlap": 0.298,
@@ -236,7 +237,7 @@
         "temperature stability"
       ],
       "url": "https://doi.org/10.1364/ofc.2025.th4d.1",
-      "cited_by_count": 6,
+      "cited_by_count": 14,
       "importance": 0.3239,
       "score_basis": {
         "topic_overlap": 0.275,
@@ -276,7 +277,7 @@
         "silicon photonics integration"
       ],
       "url": "https://doi.org/10.1109/bcicts.2018.8550947",
-      "cited_by_count": 40,
+      "cited_by_count": 52,
       "importance": 0.3208,
       "score_basis": {
         "topic_overlap": 0.268,
@@ -313,15 +314,16 @@
         "differential drive",
         "push-pull configuration",
         "electro-optic modulation",
+        "electro-optic bandwidth",
         "coherent optical modulation",
         "intensity modulation",
-        "optical transmission"
+        "high-speed optical transmission"
       ],
       "url": "https://doi.org/10.1002/lpor.202500018",
-      "cited_by_count": 7,
-      "importance": 0.2999,
+      "cited_by_count": 9,
+      "importance": 0.3141,
       "score_basis": {
-        "topic_overlap": 0.222,
+        "topic_overlap": 0.254,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -357,45 +359,10 @@
         "electro-optic modulation"
       ],
       "url": "https://doi.org/10.1002/lpor.202570057",
-      "cited_by_count": 3,
+      "cited_by_count": 4,
       "importance": 0.2285,
       "score_basis": {
         "topic_overlap": 0.063,
-        "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4414321460",
-      "doi": "10.1117/12.3087753",
-      "title": "Research on DC-Drift of TFLN modulator",
-      "authors": [
-        "关宝 赵",
-        "Luohan Peng",
-        "Jinbiao Xiao"
-      ],
-      "year": 2025,
-      "venue": "International Conference on Optoelectronic Information and Computer Engineering (OICE)",
-      "venue_abbr": "International Conference on Optoelectronic Information and Computer Engineering (OICE)",
-      "rank_label": "不适用期刊等级",
-      "keywords": [
-        "DC drift",
-        "thin-film lithium niobate",
-        "electro-optic modulator",
-        "drift reduction",
-        "material properties",
-        "structural design",
-        "circuit control"
-      ],
-      "url": "https://doi.org/10.1117/12.3087753",
-      "cited_by_count": 1,
-      "importance": 0.2077,
-      "score_basis": {
-        "topic_overlap": 0.017,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -479,16 +446,6 @@
     {
       "from": "W7163186520",
       "to": "W4412515218",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W7163186520"
-        }
-      ]
-    },
-    {
-      "from": "W7163186520",
-      "to": "W4414321460",
       "sources": [
         {
           "provider": "OpenAlex",

@@ -3,7 +3,7 @@
   "record_id": "1b82b10b-8b99-47f6-9bdf-29c3cee1eb3b",
   "root": "W7220904116",
   "status": "ok",
-  "checked_at": "2026-10-20T00:53:58.518732+00:00",
+  "checked_at": "2026-12-07T00:44:16.664799+00:00",
   "coverage": {
     "references_found": 13,
     "citing_found": 0,
@@ -12,7 +12,6 @@
     "display_limit": 41,
     "references_status": "ok",
     "citing_status": "ok",
-    "references_without_doi": 2,
     "candidates_resolved": 13,
     "displayed": 13
   },
@@ -36,9 +35,14 @@
       "venue_abbr": "OL",
       "rank_label": "CIE T2 · 2023",
       "keywords": [
-        "optical frequency division multiplexing",
         "distributed acoustic sensing",
-        "optical OFDM"
+        "Rayleigh backscattering",
+        "fiber optic sensing",
+        "cyclic prefix",
+        "polarization fading",
+        "Rayleigh fading",
+        "spatial resolution",
+        "noise floor"
       ],
       "url": "https://doi.org/10.1364/ol.612078",
       "cited_by_count": 0,
@@ -72,101 +76,18 @@
         "backscattering signal",
         "duty cycle",
         "matched filter",
-        "fiber optic sensing",
+        "optical signal-to-noise ratio",
+        "quality factor",
+        "channel power",
         "spectral efficiency"
       ],
       "url": "https://doi.org/10.1364/ol.550108",
-      "cited_by_count": 15,
-      "importance": 0.5433,
+      "cited_by_count": 19,
+      "importance": 0.5763,
       "score_basis": {
-        "topic_overlap": 0.385,
+        "topic_overlap": 0.458,
         "shared_references": 3,
         "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4416212450",
-      "doi": "10.1364/prj.576646",
-      "title": "Bridging distributed fiber-optic sensing and optical performance-aware communication via telecom pilots",
-      "authors": [
-        "Maoqi LIU",
-        "Jingchuan Wang",
-        "Chen Liu",
-        "Luming Zhao",
-        "Alan Pak Tao Lau",
-        "Changyuan Yu",
-        "Chao Lu"
-      ],
-      "year": 2025,
-      "venue": "Photonics Research",
-      "venue_abbr": "PR",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "distributed fiber optic sensing",
-        "integrated sensing and communication",
-        "optical performance monitoring",
-        "phase-sensitive OTDR",
-        "frequency offset estimation",
-        "OSNR estimation",
-        "elastic optical networks",
-        "network surveillance",
-        "power allocation"
-      ],
-      "url": "https://doi.org/10.1364/prj.576646",
-      "cited_by_count": 3,
-      "importance": 0.5022,
-      "score_basis": {
-        "topic_overlap": 0.338,
-        "shared_references": 3,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W7127380370",
-      "doi": "10.1364/jocn.584295",
-      "title": "Simultaneous distributed sensing and communication enabled by space and wavelength division multiplexing in a field-deployed seven-core fiber",
-      "authors": [
-        "Zhanhang Wei",
-        "Yingyu Chen",
-        "Yichang Wu",
-        "Hanyu Gao",
-        "Ruqi Chen",
-        "Tianrui Li",
-        "Shanyong Li",
-        "Jiao Chai",
-        "Zhaohui Li",
-        "Chao Lu"
-      ],
-      "year": 2026,
-      "venue": "Journal of Optical Communications and Networking",
-      "venue_abbr": "JOCN",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "integrated sensing and communication",
-        "distributed acoustic sensing",
-        "space-division multiplexing",
-        "wavelength division multiplexing",
-        "multicore fiber",
-        "seven-core fiber",
-        "vibration sensing",
-        "inter-core crosstalk",
-        "optical fiber communication"
-      ],
-      "url": "https://doi.org/10.1364/jocn.584295",
-      "cited_by_count": 3,
-      "importance": 0.4903,
-      "score_basis": {
-        "topic_overlap": 0.423,
-        "shared_references": 2,
-        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -207,12 +128,97 @@
         "pipeline safety monitoring"
       ],
       "url": "https://doi.org/10.1038/s41377-022-01067-1",
-      "cited_by_count": 224,
-      "importance": 0.4854,
+      "cited_by_count": 273,
+      "importance": 0.5549,
       "score_basis": {
-        "topic_overlap": 0.345,
+        "topic_overlap": 0.455,
         "shared_references": 1,
-        "local_citations": 4
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4416212450",
+      "doi": "10.1364/prj.576646",
+      "title": "Bridging distributed fiber-optic sensing and optical performance-aware communication via telecom pilots",
+      "authors": [
+        "Maoqi LIU",
+        "Jingchuan Wang",
+        "Chen Liu",
+        "Luming Zhao",
+        "Alan Pak Tao Lau",
+        "Changyuan Yu",
+        "Chao Lu"
+      ],
+      "year": 2026,
+      "venue": "Photonics Research",
+      "venue_abbr": "PR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "distributed fiber optic sensing",
+        "integrated sensing and communication",
+        "optical performance monitoring",
+        "phase-sensitive OTDR",
+        "frequency offset estimation",
+        "OSNR estimation",
+        "elastic optical networks",
+        "network surveillance",
+        "power allocation"
+      ],
+      "url": "https://doi.org/10.1364/prj.576646",
+      "cited_by_count": 5,
+      "importance": 0.5525,
+      "score_basis": {
+        "topic_overlap": 0.45,
+        "shared_references": 3,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7127380370",
+      "doi": "10.1364/jocn.584295",
+      "title": "Simultaneous distributed sensing and communication enabled by space and wavelength division multiplexing in a field-deployed seven-core fiber",
+      "authors": [
+        "Zhanhang Wei",
+        "Yingyu Chen",
+        "Yichang Wu",
+        "Hanyu Gao",
+        "Ruqi Chen",
+        "Tianrui Li",
+        "Shanyong Li",
+        "Jiao Chai",
+        "Zhaohui Li",
+        "Chao Lu"
+      ],
+      "year": 2026,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "integrated sensing and communication",
+        "distributed acoustic sensing",
+        "space-division multiplexing",
+        "wavelength division multiplexing",
+        "multicore fiber",
+        "seven-core fiber",
+        "vibration sensing",
+        "inter-core crosstalk",
+        "optical fiber communication"
+      ],
+      "url": "https://doi.org/10.1364/jocn.584295",
+      "cited_by_count": 5,
+      "importance": 0.5091,
+      "score_basis": {
+        "topic_overlap": 0.465,
+        "shared_references": 2,
+        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -242,12 +248,44 @@
         "distributed acoustic sensing"
       ],
       "url": "https://doi.org/10.1364/oe.588592",
-      "cited_by_count": 2,
-      "importance": 0.4607,
+      "cited_by_count": 5,
+      "importance": 0.5079,
       "score_basis": {
-        "topic_overlap": 0.357,
+        "topic_overlap": 0.462,
         "shared_references": 2,
         "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2603912338",
+      "doi": "10.1364/oe.25.008315",
+      "title": "Phase-detection distributed fiber-optic vibration sensor without fading-noise based on time-gated digital OFDR",
+      "authors": [
+        "Dian Chen",
+        "Qingwen Liu",
+        "Zuyuan He"
+      ],
+      "year": 2017,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "phase detection",
+        "optical frequency domain reflectometry",
+        "phase noise reduction",
+        "spatial resolution"
+      ],
+      "url": "https://doi.org/10.1364/oe.25.008315",
+      "cited_by_count": 361,
+      "importance": 0.497,
+      "score_basis": {
+        "topic_overlap": 0.371,
+        "shared_references": 1,
+        "local_citations": 4
       },
       "role": "reference",
       "reading_url": null,
@@ -282,10 +320,10 @@
         "real-time monitoring"
       ],
       "url": "https://doi.org/10.1364/oe.24.022303",
-      "cited_by_count": 116,
-      "importance": 0.4101,
+      "cited_by_count": 131,
+      "importance": 0.4887,
       "score_basis": {
-        "topic_overlap": 0.289,
+        "topic_overlap": 0.464,
         "shared_references": 0,
         "local_citations": 4
       },
@@ -295,31 +333,41 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W2603912338",
-      "doi": "10.1364/oe.25.008315",
-      "title": "Phase-detection distributed fiber-optic vibration sensor without fading-noise based on time-gated digital OFDR",
+      "id": "W7151971735",
+      "doi": "10.1038/s44172-026-00662-z",
+      "title": "Seamless integration of distributed acoustic sensing and passive optical networks for human intrusion monitoring",
       "authors": [
-        "Dian Chen",
-        "Qingwen Liu",
-        "Zuyuan He"
+        "Rong Tang",
+        "Yunjiang Rao",
+        "Huijuan Wu",
+        "Yong Geng",
+        "Qiang Jing",
+        "Lang Xie",
+        "Peng He",
+        "Zhaoyu Li",
+        "Shengtao Zou",
+        "Tianyu Hua",
+        "Sijin ZHENG",
+        "Yu Wu"
       ],
-      "year": 2017,
-      "venue": "Optics Express",
-      "venue_abbr": "OE",
-      "rank_label": "CIE T2 · 2023",
+      "year": 2026,
+      "venue": "Communications Engineering",
+      "venue_abbr": "Commun. Eng.",
+      "rank_label": "未匹配 CIE 2023",
       "keywords": [
-        "phase detection",
-        "optical frequency domain reflectometry",
-        "phase noise reduction",
-        "spatial resolution"
+        "distributed acoustic sensing",
+        "passive optical networks",
+        "fiber optic sensing",
+        "time difference of arrival localization",
+        "integrated sensing and communication"
       ],
-      "url": "https://doi.org/10.1364/oe.25.008315",
-      "cited_by_count": 333,
-      "importance": 0.4027,
+      "url": "https://doi.org/10.1038/s44172-026-00662-z",
+      "cited_by_count": 5,
+      "importance": 0.4735,
       "score_basis": {
-        "topic_overlap": 0.161,
+        "topic_overlap": 0.497,
         "shared_references": 1,
-        "local_citations": 4
+        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -350,55 +398,11 @@
         "fiber access networks"
       ],
       "url": "https://doi.org/10.1109/jlt.2025.3644664",
-      "cited_by_count": 3,
-      "importance": 0.3875,
+      "cited_by_count": 9,
+      "importance": 0.4409,
       "score_basis": {
-        "topic_overlap": 0.306,
+        "topic_overlap": 0.424,
         "shared_references": 1,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W7151971735",
-      "doi": "10.1038/s44172-026-00662-z",
-      "title": "Seamless integration of distributed acoustic sensing and passive optical networks for human intrusion monitoring",
-      "authors": [
-        "Rong Tang",
-        "Yunjiang Rao",
-        "Huijuan Wu",
-        "Yong Geng",
-        "Qiang Jing",
-        "Lang Xie",
-        "Peng He",
-        "Zhaoyu Li",
-        "Shengtao Zou",
-        "Tianyu Hua",
-        "Sijin ZHENG",
-        "Yu Wu"
-      ],
-      "year": 2026,
-      "venue": "Communications Engineering",
-      "venue_abbr": "Communications Engineering",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "distributed acoustic sensing",
-        "passive optical networks",
-        "frequency shift keying",
-        "time difference of arrival localization",
-        "fiber optic sensing",
-        "integrated sensing and communication",
-        "infrastructure protection"
-      ],
-      "url": "https://doi.org/10.1038/s44172-026-00662-z",
-      "cited_by_count": 1,
-      "importance": 0.3677,
-      "score_basis": {
-        "topic_overlap": 0.373,
-        "shared_references": 0,
         "local_citations": 0
       },
       "role": "reference",
@@ -429,10 +433,49 @@
         "underwater optical communication"
       ],
       "url": "https://doi.org/10.1109/mcom.002.2200191",
-      "cited_by_count": 31,
-      "importance": 0.3401,
+      "cited_by_count": 37,
+      "importance": 0.4032,
       "score_basis": {
-        "topic_overlap": 0.311,
+        "topic_overlap": 0.452,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3212100304",
+      "doi": "10.29026/oea.2022.200078",
+      "title": "Advances in phase-sensitive optical time-domain reflectometry",
+      "authors": [
+        "Shuaiqi Liu",
+        "Feihong Yu",
+        "Rui Hong",
+        "Weijie Xu",
+        "Liyang Shao",
+        "Feng Wang"
+      ],
+      "year": 2021,
+      "venue": "Opto-Electronic Advances",
+      "venue_abbr": "OEA",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "phase-sensitive optical time-domain reflectometry",
+        "fiber optic sensing",
+        "phase detection",
+        "coherent detection",
+        "I/Q demodulation",
+        "frequency response",
+        "spatial resolution",
+        "event discrimination"
+      ],
+      "url": "https://doi.org/10.29026/oea.2022.200078",
+      "cited_by_count": 245,
+      "importance": 0.4018,
+      "score_basis": {
+        "topic_overlap": 0.448,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -466,10 +509,10 @@
         "vibration signal demodulation"
       ],
       "url": "https://doi.org/10.1109/jlt.2024.3383413",
-      "cited_by_count": 13,
-      "importance": 0.3351,
+      "cited_by_count": 18,
+      "importance": 0.3933,
       "score_basis": {
-        "topic_overlap": 0.256,
+        "topic_overlap": 0.385,
         "shared_references": 0,
         "local_citations": 1
       },
@@ -488,7 +531,7 @@
       ],
       "year": 2024,
       "venue": "Communications Engineering",
-      "venue_abbr": "Communications Engineering",
+      "venue_abbr": "Commun. Eng.",
       "rank_label": "未匹配 CIE 2023",
       "keywords": [
         "polarization sensing",
@@ -496,55 +539,17 @@
         "network health monitoring",
         "seismic monitoring",
         "distributed acoustic sensing",
-        "fiber optic sensing",
-        "telecommunication network reliability",
-        "Southern California"
+        "optical fiber cable",
+        "earthquake detection",
+        "network reliability",
+        "telecommunications infrastructure"
       ],
       "url": "https://doi.org/10.1038/s44172-024-00237-w",
-      "cited_by_count": 40,
-      "importance": 0.3338,
+      "cited_by_count": 64,
+      "importance": 0.3526,
       "score_basis": {
-        "topic_overlap": 0.186,
+        "topic_overlap": 0.228,
         "shared_references": 1,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4226339904",
-      "doi": "10.29026/oea.2022.200078",
-      "title": "Advances in phase-sensitive optical time-domain reflectometry",
-      "authors": [
-        "Shuaiqi Liu",
-        "Feihong Yu",
-        "Rui Hong",
-        "Weijie Xu",
-        "Liyang Shao",
-        "Feng Wang"
-      ],
-      "year": 2021,
-      "venue": "Opto-Electronic Advances",
-      "venue_abbr": "Opto-Electronic Advances",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "phase-sensitive optical time-domain reflectometry",
-        "fiber optic sensing",
-        "phase detection",
-        "coherent detection",
-        "I/Q demodulation",
-        "frequency response",
-        "spatial resolution",
-        "event discrimination"
-      ],
-      "url": "https://doi.org/10.29026/oea.2022.200078",
-      "cited_by_count": 210,
-      "importance": 0.3267,
-      "score_basis": {
-        "topic_overlap": 0.281,
-        "shared_references": 0,
         "local_citations": 0
       },
       "role": "reference",
@@ -695,12 +700,22 @@
       ]
     },
     {
+      "from": "W7151971735",
+      "to": "W4316804868",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7151971735"
+        }
+      ]
+    },
+    {
       "from": "W7220904116",
       "to": "W2520073496",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Fol.612078"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220904116"
         }
       ]
     },
@@ -709,18 +724,18 @@
       "to": "W2603912338",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Fol.612078"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220904116"
         }
       ]
     },
     {
       "from": "W7220904116",
-      "to": "W4226339904",
+      "to": "W3212100304",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Fol.612078"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220904116"
         }
       ]
     },
@@ -729,8 +744,8 @@
       "to": "W4297094528",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Fol.612078"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220904116"
         }
       ]
     },
@@ -739,8 +754,8 @@
       "to": "W4316804868",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Fol.612078"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220904116"
         }
       ]
     },
@@ -749,8 +764,8 @@
       "to": "W4393379640",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Fol.612078"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220904116"
         }
       ]
     },
@@ -759,8 +774,8 @@
       "to": "W4400328395",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Fol.612078"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220904116"
         }
       ]
     },
@@ -769,8 +784,8 @@
       "to": "W4407086529",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Fol.612078"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220904116"
         }
       ]
     },
@@ -779,8 +794,8 @@
       "to": "W4416212450",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Fol.612078"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220904116"
         }
       ]
     },
@@ -789,8 +804,8 @@
       "to": "W4417439020",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Fol.612078"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220904116"
         }
       ]
     },
@@ -799,8 +814,8 @@
       "to": "W7125802209",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Fol.612078"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220904116"
         }
       ]
     },
@@ -809,8 +824,8 @@
       "to": "W7127380370",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Fol.612078"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220904116"
         }
       ]
     },
@@ -819,8 +834,8 @@
       "to": "W7151971735",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Fol.612078"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220904116"
         }
       ]
     }

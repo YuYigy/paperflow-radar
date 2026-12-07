@@ -657,7 +657,7 @@
       "title": "从器件到系统可用性",
       "description": "关注硅光、调制器、微环与集成平台。",
       "question": "器件性能能否在损耗、驱动和制造约束下转化为系统收益？",
-      "count": 113,
+      "count": 114,
       "latest": "2026-11-30",
       "items": [
         {
@@ -1901,7 +1901,7 @@
       "title": "跨越自由空间的光链路",
       "description": "关注湍流、波束、捕获跟踪与空间传输。",
       "question": "结论在什么天气、距离与指向误差条件下成立？",
-      "count": 66,
+      "count": 68,
       "latest": "2026-12-05",
       "items": [
         {
@@ -2252,36 +2252,28 @@
         },
         {
           "schema_version": 1,
-          "record_id": "f021671c-31bb-4b39-b664-79fa3d8fd104",
+          "record_id": "32905f97-b384-44aa-85d0-8d0c5f4ba2ee",
           "revision": 2,
           "is_demo": false,
           "kind": "paper",
-          "title": "Intensity‐Enhanced Perovskite/Organic BHJ Photodetection for Simultaneous Multispectral Signal Readout and Optical Communication",
+          "title": "Optimising signal strength in laser communication through extremum-seeking control",
           "authors": [
-            "Young Un Jeon",
-            "Jeong Min Lee",
-            "Suhyun Gong",
-            "Tran Thi Ha Giang",
-            "Jae‐Hyun Kim",
-            "Meng Qiang Li",
-            "In Young Song",
-            "Sungjun Park",
-            "Jaewon Lee",
-            "Seulki Song"
+            "Patryk Bartkowiak",
+            "Dariusz Pazderski"
           ],
-          "doi": "10.1002/smll.77024",
-          "venue": "Small",
+          "doi": "10.1038/s41598-026-81277-4",
+          "venue": "Scientific Reports",
           "venue_info": {
             "catalog_version": "optical-venues-2026-10-22-v2",
-            "id": "d5f52b9e9fd9e096",
-            "name": "Small",
-            "original_name": "Small",
-            "abbr": "Small",
+            "id": "bef6dc2fba258ff6",
+            "name": "Scientific Reports",
+            "original_name": "Scientific Reports",
+            "abbr": "Sci. Rep.",
             "kind": "journal",
-            "match_status": "unmatched",
+            "match_status": "matched",
             "aliases": [
-              "Small",
-              "Small"
+              "Scientific Reports",
+              "Sci. Rep."
             ],
             "rank_scheme": "cie-electronics-communications-2023",
             "rank_source": "中国电子学会 2023",
@@ -2290,9 +2282,9 @@
             "rank_grade": null,
             "rank_label": "未匹配 CIE 2023",
             "rank_order": 99,
-            "focus_tier": null,
-            "focus_label": "知流关注级未定",
-            "focus_order": 99,
+            "focus_tier": "P3",
+            "focus_label": "知流 P3 · 扩展关注",
+            "focus_order": 3,
             "hust_grade": null,
             "hust_rule_grade": null,
             "hust_status": "unverified",
@@ -2309,59 +2301,57 @@
             "exchange_label": "",
             "exchange_source": ""
           },
-          "published_at": "2026-12-03",
+          "published_at": "2026-12-05",
           "topics": [
             "自由空间、可见光与空间光通信"
           ],
-          "summary_zh": "研究报告了一种由钙钛矿层和有机体异质结顺序堆叠而成的单像素光电二极管，用于可见光与近红外自由空间通信。钙钛矿层吸收 400–800 nm 的可见光，有机体异质结使器件响应延伸至 1100 nm 以上。摘要报告了两路独立信号的同步接收，其中可见光通道传输文本，近红外通道传输音频。可见光通道的调制频率响应超过 369 kHz。",
-          "title_zh": "单像素光电二极管同步接收可见光与近红外信号",
+          "summary_zh": "论文提出一种以最大化接收光强为目标的定位控制方法。在不直接测量光束位置的假设下，该方法沿弹簧状轨迹进行平均，近似估计接收光强函数的梯度，并将其用于反馈控制。作者报告了使用双轴天文支架和一套激光通信设备开展的实验。",
+          "title_zh": "基于极值寻优控制的激光通信对准",
           "missing_evidence": [
-            "仅有摘要，缺少全文中的实验配置和测量细节。",
-            "摘要未给出传输距离、数据速率、误码率或双通道串扰指标。"
+            "所供摘要未给出定量定位误差、收敛时间、实验距离、扰动条件或基线对比。"
           ],
           "facts": [
             {
               "locator": "abstract",
-              "source_url": "https://doi.org/10.1002/smll.77024",
-              "text": "研究报告了一种由钙钛矿层和有机体异质结顺序堆叠而成的单像素光电二极管，用于可见光与近红外自由空间通信。钙钛矿层吸收 400–800 nm 的可见光，有机体异质结使器件响应延伸至 1100 nm 以上。摘要报告了两路独立信号的同步接收，其中可见光通道传输文本，近红外通道传输音频。可见光通道的调制频率响应超过 369 kHz。"
+              "source_url": "https://doi.org/10.1038/s41598-026-81277-4",
+              "text": "论文提出一种以最大化接收光强为目标的定位控制方法。在不直接测量光束位置的假设下，该方法沿弹簧状轨迹进行平均，近似估计接收光强函数的梯度，并将其用于反馈控制。作者报告了使用双轴天文支架和一套激光通信设备开展的实验。"
             }
           ],
           "ai_inference": [
-            "可探索将单像素双波段接收用于自由空间链路的业务分流，并测量同步接收时的通道串扰及可见光照度变化对近红外接收的影响。"
+            "可探索在缺少光束位置测量的激光通信终端中，利用接收光强反馈实现对准。"
           ],
           "metrics": [],
           "evidence_status": "abstract-only",
-          "source_url": "https://doi.org/10.1002/smll.77024",
+          "source_url": "https://doi.org/10.1038/s41598-026-81277-4",
           "related_ids": [],
           "relevance_class": "direct",
           "reading_level": "B",
           "news_priority": null,
-          "review_note": "AI 审核通过 · 摘要范围 · 2026-12-05T00:24:20.297352+00:00",
+          "review_note": "AI 审核通过 · 摘要范围 · 2026-12-07T00:30:47.906001+00:00",
           "attributes": {
             "schema": "paperflow.paper-attributes/v1",
-            "id": "f021671c-31bb-4b39-b664-79fa3d8fd104",
-            "work_key": "doi:10.1002/smll.77024",
+            "id": "32905f97-b384-44aa-85d0-8d0c5f4ba2ee",
+            "work_key": "doi:10.1038/s41598-026-81277-4",
             "identifiers": {
-              "doi": "10.1002/smll.77024",
+              "doi": "10.1038/s41598-026-81277-4",
               "arxiv": null,
               "paper_code": null,
               "issn": [
-                "1613-6810",
-                "1613-6829"
+                "2045-2322"
               ]
             },
             "bibliography": {
-              "title": "Intensity‐Enhanced Perovskite/Organic BHJ Photodetection for Simultaneous Multispectral Signal Readout and Optical Communication",
+              "title": "Optimising signal strength in laser communication through extremum-seeking control",
               "type": "journal-article",
-              "venue_id": "d5f52b9e9fd9e096",
-              "venue_name": "Small",
-              "venue_abbr": "Small",
-              "date": "2026-12-03",
+              "venue_id": "bef6dc2fba258ff6",
+              "venue_name": "Scientific Reports",
+              "venue_abbr": "Sci. Rep.",
+              "date": "2026-12-05",
               "date_precision": "day",
               "year": 2026,
               "volume": null,
               "issue": null,
-              "pages": "e77024",
+              "pages": null,
               "article_number": null,
               "publisher": null,
               "language": null,
@@ -2369,28 +2359,22 @@
               "published_print": null
             },
             "authors": [
-              "Young Un Jeon",
-              "Jeong Min Lee",
-              "Suhyun Gong",
-              "Tran Thi Ha Giang",
-              "Jae‐Hyun Kim",
-              "Meng Qiang Li",
-              "In Young Song",
-              "Sungjun Park",
-              "Jaewon Lee",
-              "Seulki Song"
+              "Patryk Bartkowiak",
+              "Dariusz Pazderski"
             ],
-            "first_author": "Young Un Jeon",
-            "author_count": 10,
+            "first_author": "Patryk Bartkowiak",
+            "author_count": 2,
             "contributors": [],
             "content": {
               "author_keywords": [],
               "source_subjects": [
-                "Perovskite Materials and Applications",
-                "Organic Electronics and Photovoltaics",
-                "Optical Wireless Communication Technologies"
+                "Extremum Seeking Control Systems",
+                "Optical Wireless Communication Technologies",
+                "Advanced Control and Stabilization in Aerospace Systems"
               ],
-              "topic_tags": [],
+              "topic_tags": [
+                "激光器"
+              ],
               "directions": [
                 "自由空间、可见光与空间光通信"
               ],
@@ -2410,7 +2394,7 @@
               "hust_year": 2020,
               "exchange": null,
               "exchange_year": null,
-              "focus": null
+              "focus": "P3"
             },
             "reading": {
               "priority": "B",
@@ -2428,7 +2412,7 @@
               "observed_at": null
             },
             "provenance": {
-              "source_url": "https://doi.org/10.1002/smll.77024",
+              "source_url": "https://doi.org/10.1038/s41598-026-81277-4",
               "normalizer": "paper-attributes-v1",
               "metadata_source": null,
               "metadata_observed_at": null,
@@ -6932,10 +6916,10 @@
       ]
     }
   ],
-  "unclassified": 151,
+  "unclassified": 155,
   "evidence_counts": {
-    "abstract+pdf-link": 154,
-    "abstract-only": 382,
+    "abstract+pdf-link": 157,
+    "abstract-only": 386,
     "official-announcement": 2
   }
 }

@@ -3,17 +3,17 @@
   "record_id": "1c9f3caa-fa6f-4545-a457-26ef2c822acb",
   "root": "W7208774087",
   "status": "ok",
-  "checked_at": "2026-10-22T00:51:12.069273+00:00",
+  "checked_at": "2026-12-09T00:45:11.973211+00:00",
   "coverage": {
-    "references_found": 9,
-    "citing_found": 0,
+    "references_found": 11,
+    "citing_found": 1,
     "reference_limit": 100,
     "citing_limit": 30,
     "display_limit": 41,
     "references_status": "ok",
     "citing_status": "ok",
-    "candidates_resolved": 9,
-    "displayed": 9
+    "candidates_resolved": 12,
+    "displayed": 12
   },
   "issues": [],
   "refresh_failed": false,
@@ -34,12 +34,11 @@
       "venue_abbr": "JOCN",
       "rank_label": "CIE T2 · 2023",
       "keywords": [
-        "optical network architecture",
-        "software-defined optical networks",
-        "network virtualization"
+        "optical transponders",
+        "IP over DWDM"
       ],
       "url": "https://doi.org/10.1364/jocn.604436",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "importance": 1,
       "score_basis": {},
       "role": "root",
@@ -48,41 +47,58 @@
       "summary_basis": "本站解读 · abstract-only"
     },
     {
-      "id": "W4313476569",
-      "doi": "10.1109/mcom.006.2200567",
-      "title": "Dynamic Optical Path Provisioning for Alien Access Links: Architecture, Demonstration, and Challenges",
+      "id": "W7225387611",
+      "doi": "10.48550/arxiv.2611.08217",
+      "title": "Optical Network Digital Twin: From Digital Coherent Transmission to Intelligent Network Operations",
       "authors": [
         "Hideki Nishizawa",
+        "Enrico Miotto",
+        "Andrea Rosso",
+        "Takahito Tanimura",
+        "Zehao Wang",
+        "Mingzhe Han",
+        "Hiroyuki Ishihara",
+        "Andrea D’Amico",
+        "Agastya Raj",
+        "Rocco D’Ingillo",
         "Takeo Sasai",
-        "Takeru Inoue",
-        "Kazuya Anazawa",
+        "Giacomo Borraccini",
         "Toru Mano",
-        "Kei Kitamura",
-        "Yoshiaki Sone",
-        "Tetsuro Inui",
-        "Koichi Takasugi"
+        "Renato Ambrosone",
+        "Behnam Shariati",
+        "Oscar Gonz'alez-de-Dios",
+        "Arturo Mayoral L'opez de Lerma",
+        "Jun-ichi Kani",
+        "Manabu Yoshimoto",
+        "Tingjun Chen",
+        "Marco Ruffini",
+        "Daniel C. Kilper",
+        "Vittorio Curri"
       ],
-      "year": 2023,
-      "venue": "IEEE Communications Magazine",
-      "venue_abbr": "IEEE Communications Magazine",
-      "rank_label": "未匹配 CIE 2023",
+      "year": 2026,
+      "venue": "arXiv",
+      "venue_abbr": "arXiv",
+      "rank_label": "不适用期刊等级",
       "keywords": [
-        "data center interconnects",
-        "private 5G",
-        "optical transceivers"
+        "digital coherent transmission",
+        "quality of transmission estimation",
+        "model fidelity",
+        "service delivery",
+        "AI agents",
+        "model refinement"
       ],
-      "url": "https://doi.org/10.1109/mcom.006.2200567",
-      "cited_by_count": 18,
-      "importance": 0.4379,
+      "url": "https://doi.org/10.48550/arxiv.2611.08217",
+      "cited_by_count": 1,
+      "importance": 0.5158,
       "score_basis": {
-        "topic_overlap": 0.373,
-        "shared_references": 1,
-        "local_citations": 1
+        "topic_overlap": 0.257,
+        "shared_references": 4,
+        "local_citations": 0
       },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
+      "role": "citing",
+      "reading_url": "items/41fb251e-0d19-494c-82e5-8ec7c8769215.html",
+      "summary": "该预印本综述光网络数字孪生在传输质量估计、优化和智能运维中的技术体系，覆盖数字相干传输、物理层可观测性及网络运行。作者从生态、功能、控制和实现架构角度组织相关技术，并提出保真度、动态性和可部署性（FDD）分类框架，强调按用途选择建模保真度。综述还考察实验与现场验证，并讨论数字孪生与AI智能体在自主光网络中的互补作用。",
+      "summary_basis": "本站解读 · abstract+pdf-link"
     },
     {
       "id": "W4223554347",
@@ -103,12 +119,42 @@
         "coherent transceivers"
       ],
       "url": "https://doi.org/10.1364/jocn.452868",
-      "cited_by_count": 101,
-      "importance": 0.4366,
+      "cited_by_count": 151,
+      "importance": 0.4572,
       "score_basis": {
-        "topic_overlap": 0.37,
+        "topic_overlap": 0.372,
         "shared_references": 1,
-        "local_citations": 1
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2991273596",
+      "doi": "10.1016/j.isci.2019.11.026",
+      "title": "Evolution of Fiber-Optic Transmission and Networking toward the 5G Era",
+      "authors": [
+        "Xiang Liu"
+      ],
+      "year": 2019,
+      "venue": "iScience",
+      "venue_abbr": "iScience",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "fiber optic transmission",
+        "optical networking",
+        "5G",
+        "telecommunications"
+      ],
+      "url": "https://doi.org/10.1016/j.isci.2019.11.026",
+      "cited_by_count": 114,
+      "importance": 0.4075,
+      "score_basis": {
+        "topic_overlap": 0.35,
+        "shared_references": 1,
+        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -135,10 +181,10 @@
         "optical access networks"
       ],
       "url": "https://doi.org/10.23919/comex.2024xbl0018",
-      "cited_by_count": 3,
-      "importance": 0.4309,
+      "cited_by_count": 4,
+      "importance": 0.4075,
       "score_basis": {
-        "topic_overlap": 0.402,
+        "topic_overlap": 0.35,
         "shared_references": 1,
         "local_citations": 0
       },
@@ -148,29 +194,69 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W2991273596",
-      "doi": "10.1016/j.isci.2019.11.026",
-      "title": "Evolution of Fiber-Optic Transmission and Networking toward the 5G Era",
+      "id": "W4402796198",
+      "doi": "10.1364/jocn.534118",
+      "title": "Operation of optical spectrum as a service in disaggregated and multi-operator environments [Invited]",
       "authors": [
-        "Xiang Liu"
+        "Kaida Kaeval",
+        "Klaus Grobe",
+        "Jörg-Peter Elbers"
       ],
-      "year": 2019,
-      "venue": "iScience",
-      "venue_abbr": "iScience",
+      "year": 2024,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "DWDM networks",
+        "multi-operator networks",
+        "vendor neutrality",
+        "network integrity"
+      ],
+      "url": "https://doi.org/10.1364/jocn.534118",
+      "cited_by_count": 19,
+      "importance": 0.4009,
+      "score_basis": {
+        "topic_overlap": 0.402,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4313476569",
+      "doi": "10.1109/mcom.006.2200567",
+      "title": "Dynamic Optical Path Provisioning for Alien Access Links: Architecture, Demonstration, and Challenges",
+      "authors": [
+        "Hideki Nishizawa",
+        "Takeo Sasai",
+        "Takeru Inoue",
+        "Kazuya Anazawa",
+        "Toru Mano",
+        "Kei Kitamura",
+        "Yoshiaki Sone",
+        "Tetsuro Inui",
+        "Koichi Takasugi"
+      ],
+      "year": 2023,
+      "venue": "IEEE Communications Magazine",
+      "venue_abbr": "IEEE Communications Magazine",
       "rank_label": "未匹配 CIE 2023",
       "keywords": [
-        "fiber optic transmission",
-        "optical networking",
-        "5G",
-        "telecommunications"
+        "data center interconnects",
+        "transmission quality",
+        "software-defined networking",
+        "optical transceivers"
       ],
-      "url": "https://doi.org/10.1016/j.isci.2019.11.026",
-      "cited_by_count": 87,
-      "importance": 0.4075,
+      "url": "https://doi.org/10.1109/mcom.006.2200567",
+      "cited_by_count": 24,
+      "importance": 0.395,
       "score_basis": {
-        "topic_overlap": 0.35,
+        "topic_overlap": 0.233,
         "shared_references": 1,
-        "local_citations": 0
+        "local_citations": 2
       },
       "role": "reference",
       "reading_url": null,
@@ -184,7 +270,7 @@
       "authors": [
         "Peter J. Winzer",
         "David T. Neilson",
-        "ANDREW R. CHRAPLYVY"
+        "Andrew R. Chraplyvy"
       ],
       "year": 2018,
       "venue": "Optics Express",
@@ -195,16 +281,15 @@
         "optical transport networks",
         "optical switching",
         "spatial multiplexing",
-        "integrated photonics",
         "digital signal processing",
         "optical node architecture",
         "device scaling"
       ],
       "url": "https://doi.org/10.1364/oe.26.024190",
-      "cited_by_count": 968,
-      "importance": 0.3938,
+      "cited_by_count": 1164,
+      "importance": 0.3775,
       "score_basis": {
-        "topic_overlap": 0.386,
+        "topic_overlap": 0.35,
         "shared_references": 0,
         "local_citations": 1
       },
@@ -241,42 +326,10 @@
         "ROADM"
       ],
       "url": "https://doi.org/10.1364/jocn.533180",
-      "cited_by_count": 5,
-      "importance": 0.39,
+      "cited_by_count": 8,
+      "importance": 0.377,
       "score_basis": {
-        "topic_overlap": 0.422,
-        "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4402796198",
-      "doi": "10.1364/jocn.534118",
-      "title": "Operation of optical spectrum as a service in disaggregated and multi-operator environments [Invited]",
-      "authors": [
-        "Kaida Kaeval",
-        "Klaus Grobe",
-        "Jörg-Peter Elbers"
-      ],
-      "year": 2024,
-      "venue": "Journal of Optical Communications and Networking",
-      "venue_abbr": "JOCN",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "DWDM networks",
-        "multi-operator networks",
-        "vendor neutrality",
-        "network integrity"
-      ],
-      "url": "https://doi.org/10.1364/jocn.534118",
-      "cited_by_count": 10,
-      "importance": 0.3792,
-      "score_basis": {
-        "topic_overlap": 0.398,
+        "topic_overlap": 0.393,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -313,12 +366,78 @@
         "optical transport networks"
       ],
       "url": "https://doi.org/10.1364/jocn.380723",
-      "cited_by_count": 45,
-      "importance": 0.3738,
+      "cited_by_count": 58,
+      "importance": 0.3567,
       "score_basis": {
-        "topic_overlap": 0.342,
+        "topic_overlap": 0.259,
         "shared_references": 0,
-        "local_citations": 1
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2000424702",
+      "doi": "10.1364/ofc.2013.om3e.3",
+      "title": "Extending Network Virtualization into the Optical Domain",
+      "authors": [
+        "Jörg-Peter Elbers",
+        "Achim Autenrieth"
+      ],
+      "year": 2013,
+      "venue": "Optical Fiber Communication Conference",
+      "venue_abbr": "OFC",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "network virtualization",
+        "optical networks",
+        "cloud computing",
+        "data center networks"
+      ],
+      "url": "https://doi.org/10.1364/ofc.2013.om3e.3",
+      "cited_by_count": 8,
+      "importance": 0.2658,
+      "score_basis": {
+        "topic_overlap": 0.146,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4408324663",
+      "doi": "10.1109/globecom52923.2024.10901383",
+      "title": "RDMA Acceleration Scheme for Long-Distance Optical Network",
+      "authors": [
+        "Junki Ichikawa",
+        "Hitoshi Masutani",
+        "Kazuaki Obana",
+        "Hirokazu Takahashi",
+        "Koichi Takasugi"
+      ],
+      "year": 2024,
+      "venue": "Globecom",
+      "venue_abbr": "Globecom",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "RDMA",
+        "distributed data centers",
+        "packet loss",
+        "throughput",
+        "optical networks"
+      ],
+      "url": "https://doi.org/10.1109/globecom52923.2024.10901383",
+      "cited_by_count": 4,
+      "importance": 0.2642,
+      "score_basis": {
+        "topic_overlap": 0.143,
+        "shared_references": 0,
+        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -350,10 +469,10 @@
         "hardware architecture"
       ],
       "url": "https://doi.org/10.1109/jiot.2020.2984887",
-      "cited_by_count": 1158,
-      "importance": 0.2122,
+      "cited_by_count": 1506,
+      "importance": 0.2,
       "score_basis": {
-        "topic_overlap": 0.027,
+        "topic_overlap": 0.0,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -401,6 +520,16 @@
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W4392693935"
+        }
+      ]
+    },
+    {
+      "from": "W7208774087",
+      "to": "W2000424702",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7208774087"
         }
       ]
     },
@@ -491,6 +620,66 @@
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W7208774087"
+        }
+      ]
+    },
+    {
+      "from": "W7208774087",
+      "to": "W4408324663",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7208774087"
+        }
+      ]
+    },
+    {
+      "from": "W7225387611",
+      "to": "W3005867571",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7225387611"
+        }
+      ]
+    },
+    {
+      "from": "W7225387611",
+      "to": "W4223554347",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7225387611"
+        }
+      ]
+    },
+    {
+      "from": "W7225387611",
+      "to": "W4313476569",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7225387611"
+        }
+      ]
+    },
+    {
+      "from": "W7225387611",
+      "to": "W4402796198",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7225387611"
+        }
+      ]
+    },
+    {
+      "from": "W7225387611",
+      "to": "W7208774087",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7225387611"
         }
       ]
     }

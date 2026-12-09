@@ -3,18 +3,17 @@
   "record_id": "d6760941-3bce-45d7-9da2-a83297a1b8f6",
   "root": "W7220993035",
   "status": "ok",
-  "checked_at": "2026-10-20T00:53:57.918727+00:00",
+  "checked_at": "2026-12-09T00:45:08.769087+00:00",
   "coverage": {
-    "references_found": 38,
+    "references_found": 47,
     "citing_found": 0,
     "reference_limit": 100,
     "citing_limit": 30,
     "display_limit": 41,
     "references_status": "ok",
     "citing_status": "ok",
-    "references_without_doi": 15,
-    "candidates_resolved": 38,
-    "displayed": 38
+    "candidates_resolved": 47,
+    "displayed": 40
   },
   "issues": [],
   "refresh_failed": false,
@@ -22,10 +21,10 @@
     {
       "id": "W7220993035",
       "doi": "10.1364/oe.612263",
-      "title": "InP-Compatible InGaAs/GaAsSb Type-II Superlattice eSWIR FPA with 2.7 µm Cutoff: Radiometric Calibration and 3D Noise Analysis",
+      "title": "InP-compatible InGaAs/GaAsSb type-II superlattice eSWIR FPA with 2.7 µm cutoff: radiometric calibration and 3D noise analysis",
       "authors": [
         "Jiaying Li",
-        "HONGYUE HAO",
+        "Hongyue Hao",
         "Ruoyu Xie",
         "Yifan Shan",
         "苏向斌 Su Xiangbin",
@@ -42,10 +41,11 @@
       "venue_abbr": "OE",
       "rank_label": "CIE T2 · 2023",
       "keywords": [
-        "type-II superlattice",
-        "infrared focal plane arrays",
+        "focal plane arrays",
         "radiometric calibration",
-        "mid-wave infrared detectors"
+        "noise equivalent temperature difference",
+        "fixed pattern noise",
+        "blackbody radiation"
       ],
       "url": "https://doi.org/10.1364/oe.612263",
       "cited_by_count": 0,
@@ -89,44 +89,12 @@
         "cutoff wavelength"
       ],
       "url": "https://doi.org/10.1109/jlt.2024.3491901",
-      "cited_by_count": 8,
-      "importance": 0.5886,
+      "cited_by_count": 11,
+      "importance": 0.6135,
       "score_basis": {
-        "topic_overlap": 0.419,
-        "shared_references": 4,
+        "topic_overlap": 0.363,
+        "shared_references": 5,
         "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2543629992",
-      "doi": "10.1007/s11082-011-9524-1",
-      "title": "Design of strain compensated InGaAs/GaAsSb type-II quantum well structures for mid-infrared photodiodes",
-      "authors": [
-        "Baile Chen",
-        "Weilin Jiang",
-        "A.L. Holmes"
-      ],
-      "year": 2011,
-      "venue": "Optical and Quantum Electronics",
-      "venue_abbr": "Optical and Quantum Electronics",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "strain compensation",
-        "type-II quantum wells",
-        "transition wavelengths",
-        "wave function overlap"
-      ],
-      "url": "https://doi.org/10.1007/s11082-011-9524-1",
-      "cited_by_count": 53,
-      "importance": 0.4957,
-      "score_basis": {
-        "topic_overlap": 0.235,
-        "shared_references": 3,
-        "local_citations": 2
       },
       "role": "reference",
       "reading_url": null,
@@ -140,7 +108,7 @@
       "authors": [
         "Baile Chen",
         "Jinrong Yuan",
-        "A.L. Holmes"
+        "Archie L. Holmes Jr."
       ],
       "year": 2012,
       "venue": "Optical and Quantum Electronics",
@@ -156,10 +124,10 @@
         "current-voltage characteristics"
       ],
       "url": "https://doi.org/10.1007/s11082-012-9624-6",
-      "cited_by_count": 34,
-      "importance": 0.4825,
+      "cited_by_count": 36,
+      "importance": 0.4804,
       "score_basis": {
-        "topic_overlap": 0.183,
+        "topic_overlap": 0.179,
         "shared_references": 4,
         "local_citations": 0
       },
@@ -194,12 +162,44 @@
         "responsivity"
       ],
       "url": "https://doi.org/10.1364/oe.26.035034",
-      "cited_by_count": 40,
-      "importance": 0.455,
+      "cited_by_count": 43,
+      "importance": 0.4525,
       "score_basis": {
-        "topic_overlap": 0.189,
+        "topic_overlap": 0.183,
         "shared_references": 3,
         "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2543629992",
+      "doi": "10.1007/s11082-011-9524-1",
+      "title": "Design of strain compensated InGaAs/GaAsSb type-II quantum well structures for mid-infrared photodiodes",
+      "authors": [
+        "Baile Chen",
+        "Weilin Jiang",
+        "Archie L. Holmes Jr."
+      ],
+      "year": 2011,
+      "venue": "Optical and Quantum Electronics",
+      "venue_abbr": "Optical and Quantum Electronics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "strain compensation",
+        "type-II quantum wells",
+        "transition wavelengths",
+        "wave function overlap"
+      ],
+      "url": "https://doi.org/10.1007/s11082-011-9524-1",
+      "cited_by_count": 58,
+      "importance": 0.435,
+      "score_basis": {
+        "topic_overlap": 0.167,
+        "shared_references": 2,
+        "local_citations": 3
       },
       "role": "reference",
       "reading_url": null,
@@ -235,10 +235,10 @@
         "p-i-n photodetectors"
       ],
       "url": "https://doi.org/10.1007/s11664-019-07441-x",
-      "cited_by_count": 19,
-      "importance": 0.4413,
+      "cited_by_count": 24,
+      "importance": 0.4307,
       "score_basis": {
-        "topic_overlap": 0.225,
+        "topic_overlap": 0.201,
         "shared_references": 2,
         "local_citations": 2
       },
@@ -248,36 +248,76 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W2074493278",
-      "doi": "10.1142/s0129156411006829",
-      "title": "LIMITS OF INFRARED IMAGING",
+      "id": "W2129790074",
+      "doi": "10.1109/jqe.2011.2160450",
+      "title": "SWIR/MWIR InP-Based p-i-n Photodiodes With InGaAs/GaAsSb Type-II Quantum Wells",
       "authors": [
-        "W. E. Tennant"
+        "Baile Chen",
+        "Weiyang Jiang",
+        "Jinrong Yuan",
+        "Archie L. Holmes Jr.",
+        "Bora M. Onat"
       ],
       "year": 2011,
-      "venue": "International Journal of High Speed Electronics and Systems",
-      "venue_abbr": "International Journal of High Speed Electronics and Systems",
+      "venue": "IEEE Journal of Quantum Electronics",
+      "venue_abbr": "JQE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "strain compensation",
+        "lattice matching",
+        "mid-wave infrared",
+        "shortwave infrared",
+        "dark current density",
+        "responsivity",
+        "detectivity",
+        "charge transport mechanism"
+      ],
+      "url": "https://doi.org/10.1109/jqe.2011.2160450",
+      "cited_by_count": 88,
+      "importance": 0.4291,
+      "score_basis": {
+        "topic_overlap": 0.176,
+        "shared_references": 1,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2036433038",
+      "doi": "10.1063/1.4800834",
+      "title": "The growth of high quality GaAsSb and type-II InGaAs/GaAsSb superlattice structure",
+      "authors": [
+        "Kouhei Miura",
+        "Yasuhiro Iguchi",
+        "Mitsutaka Tsubokura",
+        "Yuichi Kawamura"
+      ],
+      "year": 2013,
+      "venue": "Journal of Applied Physics",
+      "venue_abbr": "J. Appl. Phys.",
       "rank_label": "未匹配 CIE 2023",
       "keywords": [
-        "infrared imaging",
-        "background-limited performance",
-        "shot noise",
-        "diffraction limit",
-        "HgCdTe detectors",
-        "dark current",
-        "detector arrays",
+        "GaAsSb",
         "type-II superlattice",
-        "mid-wave infrared",
-        "long-wave infrared",
-        "detector packaging"
+        "phase separation suppression",
+        "growth temperature",
+        "V/III ratio",
+        "crystal quality",
+        "photoluminescence",
+        "temperature-dependent photoluminescence",
+        "band offset",
+        "III-V semiconductor heterostructures"
       ],
-      "url": "https://doi.org/10.1142/s0129156411006829",
-      "cited_by_count": 5,
-      "importance": 0.4238,
+      "url": "https://doi.org/10.1063/1.4800834",
+      "cited_by_count": 22,
+      "importance": 0.41,
       "score_basis": {
-        "topic_overlap": 0.386,
-        "shared_references": 1,
-        "local_citations": 0
+        "topic_overlap": 0.2,
+        "shared_references": 2,
+        "local_citations": 1
       },
       "role": "reference",
       "reading_url": null,
@@ -311,12 +351,213 @@
         "operating temperature"
       ],
       "url": "https://doi.org/10.3390/mi11110958",
-      "cited_by_count": 60,
-      "importance": 0.414,
+      "cited_by_count": 74,
+      "importance": 0.4008,
       "score_basis": {
-        "topic_overlap": 0.32,
+        "topic_overlap": 0.291,
         "shared_references": 1,
         "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4413074679",
+      "doi": "10.1109/ted.2025.3587664",
+      "title": "Optimization of InGaAs/GaAsSb on InP Type-II Superlattice Photodiode for Extended-SWIR: A Comprehensive Study From Simulation to Photodiode Characterization",
+      "authors": [
+        "Jordi Roubichou",
+        "Jean‐Luc Reverchon",
+        "Axel Evirgen",
+        "Vincent Guériaux",
+        "Gérard Berginc",
+        "Jean-Luc Gach",
+        "Jean-Luc Beuzit"
+      ],
+      "year": 2025,
+      "venue": "IEEE Transactions on Electron Devices",
+      "venue_abbr": "IEEE Transactions on Electron Devices",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "InP substrate",
+        "carrier localization",
+        "vertical carrier transport",
+        "minority carrier lifetime",
+        "quantum efficiency"
+      ],
+      "url": "https://doi.org/10.1109/ted.2025.3587664",
+      "cited_by_count": 4,
+      "importance": 0.3891,
+      "score_basis": {
+        "topic_overlap": 0.198,
+        "shared_references": 2,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2074493278",
+      "doi": "10.1142/s0129156411006829",
+      "title": "LIMITS OF INFRARED IMAGING",
+      "authors": [
+        "W. E. Tennant"
+      ],
+      "year": 2011,
+      "venue": "International Journal of High Speed Electronics and Systems",
+      "venue_abbr": "International Journal of High Speed Electronics and Systems",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "infrared imaging",
+        "background-limited performance",
+        "shot noise",
+        "diffraction limit",
+        "HgCdTe detectors",
+        "dark current",
+        "detector arrays",
+        "type-II superlattice",
+        "mid-wave infrared",
+        "long-wave infrared",
+        "detector packaging"
+      ],
+      "url": "https://doi.org/10.1142/s0129156411006829",
+      "cited_by_count": 8,
+      "importance": 0.3835,
+      "score_basis": {
+        "topic_overlap": 0.297,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4283368688",
+      "doi": "10.1007/s11664-022-09745-x",
+      "title": "Bandgap Engineering and Short-Wavelength Infrared Detection of InGaAs/GaAsSb Superlattices Lattice-Matched to InP",
+      "authors": [
+        "Armando Gil",
+        "Jamie Phillips",
+        "M. Ettenberg",
+        "Nuha Ahmed"
+      ],
+      "year": 2022,
+      "venue": "Journal of Electronic Materials",
+      "venue_abbr": "Journal of Electronic Materials",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "type-II superlattice",
+        "band gap tuning",
+        "InP lattice matching",
+        "PIN photodiode",
+        "quantum efficiency",
+        "optical absorption coefficient",
+        "quantum-confined Stark effect",
+        "electron-hole overlap",
+        "minority carrier diffusion length",
+        "dark current",
+        "temperature-dependent current-voltage characteristics",
+        "k·p band structure"
+      ],
+      "url": "https://doi.org/10.1007/s11664-022-09745-x",
+      "cited_by_count": 10,
+      "importance": 0.3828,
+      "score_basis": {
+        "topic_overlap": 0.184,
+        "shared_references": 2,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4399423762",
+      "doi": "10.1117/12.3015871",
+      "title": "Type-II superlattice HD detectors at IRnova for eSWIR and MWIR applications",
+      "authors": [
+        "Linda Höglund",
+        "M. Delmas",
+        "Ruslan Ivanov",
+        "David Ramos",
+        "Linnéa Bendrot",
+        "Thierry Kohl",
+        "Laura Žurauskaitė",
+        "Dean Evans",
+        "David B. Rihtnesberg",
+        "Sergiy Smuk",
+        "Anton Smuk",
+        "Smilja Becanovic",
+        "Susanne Almqvist",
+        "Pia Tinghag",
+        "Eric M. Costard"
+      ],
+      "year": 2024,
+      "venue": "SPIE Infrared Technology and Applications",
+      "venue_abbr": "SPIE Infrared Technology and Applications",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "type-II superlattice",
+        "high dynamic range",
+        "signal-to-noise ratio",
+        "detector uniformity",
+        "noise equivalent temperature difference",
+        "STEP project"
+      ],
+      "url": "https://doi.org/10.1117/12.3015871",
+      "cited_by_count": 14,
+      "importance": 0.3819,
+      "score_basis": {
+        "topic_overlap": 0.36,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2006271366",
+      "doi": "10.1063/1.1368156",
+      "title": "Band parameters for III–V compound semiconductors and their alloys",
+      "authors": [
+        "I. Vurgaftman",
+        "Jerry R. Meyer",
+        "L. R. Ram‐Mohan"
+      ],
+      "year": 2001,
+      "venue": "Journal of Applied Physics",
+      "venue_abbr": "J. Appl. Phys.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "III-V semiconductors",
+        "band parameters",
+        "sphalerite",
+        "wurtzite structure",
+        "ternary alloys",
+        "quaternary alloys",
+        "band gap",
+        "spin-orbit splitting",
+        "crystal field splitting",
+        "effective mass",
+        "Luttinger parameter",
+        "deformation potential"
+      ],
+      "url": "https://doi.org/10.1063/1.1368156",
+      "cited_by_count": 8759,
+      "importance": 0.38,
+      "score_basis": {
+        "topic_overlap": 0.0,
+        "shared_references": 2,
+        "local_citations": 4
       },
       "role": "reference",
       "reading_url": null,
@@ -347,129 +588,12 @@
         "noise reduction"
       ],
       "url": "https://doi.org/10.1063/1.2360235",
-      "cited_by_count": 709,
-      "importance": 0.408,
+      "cited_by_count": 768,
+      "importance": 0.3796,
       "score_basis": {
-        "topic_overlap": 0.329,
+        "topic_overlap": 0.266,
         "shared_references": 0,
         "local_citations": 3
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2129790074",
-      "doi": "10.1109/jqe.2011.2160450",
-      "title": "SWIR/MWIR InP-Based p-i-n Photodiodes With InGaAs/GaAsSb Type-II Quantum Wells",
-      "authors": [
-        "Baile Chen",
-        "Weiyang Jiang",
-        "Jinrong Yuan",
-        "A.L. Holmes",
-        "Bora M. Onat"
-      ],
-      "year": 2011,
-      "venue": "IEEE Journal of Quantum Electronics",
-      "venue_abbr": "JQE",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "strain compensation",
-        "lattice matching",
-        "mid-wave infrared",
-        "shortwave infrared",
-        "dark current density",
-        "responsivity",
-        "detectivity",
-        "charge transport mechanism"
-      ],
-      "url": "https://doi.org/10.1109/jqe.2011.2160450",
-      "cited_by_count": 78,
-      "importance": 0.4064,
-      "score_basis": {
-        "topic_overlap": 0.236,
-        "shared_references": 0,
-        "local_citations": 5
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2036433038",
-      "doi": "10.1063/1.4800834",
-      "title": "The growth of high quality GaAsSb and type-II InGaAs/GaAsSb superlattice structure",
-      "authors": [
-        "Kouhei Miura",
-        "Yasuhiro Iguchi",
-        "Mitsutaka Tsubokura",
-        "Yuichi Kawamura"
-      ],
-      "year": 2013,
-      "venue": "Journal of Applied Physics",
-      "venue_abbr": "Journal of Applied Physics",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "GaAsSb",
-        "type-II superlattice",
-        "phase separation suppression",
-        "growth temperature",
-        "V/III ratio",
-        "crystal quality",
-        "photoluminescence",
-        "temperature-dependent photoluminescence",
-        "band offset",
-        "III-V semiconductor heterostructures"
-      ],
-      "url": "https://doi.org/10.1063/1.4800834",
-      "cited_by_count": 20,
-      "importance": 0.4041,
-      "score_basis": {
-        "topic_overlap": 0.187,
-        "shared_references": 2,
-        "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2006271366",
-      "doi": "10.1063/1.1368156",
-      "title": "Band parameters for III–V compound semiconductors and their alloys",
-      "authors": [
-        "I. Vurgaftman",
-        "Jerry R. Meyer",
-        "L. R. Ram‐Mohan"
-      ],
-      "year": 2001,
-      "venue": "Journal of Applied Physics",
-      "venue_abbr": "Journal of Applied Physics",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "III-V semiconductors",
-        "band parameters",
-        "sphalerite",
-        "wurtzite structure",
-        "ternary alloys",
-        "quaternary alloys",
-        "band gap",
-        "spin-orbit splitting",
-        "crystal field splitting",
-        "effective mass",
-        "Luttinger parameter",
-        "deformation potential"
-      ],
-      "url": "https://doi.org/10.1063/1.1368156",
-      "cited_by_count": 7390,
-      "importance": 0.38,
-      "score_basis": {
-        "topic_overlap": 0.0,
-        "shared_references": 2,
-        "local_citations": 4
       },
       "role": "reference",
       "reading_url": null,
@@ -502,10 +626,81 @@
         "low-temperature operation"
       ],
       "url": "https://doi.org/10.1016/j.infrared.2021.104006",
-      "cited_by_count": 18,
-      "importance": 0.3794,
+      "cited_by_count": 20,
+      "importance": 0.3696,
       "score_basis": {
-        "topic_overlap": 0.287,
+        "topic_overlap": 0.266,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2762776295",
+      "doi": "10.1117/12.2279572",
+      "title": "InAs/GaSb type-II superlattices versus HgCdTe ternary alloys: future prospect",
+      "authors": [
+        "Antoni Rogalski"
+      ],
+      "year": 2017,
+      "venue": "Electro-Optical and Infrared Systems: Technology and Applications",
+      "venue_abbr": "Electro-Optical and Infrared Systems: Technology and Applications",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "InAs/GaSb type-II superlattice",
+        "HgCdTe",
+        "infrared detectors",
+        "focal plane arrays",
+        "room-temperature operation",
+        "III-V semiconductors",
+        "II-VI semiconductors",
+        "infrared imaging systems"
+      ],
+      "url": "https://doi.org/10.1117/12.2279572",
+      "cited_by_count": 16,
+      "importance": 0.3689,
+      "score_basis": {
+        "topic_overlap": 0.331,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4287821355",
+      "doi": "",
+      "title": "Extended SWIR InGaAs/GaAsSb type-II superlattice photodetector on InP.",
+      "authors": [
+        "Chad A. Stephenson",
+        "John F. Klem",
+        "Jonathon Olesberg",
+        "Clark N. Kadlec",
+        "Wesley Thomas Coon",
+        "Phillip H. Weiner"
+      ],
+      "year": 2021,
+      "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+      "venue_abbr": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "type-II superlattice",
+        "short-wave infrared photodetectors",
+        "InP substrate",
+        "dark current",
+        "external quantum efficiency",
+        "HgCdTe comparison"
+      ],
+      "url": "https://openalex.org/W4287821355",
+      "cited_by_count": 2,
+      "importance": 0.341,
+      "score_basis": {
+        "topic_overlap": 0.202,
         "shared_references": 1,
         "local_citations": 0
       },
@@ -529,7 +724,7 @@
         "Hongxia Zhu",
         "Chen Liu",
         "Xueyan Yang",
-        "Yan-Li Shi"
+        "yan-li shi"
       ],
       "year": 2021,
       "venue": "Frontiers in Physics",
@@ -549,10 +744,48 @@
         "detectivity"
       ],
       "url": "https://doi.org/10.3389/fphy.2021.678192",
-      "cited_by_count": 11,
-      "importance": 0.3548,
+      "cited_by_count": 19,
+      "importance": 0.3387,
       "score_basis": {
-        "topic_overlap": 0.344,
+        "topic_overlap": 0.308,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2903989325",
+      "doi": "10.1088/1361-6641/aaf770",
+      "title": "Fabrication of 12 µ m pixel-pitch 1280 × 1024 extended short wavelength infrared focal plane array using heterojunction type-II superlattice-based photodetectors",
+      "authors": [
+        "Arash Dehzangi",
+        "Abbas Haddadi",
+        "Romain Chevallier",
+        "Yiyun Zhang",
+        "Manijeh Razeghi"
+      ],
+      "year": 2019,
+      "venue": "Semiconductor Science and Technology",
+      "venue_abbr": "Semiconductor Science and Technology",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "type-II superlattice",
+        "photodetectors",
+        "carrier extraction",
+        "dark current density",
+        "quantum efficiency",
+        "detectivity",
+        "backside illumination",
+        "cryogenic operation"
+      ],
+      "url": "https://doi.org/10.1088/1361-6641/aaf770",
+      "cited_by_count": 29,
+      "importance": 0.3299,
+      "score_basis": {
+        "topic_overlap": 0.289,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -579,10 +812,10 @@
         "infrared systems"
       ],
       "url": "https://doi.org/10.1016/s1350-4495(02)00140-8",
-      "cited_by_count": 875,
-      "importance": 0.3494,
+      "cited_by_count": 1062,
+      "importance": 0.325,
       "score_basis": {
-        "topic_overlap": 0.287,
+        "topic_overlap": 0.233,
         "shared_references": 0,
         "local_citations": 1
       },
@@ -625,126 +858,12 @@
         "gain-bandwidth product"
       ],
       "url": "https://doi.org/10.1038/s41566-023-01208-x",
-      "cited_by_count": 118,
-      "importance": 0.3456,
+      "cited_by_count": 135,
+      "importance": 0.3225,
       "score_basis": {
-        "topic_overlap": 0.168,
+        "topic_overlap": 0.117,
         "shared_references": 1,
         "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4413074679",
-      "doi": "10.1109/ted.2025.3587664",
-      "title": "Optimization of InGaAs/GaAsSb on InP Type-II Superlattice Photodiode for Extended-SWIR: A Comprehensive Study From Simulation to Photodiode Characterization",
-      "authors": [
-        "Jordi Roubichou",
-        "Jean‐Luc Reverchon",
-        "Axel Evirgen",
-        "Vincent Guériaux",
-        "Gérard Berginc",
-        "Jean-Luc Gach",
-        "Jean-Luc Beuzit"
-      ],
-      "year": 2025,
-      "venue": "IEEE Transactions on Electron Devices",
-      "venue_abbr": "IEEE Transactions on Electron Devices",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "InP substrate",
-        "carrier localization",
-        "vertical carrier transport",
-        "minority carrier lifetime",
-        "quantum efficiency"
-      ],
-      "url": "https://doi.org/10.1109/ted.2025.3587664",
-      "cited_by_count": 2,
-      "importance": 0.342,
-      "score_basis": {
-        "topic_overlap": 0.205,
-        "shared_references": 1,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4283368688",
-      "doi": "10.1007/s11664-022-09745-x",
-      "title": "Bandgap Engineering and Short-Wavelength Infrared Detection of InGaAs/GaAsSb Superlattices Lattice-Matched to InP",
-      "authors": [
-        "Armando Gil",
-        "Jamie Phillips",
-        "M. Ettenberg",
-        "Nuha Ahmed"
-      ],
-      "year": 2022,
-      "venue": "Journal of Electronic Materials",
-      "venue_abbr": "Journal of Electronic Materials",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "type-II superlattice",
-        "band gap tuning",
-        "InP lattice matching",
-        "PIN photodiode",
-        "quantum efficiency",
-        "optical absorption coefficient",
-        "k·p band structure",
-        "electron-hole overlap",
-        "dark current",
-        "minority carrier diffusion length"
-      ],
-      "url": "https://doi.org/10.1007/s11664-022-09745-x",
-      "cited_by_count": 8,
-      "importance": 0.3391,
-      "score_basis": {
-        "topic_overlap": 0.198,
-        "shared_references": 1,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2903989325",
-      "doi": "10.1088/1361-6641/aaf770",
-      "title": "Fabrication of 12 µ m pixel-pitch 1280 × 1024 extended short wavelength infrared focal plane array using heterojunction type-II superlattice-based photodetectors",
-      "authors": [
-        "Arash Dehzangi",
-        "Abbas Haddadi",
-        "Romain Chevallier",
-        "Yiyun Zhang",
-        "Manijeh Razeghi"
-      ],
-      "year": 2018,
-      "venue": "Semiconductor Science and Technology",
-      "venue_abbr": "Semiconductor Science and Technology",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "type-II superlattice",
-        "photodetectors",
-        "carrier extraction",
-        "dark current density",
-        "quantum efficiency",
-        "detectivity",
-        "backside illumination",
-        "cryogenic operation"
-      ],
-      "url": "https://doi.org/10.1088/1361-6641/aaf770",
-      "cited_by_count": 23,
-      "importance": 0.339,
-      "score_basis": {
-        "topic_overlap": 0.309,
-        "shared_references": 0,
-        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -776,7 +895,7 @@
         "antireflection"
       ],
       "url": "https://doi.org/10.1021/acsphotonics.3c01317",
-      "cited_by_count": 13,
+      "cited_by_count": 17,
       "importance": 0.3225,
       "score_basis": {
         "topic_overlap": 0.117,
@@ -789,35 +908,202 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W4400509860",
-      "doi": "10.1002/adpr.202400090",
-      "title": "Broadband Quantum Efficiency Enhancement of Al0.3InAsSb p–i–n Photodiodes with All‐Dielectric Amorphous Germanium Metasurfaces",
+      "id": "W2408707299",
+      "doi": "10.1117/12.2222762",
+      "title": "High definition 10μm pitch InGaAs detector with asynchronous laser pulse detection mode",
       "authors": [
-        "Dongxia Wei",
-        "Bingtian Guo",
-        "Adam A. Dadey",
-        "J. Andrew McArthur",
-        "Junwu Bai",
-        "Seth R. Bank",
-        "Joe Charles Campbell"
+        "Rami Fraenkel",
+        "Eyal Berkowicz",
+        "Leonid Bykov",
+        "Roman Dobromislin",
+        "Rahel Elishkov",
+        "Avihoo Giladi",
+        "Ilana Grimberg",
+        "Itay Hirsh",
+        "Elad Ilan",
+        "C. Jacobson",
+        "I. V. Kogan",
+        "Paul Kondrashov",
+        "Itsik Nevo",
+        "Igor Pivnik",
+        "S. Vasserman"
       ],
-      "year": 2024,
-      "venue": "Advanced Photonics Research",
-      "venue_abbr": "Advanced Photonics Research",
-      "rank_label": "未匹配 CIE 2023",
+      "year": 2016,
+      "venue": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE",
+      "venue_abbr": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE",
+      "rank_label": "不适用期刊等级",
       "keywords": [
-        "short-wavelength infrared photodetectors",
-        "broadband light harvesting",
-        "antireflection",
-        "electromagnetic field enhancement",
-        "all-dielectric nanostructures"
+        "InGaAs focal plane array",
+        "short-wave infrared imaging",
+        "low-light imaging",
+        "correlated double sampling",
+        "readout integrated circuit",
+        "dark current",
+        "quantum efficiency",
+        "thermoelectric cooling",
+        "sapphire window"
       ],
-      "url": "https://doi.org/10.1002/adpr.202400090",
-      "cited_by_count": 5,
-      "importance": 0.3071,
+      "url": "https://doi.org/10.1117/12.2222762",
+      "cited_by_count": 29,
+      "importance": 0.3216,
       "score_basis": {
-        "topic_overlap": 0.016,
-        "shared_references": 2,
+        "topic_overlap": 0.27,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3178921488",
+      "doi": "",
+      "title": "Recent development of SWIR focal plane array with InGaAs/GaAsSb type-II quantum wells",
+      "authors": [
+        "Hiroshi Inada",
+        "Ken-ichi Machinaga",
+        "Sundararajan Balasekaran",
+        "Kouhei Miura",
+        "Takahiko Kawahara",
+        "Masaki Migita",
+        "Yasuhiro Iguchi",
+        "Katsushi Akita"
+      ],
+      "year": 2016,
+      "venue": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE",
+      "venue_abbr": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "type-II quantum wells",
+        "infrared detectors",
+        "quantum well infrared photodetectors"
+      ],
+      "url": "https://openalex.org/W3178921488",
+      "cited_by_count": 2,
+      "importance": 0.3168,
+      "score_basis": {
+        "topic_overlap": 0.215,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1982674292",
+      "doi": "10.1117/12.463446",
+      "title": "Temperature dependence of dark current in a CCD",
+      "authors": [
+        "Ralf Widenhorn",
+        "Morley M. Blouke",
+        "Alexander Weber",
+        "A. Rest",
+        "Erik Bodegom"
+      ],
+      "year": 2002,
+      "venue": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE",
+      "venue_abbr": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "dark current",
+        "CCD",
+        "temperature dependence",
+        "compensation effect",
+        "activation energy",
+        "deep impurities",
+        "impurity concentration",
+        "silicon band gap",
+        "back-illuminated CCD"
+      ],
+      "url": "https://doi.org/10.1117/12.463446",
+      "cited_by_count": 184,
+      "importance": 0.3098,
+      "score_basis": {
+        "topic_overlap": 0.133,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2801556752",
+      "doi": "10.1117/12.2304388",
+      "title": "Thermoelectrically-cooled extended-SWIR FPAs using unipolar barrier detectors",
+      "authors": [
+        "M.H. MacDougal",
+        "Andrew Hood",
+        "Jeremy A. Thomas",
+        "Gary W. Wicks",
+        "Terry D. Golding",
+        "Edward Kwei-wei Huang"
+      ],
+      "year": 2018,
+      "venue": "刊会待核实",
+      "venue_abbr": "待核实",
+      "rank_label": "等级待核实",
+      "keywords": [
+        "GaInAsSb",
+        "dark current reduction",
+        "thermoelectric cooling",
+        "sensor packaging",
+        "GaSb substrates",
+        "camera electronics",
+        "infrared imaging",
+        "surface leakage"
+      ],
+      "url": "https://doi.org/10.1117/12.2304388",
+      "cited_by_count": 6,
+      "importance": 0.305,
+      "score_basis": {
+        "topic_overlap": 0.233,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4380445815",
+      "doi": "10.1117/12.2664099",
+      "title": "Small pixel pitch, high-definition MWIR, and dual band SWIR/MWIR imaging sensors for SWaP-constrained applications",
+      "authors": [
+        "Andrew Hood",
+        "Edward Kwei-wei Huang",
+        "Kai Yang",
+        "Dustin Hibberd",
+        "Vince Loung",
+        "Mitchell Oleson",
+        "Randall Lott",
+        "Carson Pratt",
+        "Jeremy Thomas",
+        "Michael A. Costolo",
+        "M.H. MacDougal"
+      ],
+      "year": 2023,
+      "venue": "刊会待核实",
+      "venue_abbr": "待核实",
+      "rank_label": "等级待核实",
+      "keywords": [
+        "short-wave infrared imaging",
+        "cooled infrared detectors",
+        "III-V semiconductors",
+        "unmanned aerial vehicles",
+        "size, weight, and power"
+      ],
+      "url": "https://doi.org/10.1117/12.2664099",
+      "cited_by_count": 10,
+      "importance": 0.305,
+      "score_basis": {
+        "topic_overlap": 0.233,
+        "shared_references": 0,
         "local_citations": 0
       },
       "role": "reference",
@@ -855,11 +1141,123 @@
         "SOI substrate"
       ],
       "url": "https://doi.org/10.1364/prj.514764",
-      "cited_by_count": 28,
+      "cited_by_count": 33,
       "importance": 0.3025,
       "score_basis": {
         "topic_overlap": 0.117,
         "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4400509860",
+      "doi": "10.1002/adpr.202400090",
+      "title": "Broadband Quantum Efficiency Enhancement of Al0.3InAsSb p–i–n Photodiodes with All‐Dielectric Amorphous Germanium Metasurfaces",
+      "authors": [
+        "Dongxia Wei",
+        "Bingtian Guo",
+        "Adam A. Dadey",
+        "J. Andrew McArthur",
+        "Junwu Bai",
+        "Seth R. Bank",
+        "Joe Charles Campbell"
+      ],
+      "year": 2024,
+      "venue": "Advanced Photonics Research",
+      "venue_abbr": "Advanced Photonics Research",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "short-wavelength infrared photodetectors",
+        "broadband light harvesting",
+        "antireflection",
+        "electromagnetic field enhancement",
+        "all-dielectric nanostructures"
+      ],
+      "url": "https://doi.org/10.1002/adpr.202400090",
+      "cited_by_count": 6,
+      "importance": 0.3,
+      "score_basis": {
+        "topic_overlap": 0.0,
+        "shared_references": 2,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1991955401",
+      "doi": "10.1063/1.4740275",
+      "title": "Bulk and interfacial deep levels observed in In0.53Ga0.47As/GaAs0.5Sb0.5multiple quantum well photodiode",
+      "authors": [
+        "Wenjie Chen",
+        "Baile Chen",
+        "Jinrong Yuan",
+        "Archie L. Holmes Jr.",
+        "Patrick Fay"
+      ],
+      "year": 2012,
+      "venue": "Applied Physics Letters",
+      "venue_abbr": "Appl. Phys. Lett.",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "photodiode",
+        "deep levels",
+        "defect states",
+        "dark current",
+        "random telegraph noise",
+        "mid-infrared detection",
+        "bulk traps"
+      ],
+      "url": "https://doi.org/10.1063/1.4740275",
+      "cited_by_count": 40,
+      "importance": 0.2787,
+      "score_basis": {
+        "topic_overlap": 0.13,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2801294323",
+      "doi": "10.1364/ao.57.00d141",
+      "title": "IGA-rule 17 for performance estimation of wavelength-extended InGaAs photodetectors: validity and limitations",
+      "authors": [
+        "Yonggang Zhang",
+        "Yi Gu",
+        "Xingyou Chen",
+        "Yingjie Ma",
+        "Xue Li",
+        "Xiumei Shao",
+        "Haimei Gong",
+        "Jiaxiong Fang"
+      ],
+      "year": 2018,
+      "venue": "Applied Optics",
+      "venue_abbr": "AO",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "InGaAs photodetectors",
+        "dark current",
+        "cutoff wavelength",
+        "temperature dependence",
+        "performance estimation"
+      ],
+      "url": "https://doi.org/10.1364/ao.57.00d141",
+      "cited_by_count": 21,
+      "importance": 0.2776,
+      "score_basis": {
+        "topic_overlap": 0.172,
+        "shared_references": 0,
         "local_citations": 0
       },
       "role": "reference",
@@ -904,10 +1302,10 @@
         "photon absorption enhancement"
       ],
       "url": "https://doi.org/10.1016/j.optmat.2025.117155",
-      "cited_by_count": 6,
-      "importance": 0.285,
+      "cited_by_count": 9,
+      "importance": 0.2701,
       "score_basis": {
-        "topic_overlap": 0.189,
+        "topic_overlap": 0.156,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -938,10 +1336,10 @@
         "temperature dependence of gain"
       ],
       "url": "https://doi.org/10.1103/physrevb.65.165220",
-      "cited_by_count": 79,
-      "importance": 0.2769,
+      "cited_by_count": 83,
+      "importance": 0.2671,
       "score_basis": {
-        "topic_overlap": 0.171,
+        "topic_overlap": 0.149,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -951,35 +1349,33 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W1991955401",
-      "doi": "10.1063/1.4740275",
-      "title": "Bulk and interfacial deep levels observed in In0.53Ga0.47As/GaAs0.5Sb0.5multiple quantum well photodiode",
+      "id": "W3114376220",
+      "doi": "10.3724/sp.j.7102345123",
+      "title": "Adaptive Multipoint Calibration Non-uniformity Correction Algorithm",
       "authors": [
-        "Wenjie Chen",
-        "Baile Chen",
-        "Jinrong Yuan",
-        "A.L. Holmes",
-        "Patrick Fay"
+        "宇 黄",
+        "莉 吉",
+        "世孔 于",
+        "宝辉 张",
+        "莹妍 陈",
+        "旭东 吴",
+        "杰 吴"
       ],
-      "year": 2012,
-      "venue": "Applied Physics Letters",
-      "venue_abbr": "Appl. Phys. Lett.",
-      "rank_label": "CIE T2 · 2023",
+      "year": 2020,
+      "venue": "Infrared Technoiogy",
+      "venue_abbr": "Infrared Technoiogy",
+      "rank_label": "未匹配 CIE 2023",
       "keywords": [
-        "deep levels",
-        "photodiode",
-        "interface defects",
-        "bulk defects",
-        "III-V semiconductor heterostructures",
-        "defect spectroscopy"
+        "non-uniformity correction",
+        "adaptive calibration"
       ],
-      "url": "https://doi.org/10.1063/1.4740275",
-      "cited_by_count": 35,
-      "importance": 0.2725,
+      "url": "https://doi.org/10.3724/sp.j.7102345123",
+      "cited_by_count": 15,
+      "importance": 0.2626,
       "score_basis": {
-        "topic_overlap": 0.117,
+        "topic_overlap": 0.139,
         "shared_references": 0,
-        "local_citations": 1
+        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -987,35 +1383,38 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W2801294323",
-      "doi": "10.1364/ao.57.00d141",
-      "title": "IGA-rule 17 for performance estimation of wavelength-extended InGaAs photodetectors: validity and limitations",
+      "id": "W2564109927",
+      "doi": "10.1002/9781119173601.ch10",
+      "title": "ELECTRO‐OPTICAL INFRARED SENSOR TECHNOLOGIES FOR THE INTERNET OF THINGS",
       "authors": [
-        "Yonggang Zhang",
-        "Yi Gu",
-        "Xingyou Chen",
-        "Yingjie Ma",
-        "Xue Li",
-        "Xiumei Shao",
-        "Haimei Gong",
-        "Jiaxiong Fang"
+        "Venkataraman Sundareswaran",
+        "Henry X. Yuan",
+        "Kai Song",
+        "Joseph Kimchi",
+        "JihFen Lei"
       ],
-      "year": 2018,
-      "venue": "Applied Optics",
-      "venue_abbr": "Applied Optics",
+      "year": 2016,
+      "venue": "Wiley eBooks",
+      "venue_abbr": "Wiley eBooks",
       "rank_label": "未匹配 CIE 2023",
       "keywords": [
-        "InGaAs photodetectors",
-        "dark current",
-        "cutoff wavelength",
-        "temperature dependence",
-        "performance estimation"
+        "electro-optical sensors",
+        "infrared sensors",
+        "Internet of Things",
+        "thermal detectors",
+        "photon detectors",
+        "pyroelectric effect",
+        "thermoelectric effect",
+        "semiconductor photodetectors",
+        "temperature sensing",
+        "gas sensing",
+        "food inspection"
       ],
-      "url": "https://doi.org/10.1364/ao.57.00d141",
-      "cited_by_count": 14,
-      "importance": 0.2702,
+      "url": "https://doi.org/10.1002/9781119173601.ch10",
+      "cited_by_count": 2,
+      "importance": 0.2595,
       "score_basis": {
-        "topic_overlap": 0.156,
+        "topic_overlap": 0.132,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -1049,12 +1448,12 @@
         "III-V semiconductor heterostructures"
       ],
       "url": "https://doi.org/10.1063/1.122594",
-      "cited_by_count": 149,
-      "importance": 0.27,
+      "cited_by_count": 172,
+      "importance": 0.2557,
       "score_basis": {
-        "topic_overlap": 0.067,
+        "topic_overlap": 0.079,
         "shared_references": 0,
-        "local_citations": 2
+        "local_citations": 1
       },
       "role": "reference",
       "reading_url": null,
@@ -1062,31 +1461,73 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W3114376220",
-      "doi": "10.3724/sp.j.7102345123",
-      "title": "Adaptive Multipoint Calibration Non-uniformity Correction Algorithm",
+      "id": "W3119206398",
+      "doi": "10.1117/3.2588947",
+      "title": "Electro-Optical Imaging System Performance, Sixth Edition",
       "authors": [
-        "宇 黄",
-        "莉 吉",
-        "世孔 于",
-        "宝辉 张",
-        "莹妍 陈",
-        "旭东 吴",
-        "杰 吴"
+        "Gerald C. Holst"
       ],
-      "year": 2020,
-      "venue": "Infrared Technoiogy",
-      "venue_abbr": "Infrared Technoiogy",
+      "year": 2017,
+      "venue": "SPIE eBooks",
+      "venue_abbr": "SPIE eBooks",
       "rank_label": "未匹配 CIE 2023",
       "keywords": [
-        "non-uniformity correction",
-        "adaptive calibration"
+        "electro-optical imaging systems",
+        "image quality",
+        "image quality assessment",
+        "optical performance",
+        "image degradation"
       ],
-      "url": "https://doi.org/10.3724/sp.j.7102345123",
-      "cited_by_count": 10,
-      "importance": 0.2638,
+      "url": "https://doi.org/10.1117/3.2588947",
+      "cited_by_count": 32,
+      "importance": 0.2525,
       "score_basis": {
-        "topic_overlap": 0.142,
+        "topic_overlap": 0.117,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7203620636",
+      "doi": "10.1063/5.0345391",
+      "title": "Preparation of a Ta2O5–SiO2 composite bilayer using electron beam evaporation for the surface passivation of In0.83Ga0.17As PIN photodetectors",
+      "authors": [
+        "Tao Zhao",
+        "Liang Jun Ding",
+        "Ruoyu Xie",
+        "Lingze Yao",
+        "Mengqi yang",
+        "Dongwei Jiang",
+        "Hongyue Hao",
+        "Guo Wei Wang",
+        "Yingqiang Xu",
+        "Chengao Yang",
+        "Donghai Wu",
+        "Haiqiao Ni",
+        "Chuanbo Li",
+        "Zhichuan Niu"
+      ],
+      "year": 2026,
+      "venue": "Applied Physics Letters",
+      "venue_abbr": "Appl. Phys. Lett.",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "surface passivation",
+        "electron beam evaporation",
+        "dark current reduction",
+        "Fermi level pinning",
+        "lattice oxygen",
+        "detectivity"
+      ],
+      "url": "https://doi.org/10.1063/5.0345391",
+      "cited_by_count": 1,
+      "importance": 0.2525,
+      "score_basis": {
+        "topic_overlap": 0.117,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -1121,328 +1562,12 @@
         "multiple quantum wells"
       ],
       "url": "https://doi.org/10.1063/1.123526",
-      "cited_by_count": 71,
-      "importance": 0.2614,
+      "cited_by_count": 80,
+      "importance": 0.2464,
       "score_basis": {
-        "topic_overlap": 0.048,
+        "topic_overlap": 0.014,
         "shared_references": 0,
         "local_citations": 2
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W3119206398",
-      "doi": "10.1117/3.2588947",
-      "title": "Electro-Optical Imaging System Performance, Sixth Edition",
-      "authors": [
-        "Gerald C. Holst"
-      ],
-      "year": 2017,
-      "venue": "SPIE eBooks",
-      "venue_abbr": "SPIE eBooks",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "electro-optical imaging systems",
-        "image quality",
-        "image quality assessment",
-        "optical performance",
-        "image degradation"
-      ],
-      "url": "https://doi.org/10.1117/3.2588947",
-      "cited_by_count": 22,
-      "importance": 0.2525,
-      "score_basis": {
-        "topic_overlap": 0.117,
-        "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W7203620636",
-      "doi": "10.1063/5.0345391",
-      "title": "Preparation of a Ta2O5–SiO2 composite bilayer using electron beam evaporation for the surface passivation of In0.83Ga0.17As PIN photodetectors",
-      "authors": [
-        "Tao Zhao",
-        "Liang Ding",
-        "Ruoyu Xie",
-        "Lingze Yao",
-        "Mengqi yang",
-        "Dongwei Jiang",
-        "Hongyue Hao",
-        "Guo Wei Wang",
-        "Yingqiang Xu",
-        "Chengao Yang",
-        "Donghai Wu",
-        "Haiqiao Ni",
-        "Chuanbo Li",
-        "Zhichuan Niu"
-      ],
-      "year": 2026,
-      "venue": "Applied Physics Letters",
-      "venue_abbr": "Appl. Phys. Lett.",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "surface passivation",
-        "electron beam evaporation",
-        "dark current reduction",
-        "Fermi level pinning",
-        "lattice oxygen",
-        "detectivity"
-      ],
-      "url": "https://doi.org/10.1063/5.0345391",
-      "cited_by_count": 0,
-      "importance": 0.2525,
-      "score_basis": {
-        "topic_overlap": 0.117,
-        "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2726678465",
-      "doi": "10.1515/nanoph-2017-0039",
-      "title": "Shortwave‐infrared (SWIR) emitters for biological imaging: a review of challenges and opportunities",
-      "authors": [
-        "Elijah Thimsen",
-        "Bryce Sadtler",
-        "Mikhail Y. Berezin"
-      ],
-      "year": 2017,
-      "venue": "Nanophotonics",
-      "venue_abbr": "Nanophotonics",
-      "rank_label": "CIE T1 · 2023",
-      "keywords": [
-        "deep tissue imaging",
-        "photoluminescence",
-        "band gap",
-        "vibrational coupling",
-        "excited-state quenching",
-        "quantum yield enhancement",
-        "bioimaging",
-        "near-infrared emitters"
-      ],
-      "url": "https://doi.org/10.1515/nanoph-2017-0039",
-      "cited_by_count": 208,
-      "importance": 0.2268,
-      "score_basis": {
-        "topic_overlap": 0.015,
-        "shared_references": 0,
-        "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2296077394",
-      "doi": "10.1002/2015ea000120",
-      "title": "Information‐rich spectral channels for simulated retrievals of partial column‐averaged methane",
-      "authors": [
-        "Zhan Su",
-        "Xi Xi",
-        "Vijay Natraj",
-        "King‐Fai Li",
-        "Run‐Lie Shia",
-        "Charles E. Miller",
-        "Yuk Ling Yung"
-      ],
-      "year": 2015,
-      "venue": "Earth and Space Science",
-      "venue_abbr": "Earth and Space Science",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "methane",
-        "vertical profile retrieval",
-        "near-infrared spectroscopy",
-        "channel selection",
-        "degrees of freedom",
-        "satellite remote sensing",
-        "ground-based remote sensing",
-        "signal-to-noise ratio"
-      ],
-      "url": "https://doi.org/10.1002/2015ea000120",
-      "cited_by_count": 3,
-      "importance": 0.213,
-      "score_basis": {
-        "topic_overlap": 0.029,
-        "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2044287429",
-      "doi": "10.1364/oe.21.026450",
-      "title": "Diode-pumped wideband thulium-doped fiber amplifiers for optical communications in the 1800 – 2050 nm window",
-      "authors": [
-        "Zitong Li",
-        "Alexander M. Heidt",
-        "Nikita Simakov",
-        "Yongmin Jung",
-        "J. M. O. Daniel",
-        "S. U. Alam",
-        "David J. Richardson"
-      ],
-      "year": 2013,
-      "venue": "Optics Express",
-      "venue_abbr": "OE",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "thulium-doped fiber amplifier",
-        "laser diode pumping",
-        "broadband amplification",
-        "noise figure",
-        "fiber amplifiers"
-      ],
-      "url": "https://doi.org/10.1364/oe.21.026450",
-      "cited_by_count": 211,
-      "importance": 0.2079,
-      "score_basis": {
-        "topic_overlap": 0.018,
-        "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2793559275",
-      "doi": "10.1002/2018gl077259",
-      "title": "Toward Global Mapping of Methane With TROPOMI: First Results and Intersatellite Comparison to GOSAT",
-      "authors": [
-        "Haili Hu",
-        "Jochen Landgraf",
-        "R. G. Detmers",
-        "Tobias Borsdorff",
-        "Joost aan de Brugh",
-        "Ilse Aben",
-        "André Butz",
-        "Otto Hasekamp"
-      ],
-      "year": 2018,
-      "venue": "Geophysical Research Letters",
-      "venue_abbr": "Geophysical Research Letters",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "methane",
-        "TROPOMI",
-        "GOSAT",
-        "satellite methane retrievals",
-        "shortwave infrared",
-        "Sentinel-5P",
-        "latitudinal gradient",
-        "wetland methane emissions",
-        "greenhouse gases"
-      ],
-      "url": "https://doi.org/10.1002/2018gl077259",
-      "cited_by_count": 349,
-      "importance": 0.2073,
-      "score_basis": {
-        "topic_overlap": 0.016,
-        "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4385401393",
-      "doi": "10.1016/j.rse.2023.113716",
-      "title": "Daily detection and quantification of methane leaks using Sentinel-3: a tiered satellite observation approach with Sentinel-2 and Sentinel-5p",
-      "authors": [
-        "Sudhanshu Pandey",
-        "Maarten van Nistelrooij",
-        "Joannes D. Maasakkers",
-        "Pratik Sutar",
-        "Sander Houweling",
-        "Daniel J. Varon",
-        "Paul J. J. Tol",
-        "David Gains",
-        "John R. Worden",
-        "Ilse Aben"
-      ],
-      "year": 2023,
-      "venue": "Remote Sensing of Environment",
-      "venue_abbr": "Remote Sensing of Environment",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "methane leakage",
-        "methane plumes",
-        "Sentinel-3",
-        "Sentinel-2",
-        "Sentinel-5P",
-        "shortwave infrared",
-        "methane emission quantification",
-        "gas pipeline leaks",
-        "gas well blowout",
-        "Hassi Messaoud"
-      ],
-      "url": "https://doi.org/10.1016/j.rse.2023.113716",
-      "cited_by_count": 66,
-      "importance": 0.2073,
-      "score_basis": {
-        "topic_overlap": 0.016,
-        "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2028603517",
-      "doi": "10.1016/j.fuel.2015.02.003",
-      "title": "Scanned-wavelength-modulation-spectroscopy sensor for CO, CO2, CH4 and H2O in a high-pressure engineering-scale transport-reactor coal gasifier",
-      "authors": [
-        "Ritobrata Sur",
-        "Kai Sun",
-        "Jay B. Jeffries",
-        "John G. Socha",
-        "Ronald Kenneth Hanson"
-      ],
-      "year": 2015,
-      "venue": "Fuel",
-      "venue_abbr": "Fuel",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "wavelength modulation spectroscopy",
-        "coal gasification",
-        "syngas composition",
-        "CO",
-        "carbon dioxide",
-        "methane",
-        "water",
-        "time-division multiplexing",
-        "particle scattering",
-        "beam steering"
-      ],
-      "url": "https://doi.org/10.1016/j.fuel.2015.02.003",
-      "cited_by_count": 120,
-      "importance": 0.2,
-      "score_basis": {
-        "topic_overlap": 0.0,
-        "shared_references": 0,
-        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -1477,47 +1602,12 @@
         "carrier lifetime"
       ],
       "url": "https://doi.org/10.1109/jrproc.1957.278528",
-      "cited_by_count": 2198,
-      "importance": 0.2,
+      "cited_by_count": 2666,
+      "importance": 0.22,
       "score_basis": {
         "topic_overlap": 0.0,
         "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2174545999",
-      "doi": "10.1175/jtech1815.1",
-      "title": "Measurement of Atmospheric Turbulence by 2-μm Doppler Lidar",
-      "authors": [
-        "Igor N. Smalikho",
-        "F. Köpp",
-        "Stephan Rahm"
-      ],
-      "year": 2005,
-      "venue": "Journal of Atmospheric and Oceanic Technology",
-      "venue_abbr": "Journal of Atmospheric and Oceanic Technology",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "atmospheric turbulence",
-        "turbulence energy dissipation rate",
-        "coherent Doppler lidar",
-        "Doppler spectrum width",
-        "velocity structure functions",
-        "height profile",
-        "turbulent flow simulation"
-      ],
-      "url": "https://doi.org/10.1175/jtech1815.1",
-      "cited_by_count": 101,
-      "importance": 0.2,
-      "score_basis": {
-        "topic_overlap": 0.0,
-        "shared_references": 0,
-        "local_citations": 0
+        "local_citations": 1
       },
       "role": "reference",
       "reading_url": null,
@@ -1526,6 +1616,16 @@
     }
   ],
   "edges": [
+    {
+      "from": "W1982674292",
+      "to": "W2084465580",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W1982674292"
+        }
+      ]
+    },
     {
       "from": "W2006271366",
       "to": "W2032226849",
@@ -1617,18 +1717,18 @@
       ]
     },
     {
-      "from": "W2543629992",
-      "to": "W2006271366",
+      "from": "W2129790074",
+      "to": "W2543629992",
       "sources": [
         {
           "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W2543629992"
+          "url": "https://api.openalex.org/works/W2129790074"
         }
       ]
     },
     {
       "from": "W2543629992",
-      "to": "W2032226849",
+      "to": "W2006271366",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -1727,6 +1827,26 @@
       ]
     },
     {
+      "from": "W4283368688",
+      "to": "W3178921488",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4283368688"
+        }
+      ]
+    },
+    {
+      "from": "W4287821355",
+      "to": "W2129790074",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4287821355"
+        }
+      ]
+    },
+    {
       "from": "W4376609096",
       "to": "W3094894919",
       "sources": [
@@ -1758,16 +1878,6 @@
     },
     {
       "from": "W4400509860",
-      "to": "W2726678465",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W4400509860"
-        }
-      ]
-    },
-    {
-      "from": "W4400509860",
       "to": "W4391494141",
       "sources": [
         {
@@ -1799,6 +1909,16 @@
     {
       "from": "W4404057033",
       "to": "W2129790074",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4404057033"
+        }
+      ]
+    },
+    {
+      "from": "W4404057033",
+      "to": "W2762776295",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -1827,12 +1947,32 @@
       ]
     },
     {
+      "from": "W4413074679",
+      "to": "W4399423762",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413074679"
+        }
+      ]
+    },
+    {
+      "from": "W7220993035",
+      "to": "W1982674292",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
+        }
+      ]
+    },
+    {
       "from": "W7220993035",
       "to": "W1991955401",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -1841,8 +1981,8 @@
       "to": "W2002490461",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -1851,8 +1991,8 @@
       "to": "W2006271366",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -1861,18 +2001,8 @@
       "to": "W2008281913",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
-        }
-      ]
-    },
-    {
-      "from": "W7220993035",
-      "to": "W2028603517",
-      "sources": [
-        {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -1881,8 +2011,8 @@
       "to": "W2032226849",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -1891,8 +2021,8 @@
       "to": "W2036433038",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -1901,18 +2031,8 @@
       "to": "W2036532200",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
-        }
-      ]
-    },
-    {
-      "from": "W7220993035",
-      "to": "W2044287429",
-      "sources": [
-        {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -1921,8 +2041,8 @@
       "to": "W2059472356",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -1931,8 +2051,8 @@
       "to": "W2074493278",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -1941,8 +2061,8 @@
       "to": "W2084465580",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -1951,8 +2071,8 @@
       "to": "W2086316200",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -1961,28 +2081,18 @@
       "to": "W2129790074",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
     {
       "from": "W7220993035",
-      "to": "W2174545999",
+      "to": "W2408707299",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
-        }
-      ]
-    },
-    {
-      "from": "W7220993035",
-      "to": "W2296077394",
-      "sources": [
-        {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -1991,28 +2101,28 @@
       "to": "W2543629992",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
     {
       "from": "W7220993035",
-      "to": "W2726678465",
+      "to": "W2564109927",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
     {
       "from": "W7220993035",
-      "to": "W2793559275",
+      "to": "W2762776295",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -2021,8 +2131,18 @@
       "to": "W2801294323",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
+        }
+      ]
+    },
+    {
+      "from": "W7220993035",
+      "to": "W2801556752",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -2031,8 +2151,8 @@
       "to": "W2903989325",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -2041,8 +2161,8 @@
       "to": "W2906148342",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -2051,8 +2171,8 @@
       "to": "W2963623130",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -2061,8 +2181,8 @@
       "to": "W3094894919",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -2071,8 +2191,8 @@
       "to": "W3114376220",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -2081,8 +2201,18 @@
       "to": "W3119206398",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
+        }
+      ]
+    },
+    {
+      "from": "W7220993035",
+      "to": "W3178921488",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -2091,8 +2221,8 @@
       "to": "W3208485911",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -2101,8 +2231,8 @@
       "to": "W4200115068",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -2111,8 +2241,18 @@
       "to": "W4283368688",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
+        }
+      ]
+    },
+    {
+      "from": "W7220993035",
+      "to": "W4287821355",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -2121,18 +2261,18 @@
       "to": "W4376609096",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
     {
       "from": "W7220993035",
-      "to": "W4385401393",
+      "to": "W4380445815",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -2141,8 +2281,8 @@
       "to": "W4391494141",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -2151,8 +2291,18 @@
       "to": "W4391575925",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
+        }
+      ]
+    },
+    {
+      "from": "W7220993035",
+      "to": "W4399423762",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -2161,8 +2311,8 @@
       "to": "W4400509860",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -2171,8 +2321,8 @@
       "to": "W4404057033",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -2181,8 +2331,8 @@
       "to": "W4410329341",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -2191,8 +2341,8 @@
       "to": "W4413074679",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     },
@@ -2201,8 +2351,8 @@
       "to": "W7203620636",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.612263"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7220993035"
         }
       ]
     }

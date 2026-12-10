@@ -3,18 +3,17 @@
   "record_id": "fe80015c-38d6-4d09-b65b-e77c7c79cddd",
   "root": "W7221476235",
   "status": "ok",
-  "checked_at": "2026-10-22T00:51:17.885170+00:00",
+  "checked_at": "2026-12-10T00:52:43.214542+00:00",
   "coverage": {
     "references_found": 27,
     "citing_found": 0,
     "reference_limit": 100,
     "citing_limit": 30,
     "display_limit": 41,
-    "references_status": "ok",
+    "references_status": "partial",
     "citing_status": "ok",
-    "references_without_doi": 3,
-    "candidates_resolved": 27,
-    "displayed": 27
+    "candidates_resolved": 26,
+    "displayed": 26
   },
   "issues": [],
   "refresh_failed": false,
@@ -22,10 +21,10 @@
     {
       "id": "W7221476235",
       "doi": "10.1364/oe.617888",
-      "title": "Inverse Design of a Fiber-to-Fiber Integrated Metasurface System for Multiplexing and Demultiplexing of Orbital Angular Momentum Modes",
+      "title": "Inverse design of a fiber-to-fiber integrated metasurface system for multiplexing and demultiplexing of orbital angular momentum modes",
       "authors": [
         "Jimmy Tran",
-        "Thomas Sturges",
+        "Thomas Jebb Sturges",
         "Oliver Kuster",
         "Markus Nyman",
         "Kalipada Chatterjee",
@@ -33,20 +32,25 @@
         "Carsten Rockstuhl",
         "Toshio Morioka",
         "Radu Malureanu",
-        "Andrei Lavrinenko"
+        "Andrei V. Lavrinenko"
       ],
       "year": 2026,
       "venue": "Optics Express",
       "venue_abbr": "OE",
       "rank_label": "CIE T2 · 2023",
       "keywords": [
-        "inverse design",
-        "metasurfaces",
-        "fiber-to-fiber coupling",
         "orbital angular momentum",
         "OAM multiplexing",
         "OAM demultiplexing",
-        "integrated photonics"
+        "silicon metasurfaces",
+        "inverse design",
+        "multicore fiber",
+        "multimode fiber",
+        "silicon nanopillars",
+        "fiber-to-fiber coupling",
+        "mode-division multiplexing",
+        "insertion loss",
+        "crosstalk"
       ],
       "url": "https://doi.org/10.1364/oe.617888",
       "cited_by_count": 0,
@@ -56,6 +60,41 @@
       "reading_url": "items/fe80015c-38d6-4d09-b65b-e77c7c79cddd.html",
       "summary": "该研究设计并模拟了由两片硅超表面组成的光纤间双向复用与解复用系统，将多模光纤中空间重叠的OAM模式与多芯光纤中空间分离的高斯模式相互转换。采用梯度逆向设计优化硅纳米柱半径，并通过全波仿真验证六个OAM模式（拓扑荷为±20、±30、±40）的处理功能。在1550 nm处，复用与解复用的平均单模式光纤到光纤插入损耗分别为8.99 dB和6.30 dB，平均串扰分别为−17.8 dB和−17.7 dB。",
       "summary_basis": "本站解读 · abstract-only"
+    },
+    {
+      "id": "W4407840701",
+      "doi": "10.1103/physrevapplied.23.024056",
+      "title": "Sorting light’s radial momentum and orbital angular momentum with a parabolalike lens",
+      "authors": [
+        "Yuan Li",
+        "Ye Xing",
+        "Wuhong Zhang",
+        "Lixiang Chen"
+      ],
+      "year": 2025,
+      "venue": "Physical Review Applied",
+      "venue_abbr": "Phys. Rev. Applied",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "orbital angular momentum",
+        "radial momentum",
+        "transverse momentum",
+        "demultiplexing",
+        "quantum states of light",
+        "paraxial optics"
+      ],
+      "url": "https://doi.org/10.1103/physrevapplied.23.024056",
+      "cited_by_count": 4,
+      "importance": 0.6094,
+      "score_basis": {
+        "topic_overlap": 0.31,
+        "shared_references": 5,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
     },
     {
       "id": "W7131129321",
@@ -92,47 +131,12 @@
         "spectral efficiency"
       ],
       "url": "https://doi.org/10.1364/optica.578977",
-      "cited_by_count": 10,
-      "importance": 0.6256,
-      "score_basis": {
-        "topic_overlap": 0.39,
-        "shared_references": 5,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4407840701",
-      "doi": "10.1103/physrevapplied.23.024056",
-      "title": "Sorting light’s radial momentum and orbital angular momentum with a parabolalike lens",
-      "authors": [
-        "Yuan Li",
-        "Ye Xing",
-        "Wuhong Zhang",
-        "Lixiang Chen"
-      ],
-      "year": 2025,
-      "venue": "Physical Review Applied",
-      "venue_abbr": "Physical Review Applied",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "orbital angular momentum",
-        "radial momentum",
-        "transverse momentum",
-        "demultiplexing",
-        "quantum states of light",
-        "paraxial optics"
-      ],
-      "url": "https://doi.org/10.1103/physrevapplied.23.024056",
-      "cited_by_count": 2,
-      "importance": 0.62,
+      "cited_by_count": 15,
+      "importance": 0.6,
       "score_basis": {
         "topic_overlap": 0.333,
         "shared_references": 5,
-        "local_citations": 1
+        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -164,12 +168,89 @@
         "high-capacity optical links"
       ],
       "url": "https://doi.org/10.1063/5.0054885",
-      "cited_by_count": 416,
-      "importance": 0.5513,
+      "cited_by_count": 466,
+      "importance": 0.5226,
       "score_basis": {
-        "topic_overlap": 0.292,
+        "topic_overlap": 0.228,
         "shared_references": 4,
         "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4394909193",
+      "doi": "10.1002/lpor.202400113",
+      "title": "Metasurface Empowered Compact Non‐Paraxial Optical Vortex Mode Sorter",
+      "authors": [
+        "Baiming Wang",
+        "Lixun Wu",
+        "Zhongzhen Lin",
+        "Weihang Zhong",
+        "Zhaoxiang Zhu",
+        "Yujie Chen"
+      ],
+      "year": 2024,
+      "venue": "Laser & Photonics Reviews",
+      "venue_abbr": "LPR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "orbital angular momentum",
+        "metasurfaces",
+        "phase modulation",
+        "OAM demultiplexing",
+        "crosstalk reduction",
+        "compact optical device"
+      ],
+      "url": "https://doi.org/10.1002/lpor.202400113",
+      "cited_by_count": 17,
+      "importance": 0.5024,
+      "score_basis": {
+        "topic_overlap": 0.405,
+        "shared_references": 2,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4414793095",
+      "doi": "10.1103/pz4z-l4q3",
+      "title": "Selectable mode cross-transformation in orbital-angular-momentum- and wavelength-multiplexing channels",
+      "authors": [
+        "Qingji Zeng",
+        "Hao Wu",
+        "Jiachen Liao",
+        "Zhibin Wu",
+        "Jiafu Chen",
+        "Huapeng Ye",
+        "Shuqing Chen",
+        "Dianyuan Fan",
+        "Junmin Liu"
+      ],
+      "year": 2025,
+      "venue": "Physical Review Applied",
+      "venue_abbr": "Phys. Rev. Applied",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "orbital angular momentum",
+        "wavelength multiplexing",
+        "diffractive neural networks",
+        "mode conversion",
+        "optical interconnects",
+        "mode purity"
+      ],
+      "url": "https://doi.org/10.1103/pz4z-l4q3",
+      "cited_by_count": 8,
+      "importance": 0.4943,
+      "score_basis": {
+        "topic_overlap": 0.21,
+        "shared_references": 4,
+        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -203,10 +284,10 @@
         "mode coupling"
       ],
       "url": "https://doi.org/10.1126/science.1237861",
-      "cited_by_count": 2912,
-      "importance": 0.5338,
+      "cited_by_count": 3129,
+      "importance": 0.4848,
       "score_basis": {
-        "topic_overlap": 0.408,
+        "topic_overlap": 0.299,
         "shared_references": 1,
         "local_citations": 5
       },
@@ -250,10 +331,10 @@
         "free-space optical communication"
       ],
       "url": "https://doi.org/10.1364/oe.26.020225",
-      "cited_by_count": 101,
-      "importance": 0.5182,
+      "cited_by_count": 109,
+      "importance": 0.4818,
       "score_basis": {
-        "topic_overlap": 0.352,
+        "topic_overlap": 0.271,
         "shared_references": 2,
         "local_citations": 3
       },
@@ -263,113 +344,40 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W4394909193",
-      "doi": "10.1002/lpor.202400113",
-      "title": "Metasurface Empowered Compact Non‐Paraxial Optical Vortex Mode Sorter",
+      "id": "W4312448978",
+      "doi": "10.1109/jlt.2022.3218946",
+      "title": "Orbital Angular Momentum Data Transmission Using a Silicon Photonic Mode Multiplexer",
       "authors": [
-        "Baiming Wang",
-        "Lixun Wu",
-        "Zhongzhen Lin",
-        "Weihang Zhong",
-        "Zhaoxiang Zhu",
-        "Yujie Chen"
+        "Yaoxin Liu",
+        "Lars Søgaard Rishøj",
+        "Michael Galili",
+        "Quentin Saudan",
+        "Yunhong Ding",
+        "Leif Katsuo Oxenløwe",
+        "Toshio Morioka"
       ],
-      "year": 2024,
-      "venue": "Laser & Photonics Reviews",
-      "venue_abbr": "LPR",
-      "rank_label": "未匹配 CIE 2023",
+      "year": 2022,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
       "keywords": [
         "orbital angular momentum",
-        "metasurfaces",
-        "phase modulation",
-        "OAM demultiplexing",
-        "crosstalk reduction"
+        "silicon photonics",
+        "mode multiplexer",
+        "mode-division multiplexing",
+        "wavelength division multiplexing",
+        "optical fiber communication",
+        "ring-core fiber",
+        "on-off keying",
+        "bit error rate",
+        "10 Gb/s transmission"
       ],
-      "url": "https://doi.org/10.1002/lpor.202400113",
-      "cited_by_count": 14,
-      "importance": 0.5008,
+      "url": "https://doi.org/10.1109/jlt.2022.3218946",
+      "cited_by_count": 5,
+      "importance": 0.4666,
       "score_basis": {
-        "topic_overlap": 0.402,
+        "topic_overlap": 0.37,
         "shared_references": 2,
-        "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4414793095",
-      "doi": "10.1103/pz4z-l4q3",
-      "title": "Selectable mode cross-transformation in orbital-angular-momentum- and wavelength-multiplexing channels",
-      "authors": [
-        "Qingji Zeng",
-        "Hao Wu",
-        "Jiachen Liao",
-        "Zhibin Wu",
-        "Jiafu Chen",
-        "Huapeng Ye",
-        "Shuqing Chen",
-        "Dianyuan Fan",
-        "Junmin Liu"
-      ],
-      "year": 2025,
-      "venue": "Physical Review Applied",
-      "venue_abbr": "Physical Review Applied",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "orbital angular momentum",
-        "wavelength multiplexing",
-        "diffractive neural networks",
-        "mode conversion",
-        "optical interconnects",
-        "mode purity"
-      ],
-      "url": "https://doi.org/10.1103/pz4z-l4q3",
-      "cited_by_count": 4,
-      "importance": 0.4943,
-      "score_basis": {
-        "topic_overlap": 0.21,
-        "shared_references": 4,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2761486133",
-      "doi": "10.1016/j.yofte.2017.09.002",
-      "title": "Polarization properties of fiber-based orbital angular momentum modes",
-      "authors": [
-        "Youchao Jiang",
-        "Guobin Ren",
-        "Wenxing Jin",
-        "Yao Xu",
-        "Wei Jian",
-        "Shuisheng Jian"
-      ],
-      "year": 2017,
-      "venue": "Optical Fiber Technology",
-      "venue_abbr": "Optical Fiber Technology",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "orbital angular momentum",
-        "polarization",
-        "spin angular momentum",
-        "vector modes",
-        "linearly polarized modes",
-        "two-mode fiber",
-        "OAM modes",
-        "optical vortices"
-      ],
-      "url": "https://doi.org/10.1016/j.yofte.2017.09.002",
-      "cited_by_count": 15,
-      "importance": 0.4777,
-      "score_basis": {
-        "topic_overlap": 0.506,
-        "shared_references": 1,
         "local_citations": 0
       },
       "role": "reference",
@@ -408,11 +416,77 @@
         "telecom band"
       ],
       "url": "https://doi.org/10.1002/adfm.202311286",
-      "cited_by_count": 48,
-      "importance": 0.4575,
+      "cited_by_count": 54,
+      "importance": 0.4516,
       "score_basis": {
-        "topic_overlap": 0.306,
+        "topic_overlap": 0.292,
         "shared_references": 2,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2018457632",
+      "doi": "10.1103/physrevlett.105.153601",
+      "title": "Efficient Sorting of Orbital Angular Momentum States of Light",
+      "authors": [
+        "Gregorius C. G. Berkhout",
+        "Martin P. J. Lavery",
+        "Johannes Courtial",
+        "Marco W. Beijersbergen",
+        "Miles John Padgett"
+      ],
+      "year": 2010,
+      "venue": "Physical Review Letters",
+      "venue_abbr": "Physical Review Letters",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "orbital angular momentum",
+        "helical phase",
+        "spatial light modulator",
+        "beam separation",
+        "optical components"
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.105.153601",
+      "cited_by_count": 1197,
+      "importance": 0.4301,
+      "score_basis": {
+        "topic_overlap": 0.289,
+        "shared_references": 0,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4214901419",
+      "doi": "10.1364/oe.452330",
+      "title": "Orbital angular momentum mode sorting based on a hybrid radial-angular hybrid lens",
+      "authors": [
+        "Junhe Zhou",
+        "Haoqian Pu",
+        "Qiqi Wang"
+      ],
+      "year": 2022,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "orbital angular momentum",
+        "topological charge",
+        "inter-mode crosstalk"
+      ],
+      "url": "https://doi.org/10.1364/oe.452330",
+      "cited_by_count": 14,
+      "importance": 0.4222,
+      "score_basis": {
+        "topic_overlap": 0.338,
+        "shared_references": 1,
         "local_citations": 1
       },
       "role": "reference",
@@ -440,10 +514,10 @@
         "spatial multiplexing"
       ],
       "url": "https://doi.org/10.1038/srep15406",
-      "cited_by_count": 58,
-      "importance": 0.4456,
+      "cited_by_count": 63,
+      "importance": 0.4207,
       "score_basis": {
-        "topic_overlap": 0.323,
+        "topic_overlap": 0.268,
         "shared_references": 2,
         "local_citations": 0
       },
@@ -453,72 +527,38 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W2018457632",
-      "doi": "10.1103/physrevlett.105.153601",
-      "title": "Efficient Sorting of Orbital Angular Momentum States of Light",
+      "id": "W2761486133",
+      "doi": "10.1016/j.yofte.2017.09.002",
+      "title": "Polarization properties of fiber-based orbital angular momentum modes",
       "authors": [
-        "Gregorius C. G. Berkhout",
-        "Martin P. J. Lavery",
-        "Johannes Courtial",
-        "Marco W. Beijersbergen",
-        "Miles J. Padgett"
+        "Youchao Jiang",
+        "Guobin Ren",
+        "Wenxing Jin",
+        "Yao Xu",
+        "Wei Jian",
+        "Shuisheng Jian"
       ],
-      "year": 2010,
-      "venue": "Physical Review Letters",
-      "venue_abbr": "Physical Review Letters",
+      "year": 2017,
+      "venue": "Optical Fiber Technology",
+      "venue_abbr": "OFT",
       "rank_label": "未匹配 CIE 2023",
       "keywords": [
         "orbital angular momentum",
-        "helical phase",
-        "spatial light modulator",
-        "beam separation",
-        "optical components"
+        "polarization",
+        "spin angular momentum",
+        "vector modes",
+        "linearly polarized modes",
+        "two-mode fiber",
+        "OAM modes",
+        "optical vortices"
       ],
-      "url": "https://doi.org/10.1103/physrevlett.105.153601",
-      "cited_by_count": 1110,
-      "importance": 0.4375,
+      "url": "https://doi.org/10.1016/j.yofte.2017.09.002",
+      "cited_by_count": 18,
+      "importance": 0.419,
       "score_basis": {
-        "topic_overlap": 0.306,
-        "shared_references": 0,
-        "local_citations": 5
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W1963561884",
-      "doi": "10.1038/nphoton.2013.94",
-      "title": "Space-division multiplexing in optical fibres",
-      "authors": [
-        "David John Richardson",
-        "John M. Fini",
-        "Lynn E. Nelson"
-      ],
-      "year": 2013,
-      "venue": "Nature Photonics",
-      "venue_abbr": "Nat. Photonics",
-      "rank_label": "CIE T1 · 2023",
-      "keywords": [
-        "space-division multiplexing",
-        "optical fibers",
-        "multicore fiber",
-        "multimode fiber",
-        "optical communication",
-        "parallel channels",
-        "spatial modes",
-        "wavelength division multiplexing",
-        "time-division multiplexing",
-        "polarization multiplexing"
-      ],
-      "url": "https://doi.org/10.1038/nphoton.2013.94",
-      "cited_by_count": 3384,
-      "importance": 0.4353,
-      "score_basis": {
-        "topic_overlap": 0.301,
-        "shared_references": 0,
-        "local_citations": 5
+        "topic_overlap": 0.376,
+        "shared_references": 1,
+        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -558,12 +598,50 @@
         "beam shaping"
       ],
       "url": "https://doi.org/10.1021/acsnano.9b09814",
-      "cited_by_count": 298,
-      "importance": 0.4193,
+      "cited_by_count": 331,
+      "importance": 0.4107,
       "score_basis": {
-        "topic_overlap": 0.332,
+        "topic_overlap": 0.313,
         "shared_references": 1,
         "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1963561884",
+      "doi": "10.1038/nphoton.2013.94",
+      "title": "Space-division multiplexing in optical fibres",
+      "authors": [
+        "David John Richardson",
+        "John Michael Fini",
+        "Lynn E. Nelson"
+      ],
+      "year": 2013,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "space-division multiplexing",
+        "optical fibers",
+        "multicore fiber",
+        "multimode fiber",
+        "optical communication",
+        "parallel channels",
+        "spatial modes",
+        "wavelength division multiplexing",
+        "time-division multiplexing",
+        "polarization multiplexing"
+      ],
+      "url": "https://doi.org/10.1038/nphoton.2013.94",
+      "cited_by_count": 3731,
+      "importance": 0.4041,
+      "score_basis": {
+        "topic_overlap": 0.231,
+        "shared_references": 0,
+        "local_citations": 5
       },
       "role": "reference",
       "reading_url": null,
@@ -598,43 +676,12 @@
         "deep learning"
       ],
       "url": "https://doi.org/10.1021/acsphotonics.4c01930",
-      "cited_by_count": 25,
-      "importance": 0.4177,
+      "cited_by_count": 33,
+      "importance": 0.4037,
       "score_basis": {
-        "topic_overlap": 0.373,
+        "topic_overlap": 0.342,
         "shared_references": 1,
         "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4214901419",
-      "doi": "10.1364/oe.452330",
-      "title": "Orbital angular momentum mode sorting based on a hybrid radial-angular hybrid lens",
-      "authors": [
-        "Junhe Zhou",
-        "Haoqian Pu",
-        "Qiqi Wang"
-      ],
-      "year": 2022,
-      "venue": "Optics Express",
-      "venue_abbr": "OE",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "orbital angular momentum",
-        "topological charge",
-        "inter-mode crosstalk"
-      ],
-      "url": "https://doi.org/10.1364/oe.452330",
-      "cited_by_count": 12,
-      "importance": 0.4101,
-      "score_basis": {
-        "topic_overlap": 0.311,
-        "shared_references": 1,
-        "local_citations": 1
       },
       "role": "reference",
       "reading_url": null,
@@ -676,54 +723,12 @@
         "QPSK transmission"
       ],
       "url": "https://doi.org/10.1515/nanoph-2022-0710",
-      "cited_by_count": 42,
-      "importance": 0.4086,
+      "cited_by_count": 46,
+      "importance": 0.39,
       "score_basis": {
-        "topic_overlap": 0.419,
+        "topic_overlap": 0.378,
         "shared_references": 0,
         "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4312448978",
-      "doi": "10.1109/jlt.2022.3218946",
-      "title": "Orbital Angular Momentum Data Transmission Using a Silicon Photonic Mode Multiplexer",
-      "authors": [
-        "Yaoxin Liu",
-        "Lars Søgaard Rishøj",
-        "Michael Galili",
-        "Quentin Saudan",
-        "Yunhong Ding",
-        "Leif Katsuo Oxenløwe",
-        "Toshio Morioka"
-      ],
-      "year": 2022,
-      "venue": "Journal of Lightwave Technology",
-      "venue_abbr": "JLT",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "orbital angular momentum",
-        "silicon photonics",
-        "mode multiplexer",
-        "mode-division multiplexing",
-        "wavelength division multiplexing",
-        "optical fiber communication",
-        "ring-core fiber",
-        "on-off keying",
-        "bit error rate",
-        "10 Gb/s transmission"
-      ],
-      "url": "https://doi.org/10.1109/jlt.2022.3218946",
-      "cited_by_count": 5,
-      "importance": 0.4073,
-      "score_basis": {
-        "topic_overlap": 0.239,
-        "shared_references": 2,
-        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -750,44 +755,10 @@
         "conformal mapping"
       ],
       "url": "https://doi.org/10.1364/ol.485871",
-      "cited_by_count": 10,
-      "importance": 0.3983,
+      "cited_by_count": 12,
+      "importance": 0.3884,
       "score_basis": {
-        "topic_overlap": 0.33,
-        "shared_references": 1,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W3163099580",
-      "doi": "10.1063/5.0046071",
-      "title": "Perspective on mode-division multiplexing",
-      "authors": [
-        "Yikai Su",
-        "Yu He",
-        "Haoshuo Chen",
-        "Xiaoying Li",
-        "Guifang Li"
-      ],
-      "year": 2021,
-      "venue": "Applied Physics Letters",
-      "venue_abbr": "Appl. Phys. Lett.",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "mode-division multiplexing",
-        "few-mode fiber",
-        "fiber optic sensing",
-        "quantum information processing"
-      ],
-      "url": "https://doi.org/10.1063/5.0046071",
-      "cited_by_count": 124,
-      "importance": 0.3784,
-      "score_basis": {
-        "topic_overlap": 0.285,
+        "topic_overlap": 0.308,
         "shared_references": 1,
         "local_citations": 0
       },
@@ -821,10 +792,10 @@
         "nanophotonic devices"
       ],
       "url": "https://doi.org/10.1038/s41377-024-01420-6",
-      "cited_by_count": 104,
-      "importance": 0.37,
+      "cited_by_count": 136,
+      "importance": 0.3594,
       "score_basis": {
-        "topic_overlap": 0.333,
+        "topic_overlap": 0.31,
         "shared_references": 0,
         "local_citations": 1
       },
@@ -855,11 +826,87 @@
         "optical wireless networks"
       ],
       "url": "https://doi.org/10.1109/mspec.2016.7524170",
-      "cited_by_count": 60,
-      "importance": 0.3592,
+      "cited_by_count": 69,
+      "importance": 0.3468,
       "score_basis": {
-        "topic_overlap": 0.354,
+        "topic_overlap": 0.326,
         "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3163099580",
+      "doi": "10.1063/5.0046071",
+      "title": "Perspective on mode-division multiplexing",
+      "authors": [
+        "Yikai Su",
+        "Yu He",
+        "Haoshuo Chen",
+        "Xiaoying Li",
+        "Guifang Li"
+      ],
+      "year": 2021,
+      "venue": "Applied Physics Letters",
+      "venue_abbr": "Appl. Phys. Lett.",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "mode-division multiplexing",
+        "few-mode fiber",
+        "fiber optic sensing",
+        "quantum information processing"
+      ],
+      "url": "https://doi.org/10.1063/5.0046071",
+      "cited_by_count": 136,
+      "importance": 0.3402,
+      "score_basis": {
+        "topic_overlap": 0.201,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4200345206",
+      "doi": "10.1515/nanoph-2021-0527",
+      "title": "Orbital angular momentum and beyond in free‐space optical communications",
+      "authors": [
+        "Jian Wang",
+        "Jun Liu",
+        "Shuhui Li",
+        "Yifan Zhao",
+        "Jing Du",
+        "Long Zhu"
+      ],
+      "year": 2021,
+      "venue": "Nanophotonics",
+      "venue_abbr": "Nanophotonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "orbital angular momentum",
+        "free-space optical communication",
+        "structured light",
+        "spatial light modulator",
+        "OAM multiplexing",
+        "atmospheric turbulence",
+        "adaptive optics",
+        "Bessel beams",
+        "Airy beams",
+        "vector beams",
+        "high-capacity optical transmission"
+      ],
+      "url": "https://doi.org/10.1515/nanoph-2021-0527",
+      "cited_by_count": 437,
+      "importance": 0.3357,
+      "score_basis": {
+        "topic_overlap": 0.191,
+        "shared_references": 1,
         "local_citations": 0
       },
       "role": "reference",
@@ -892,10 +939,10 @@
         "mode area"
       ],
       "url": "https://doi.org/10.1126/science.add1874",
-      "cited_by_count": 51,
-      "importance": 0.3524,
+      "cited_by_count": 62,
+      "importance": 0.3199,
       "score_basis": {
-        "topic_overlap": 0.294,
+        "topic_overlap": 0.222,
         "shared_references": 0,
         "local_citations": 1
       },
@@ -905,39 +952,37 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W4200345206",
-      "doi": "10.1515/nanoph-2021-0527",
-      "title": "Orbital angular momentum and beyond in free‐space optical communications",
+      "id": "W4407235311",
+      "doi": "10.1038/s41566-025-01621-4",
+      "title": "All-optical image transportation through a multimode fibre using a miniaturized diffractive neural network on the distal facet",
       "authors": [
-        "Jian Wang",
-        "Jun Liu",
-        "Shuhui Li",
-        "Yifan Zhao",
-        "Jing Lin Du",
-        "Long Zhu"
+        "Haoyi Yu",
+        "Zihao Huang",
+        "Simone Lamon",
+        "Baokai Wang",
+        "Haibo Ding",
+        "Jian Lin",
+        "Qi Wang",
+        "Haitao Luan",
+        "Miṅ Gu",
+        "Qiming Zhang"
       ],
-      "year": 2021,
-      "venue": "Nanophotonics",
-      "venue_abbr": "Nanophotonics",
+      "year": 2025,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
       "rank_label": "CIE T1 · 2023",
       "keywords": [
-        "orbital angular momentum",
-        "free-space optical communication",
-        "structured light",
-        "spatial light modulator",
-        "OAM multiplexing",
-        "atmospheric turbulence",
-        "adaptive optics",
-        "Bessel beams",
-        "Airy beams",
-        "vector beams",
-        "high-capacity optical transmission"
+        "multimode fiber",
+        "diffractive neural networks",
+        "image reconstruction",
+        "transfer learning",
+        "handwritten digit recognition"
       ],
-      "url": "https://doi.org/10.1515/nanoph-2021-0527",
-      "cited_by_count": 368,
-      "importance": 0.3431,
+      "url": "https://doi.org/10.1038/s41566-025-01621-4",
+      "cited_by_count": 174,
+      "importance": 0.3164,
       "score_basis": {
-        "topic_overlap": 0.207,
+        "topic_overlap": 0.148,
         "shared_references": 1,
         "local_citations": 0
       },
@@ -972,52 +1017,10 @@
         "multi-channel transmission"
       ],
       "url": "https://doi.org/10.3390/photonics11030270",
-      "cited_by_count": 32,
-      "importance": 0.3234,
+      "cited_by_count": 49,
+      "importance": 0.2844,
       "score_basis": {
-        "topic_overlap": 0.163,
-        "shared_references": 1,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4407235311",
-      "doi": "10.1038/s41566-025-01621-4",
-      "title": "All-optical image transportation through a multimode fibre using a miniaturized diffractive neural network on the distal facet",
-      "authors": [
-        "Haoyi Yu",
-        "Zihao Huang",
-        "Simone Lamon",
-        "Baokai Wang",
-        "Haibo Ding",
-        "Jian Lin",
-        "Qi Wang",
-        "Haitao Luan",
-        "Miṅ Gu",
-        "Qiming Zhang"
-      ],
-      "year": 2025,
-      "venue": "Nature Photonics",
-      "venue_abbr": "Nat. Photonics",
-      "rank_label": "CIE T1 · 2023",
-      "keywords": [
-        "multimode fiber",
-        "diffractive neural networks",
-        "optical image reconstruction",
-        "turbid media",
-        "transfer learning",
-        "spatial light modulator",
-        "handwritten digit recognition"
-      ],
-      "url": "https://doi.org/10.1038/s41566-025-01621-4",
-      "cited_by_count": 113,
-      "importance": 0.3098,
-      "score_basis": {
-        "topic_overlap": 0.133,
+        "topic_overlap": 0.076,
         "shared_references": 1,
         "local_citations": 0
       },
@@ -1031,7 +1034,7 @@
       "doi": "10.1021/acsphotonics.9b00706",
       "title": "Benchmarking Five Global Optimization Approaches for Nano-optical Shape Optimization and Parameter Reconstruction",
       "authors": [
-        "Philipp-Immanuel Schneider",
+        "Philipp‐Immanuel Schneider",
         "Xavier Garcia Santiago",
         "Victor Soltwisch",
         "Martin Hammerschmidt",
@@ -1056,35 +1059,10 @@
         "benchmarking"
       ],
       "url": "https://doi.org/10.1021/acsphotonics.9b00706",
-      "cited_by_count": 114,
+      "cited_by_count": 137,
       "importance": 0.2525,
       "score_basis": {
         "topic_overlap": 0.117,
-        "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "doi:10.1016/j.cjph.2025.09.011",
-      "doi": "10.1016/j.cjph.2025.09.011",
-      "title": "10.1016/j.cjph.2025.09.011",
-      "authors": [
-        "Chen"
-      ],
-      "year": "2025",
-      "venue": "Chin. J. Phys.",
-      "venue_abbr": "Chin. J. Phys.",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [],
-      "url": "https://doi.org/10.1016/j.cjph.2025.09.011",
-      "cited_by_count": null,
-      "importance": 0.2,
-      "score_basis": {
-        "topic_overlap": 0.0,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -1480,8 +1458,8 @@
       "to": "W1877016073",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1490,8 +1468,8 @@
       "to": "W1963561884",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1500,8 +1478,8 @@
       "to": "W2017986009",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1510,8 +1488,8 @@
       "to": "W2018457632",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1520,8 +1498,8 @@
       "to": "W2493425106",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1530,8 +1508,8 @@
       "to": "W2761486133",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1540,8 +1518,8 @@
       "to": "W2884832403",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1550,8 +1528,8 @@
       "to": "W2890844349",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1560,8 +1538,8 @@
       "to": "W3019251339",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1570,8 +1548,8 @@
       "to": "W3163099580",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1580,8 +1558,8 @@
       "to": "W3210056072",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1590,8 +1568,8 @@
       "to": "W4200345206",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1600,8 +1578,8 @@
       "to": "W4214901419",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1610,8 +1588,8 @@
       "to": "W4312448978",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1620,8 +1598,8 @@
       "to": "W4321196181",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1630,8 +1608,8 @@
       "to": "W4322493876",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1640,8 +1618,8 @@
       "to": "W4366507119",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1650,8 +1628,8 @@
       "to": "W4388046726",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1660,8 +1638,8 @@
       "to": "W4392956654",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1670,8 +1648,8 @@
       "to": "W4394909193",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1680,8 +1658,8 @@
       "to": "W4395699961",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1690,8 +1668,8 @@
       "to": "W4405892652",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1700,8 +1678,8 @@
       "to": "W4407235311",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1710,8 +1688,8 @@
       "to": "W4407840701",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1720,8 +1698,8 @@
       "to": "W4414793095",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     },
@@ -1730,18 +1708,8 @@
       "to": "W7131129321",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
-        }
-      ]
-    },
-    {
-      "from": "W7221476235",
-      "to": "doi:10.1016/j.cjph.2025.09.011",
-      "sources": [
-        {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.617888"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221476235"
         }
       ]
     }

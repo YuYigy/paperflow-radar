@@ -3,7 +3,7 @@
   "record_id": "4313cf8d-742f-484e-bb40-7a2149b9576b",
   "root": "W7221555475",
   "status": "ok",
-  "checked_at": "2026-10-22T00:51:17.538611+00:00",
+  "checked_at": "2026-12-10T00:52:37.808756+00:00",
   "coverage": {
     "references_found": 13,
     "citing_found": 0,
@@ -12,7 +12,6 @@
     "display_limit": 41,
     "references_status": "ok",
     "citing_status": "ok",
-    "references_without_doi": 0,
     "candidates_resolved": 13,
     "displayed": 13
   },
@@ -22,7 +21,7 @@
     {
       "id": "W7221555475",
       "doi": "10.1364/oe.614019",
-      "title": "Investigation of Multipath Interference Impairments and a FEC-Aided Equalization Solution in IM/DD PAM4 Interconnects",
+      "title": "Investigation of multipath interference impairments and a FEC-aided equalization solution in IM/DD PAM4 interconnects",
       "authors": [
         "Jun Ming",
         "Ze Dong",
@@ -40,12 +39,12 @@
       "rank_label": "CIE T2 · 2023",
       "keywords": [
         "multipath interference",
+        "PAM-4",
+        "intensity modulation and direct detection",
         "forward error correction",
         "equalization",
-        "intensity modulation and direct detection",
-        "PAM-4",
-        "optical interconnects",
-        "optical fiber transmission"
+        "laser linewidth",
+        "signal-to-interference ratio"
       ],
       "url": "https://doi.org/10.1364/oe.614019",
       "cited_by_count": 0,
@@ -87,46 +86,12 @@
         "100 Gb/s"
       ],
       "url": "https://doi.org/10.1109/jlt.2022.3181695",
-      "cited_by_count": 57,
-      "importance": 0.7649,
+      "cited_by_count": 65,
+      "importance": 0.7939,
       "score_basis": {
-        "topic_overlap": 0.522,
+        "topic_overlap": 0.586,
         "shared_references": 5,
         "local_citations": 4
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2169117005",
-      "doi": "10.1109/50.32354",
-      "title": "Effects of phase-to-intensity noise conversion by multiple reflections on gigabit-per-second DFB laser transmission systems",
-      "authors": [
-        "J.L. Gimlett",
-        "N.K. Cheung"
-      ],
-      "year": 1989,
-      "venue": "Journal of Lightwave Technology",
-      "venue_abbr": "JLT",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "distributed feedback lasers",
-        "multiple reflections",
-        "interferometric noise",
-        "optical isolator",
-        "power spectral density",
-        "bit error rate floor",
-        "optical fiber links"
-      ],
-      "url": "https://doi.org/10.1109/50.32354",
-      "cited_by_count": 299,
-      "importance": 0.5841,
-      "score_basis": {
-        "topic_overlap": 0.409,
-        "shared_references": 2,
-        "local_citations": 5
       },
       "role": "reference",
       "reading_url": null,
@@ -161,12 +126,79 @@
         "signal denoising"
       ],
       "url": "https://doi.org/10.1364/ol.500244",
-      "cited_by_count": 16,
-      "importance": 0.5839,
+      "cited_by_count": 21,
+      "importance": 0.6016,
       "score_basis": {
-        "topic_overlap": 0.586,
+        "topic_overlap": 0.626,
         "shared_references": 2,
         "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4401578963",
+      "doi": "10.1364/ol.535039",
+      "title": "Low-complexity adaptive multipath interference and channel noise mitigation scheme based on optimized detection for bandwidth-limited IM/DD systems",
+      "authors": [
+        "Fei Xie",
+        "Xiaoqian Huang",
+        "Yaojun Qiao"
+      ],
+      "year": 2024,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "intensity modulation and direct detection",
+        "intersymbol interference",
+        "PAM-4",
+        "linewidth tolerance",
+        "signal-to-interference ratio"
+      ],
+      "url": "https://doi.org/10.1364/ol.535039",
+      "cited_by_count": 10,
+      "importance": 0.5886,
+      "score_basis": {
+        "topic_overlap": 0.419,
+        "shared_references": 4,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2169117005",
+      "doi": "10.1109/50.32354",
+      "title": "Effects of phase-to-intensity noise conversion by multiple reflections on gigabit-per-second DFB laser transmission systems",
+      "authors": [
+        "J.L. Gimlett",
+        "N.K. Cheung"
+      ],
+      "year": 1989,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "distributed feedback lasers",
+        "multiple reflections",
+        "interferometric noise",
+        "optical isolator",
+        "power spectral density",
+        "bit error rate floor",
+        "optical fiber links"
+      ],
+      "url": "https://doi.org/10.1109/50.32354",
+      "cited_by_count": 321,
+      "importance": 0.5762,
+      "score_basis": {
+        "topic_overlap": 0.391,
+        "shared_references": 2,
+        "local_citations": 5
       },
       "role": "reference",
       "reading_url": null,
@@ -202,44 +234,11 @@
         "standard single-mode fiber"
       ],
       "url": "https://doi.org/10.1109/jlt.2024.3412654",
-      "cited_by_count": 19,
-      "importance": 0.5646,
-      "score_basis": {
-        "topic_overlap": 0.477,
-        "shared_references": 3,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4401578963",
-      "doi": "10.1364/ol.535039",
-      "title": "Low-complexity adaptive multipath interference and channel noise mitigation scheme based on optimized detection for bandwidth-limited IM/DD systems",
-      "authors": [
-        "Fei Xie",
-        "Xiaoqian Huang",
-        "Yaojun Qiao"
-      ],
-      "year": 2024,
-      "venue": "Optics Letters",
-      "venue_abbr": "OL",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "intensity modulation and direct detection",
-        "intersymbol interference",
-        "PAM-4",
-        "linewidth tolerance",
-        "signal-to-interference ratio"
-      ],
-      "url": "https://doi.org/10.1364/ol.535039",
-      "cited_by_count": 7,
+      "cited_by_count": 23,
       "importance": 0.5619,
       "score_basis": {
-        "topic_overlap": 0.36,
-        "shared_references": 4,
+        "topic_overlap": 0.471,
+        "shared_references": 3,
         "local_citations": 0
       },
       "role": "reference",
@@ -274,10 +273,10 @@
         "data center interconnects"
       ],
       "url": "https://doi.org/10.1109/jlt.2023.3311716",
-      "cited_by_count": 121,
-      "importance": 0.5595,
+      "cited_by_count": 169,
+      "importance": 0.5573,
       "score_basis": {
-        "topic_overlap": 0.466,
+        "topic_overlap": 0.461,
         "shared_references": 3,
         "local_citations": 0
       },
@@ -310,10 +309,10 @@
         "optical fiber transmission"
       ],
       "url": "https://doi.org/10.1364/oe.413054",
-      "cited_by_count": 49,
-      "importance": 0.5286,
+      "cited_by_count": 53,
+      "importance": 0.516,
       "score_basis": {
-        "topic_overlap": 0.508,
+        "topic_overlap": 0.48,
         "shared_references": 0,
         "local_citations": 5
       },
@@ -344,10 +343,10 @@
         "modulation index"
       ],
       "url": "https://doi.org/10.1109/50.144919",
-      "cited_by_count": 70,
-      "importance": 0.5127,
+      "cited_by_count": 76,
+      "importance": 0.5031,
       "score_basis": {
-        "topic_overlap": 0.273,
+        "topic_overlap": 0.251,
         "shared_references": 3,
         "local_citations": 2
       },
@@ -380,10 +379,10 @@
         "phase modulation depth"
       ],
       "url": "https://doi.org/10.1109/jlt.2019.2946610",
-      "cited_by_count": 26,
-      "importance": 0.425,
+      "cited_by_count": 27,
+      "importance": 0.4159,
       "score_basis": {
-        "topic_overlap": 0.3,
+        "topic_overlap": 0.28,
         "shared_references": 1,
         "local_citations": 2
       },
@@ -414,9 +413,9 @@
       ],
       "url": "https://doi.org/10.1364/oe.404616",
       "cited_by_count": 7,
-      "importance": 0.3917,
+      "importance": 0.375,
       "score_basis": {
-        "topic_overlap": 0.27,
+        "topic_overlap": 0.233,
         "shared_references": 1,
         "local_citations": 1
       },
@@ -431,7 +430,7 @@
       "title": "Digital Signal Processing for Short-Reach Optical Communications: A Review of Current Technologies and Future Trends",
       "authors": [
         "Kangping Zhong",
-        "Xian Chong Zhou",
+        "Xian Zhou",
         "Jiahao Huo",
         "Changyuan Yu",
         "Chao Lü",
@@ -453,47 +452,12 @@
         "optical fiber links"
       ],
       "url": "https://doi.org/10.1109/jlt.2018.2793881",
-      "cited_by_count": 554,
-      "importance": 0.3468,
+      "cited_by_count": 608,
+      "importance": 0.3375,
       "score_basis": {
-        "topic_overlap": 0.326,
+        "topic_overlap": 0.306,
         "shared_references": 0,
         "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2092362346",
-      "doi": "10.1109/jqe.1981.1071262",
-      "title": "Semiconductor laser noise in an interferometer system",
-      "authors": [
-        "K. Petermann",
-        "Ε. Weidel"
-      ],
-      "year": 1981,
-      "venue": "IEEE Journal of Quantum Electronics",
-      "venue_abbr": "JQE",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "Michelson interferometer",
-        "injection lasers",
-        "double-heterostructure lasers",
-        "gain-guided lasers",
-        "index-guided lasers",
-        "partition noise",
-        "frequency noise",
-        "intensity noise"
-      ],
-      "url": "https://doi.org/10.1109/jqe.1981.1071262",
-      "cited_by_count": 108,
-      "importance": 0.3009,
-      "score_basis": {
-        "topic_overlap": 0.135,
-        "shared_references": 0,
-        "local_citations": 2
       },
       "role": "reference",
       "reading_url": null,
@@ -523,10 +487,45 @@
         "laser linewidth"
       ],
       "url": "https://doi.org/10.1364/josa.56.001024",
-      "cited_by_count": 144,
-      "importance": 0.2996,
+      "cited_by_count": 158,
+      "importance": 0.3139,
       "score_basis": {
-        "topic_overlap": 0.133,
+        "topic_overlap": 0.164,
+        "shared_references": 0,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2092362346",
+      "doi": "10.1109/jqe.1981.1071262",
+      "title": "Semiconductor laser noise in an interferometer system",
+      "authors": [
+        "K. Petermann",
+        "Ε. Weidel"
+      ],
+      "year": 1981,
+      "venue": "IEEE Journal of Quantum Electronics",
+      "venue_abbr": "JQE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "Michelson interferometer",
+        "injection lasers",
+        "double-heterostructure lasers",
+        "gain-guided lasers",
+        "index-guided lasers",
+        "partition noise",
+        "frequency noise",
+        "intensity noise"
+      ],
+      "url": "https://doi.org/10.1109/jqe.1981.1071262",
+      "cited_by_count": 114,
+      "importance": 0.3087,
+      "score_basis": {
+        "topic_overlap": 0.153,
         "shared_references": 0,
         "local_citations": 2
       },
@@ -782,8 +781,8 @@
       "to": "W2009523630",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.614019"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221555475"
         }
       ]
     },
@@ -792,8 +791,8 @@
       "to": "W2092362346",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.614019"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221555475"
         }
       ]
     },
@@ -802,8 +801,8 @@
       "to": "W2131030112",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.614019"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221555475"
         }
       ]
     },
@@ -812,8 +811,8 @@
       "to": "W2169117005",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.614019"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221555475"
         }
       ]
     },
@@ -822,8 +821,8 @@
       "to": "W2783323148",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.614019"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221555475"
         }
       ]
     },
@@ -832,8 +831,8 @@
       "to": "W2980016053",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.614019"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221555475"
         }
       ]
     },
@@ -842,8 +841,8 @@
       "to": "W3088563168",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.614019"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221555475"
         }
       ]
     },
@@ -852,8 +851,8 @@
       "to": "W3109613232",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.614019"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221555475"
         }
       ]
     },
@@ -862,8 +861,8 @@
       "to": "W4285106652",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.614019"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221555475"
         }
       ]
     },
@@ -872,8 +871,8 @@
       "to": "W4386412373",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.614019"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221555475"
         }
       ]
     },
@@ -882,8 +881,8 @@
       "to": "W4387524502",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.614019"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221555475"
         }
       ]
     },
@@ -892,8 +891,8 @@
       "to": "W4399527458",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.614019"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221555475"
         }
       ]
     },
@@ -902,8 +901,8 @@
       "to": "W4401578963",
       "sources": [
         {
-          "provider": "Crossref",
-          "url": "https://api.crossref.org/works/10.1364%2Foe.614019"
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221555475"
         }
       ]
     }

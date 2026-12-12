@@ -2,19 +2,18 @@
   "schema": "paperflow.citation-graph/v1",
   "record_id": "5c935c9a-0bcf-4ec3-9b2d-bb72e55a571e",
   "root": "W7203876353",
-  "status": "empty",
-  "checked_at": "2026-10-23T00:49:43.787092+00:00",
+  "status": "ok",
+  "checked_at": "2026-12-12T00:43:01.947610+00:00",
   "coverage": {
-    "references_found": 0,
-    "citing_found": 0,
+    "references_found": 17,
+    "citing_found": 2,
     "reference_limit": 100,
     "citing_limit": 30,
     "display_limit": 41,
-    "references_status": "ok",
+    "references_status": "partial",
     "citing_status": "ok",
-    "references_without_doi": 0,
-    "candidates_resolved": 0,
-    "displayed": 0
+    "candidates_resolved": 18,
+    "displayed": 18
   },
   "issues": [],
   "refresh_failed": false,
@@ -31,9 +30,9 @@
         "Christophe Giordano"
       ],
       "year": 2026,
-      "venue": "刊会待核实",
-      "venue_abbr": "待核实",
-      "rank_label": "等级待核实",
+      "venue": "Modeling, Systems Engineering, and Project Management for Astronomy",
+      "venue_abbr": "Modeling, Systems Engineering, and Project Management for Astronomy",
+      "rank_label": "未匹配 CIE 2023",
       "keywords": [
         "seeing",
         "short-term forecasting",
@@ -48,14 +47,1141 @@
         "free-space optical communication"
       ],
       "url": "https://doi.org/10.1117/12.3103367",
-      "cited_by_count": 0,
+      "cited_by_count": 2,
       "importance": 1,
       "score_basis": {},
       "role": "root",
       "reading_url": "items/5c935c9a-0bcf-4ec3-9b2d-bb72e55a571e.html",
       "summary": "该预印本基于 Maunakea 山顶的视宁度实测数据，比较高斯过程、归一化流模型 FloTS、RNN 和 LSTM 对未来最长两小时视宁度的预测表现，并以确定性及概率指标评估预测精度与不确定性校准。摘要报告 LSTM 和 FloTS 的整体预测精度最佳，FloTS 同时提供灵活的不确定性量化；高斯过程的预测分布受高斯假设限制。",
       "summary_basis": "本站解读 · abstract+pdf-link"
+    },
+    {
+      "id": "W7222334402",
+      "doi": "10.48550/arxiv.2610.19070",
+      "title": "Neural networks applied to forecasting the astroclimatic and meteorological parameters in an operational context",
+      "authors": [
+        "Camilo G. Weinberger",
+        "Elena Masciadri",
+        "de Sepibus",
+        "Otarola Angel",
+        "S. Miesske",
+        "C. Veillet",
+        "S. Ragland"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "venue_abbr": "arXiv",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "optical turbulence",
+        "artificial neural networks",
+        "deep learning",
+        "autoregressive models",
+        "wind speed forecasting",
+        "adaptive optics",
+        "Extremely Large Telescope",
+        "free-space optical communication",
+        "ground-based telescopes",
+        "data gaps",
+        "VLT"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2610.19070",
+      "cited_by_count": 0,
+      "importance": 0.5534,
+      "score_basis": {
+        "topic_overlap": 0.23,
+        "shared_references": 6,
+        "local_citations": 0
+      },
+      "role": "citing",
+      "reading_url": "items/731563e2-f560-4907-b7b2-caf874febc25.html",
+      "summary": "摘要报告：光学湍流与大气参数预报对地面望远镜（ELT）运行和自由空间光通信（FSOC）及自适应光学使用至关重要。已有研究表明AR（自回归）技术在1小时尺度预报性能最佳（如seeing RMSE 0.1″），但深度学习具有适应性强、可同时关联多参数等潜力。该文考察一批原则上可能更适用的神经网络算法在运营配置下的预报表现，并研究白天光学湍流观测缺失造成的训练数据缺口影响；证据表明覆盖全天24小时的观测可能改善预报；本工作以风速为测试对象，属于LBT（ALTA中心）与VLT（FATE项目）运营预报体系框架（预印本）。",
+      "summary_basis": "本站解读 · abstract+pdf-link"
+    },
+    {
+      "id": "W3206661874",
+      "doi": "10.1093/mnras/stab2916",
+      "title": "Forecasting seeing for the Maunakea observatories with machine learning",
+      "authors": [
+        "T. Cherubini",
+        "Ryan Lyman",
+        "Steven Businger"
+      ],
+      "year": 2021,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "venue_abbr": "Monthly Notices of the Royal Astronomical Society",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "seeing",
+        "optical turbulence",
+        "machine learning",
+        "WRF model",
+        "atmospheric turbulence"
+      ],
+      "url": "https://doi.org/10.1093/mnras/stab2916",
+      "cited_by_count": 32,
+      "importance": 0.5477,
+      "score_basis": {
+        "topic_overlap": 0.373,
+        "shared_references": 2,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7167062564",
+      "doi": "10.1117/12.3102904",
+      "title": "Neural networks applied to forecasting the astroclimatic parameters in an operational context",
+      "authors": [
+        "Camilo G. Weinberger",
+        "Elena Masciadri",
+        "Marlene de Sepibus",
+        "Otarola Angel",
+        "Steffen Mieske",
+        "C. Veillet",
+        "Sam D. Ragland"
+      ],
+      "year": 2026,
+      "venue": "Adaptive Optics Systems VIII",
+      "venue_abbr": "Adaptive Optics Systems VIII",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "artificial neural networks",
+        "time series forecasting",
+        "autoregressive models",
+        "operational optimization",
+        "Very Large Telescope",
+        "Large Binocular Telescope"
+      ],
+      "url": "https://doi.org/10.1117/12.3102904",
+      "cited_by_count": 1,
+      "importance": 0.525,
+      "score_basis": {
+        "topic_overlap": 0.167,
+        "shared_references": 5,
+        "local_citations": 0
+      },
+      "role": "citing",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4301366403",
+      "doi": "10.1088/1674-4527/ac977b",
+      "title": "Data-driven Seeing Prediction for Optics Telescope: from Statistical Modeling, Machine Learning to Deep Learning Techniques",
+      "authors": [
+        "Weijian Ni",
+        "Quan-Le Shen",
+        "Qingtian Zeng",
+        "Huaiqing Wang",
+        "Xiangqun Cui",
+        "Tong Liu"
+      ],
+      "year": 2022,
+      "venue": "Research in Astronomy and Astrophysics",
+      "venue_abbr": "Research in Astronomy and Astrophysics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "seeing",
+        "atmospheric turbulence",
+        "optical telescopes",
+        "LAMOST",
+        "observation scheduling",
+        "ARIMA",
+        "prophets",
+        "XGBoost",
+        "LSTM",
+        "GRU",
+        "transformer models",
+        "feature configuration"
+      ],
+      "url": "https://doi.org/10.1088/1674-4527/ac977b",
+      "cited_by_count": 13,
+      "importance": 0.4843,
+      "score_basis": {
+        "topic_overlap": 0.187,
+        "shared_references": 4,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3038439995",
+      "doi": "10.1093/mnras/staa1787",
+      "title": "Forecasting seeing for the Maunakea Observatories",
+      "authors": [
+        "Ryan Lyman",
+        "T. Cherubini",
+        "Steven Businger"
+      ],
+      "year": 2020,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "venue_abbr": "Monthly Notices of the Royal Astronomical Society",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "optical turbulence",
+        "differential image motion monitor",
+        "wind shear",
+        "atmospheric stability",
+        "astronomical observing conditions"
+      ],
+      "url": "https://doi.org/10.1093/mnras/staa1787",
+      "cited_by_count": 36,
+      "importance": 0.4675,
+      "score_basis": {
+        "topic_overlap": 0.306,
+        "shared_references": 1,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4380204654",
+      "doi": "10.1093/mnras/stad1552",
+      "title": "Optical turbulence forecasts at short time-scales using an autoregressive method at the Very Large Telescope",
+      "authors": [
+        "Elena Masciadri",
+        "Alessio Turchi",
+        "Luca Fini"
+      ],
+      "year": 2023,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "venue_abbr": "Monthly Notices of the Royal Astronomical Society",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "seeing",
+        "isoplanatic angle",
+        "autoregressive models",
+        "Very Large Telescope",
+        "adaptive optics",
+        "mesoscale model",
+        "random forest",
+        "service mode"
+      ],
+      "url": "https://doi.org/10.1093/mnras/stad1552",
+      "cited_by_count": 27,
+      "importance": 0.4629,
+      "score_basis": {
+        "topic_overlap": 0.162,
+        "shared_references": 3,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2982476616",
+      "doi": "10.48550/arxiv.1910.13767",
+      "title": "Nowcasting the turbulence at the Paranal Observatory",
+      "authors": [
+        "J. Milli",
+        "R. Gonzalez",
+        "P. R. Fluxa",
+        "A. Chacón",
+        "Julio Navarrete",
+        "Marc S. Sarazin",
+        "Eduardo Peña",
+        "R. Carrasco-Davis",
+        "A. Solarz",
+        "Jonathan V. Smoker",
+        "Christophe Martayan",
+        "C. Melo",
+        "Elyar Sedaghati",
+        "Steffen Mieske",
+        "O. Hainaut",
+        "L. E. Tacconi‐Garman"
+      ],
+      "year": 2019,
+      "venue": "arXiv",
+      "venue_abbr": "arXiv",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "seeing",
+        "coherence time",
+        "Paranal Observatory",
+        "Very Large Telescope",
+        "adaptive optics",
+        "machine learning forecasting",
+        "Extremely Large Telescope"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.1910.13767",
+      "cited_by_count": 24,
+      "importance": 0.4443,
+      "score_basis": {
+        "topic_overlap": 0.21,
+        "shared_references": 1,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4286423477",
+      "doi": "10.1117/12.2629501",
+      "title": "Optical turbulence forecast over short timescales using machine learning techniques",
+      "authors": [
+        "Alessio Turchi",
+        "Elena Masciadri",
+        "Luca Fini"
+      ],
+      "year": 2022,
+      "venue": "Adaptive Optics Systems VIII",
+      "venue_abbr": "Adaptive Optics Systems VIII",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "machine learning",
+        "autoregressive forecasting",
+        "persistence forecasting",
+        "atmospheric parameters",
+        "adaptive optics",
+        "VLT"
+      ],
+      "url": "https://doi.org/10.1117/12.2629501",
+      "cited_by_count": 8,
+      "importance": 0.4441,
+      "score_basis": {
+        "topic_overlap": 0.231,
+        "shared_references": 2,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2990258524",
+      "doi": "10.1093/mnras/stz3342",
+      "title": "Filtering techniques to enhance optical turbulence forecast performances at short time-scales",
+      "authors": [
+        "Elena Masciadri",
+        "Gianluca Martelloni",
+        "Alessio Turchi"
+      ],
+      "year": 2019,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "venue_abbr": "Monthly Notices of the Royal Astronomical Society",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "adaptive optics",
+        "filtering techniques",
+        "seeing",
+        "isoplanatic angle",
+        "Large Binocular Telescope"
+      ],
+      "url": "https://doi.org/10.1093/mnras/stz3342",
+      "cited_by_count": 47,
+      "importance": 0.3556,
+      "score_basis": {
+        "topic_overlap": 0.168,
+        "shared_references": 0,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2064675550",
+      "doi": "10.1162/neco.1997.9.8.1735",
+      "title": "Long Short-Term Memory",
+      "authors": [
+        "Sepp Hochreiter",
+        "Jürgen Schmidhuber"
+      ],
+      "year": 1997,
+      "venue": "Neural Computation",
+      "venue_abbr": "Neural Computation",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "long short-term memory",
+        "recurrent neural networks",
+        "gradient vanishing",
+        "backpropagation",
+        "backpropagation through time",
+        "computational complexity"
+      ],
+      "url": "https://doi.org/10.1162/neco.1997.9.8.1735",
+      "cited_by_count": 137719,
+      "importance": 0.346,
+      "score_basis": {
+        "topic_overlap": 0.147,
+        "shared_references": 0,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2992035660",
+      "doi": "10.48550/arxiv.1912.02762",
+      "title": "Normalizing Flows for Probabilistic Modeling and Inference",
+      "authors": [
+        "George Papamakarios",
+        "Eric Nalisnick",
+        "Danilo Jimenez Rezende",
+        "Shakir Mohamed",
+        "Balaji Lakshminarayanan"
+      ],
+      "year": 2019,
+      "venue": "arXiv",
+      "venue_abbr": "arXiv",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "normalizing flows",
+        "stochastic modeling",
+        "probabilistic inference",
+        "bijective transformations",
+        "expressiveness",
+        "probability transformation",
+        "generative models",
+        "approximate inference",
+        "supervised learning"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.1912.02762",
+      "cited_by_count": 1848,
+      "importance": 0.3325,
+      "score_basis": {
+        "topic_overlap": 0.072,
+        "shared_references": 2,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3112395276",
+      "doi": "10.1117/12.2562316",
+      "title": "Statistical learning as a new approach for optical turbulence forecasting",
+      "authors": [
+        "Christophe Giordano",
+        "Alohotsy Rafalimanana",
+        "Aziz Ziad",
+        "É. Aristidi",
+        "Julien Chabé",
+        "Yan Fantéï-Caujolle",
+        "Catherine Renaud"
+      ],
+      "year": 2020,
+      "venue": "Adaptive Optics Systems VIII",
+      "venue_abbr": "Adaptive Optics Systems VIII",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "statistical learning",
+        "atmospheric turbulence",
+        "Extremely Large Telescope",
+        "vertical turbulence profiles",
+        "site testing",
+        "telescope scheduling",
+        "day-night transition",
+        "seasonal variation"
+      ],
+      "url": "https://doi.org/10.1117/12.2562316",
+      "cited_by_count": 11,
+      "importance": 0.3317,
+      "score_basis": {
+        "topic_overlap": 0.182,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2301414854",
+      "doi": "10.1007/s10686-015-9485-7",
+      "title": "Forecasting seeing and parameters of long-exposure images by means of ARIMA",
+      "authors": [
+        "M. Kornilov"
+      ],
+      "year": 2015,
+      "venue": "Experimental Astronomy",
+      "venue_abbr": "Experimental Astronomy",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "seeing",
+        "atmospheric optical turbulence",
+        "ARIMA model",
+        "image intensity",
+        "full width at half maximum",
+        "probability density function"
+      ],
+      "url": "https://doi.org/10.1007/s10686-015-9485-7",
+      "cited_by_count": 9,
+      "importance": 0.33,
+      "score_basis": {
+        "topic_overlap": 0.2,
+        "shared_references": 0,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2944851425",
+      "doi": "10.1162/neco_a_01199",
+      "title": "A Review of Recurrent Neural Networks: LSTM Cells and Network Architectures",
+      "authors": [
+        "Yong Yu",
+        "Xiaosheng Si",
+        "Changhua Hu",
+        "Jianxun Zhang"
+      ],
+      "year": 2019,
+      "venue": "Neural Computation",
+      "venue_abbr": "Neural Computation",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "recurrent neural networks",
+        "long short-term memory",
+        "gate function",
+        "long-range dependencies",
+        "sequential data",
+        "learning ability"
+      ],
+      "url": "https://doi.org/10.1162/neco_a_01199",
+      "cited_by_count": 6754,
+      "importance": 0.315,
+      "score_basis": {
+        "topic_overlap": 0.144,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4414855138",
+      "doi": "10.1103/shym-w46f",
+      "title": "Simulation-based population inference of LISA’s Galactic binaries: Bypassing the global fit",
+      "authors": [
+        "R. Srinivasan",
+        "Enrico Barausse",
+        "Natalia Korsakova",
+        "Roberto Trotta"
+      ],
+      "year": 2025,
+      "venue": "Physical review. D/Physical review. D.",
+      "venue_abbr": "Physical review. D/Physical review. D.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "LISA",
+        "normalizing flows",
+        "simulation-based inference",
+        "population parameter estimation",
+        "white dwarf binaries",
+        "data gaps",
+        "non-stationary noise"
+      ],
+      "url": "https://doi.org/10.1103/shym-w46f",
+      "cited_by_count": 24,
+      "importance": 0.2639,
+      "score_basis": {
+        "topic_overlap": 0.031,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2619016545",
+      "doi": "10.48550/arxiv.1705.07057",
+      "title": "Masked Autoregressive Flow for Density Estimation",
+      "authors": [
+        "George Papamakarios",
+        "Theo Pavlakou",
+        "Iain D. Murray"
+      ],
+      "year": 2017,
+      "venue": "arXiv",
+      "venue_abbr": "arXiv",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "normalizing flows",
+        "density estimation",
+        "autoregressive models"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.1705.07057",
+      "cited_by_count": 1882,
+      "importance": 0.2595,
+      "score_basis": {
+        "topic_overlap": 0.043,
+        "shared_references": 0,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1502922572",
+      "doi": "10.1007/978-3-540-28650-9_4",
+      "title": "Gaussian Processes in Machine Learning",
+      "authors": [
+        "Carl Edward Rasmussen"
+      ],
+      "year": 2004,
+      "venue": "Lecture notes in computer science",
+      "venue_abbr": "Lecture notes in computer science",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "Gaussian process regression",
+        "stochastic processes",
+        "hyperparameter learning",
+        "marginal likelihood"
+      ],
+      "url": "https://doi.org/10.1007/978-3-540-28650-9_4",
+      "cited_by_count": 6164,
+      "importance": 0.239,
+      "score_basis": {
+        "topic_overlap": 0.087,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2626967530",
+      "doi": "10.48550/arxiv.1706.04599",
+      "title": "On Calibration of Modern Neural Networks",
+      "authors": [
+        "Chuan Guo",
+        "Geoff Pleiss",
+        "Yu Sun",
+        "Kilian Q. Weinberger"
+      ],
+      "year": 2017,
+      "venue": "arXiv",
+      "venue_abbr": "arXiv",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "confidence calibration",
+        "artificial neural networks",
+        "temperature scaling",
+        "Platt scaling",
+        "probability estimates",
+        "network depth",
+        "weight decay",
+        "batch normalization",
+        "image classification",
+        "document classification"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.1706.04599",
+      "cited_by_count": 15460,
+      "importance": 0.2139,
+      "score_basis": {
+        "topic_overlap": 0.031,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "W2944851425",
+      "to": "W2064675550",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2944851425"
+        }
+      ]
+    },
+    {
+      "from": "W2982476616",
+      "to": "W2064675550",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2982476616"
+        }
+      ]
+    },
+    {
+      "from": "W2992035660",
+      "to": "W2064675550",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2992035660"
+        }
+      ]
+    },
+    {
+      "from": "W2992035660",
+      "to": "W2619016545",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2992035660"
+        }
+      ]
+    },
+    {
+      "from": "W3038439995",
+      "to": "W2301414854",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3038439995"
+        }
+      ]
+    },
+    {
+      "from": "W3112395276",
+      "to": "W2982476616",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3112395276"
+        }
+      ]
+    },
+    {
+      "from": "W3206661874",
+      "to": "W2982476616",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3206661874"
+        }
+      ]
+    },
+    {
+      "from": "W3206661874",
+      "to": "W3038439995",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3206661874"
+        }
+      ]
+    },
+    {
+      "from": "W4286423477",
+      "to": "W2982476616",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4286423477"
+        }
+      ]
+    },
+    {
+      "from": "W4286423477",
+      "to": "W2990258524",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4286423477"
+        }
+      ]
+    },
+    {
+      "from": "W4301366403",
+      "to": "W2064675550",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4301366403"
+        }
+      ]
+    },
+    {
+      "from": "W4301366403",
+      "to": "W2301414854",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4301366403"
+        }
+      ]
+    },
+    {
+      "from": "W4301366403",
+      "to": "W3038439995",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4301366403"
+        }
+      ]
+    },
+    {
+      "from": "W4301366403",
+      "to": "W3206661874",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4301366403"
+        }
+      ]
+    },
+    {
+      "from": "W4380204654",
+      "to": "W2990258524",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4380204654"
+        }
+      ]
+    },
+    {
+      "from": "W4380204654",
+      "to": "W3038439995",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4380204654"
+        }
+      ]
+    },
+    {
+      "from": "W4380204654",
+      "to": "W3206661874",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4380204654"
+        }
+      ]
+    },
+    {
+      "from": "W4414855138",
+      "to": "W2619016545",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4414855138"
+        }
+      ]
+    },
+    {
+      "from": "W7167062564",
+      "to": "W2982476616",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7167062564"
+        }
+      ]
+    },
+    {
+      "from": "W7167062564",
+      "to": "W2990258524",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7167062564"
+        }
+      ]
+    },
+    {
+      "from": "W7167062564",
+      "to": "W3206661874",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7167062564"
+        }
+      ]
+    },
+    {
+      "from": "W7167062564",
+      "to": "W4286423477",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7167062564"
+        }
+      ]
+    },
+    {
+      "from": "W7167062564",
+      "to": "W4380204654",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7167062564"
+        }
+      ]
+    },
+    {
+      "from": "W7167062564",
+      "to": "W7203876353",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7167062564"
+        }
+      ]
+    },
+    {
+      "from": "W7203876353",
+      "to": "W1502922572",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203876353"
+        }
+      ]
+    },
+    {
+      "from": "W7203876353",
+      "to": "W2064675550",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203876353"
+        }
+      ]
+    },
+    {
+      "from": "W7203876353",
+      "to": "W2301414854",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203876353"
+        }
+      ]
+    },
+    {
+      "from": "W7203876353",
+      "to": "W2619016545",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203876353"
+        }
+      ]
+    },
+    {
+      "from": "W7203876353",
+      "to": "W2626967530",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203876353"
+        }
+      ]
+    },
+    {
+      "from": "W7203876353",
+      "to": "W2944851425",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203876353"
+        }
+      ]
+    },
+    {
+      "from": "W7203876353",
+      "to": "W2982476616",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203876353"
+        }
+      ]
+    },
+    {
+      "from": "W7203876353",
+      "to": "W2990258524",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203876353"
+        }
+      ]
+    },
+    {
+      "from": "W7203876353",
+      "to": "W2992035660",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203876353"
+        }
+      ]
+    },
+    {
+      "from": "W7203876353",
+      "to": "W3038439995",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203876353"
+        }
+      ]
+    },
+    {
+      "from": "W7203876353",
+      "to": "W3112395276",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203876353"
+        }
+      ]
+    },
+    {
+      "from": "W7203876353",
+      "to": "W3206661874",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203876353"
+        }
+      ]
+    },
+    {
+      "from": "W7203876353",
+      "to": "W4286423477",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203876353"
+        }
+      ]
+    },
+    {
+      "from": "W7203876353",
+      "to": "W4301366403",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203876353"
+        }
+      ]
+    },
+    {
+      "from": "W7203876353",
+      "to": "W4380204654",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203876353"
+        }
+      ]
+    },
+    {
+      "from": "W7203876353",
+      "to": "W4414855138",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203876353"
+        }
+      ]
+    },
+    {
+      "from": "W7222334402",
+      "to": "W2982476616",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222334402"
+        }
+      ]
+    },
+    {
+      "from": "W7222334402",
+      "to": "W2990258524",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222334402"
+        }
+      ]
+    },
+    {
+      "from": "W7222334402",
+      "to": "W3038439995",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222334402"
+        }
+      ]
+    },
+    {
+      "from": "W7222334402",
+      "to": "W3206661874",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222334402"
+        }
+      ]
+    },
+    {
+      "from": "W7222334402",
+      "to": "W4286423477",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222334402"
+        }
+      ]
+    },
+    {
+      "from": "W7222334402",
+      "to": "W4380204654",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222334402"
+        }
+      ]
+    },
+    {
+      "from": "W7222334402",
+      "to": "W7203876353",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222334402"
+        }
+      ]
+    }
+  ]
 }

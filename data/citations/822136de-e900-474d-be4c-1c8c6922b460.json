@@ -3,17 +3,17 @@
   "record_id": "822136de-e900-474d-be4c-1c8c6922b460",
   "root": "W7223176897",
   "status": "ok",
-  "checked_at": "2026-10-23T00:49:43.885363+00:00",
+  "checked_at": "2026-12-12T00:43:02.689981+00:00",
   "coverage": {
-    "references_found": 39,
+    "references_found": 57,
     "citing_found": 0,
     "reference_limit": 100,
     "citing_limit": 30,
     "display_limit": 41,
     "references_status": "ok",
     "citing_status": "ok",
-    "candidates_resolved": 39,
-    "displayed": 39
+    "candidates_resolved": 57,
+    "displayed": 40
   },
   "issues": [],
   "refresh_failed": false,
@@ -37,7 +37,14 @@
       "venue": "Nanophotonics",
       "venue_abbr": "Nanophotonics",
       "rank_label": "CIE T1 · 2023",
-      "keywords": [],
+      "keywords": [
+        "direction of arrival estimation",
+        "diffractive neural networks",
+        "all-optical computing",
+        "terahertz communication",
+        "Rayleigh-Sommerfeld diffraction integral",
+        "monolithic integration"
+      ],
       "url": "https://doi.org/10.1002/nap2.70315",
       "cited_by_count": 0,
       "importance": 1,
@@ -48,35 +55,73 @@
       "summary_basis": "本站解读 · abstract-only"
     },
     {
-      "id": "W4400425814",
-      "doi": "10.1364/oe.529979",
-      "title": "Terahertz optical pattern recognition with rotation and scaling enhanced by a 3D-printed diffractive deep neural network",
+      "id": "W4367060252",
+      "doi": "10.1002/adma.202212091",
+      "title": "Data‐Class‐Specific All‐Optical Transformations and Encryption",
       "authors": [
-        "Chenjie Xiong",
-        "Xudong Wu",
-        "Jianzhou Huang",
-        "Jia Zhang",
-        "Bin Hu"
+        "Bijie Bai",
+        "Heming Wei",
+        "Xilin Yang",
+        "Tianyi Gan",
+        "Deniz Mengü",
+        "Mona Jarrahi",
+        "Aydogan Özcan"
+      ],
+      "year": 2023,
+      "venue": "Advanced Materials",
+      "venue_abbr": "Adv. Mater.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "diffractive optical networks",
+        "image sensor arrays",
+        "transformation matrix",
+        "energy-efficient image processing",
+        "visible and near-infrared wavelengths"
+      ],
+      "url": "https://doi.org/10.1002/adma.202212091",
+      "cited_by_count": 71,
+      "importance": 0.6401,
+      "score_basis": {
+        "topic_overlap": 0.289,
+        "shared_references": 5,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4391421128",
+      "doi": "10.1038/s41377-024-01482-6",
+      "title": "All-optical complex field imaging using diffractive processors",
+      "authors": [
+        "Jingxi Li",
+        "Yuhang Li",
+        "Tianyi Gan",
+        "Che‐Yung Shen",
+        "Mona Jarrahi",
+        "Aydogan Özcan"
       ],
       "year": 2024,
-      "venue": "Optics Express",
-      "venue_abbr": "OE",
-      "rank_label": "CIE T2 · 2023",
+      "venue": "Light: Science & Applications",
+      "venue_abbr": "LSA",
+      "rank_label": "CIE T1 · 2023",
       "keywords": [
+        "diffractive optics",
+        "all-optical imaging",
+        "quantitative phase imaging",
+        "single-shot imaging",
         "terahertz imaging",
-        "optical pattern recognition",
-        "diffractive deep neural networks",
-        "rotation invariance",
-        "scale invariance",
-        "security applications"
+        "refractive index measurement"
       ],
-      "url": "https://doi.org/10.1364/oe.529979",
-      "cited_by_count": 2,
-      "importance": 0.5932,
+      "url": "https://doi.org/10.1038/s41377-024-01482-6",
+      "cited_by_count": 65,
+      "importance": 0.6317,
       "score_basis": {
-        "topic_overlap": 0.318,
+        "topic_overlap": 0.182,
         "shared_references": 7,
-        "local_citations": 0
+        "local_citations": 5
       },
       "role": "reference",
       "reading_url": null,
@@ -110,11 +155,11 @@
         "all-optical computing"
       ],
       "url": "https://doi.org/10.1002/lpor.202502611",
-      "cited_by_count": 2,
-      "importance": 0.5559,
+      "cited_by_count": 5,
+      "importance": 0.6256,
       "score_basis": {
-        "topic_overlap": 0.346,
-        "shared_references": 4,
+        "topic_overlap": 0.39,
+        "shared_references": 7,
         "local_citations": 0
       },
       "role": "reference",
@@ -123,71 +168,38 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W4392364868",
-      "doi": "10.1002/adpr.202300310",
-      "title": "Broadband Diffractive Neural Networks Enabling Classification of Visible Wavelengths",
+      "id": "W4285090088",
+      "doi": "10.1186/s43074-022-00062-4",
+      "title": "Deep learning-enabled compact optical trigonometric operator with metasurface",
       "authors": [
-        "Ying Zhi Cheong",
-        "Litty Varghese Thekkekara",
-        "Madhu C. Bhaskaran",
-        "Blanca del Rosal",
-        "Sharath Sriram"
+        "Zihan Zhao",
+        "Yue Wang",
+        "Chunsheng Guan",
+        "Kuang Zhang",
+        "Qun Wu",
+        "Haoyu Li",
+        "Jian Liu",
+        "Shah Nawaz Burokur",
+        "Xumin Ding"
       ],
-      "year": 2024,
-      "venue": "Advanced Photonics Research",
-      "venue_abbr": "Advanced Photonics Research",
+      "year": 2022,
+      "venue": "Photonix",
+      "venue_abbr": "Photonix",
       "rank_label": "未匹配 CIE 2023",
       "keywords": [
-        "diffractive neural networks",
-        "all-optical neural networks",
-        "point spread function",
-        "direct laser writing",
-        "spectral classification",
-        "beam shaping",
-        "optical computing"
+        "optical metasurfaces",
+        "deep learning",
+        "compact unit cell",
+        "sine and cosine functions",
+        "optical computing",
+        "optical signal processing"
       ],
-      "url": "https://doi.org/10.1002/adpr.202300310",
-      "cited_by_count": 10,
-      "importance": 0.5537,
+      "url": "https://doi.org/10.1186/s43074-022-00062-4",
+      "cited_by_count": 100,
+      "importance": 0.6139,
       "score_basis": {
-        "topic_overlap": 0.342,
+        "topic_overlap": 0.253,
         "shared_references": 4,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2798701005",
-      "doi": "10.1126/science.aat8084",
-      "title": "All-optical machine learning using diffractive deep neural networks",
-      "authors": [
-        "Xing Lin",
-        "Yair Rivenson",
-        "Nezih Tolga Yardimci",
-        "Muhammed Veli",
-        "Yi Luo",
-        "Mona Jarrahi",
-        "Aydogan Özcan"
-      ],
-      "year": 2018,
-      "venue": "Science",
-      "venue_abbr": "Science",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "diffractive deep neural networks",
-        "diffractive optical elements",
-        "optical neural networks",
-        "optical computing"
-      ],
-      "url": "https://doi.org/10.1126/science.aat8084",
-      "cited_by_count": 2552,
-      "importance": 0.4886,
-      "score_basis": {
-        "topic_overlap": 0.419,
-        "shared_references": 0,
         "local_citations": 5
       },
       "role": "reference",
@@ -196,174 +208,42 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W4321499159",
-      "doi": "10.1002/aisy.202200387",
-      "title": "Time‐Lapse Image Classification Using a Diffractive Neural Network",
+      "id": "W4400503389",
+      "doi": "10.1038/s41377-024-01511-4",
+      "title": "Super-resolution diffractive neural network for all-optical direction of arrival estimation beyond diffraction limits",
       "authors": [
-        "Md Sadman Sakib Rahman",
-        "Aydogan Özcan"
-      ],
-      "year": 2023,
-      "venue": "Advanced Intelligent Systems",
-      "venue_abbr": "Advanced Intelligent Systems",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "diffractive neural networks",
-        "all-optical signal processing",
-        "lateral displacement",
-        "optical image classification",
-        "CIFAR-10"
-      ],
-      "url": "https://doi.org/10.1002/aisy.202200387",
-      "cited_by_count": 21,
-      "importance": 0.4866,
-      "score_basis": {
-        "topic_overlap": 0.37,
-        "shared_references": 2,
-        "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4296918426",
-      "doi": "10.1364/prj.474535",
-      "title": "Optimize performance of a diffractive neural network by controlling the Fresnel number",
-      "authors": [
-        "Minjia Zheng",
-        "Lei Shi",
-        "Jian Zi"
-      ],
-      "year": 2022,
-      "venue": "Photonics Research",
-      "venue_abbr": "PR",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "diffractive neural networks",
-        "Fresnel number",
-        "spatial complexity",
-        "handwritten digit recognition",
-        "light diffraction",
-        "single-layer neural network"
-      ],
-      "url": "https://doi.org/10.1364/prj.474535",
-      "cited_by_count": 55,
-      "importance": 0.4816,
-      "score_basis": {
-        "topic_overlap": 0.315,
-        "shared_references": 2,
-        "local_citations": 2
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4367060252",
-      "doi": "10.1002/adma.202212091",
-      "title": "Data‐Class‐Specific All‐Optical Transformations and Encryption",
-      "authors": [
-        "Bijie Bai",
-        "Heming Wei",
-        "Xilin Yang",
-        "Tianyi Gan",
-        "Deniz Mengü",
-        "Mona Jarrahi",
-        "Aydogan Özcan"
-      ],
-      "year": 2023,
-      "venue": "Advanced Materials",
-      "venue_abbr": "Adv. Mater.",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "diffractive optical networks",
-        "image sensor arrays",
-        "transformation matrix",
-        "energy-efficient image processing",
-        "visible and near-infrared wavelengths"
-      ],
-      "url": "https://doi.org/10.1002/adma.202212091",
-      "cited_by_count": 57,
-      "importance": 0.4788,
-      "score_basis": {
-        "topic_overlap": 0.308,
-        "shared_references": 2,
-        "local_citations": 2
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4380087848",
-      "doi": "10.1002/lpor.202300202",
-      "title": "Diffraction Neural Network for Multi‐Source Information of Arrival Sensing",
-      "authors": [
-        "Min Huang",
-        "Bin Zheng",
-        "Ruichen Li",
-        "Xiaofeng Li",
-        "Yijun Zou",
-        "Tong Cai",
-        "Hongsheng Chen"
-      ],
-      "year": 2023,
-      "venue": "Laser & Photonics Reviews",
-      "venue_abbr": "LPR",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "diffractive neural networks",
-        "all-optical signal processing",
-        "beam separation",
-        "earthquake detection",
-        "underwater sensing"
-      ],
-      "url": "https://doi.org/10.1002/lpor.202300202",
-      "cited_by_count": 40,
-      "importance": 0.474,
-      "score_basis": {
-        "topic_overlap": 0.498,
-        "shared_references": 1,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4393228534",
-      "doi": "10.1002/lpor.202301367",
-      "title": "Space‐Time Projection Enabled Ultrafast All‐Optical Diffractive Neural Network",
-      "authors": [
-        "Ziyang Zhang",
-        "Fu Feng",
-        "Jiaan Gan",
-        "Wei Shin Lin",
-        "Guangyong Chen",
-        "Michael Geoffrey Somekh",
-        "Xiaocong Yuan"
+        "Sheng Gao",
+        "Hang Chen",
+        "Yichen Wang",
+        "Zhengyang Duan",
+        "Haiou Zhang",
+        "Zhi Yi Sun",
+        "Yuan Shen",
+        "Xing Lin"
       ],
       "year": 2024,
-      "venue": "Laser & Photonics Reviews",
-      "venue_abbr": "LPR",
-      "rank_label": "未匹配 CIE 2023",
+      "venue": "Light: Science & Applications",
+      "venue_abbr": "LSA",
+      "rank_label": "CIE T1 · 2023",
       "keywords": [
-        "all-optical neural networks",
-        "diffractive deep neural networks",
-        "optical logic gates"
+        "direction of arrival estimation",
+        "all-optical signal processing",
+        "superoscillations",
+        "diffraction limit",
+        "reconfigurable intelligent surface",
+        "integrated sensing and communication",
+        "optical computing",
+        "wireless sensing",
+        "edge computing",
+        "angular resolution"
       ],
-      "url": "https://doi.org/10.1002/lpor.202301367",
-      "cited_by_count": 17,
-      "importance": 0.4675,
+      "url": "https://doi.org/10.1038/s41377-024-01511-4",
+      "cited_by_count": 55,
+      "importance": 0.6027,
       "score_basis": {
-        "topic_overlap": 0.261,
+        "topic_overlap": 0.517,
         "shared_references": 3,
-        "local_citations": 0
+        "local_citations": 1
       },
       "role": "reference",
       "reading_url": null,
@@ -400,15 +280,696 @@
         "Hadamard gate",
         "polarization multiplexing",
         "spatial multiplexing",
-        "optical quantum computing"
+        "optical quantum computing",
+        "unit cell design"
       ],
       "url": "https://doi.org/10.1002/adma.202308993",
-      "cited_by_count": 106,
-      "importance": 0.4659,
+      "cited_by_count": 122,
+      "importance": 0.598,
       "score_basis": {
-        "topic_overlap": 0.346,
-        "shared_references": 1,
+        "topic_overlap": 0.329,
+        "shared_references": 3,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4400425814",
+      "doi": "10.1364/oe.529979",
+      "title": "Terahertz optical pattern recognition with rotation and scaling enhanced by a 3D-printed diffractive deep neural network",
+      "authors": [
+        "Chenjie Xiong",
+        "Xudong Wu",
+        "Jianzhou Huang",
+        "Jia Zhang",
+        "Bin Hu"
+      ],
+      "year": 2024,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "terahertz imaging",
+        "optical pattern recognition",
+        "diffractive deep neural networks",
+        "rotation invariance",
+        "scale invariance",
+        "security applications"
+      ],
+      "url": "https://doi.org/10.1364/oe.529979",
+      "cited_by_count": 3,
+      "importance": 0.5927,
+      "score_basis": {
+        "topic_overlap": 0.317,
+        "shared_references": 12,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4323805727",
+      "doi": "10.1038/s41377-023-01116-3",
+      "title": "All-optical image classification through unknown random diffusers using a single-pixel diffractive network",
+      "authors": [
+        "Bijie Bai",
+        "Yuhang Li",
+        "Yi Luo",
+        "Xurong Li",
+        "Ege Çetintaş",
+        "Mona Jarrahi",
+        "Aydogan Özcan"
+      ],
+      "year": 2023,
+      "venue": "Light: Science & Applications",
+      "venue_abbr": "LSA",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "single-pixel detection",
+        "diffractive neural networks",
+        "broadband illumination",
+        "terahertz imaging",
+        "handwritten digit recognition"
+      ],
+      "url": "https://doi.org/10.1038/s41377-023-01116-3",
+      "cited_by_count": 89,
+      "importance": 0.588,
+      "score_basis": {
+        "topic_overlap": 0.329,
+        "shared_references": 4,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4386156313",
+      "doi": "10.1002/aisy.202300300",
+      "title": "Multispectral Quantitative Phase Imaging Using a Diffractive Optical Network",
+      "authors": [
+        "Che‐Yung Shen",
+        "Jingxi Li",
+        "Deniz Mengü",
+        "Aydogan Özcan"
+      ],
+      "year": 2023,
+      "venue": "Advanced Intelligent Systems",
+      "venue_abbr": "Advanced Intelligent Systems",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantitative phase imaging",
+        "multispectral imaging",
+        "diffractive optical networks",
+        "all-optical signal processing",
+        "label-free imaging",
+        "deep learning optimization",
+        "phase retrieval",
+        "Pap smear images",
+        "quantitative phase microscopy"
+      ],
+      "url": "https://doi.org/10.1002/aisy.202300300",
+      "cited_by_count": 36,
+      "importance": 0.5876,
+      "score_basis": {
+        "topic_overlap": 0.172,
+        "shared_references": 5,
         "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4410359435",
+      "doi": "10.1038/s41467-025-59763-6",
+      "title": "Polarization-selective unidirectional and bidirectional diffractive neural networks for information security and sharing",
+      "authors": [
+        "Ziqing Guo",
+        "Zhiyu Tan",
+        "Xiaofei Zang",
+        "Teng Zhang",
+        "Guannan Wang",
+        "Hongguang Li",
+        "Yuanbo Wang",
+        "Yiming Zhu",
+        "Fei Ding",
+        "Songlin Zhuang"
+      ],
+      "year": 2025,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "diffractive neural networks",
+        "metasurfaces",
+        "polarization conversion",
+        "information security",
+        "information sharing",
+        "terahertz metasurfaces",
+        "quarter-wave plate",
+        "metallic gratings",
+        "half-wave plate",
+        "optical classification",
+        "optical imaging",
+        "privacy preservation"
+      ],
+      "url": "https://doi.org/10.1038/s41467-025-59763-6",
+      "cited_by_count": 78,
+      "importance": 0.5866,
+      "score_basis": {
+        "topic_overlap": 0.304,
+        "shared_references": 8,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4321499159",
+      "doi": "10.1002/aisy.202200387",
+      "title": "Time‐Lapse Image Classification Using a Diffractive Neural Network",
+      "authors": [
+        "Md Sadman Sakib Rahman",
+        "Aydogan Özcan"
+      ],
+      "year": 2023,
+      "venue": "Advanced Intelligent Systems",
+      "venue_abbr": "Advanced Intelligent Systems",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "diffractive neural networks",
+        "all-optical signal processing",
+        "lateral displacement",
+        "optical image classification",
+        "CIFAR-10"
+      ],
+      "url": "https://doi.org/10.1002/aisy.202200387",
+      "cited_by_count": 27,
+      "importance": 0.5668,
+      "score_basis": {
+        "topic_overlap": 0.326,
+        "shared_references": 4,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4392364868",
+      "doi": "10.1002/adpr.202300310",
+      "title": "Broadband Diffractive Neural Networks Enabling Classification of Visible Wavelengths",
+      "authors": [
+        "Ying Zhi Cheong",
+        "Litty Varghese Thekkekara",
+        "Madhu C. Bhaskaran",
+        "Blanca del Rosal",
+        "Sharath Sriram"
+      ],
+      "year": 2024,
+      "venue": "Advanced Photonics Research",
+      "venue_abbr": "Advanced Photonics Research",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "diffractive neural networks",
+        "all-optical neural networks",
+        "point spread function",
+        "direct laser writing",
+        "spectral classification",
+        "beam shaping",
+        "optical computing"
+      ],
+      "url": "https://doi.org/10.1002/adpr.202300310",
+      "cited_by_count": 13,
+      "importance": 0.5507,
+      "score_basis": {
+        "topic_overlap": 0.335,
+        "shared_references": 4,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4393228534",
+      "doi": "10.1002/lpor.202301367",
+      "title": "Space‐Time Projection Enabled Ultrafast All‐Optical Diffractive Neural Network",
+      "authors": [
+        "Ziyang Zhang",
+        "Fu Feng",
+        "Jiaan Gan",
+        "Wei Shin Lin",
+        "Guangyong Chen",
+        "Michael Geoffrey Somekh",
+        "Xiaocong Yuan"
+      ],
+      "year": 2024,
+      "venue": "Laser & Photonics Reviews",
+      "venue_abbr": "LPR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "all-optical neural networks",
+        "diffractive deep neural networks",
+        "optical logic gates"
+      ],
+      "url": "https://doi.org/10.1002/lpor.202301367",
+      "cited_by_count": 22,
+      "importance": 0.5458,
+      "score_basis": {
+        "topic_overlap": 0.213,
+        "shared_references": 5,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4296918426",
+      "doi": "10.1364/prj.474535",
+      "title": "Optimize performance of a diffractive neural network by controlling the Fresnel number",
+      "authors": [
+        "Minjia Zheng",
+        "Lei Shi",
+        "Jian Zi"
+      ],
+      "year": 2022,
+      "venue": "Photonics Research",
+      "venue_abbr": "PR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "diffractive neural networks",
+        "Fresnel number",
+        "spatial complexity",
+        "handwritten digit recognition",
+        "light diffraction",
+        "single-layer neural network"
+      ],
+      "url": "https://doi.org/10.1364/prj.474535",
+      "cited_by_count": 67,
+      "importance": 0.5316,
+      "score_basis": {
+        "topic_overlap": 0.315,
+        "shared_references": 3,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4367308976",
+      "doi": "10.1126/sciadv.adg1505",
+      "title": "Unidirectional imaging using deep learning–designed materials",
+      "authors": [
+        "Jingxi Li",
+        "Tianyi Gan",
+        "Yifan Zhao",
+        "Bijie Bai",
+        "Che‐Yung Shen",
+        "Songyu Sun",
+        "Mona Jarrahi",
+        "Aydogan Özcan"
+      ],
+      "year": 2023,
+      "venue": "Science Advances",
+      "venue_abbr": "Sci. Adv.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "diffractive optics",
+        "broadband imaging",
+        "terahertz imaging",
+        "structured materials"
+      ],
+      "url": "https://doi.org/10.1126/sciadv.adg1505",
+      "cited_by_count": 66,
+      "importance": 0.5242,
+      "score_basis": {
+        "topic_overlap": 0.165,
+        "shared_references": 3,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4399072263",
+      "doi": "10.1038/s44287-024-00057-2",
+      "title": "Advances in information processing and biological imaging using flat optics",
+      "authors": [
+        "Xinwei Wang",
+        "Huijie Hao",
+        "Xiaoyuan He",
+        "Peng Xie",
+        "Jian Liu",
+        "Jiubin Tan",
+        "Haoyu Li",
+        "Hao Wang",
+        "Patrice Genevet",
+        "Yu Luo",
+        "Xumin Ding",
+        "Guangwei Hu"
+      ],
+      "year": 2024,
+      "venue": "Nature Reviews Electrical Engineering",
+      "venue_abbr": "Nature Reviews Electrical Engineering",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "flat optics",
+        "metasurfaces",
+        "metamaterials",
+        "optical information processing",
+        "bioimaging",
+        "microscopy",
+        "LiDAR",
+        "virtual and augmented reality"
+      ],
+      "url": "https://doi.org/10.1038/s44287-024-00057-2",
+      "cited_by_count": 106,
+      "importance": 0.5125,
+      "score_basis": {
+        "topic_overlap": 0.117,
+        "shared_references": 4,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3015289839",
+      "doi": "10.1038/s41377-020-0303-2",
+      "title": "Performing optical logic operations by a diffractive neural network",
+      "authors": [
+        "Chao Qian",
+        "Xiao Lin",
+        "Xiaobin Lin",
+        "Jian Xu",
+        "Yang Sun",
+        "Erping Li",
+        "Baile Zhang",
+        "Hongsheng Chen"
+      ],
+      "year": 2020,
+      "venue": "Light: Science & Applications",
+      "venue_abbr": "LSA",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "optical logic gates",
+        "diffractive neural networks",
+        "optical computing",
+        "microwave metasurfaces"
+      ],
+      "url": "https://doi.org/10.1038/s41377-020-0303-2",
+      "cited_by_count": 480,
+      "importance": 0.5018,
+      "score_basis": {
+        "topic_overlap": 0.337,
+        "shared_references": 1,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3215487394",
+      "doi": "10.1364/prj.439036",
+      "title": "Compact logic operator utilizing a single-layer metasurface",
+      "authors": [
+        "Zihan Zhao",
+        "Yue Wang",
+        "Xumin Ding",
+        "Haoyu Li",
+        "Jiahui Fu",
+        "Kuang Zhang",
+        "Shah Nawaz Burokur",
+        "Qun Wu"
+      ],
+      "year": 2022,
+      "venue": "Photonics Research",
+      "venue_abbr": "PR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "single-layer metasurface",
+        "microwave metasurfaces",
+        "fully connected neural network"
+      ],
+      "url": "https://doi.org/10.1364/prj.439036",
+      "cited_by_count": 63,
+      "importance": 0.4923,
+      "score_basis": {
+        "topic_overlap": 0.138,
+        "shared_references": 3,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4380087848",
+      "doi": "10.1002/lpor.202300202",
+      "title": "Diffraction Neural Network for Multi‐Source Information of Arrival Sensing",
+      "authors": [
+        "Min Huang",
+        "Bin Zheng",
+        "Ruichen Li",
+        "Xiaofeng Li",
+        "Yijun Zou",
+        "Tong Cai",
+        "Hongsheng Chen"
+      ],
+      "year": 2023,
+      "venue": "Laser & Photonics Reviews",
+      "venue_abbr": "LPR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "diffractive neural networks",
+        "all-optical signal processing",
+        "beam separation",
+        "earthquake detection",
+        "underwater sensing"
+      ],
+      "url": "https://doi.org/10.1002/lpor.202300202",
+      "cited_by_count": 44,
+      "importance": 0.486,
+      "score_basis": {
+        "topic_overlap": 0.48,
+        "shared_references": 1,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4281744649",
+      "doi": "10.1186/s43593-022-00021-3",
+      "title": "To image, or not to image: class-specific diffractive cameras with all-optical erasure of undesired objects",
+      "authors": [
+        "Bijie Bai",
+        "Yi Luo",
+        "Tianyi Gan",
+        "Jingtian Hu",
+        "Yuhang Li",
+        "Yifan Zhao",
+        "Deniz Mengü",
+        "Mona Jarrahi",
+        "Aydogan Özcan"
+      ],
+      "year": 2022,
+      "venue": "eLight",
+      "venue_abbr": "eLight",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "optical encryption",
+        "terahertz imaging",
+        "handwritten digit recognition",
+        "MNIST"
+      ],
+      "url": "https://doi.org/10.1186/s43593-022-00021-3",
+      "cited_by_count": 100,
+      "importance": 0.4824,
+      "score_basis": {
+        "topic_overlap": 0.294,
+        "shared_references": 1,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4403567289",
+      "doi": "10.1515/nanoph-2024-0423",
+      "title": "A comprehensive review of metasurface‐assisted direction‐of‐arrival estimation",
+      "authors": [
+        "Min Joon Huang",
+        "Ruichen Li",
+        "Yijun Zou",
+        "Bin Zheng",
+        "Chao Qian",
+        "Hui Jin",
+        "Hongsheng Chen"
+      ],
+      "year": 2024,
+      "venue": "Nanophotonics",
+      "venue_abbr": "Nanophotonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "metasurfaces",
+        "direction of arrival estimation",
+        "array signal processing",
+        "subspace methods",
+        "sparse representation",
+        "artificial intelligence",
+        "phased arrays",
+        "hardware implementation"
+      ],
+      "url": "https://doi.org/10.1515/nanoph-2024-0423",
+      "cited_by_count": 36,
+      "importance": 0.4744,
+      "score_basis": {
+        "topic_overlap": 0.054,
+        "shared_references": 5,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4362668254",
+      "doi": "10.1038/s41377-023-01135-0",
+      "title": "Snapshot multispectral imaging using a diffractive optical network",
+      "authors": [
+        "Deniz Mengü",
+        "Anika Tabassum",
+        "Mona Jarrahi",
+        "Aydogan Özcan"
+      ],
+      "year": 2023,
+      "venue": "Light: Science & Applications",
+      "venue_abbr": "LSA",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "snapshot multispectral imaging",
+        "diffractive optical networks",
+        "terahertz imaging"
+      ],
+      "url": "https://doi.org/10.1038/s41377-023-01135-0",
+      "cited_by_count": 145,
+      "importance": 0.4724,
+      "score_basis": {
+        "topic_overlap": 0.205,
+        "shared_references": 2,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4226303479",
+      "doi": "10.1364/oe.463137",
+      "title": "Polarized deep diffractive neural network for sorting, generation, multiplexing, and de-multiplexing of orbital angular momentum modes",
+      "authors": [
+        "Jiaqi Zhang",
+        "Zhiyuan Ye",
+        "Jianhua Yin",
+        "Liying Lang",
+        "Shuming Jiao"
+      ],
+      "year": 2022,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "orbital angular momentum",
+        "OAM mode generation",
+        "optical vortices"
+      ],
+      "url": "https://doi.org/10.1364/oe.463137",
+      "cited_by_count": 56,
+      "importance": 0.4639,
+      "score_basis": {
+        "topic_overlap": 0.275,
+        "shared_references": 2,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4399647572",
+      "doi": "10.1186/s43593-024-00067-5",
+      "title": "Subwavelength imaging using a solid-immersion diffractive optical processor",
+      "authors": [
+        "Jingtian Hu",
+        "Kun Liao",
+        "Niyazi Ulaş Dinç",
+        "Carlo Gigli",
+        "Bijie Bai",
+        "Tianyi Gan",
+        "Xurong Li",
+        "Hanlong Chen",
+        "Xilin Yang",
+        "Yuhang Li",
+        "Çağatay Işıl",
+        "Md Sadman Sakib Rahman",
+        "Jingxi Li",
+        "Xiaoyong Hu",
+        "Mona Jarrahi",
+        "Demetri Psaltis",
+        "Aydogan Özcan"
+      ],
+      "year": 2024,
+      "venue": "eLight",
+      "venue_abbr": "eLight",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "subwavelength imaging",
+        "phase imaging",
+        "amplitude imaging",
+        "terahertz imaging",
+        "deep learning optimization",
+        "diffraction limit",
+        "magnified imaging"
+      ],
+      "url": "https://doi.org/10.1186/s43593-024-00067-5",
+      "cited_by_count": 49,
+      "importance": 0.4517,
+      "score_basis": {
+        "topic_overlap": 0.182,
+        "shared_references": 3,
+        "local_citations": 1
       },
       "role": "reference",
       "reading_url": null,
@@ -443,10 +1004,10 @@
         "meta-atoms"
       ],
       "url": "https://doi.org/10.1109/jsac.2024.3414613",
-      "cited_by_count": 125,
-      "importance": 0.4585,
+      "cited_by_count": 181,
+      "importance": 0.443,
       "score_basis": {
-        "topic_overlap": 0.13,
+        "topic_overlap": 0.096,
         "shared_references": 4,
         "local_citations": 0
       },
@@ -456,106 +1017,37 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W4386156313",
-      "doi": "10.1002/aisy.202300300",
-      "title": "Multispectral Quantitative Phase Imaging Using a Diffractive Optical Network",
+      "id": "W2798701005",
+      "doi": "10.1126/science.aat8084",
+      "title": "All-optical machine learning using diffractive deep neural networks",
       "authors": [
-        "Che‐Yung Shen",
-        "Jingxi Li",
-        "Deniz Mengü",
+        "Xing Lin",
+        "Yair Rivenson",
+        "Nezih Tolga Yardimci",
+        "Muhammed Veli",
+        "Yi Luo",
+        "Mona Jarrahi",
         "Aydogan Özcan"
       ],
-      "year": 2023,
-      "venue": "Advanced Intelligent Systems",
-      "venue_abbr": "Advanced Intelligent Systems",
+      "year": 2018,
+      "venue": "Science",
+      "venue_abbr": "Science",
       "rank_label": "未匹配 CIE 2023",
       "keywords": [
-        "quantitative phase imaging",
-        "multispectral imaging",
-        "diffractive optical networks",
-        "all-optical signal processing",
-        "label-free imaging",
-        "deep learning optimization",
-        "phase retrieval",
-        "Pap smear images",
-        "quantitative phase microscopy"
+        "diffractive deep neural networks",
+        "diffractive optics",
+        "handwritten digit recognition",
+        "optical image analysis",
+        "feature detection",
+        "camera design"
       ],
-      "url": "https://doi.org/10.1002/aisy.202300300",
-      "cited_by_count": 30,
-      "importance": 0.4563,
+      "url": "https://doi.org/10.1126/science.aat8084",
+      "cited_by_count": 3050,
+      "importance": 0.4427,
       "score_basis": {
-        "topic_overlap": 0.192,
-        "shared_references": 3,
-        "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4226303479",
-      "doi": "10.1364/oe.463137",
-      "title": "Polarized deep diffractive neural network for sorting, generation, multiplexing, and de-multiplexing of orbital angular momentum modes",
-      "authors": [
-        "Jiaqi Zhang",
-        "Zhiyuan Ye",
-        "Jianhua Yin",
-        "Liying Lang",
-        "Shuming Jiao"
-      ],
-      "year": 2022,
-      "venue": "Optics Express",
-      "venue_abbr": "OE",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "orbital angular momentum",
-        "OAM mode generation",
-        "optical vortices"
-      ],
-      "url": "https://doi.org/10.1364/oe.463137",
-      "cited_by_count": 49,
-      "importance": 0.4216,
-      "score_basis": {
-        "topic_overlap": 0.292,
-        "shared_references": 1,
-        "local_citations": 2
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W3215487394",
-      "doi": "10.1364/prj.439036",
-      "title": "Compact logic operator utilizing a single-layer metasurface",
-      "authors": [
-        "Zihan Zhao",
-        "Yue Wang",
-        "Xumin Ding",
-        "Haoyu Li",
-        "Jiahui Fu",
-        "Kuang Zhang",
-        "Shah Nawaz Burokur",
-        "Qun Wu"
-      ],
-      "year": 2021,
-      "venue": "Photonics Research",
-      "venue_abbr": "PR",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "single-layer metasurface",
-        "microwave metasurfaces",
-        "fully connected neural network"
-      ],
-      "url": "https://doi.org/10.1364/prj.439036",
-      "cited_by_count": 59,
-      "importance": 0.4064,
-      "score_basis": {
-        "topic_overlap": 0.148,
-        "shared_references": 2,
-        "local_citations": 2
+        "topic_overlap": 0.317,
+        "shared_references": 0,
+        "local_citations": 5
       },
       "role": "reference",
       "reading_url": null,
@@ -587,10 +1079,45 @@
         "optical computing"
       ],
       "url": "https://doi.org/10.1364/prj.8.000046",
-      "cited_by_count": 106,
-      "importance": 0.395,
+      "cited_by_count": 120,
+      "importance": 0.4244,
       "score_basis": {
-        "topic_overlap": 0.233,
+        "topic_overlap": 0.254,
+        "shared_references": 1,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4387951891",
+      "doi": "10.1038/s41467-023-42556-0",
+      "title": "Learning diffractive optical communication around arbitrary opaque occlusions",
+      "authors": [
+        "Md Sadman Sakib Rahman",
+        "Tianyi Gan",
+        "Emir Arda Deger",
+        "Çağatay Işıl",
+        "Mona Jarrahi",
+        "Aydogan Özcan"
+      ],
+      "year": 2023,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "free-space optical communication",
+        "diffractive optical networks",
+        "occlusion avoidance",
+        "terahertz communication"
+      ],
+      "url": "https://doi.org/10.1038/s41467-023-42556-0",
+      "cited_by_count": 46,
+      "importance": 0.3858,
+      "score_basis": {
+        "topic_overlap": 0.213,
         "shared_references": 1,
         "local_citations": 2
       },
@@ -629,10 +1156,10 @@
         "virtual and augmented reality"
       ],
       "url": "https://doi.org/10.1021/acsphotonics.4c01425",
-      "cited_by_count": 6,
-      "importance": 0.3816,
+      "cited_by_count": 11,
+      "importance": 0.3759,
       "score_basis": {
-        "topic_overlap": 0.292,
+        "topic_overlap": 0.28,
         "shared_references": 1,
         "local_citations": 0
       },
@@ -642,36 +1169,51 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W4367308976",
-      "doi": "10.1126/sciadv.adg1505",
-      "title": "Unidirectional imaging using deep learning–designed materials",
+      "id": "W4213428796",
+      "doi": "10.1038/s41467-022-28702-0",
+      "title": "Space-efficient optical computing with an integrated chip diffractive neural network",
       "authors": [
-        "Jingxi Li",
-        "Tianyi Gan",
-        "Yifan Zhao",
-        "Bijie Bai",
-        "Che‐Yung Shen",
-        "Songyu Sun",
-        "Mona Jarrahi",
-        "Aydogan Özcan"
+        "Hanqing Zhu",
+        "Jun Zou",
+        "Hui Zhang",
+        "Yuzhi Shi",
+        "Sihui Luo",
+        "N. Wang",
+        "Hong Nian Cai",
+        "Lingxiao Wan",
+        "Bo Wang",
+        "Xudong Jiang",
+        "Jayne E. Thompson",
+        "Xianshu Luo",
+        "X. H. Zhou",
+        "Limin Xiao",
+        "Weifang Huang",
+        "L. Patrick",
+        "Mile Gu",
+        "L. C. Kwek",
+        "A. Q. Liu"
       ],
-      "year": 2023,
-      "venue": "Science Advances",
-      "venue_abbr": "Sci. Adv.",
+      "year": 2022,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
       "rank_label": "未匹配 CIE 2023",
       "keywords": [
-        "diffractive optics",
-        "broadband imaging",
-        "terahertz imaging",
-        "structured materials"
+        "optical neural networks",
+        "diffractive optical neural networks",
+        "low-power optical computing",
+        "convolution",
+        "Mach-Zehnder interferometer",
+        "energy consumption",
+        "MNIST",
+        "Fashion-MNIST"
       ],
-      "url": "https://doi.org/10.1126/sciadv.adg1505",
-      "cited_by_count": 56,
-      "importance": 0.3779,
+      "url": "https://doi.org/10.1038/s41467-022-28702-0",
+      "cited_by_count": 499,
+      "importance": 0.358,
       "score_basis": {
-        "topic_overlap": 0.151,
+        "topic_overlap": 0.195,
         "shared_references": 1,
-        "local_citations": 3
+        "local_citations": 1
       },
       "role": "reference",
       "reading_url": null,
@@ -704,10 +1246,10 @@
         "array signal processing"
       ],
       "url": "https://doi.org/10.1109/tccn.2024.3360527",
-      "cited_by_count": 125,
-      "importance": 0.3731,
+      "cited_by_count": 169,
+      "importance": 0.3504,
       "score_basis": {
-        "topic_overlap": 0.163,
+        "topic_overlap": 0.112,
         "shared_references": 2,
         "local_citations": 0
       },
@@ -741,10 +1283,10 @@
         "biosensors"
       ],
       "url": "https://doi.org/10.1117/1.ap.6.5.056004",
-      "cited_by_count": 24,
-      "importance": 0.3468,
+      "cited_by_count": 33,
+      "importance": 0.3343,
       "score_basis": {
-        "topic_overlap": 0.326,
+        "topic_overlap": 0.298,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -779,10 +1321,10 @@
         "skip connections"
       ],
       "url": "https://doi.org/10.3389/fmars.2022.1027830",
-      "cited_by_count": 27,
-      "importance": 0.3433,
+      "cited_by_count": 39,
+      "importance": 0.3325,
       "score_basis": {
-        "topic_overlap": 0.096,
+        "topic_overlap": 0.072,
         "shared_references": 2,
         "local_citations": 0
       },
@@ -812,46 +1354,12 @@
         "time series"
       ],
       "url": "https://doi.org/10.1109/tap.1986.1143830",
-      "cited_by_count": 14709,
-      "importance": 0.3399,
+      "cited_by_count": 15992,
+      "importance": 0.3283,
       "score_basis": {
-        "topic_overlap": 0.089,
+        "topic_overlap": 0.063,
         "shared_references": 0,
         "local_citations": 5
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2101658087",
-      "doi": "10.1109/29.57542",
-      "title": "Maximum likelihood methods for direction-of-arrival estimation",
-      "authors": [
-        "Petre Stoica",
-        "K.C. Sharman"
-      ],
-      "year": 1990,
-      "venue": "IEEE Transactions on Acoustics Speech and Signal Processing",
-      "venue_abbr": "IEEE Transactions on Acoustics Speech and Signal Processing",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "direction of arrival estimation",
-        "maximum likelihood estimation",
-        "MUSIC algorithm",
-        "noise subspace",
-        "array signal processing",
-        "computational complexity",
-        "statistical efficiency"
-      ],
-      "url": "https://doi.org/10.1109/29.57542",
-      "cited_by_count": 912,
-      "importance": 0.3382,
-      "score_basis": {
-        "topic_overlap": 0.085,
-        "shared_references": 2,
-        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -882,10 +1390,10 @@
         "array signal processing"
       ],
       "url": "https://doi.org/10.3390/s22145125",
-      "cited_by_count": 64,
-      "importance": 0.3382,
+      "cited_by_count": 83,
+      "importance": 0.3274,
       "score_basis": {
-        "topic_overlap": 0.085,
+        "topic_overlap": 0.061,
         "shared_references": 2,
         "local_citations": 0
       },
@@ -918,10 +1426,10 @@
         "MEM"
       ],
       "url": "https://doi.org/10.1109/29.32276",
-      "cited_by_count": 7305,
-      "importance": 0.3351,
+      "cited_by_count": 8070,
+      "importance": 0.3258,
       "score_basis": {
-        "topic_overlap": 0.078,
+        "topic_overlap": 0.057,
         "shared_references": 0,
         "local_citations": 5
       },
@@ -956,10 +1464,10 @@
         "aperture size"
       ],
       "url": "https://doi.org/10.1109/access.2021.3092529",
-      "cited_by_count": 69,
-      "importance": 0.3337,
+      "cited_by_count": 85,
+      "importance": 0.3251,
       "score_basis": {
-        "topic_overlap": 0.075,
+        "topic_overlap": 0.056,
         "shared_references": 2,
         "local_citations": 0
       },
@@ -969,33 +1477,30 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W2149755721",
-      "doi": "10.1109/29.17564",
-      "title": "MUSIC, maximum likelihood, and Cramer-Rao bound",
+      "id": "W4319985057",
+      "doi": "10.1002/adom.202202538",
+      "title": "Machine Learning Enables Multi‐Degree‐of‐Freedom Reconfigurable Terahertz Holograms with Cascaded Diffractive Optical Elements",
       "authors": [
-        "Petre Stoica",
-        "Arye Nehorai"
+        "Wei Jia",
+        "Dajun Lin",
+        "Berardi Sensale‐Rodriguez"
       ],
-      "year": 1989,
-      "venue": "IEEE Transactions on Acoustics Speech and Signal Processing",
-      "venue_abbr": "IEEE Transactions on Acoustics Speech and Signal Processing",
+      "year": 2023,
+      "venue": "Advanced Optical Materials",
+      "venue_abbr": "Adv. Opt. Mater.",
       "rank_label": "未匹配 CIE 2023",
       "keywords": [
-        "MUSIC algorithm",
-        "maximum likelihood estimation",
-        "Cramer-Rao lower bound",
-        "statistical efficiency",
-        "direction of arrival estimation",
-        "uniform linear array",
-        "array signal processing"
+        "diffractive optical elements",
+        "machine learning design",
+        "3D printing"
       ],
-      "url": "https://doi.org/10.1109/29.17564",
-      "cited_by_count": 2835,
-      "importance": 0.3266,
+      "url": "https://doi.org/10.1002/adom.202202538",
+      "cited_by_count": 29,
+      "importance": 0.322,
       "score_basis": {
-        "topic_overlap": 0.081,
+        "topic_overlap": 0.16,
         "shared_references": 1,
-        "local_citations": 2
+        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -1027,268 +1532,12 @@
         "antenna number"
       ],
       "url": "https://doi.org/10.1155/2021/6392875",
-      "cited_by_count": 64,
-      "importance": 0.3242,
+      "cited_by_count": 93,
+      "importance": 0.3106,
       "score_basis": {
-        "topic_overlap": 0.12,
+        "topic_overlap": 0.09,
         "shared_references": 1,
         "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4319985057",
-      "doi": "10.1002/adom.202202538",
-      "title": "Machine Learning Enables Multi‐Degree‐of‐Freedom Reconfigurable Terahertz Holograms with Cascaded Diffractive Optical Elements",
-      "authors": [
-        "Wei Jia",
-        "Dajun Lin",
-        "Berardi Sensale‐Rodriguez"
-      ],
-      "year": 2023,
-      "venue": "Advanced Optical Materials",
-      "venue_abbr": "Adv. Opt. Mater.",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "diffractive optical elements",
-        "machine learning design",
-        "3D printing"
-      ],
-      "url": "https://doi.org/10.1002/adom.202202538",
-      "cited_by_count": 26,
-      "importance": 0.3158,
-      "score_basis": {
-        "topic_overlap": 0.146,
-        "shared_references": 1,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4403495343",
-      "doi": "10.3390/rs16203856",
-      "title": "DOA Estimation of GNSS Signals Based on Deconvolved Conventional Beamforming",
-      "authors": [
-        "Jian Hui Wu",
-        "Chenglong Li",
-        "Honglei Lin",
-        "Xiaomei Tang",
-        "Feixue Wang"
-      ],
-      "year": 2024,
-      "venue": "Remote Sensing",
-      "venue_abbr": "Remote Sensing",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "direction of arrival estimation",
-        "GNSS signals",
-        "uniform linear array",
-        "multiple signal sources",
-        "translation invariance",
-        "low signal-to-noise ratio",
-        "multipath suppression"
-      ],
-      "url": "https://doi.org/10.3390/rs16203856",
-      "cited_by_count": 4,
-      "importance": 0.2813,
-      "score_basis": {
-        "topic_overlap": 0.07,
-        "shared_references": 1,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W1998435731",
-      "doi": "10.1109/tsp.2014.2354316",
-      "title": "Direction of Arrival Estimation Using Co-Prime Arrays: A Super Resolution Viewpoint",
-      "authors": [
-        "Zhao Tan",
-        "Yonina C. Eldar",
-        "Arye Nehorai"
-      ],
-      "year": 2014,
-      "venue": "IEEE Transactions on Signal Processing",
-      "venue_abbr": "IEEE Transactions on Signal Processing",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "direction of arrival estimation",
-        "coprime array",
-        "non-uniform linear array",
-        "super-resolution",
-        "sparse signal recovery",
-        "degrees of freedom",
-        "source number detection",
-        "second-order statistics",
-        "array signal processing"
-      ],
-      "url": "https://doi.org/10.1109/tsp.2014.2354316",
-      "cited_by_count": 303,
-      "importance": 0.2783,
-      "score_basis": {
-        "topic_overlap": 0.063,
-        "shared_references": 1,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4311802612",
-      "doi": "10.1364/oe.478492",
-      "title": "Real-time wavefront correction using diffractive optical networks",
-      "authors": [
-        "Xiu-Shan Pan",
-        "Heng Zuo",
-        "Hua Bai",
-        "Zhixu Wu",
-        "Xiangqun Cui"
-      ],
-      "year": 2022,
-      "venue": "Optics Express",
-      "venue_abbr": "OE",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "diffractive optical networks",
-        "deep learning",
-        "adaptive optics",
-        "Strehl ratio",
-        "astronomical imaging"
-      ],
-      "url": "https://doi.org/10.1364/oe.478492",
-      "cited_by_count": 25,
-      "importance": 0.2779,
-      "score_basis": {
-        "topic_overlap": 0.062,
-        "shared_references": 1,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W3213736386",
-      "doi": "10.1016/j.carbon.2021.11.010",
-      "title": "Fast-printed, large-area and low-cost terahertz metasurface using laser-induced graphene",
-      "authors": [
-        "Zongyuan Wang",
-        "Guocui Wang",
-        "Bin Hu",
-        "Weiguang Liu",
-        "Jianzhou Huang",
-        "Chenjie Xiong",
-        "Yan Zhang",
-        "Juan Liu",
-        "Yongtian Wang"
-      ],
-      "year": 2021,
-      "venue": "Carbon",
-      "venue_abbr": "Carbon",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "terahertz metasurfaces",
-        "laser-induced graphene",
-        "terahertz modulation",
-        "scanning mirror",
-        "nanosecond laser",
-        "low-cost fabrication",
-        "graphene conductivity"
-      ],
-      "url": "https://doi.org/10.1016/j.carbon.2021.11.010",
-      "cited_by_count": 41,
-      "importance": 0.2725,
-      "score_basis": {
-        "topic_overlap": 0.117,
-        "shared_references": 0,
-        "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4367672494",
-      "doi": "10.1364/prj.491562",
-      "title": "BICs-enhanced active terahertz wavefront modulator enabled by laser-cut graphene ribbons",
-      "authors": [
-        "Jianzhou Huang",
-        "Bin Hu",
-        "Guocui Wang",
-        "Zongyuan Wang",
-        "Jinlong Li",
-        "Juan Liu",
-        "Yan Zhang"
-      ],
-      "year": 2023,
-      "venue": "Photonics Research",
-      "venue_abbr": "PR",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "terahertz metasurfaces",
-        "graphene nanoribbons",
-        "laser cutting",
-        "quasi-bound states in the continuum",
-        "graphene chemical potential",
-        "tunable focal length"
-      ],
-      "url": "https://doi.org/10.1364/prj.491562",
-      "cited_by_count": 30,
-      "importance": 0.2725,
-      "score_basis": {
-        "topic_overlap": 0.117,
-        "shared_references": 0,
-        "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4413295131",
-      "doi": "10.34133/research.0882",
-      "title": "Topological and Reconfigurable Terahertz Metadevices",
-      "authors": [
-        "Zihan Zhao",
-        "Hongwei Wang",
-        "Guangwei Hu",
-        "Andrea Alù"
-      ],
-      "year": 2025,
-      "venue": "Research",
-      "venue_abbr": "Research",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "topological photonics",
-        "reconfigurable metasurface",
-        "terahertz waveguiding",
-        "backscattering suppression",
-        "liquid crystal metasurface",
-        "phase change materials",
-        "6G communication",
-        "photonic integrated circuits"
-      ],
-      "url": "https://doi.org/10.34133/research.0882",
-      "cited_by_count": 41,
-      "importance": 0.2525,
-      "score_basis": {
-        "topic_overlap": 0.117,
-        "shared_references": 0,
-        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -1320,165 +1569,16 @@
         "band-stop filter",
         "edge enhancement",
         "optical computing",
-        "low-cost fabrication"
+        "miniaturization",
+        "optical microscopy",
+        "machine vision"
       ],
       "url": "https://doi.org/10.1002/lpor.202501847",
-      "cited_by_count": 7,
-      "importance": 0.2525,
+      "cited_by_count": 12,
+      "importance": 0.3102,
       "score_basis": {
-        "topic_overlap": 0.117,
-        "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2084055929",
-      "doi": "10.1109/iccw.2013.6649205",
-      "title": "Direction of arrival estimation with arbitrary virtual antenna arrays using low cost inertial measurement units",
-      "authors": [
-        "Muhammad Atif Yaqoob",
-        "Fredrik Tufvesson",
-        "Anders Mannesson",
-        "Bo Bernhardsson"
-      ],
-      "year": 2013,
-      "venue": "IEEE International Conference on Communications workshops",
-      "venue_abbr": "IEEE International Conference on Communications workshops",
-      "rank_label": "不适用期刊等级",
-      "keywords": [
-        "direction of arrival estimation",
-        "virtual antenna array",
-        "inertial measurement unit",
-        "dead reckoning",
-        "SAGE algorithm",
-        "MEMS sensors",
-        "indoor positioning",
-        "low-cost receivers"
-      ],
-      "url": "https://doi.org/10.1109/iccw.2013.6649205",
-      "cited_by_count": 21,
-      "importance": 0.2303,
-      "score_basis": {
-        "topic_overlap": 0.067,
-        "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W3005863531",
-      "doi": "10.1016/j.comnet.2020.107148",
-      "title": "A compilation of UAV applications for precision agriculture",
-      "authors": [
-        "Panagiotis I. Radoglou Grammatikis",
-        "Panagiotis G. Sarigiannidis",
-        "Θωμάς Λάγκας",
-        "Ioannis D. Moscholios"
-      ],
-      "year": 2020,
-      "venue": "Computer Networks",
-      "venue_abbr": "Computer Networks",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "unmanned aerial vehicles",
-        "precision agriculture",
-        "soil mapping",
-        "GPS",
-        "geographic information systems",
-        "Internet of Things",
-        "wireless sensor networks",
-        "UAV payload",
-        "agrochemical application",
-        "climate change and agriculture"
-      ],
-      "url": "https://doi.org/10.1016/j.comnet.2020.107148",
-      "cited_by_count": 963,
-      "importance": 0.2091,
-      "score_basis": {
-        "topic_overlap": 0.02,
-        "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2963351448",
-      "doi": "10.1109/iccv.2017.324",
-      "title": "Focal Loss for Dense Object Detection",
-      "authors": [
-        "Tsung-Yi Lin",
-        "Priya Goyal",
-        "Ross Girshick",
-        "Kaiming He",
-        "Piotr Dollár"
-      ],
-      "year": 2017,
-      "venue": "IEEE International Conference on Computer Vision (ICCV)",
-      "venue_abbr": "IEEE International Conference on Computer Vision (ICCV)",
-      "rank_label": "不适用期刊等级",
-      "keywords": [
-        "focal loss",
-        "dense object detection",
-        "class imbalance",
-        "foreground-background imbalance",
-        "one-stage object detectors",
-        "RetinaNet",
-        "cross-entropy loss",
-        "hard example mining",
-        "loss function design"
-      ],
-      "url": "https://doi.org/10.1109/iccv.2017.324",
-      "cited_by_count": 30260,
-      "importance": 0.2,
-      "score_basis": {
-        "topic_overlap": 0.0,
-        "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2983056308",
-      "doi": "10.3390/info10110349",
-      "title": "A Review on UAV-Based Applications for Precision Agriculture",
-      "authors": [
-        "Dimosthenis C. Tsouros",
-        "Stamatia Bibi",
-        "Panagiotis G. Sarigiannidis"
-      ],
-      "year": 2019,
-      "venue": "Information",
-      "venue_abbr": "Information",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "unmanned aerial vehicles",
-        "precision agriculture",
-        "smart agriculture",
-        "Internet of Things",
-        "crop management",
-        "aerial imagery",
-        "image processing",
-        "data acquisition"
-      ],
-      "url": "https://doi.org/10.3390/info10110349",
-      "cited_by_count": 1233,
-      "importance": 0.2,
-      "score_basis": {
-        "topic_overlap": 0.0,
-        "shared_references": 0,
+        "topic_overlap": 0.134,
+        "shared_references": 1,
         "local_citations": 0
       },
       "role": "reference",
@@ -1489,52 +1589,22 @@
   ],
   "edges": [
     {
-      "from": "W1998435731",
-      "to": "W2113638573",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W1998435731"
-        }
-      ]
-    },
-    {
-      "from": "W2101658087",
-      "to": "W2113638573",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W2101658087"
-        }
-      ]
-    },
-    {
-      "from": "W2101658087",
-      "to": "W2149755721",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W2101658087"
-        }
-      ]
-    },
-    {
-      "from": "W2149755721",
-      "to": "W2113638573",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W2149755721"
-        }
-      ]
-    },
-    {
       "from": "W2975079120",
       "to": "W2798701005",
       "sources": [
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W2975079120"
+        }
+      ]
+    },
+    {
+      "from": "W3015289839",
+      "to": "W2798701005",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3015289839"
         }
       ]
     },
@@ -1589,12 +1659,52 @@
       ]
     },
     {
+      "from": "W3215487394",
+      "to": "W3015289839",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3215487394"
+        }
+      ]
+    },
+    {
+      "from": "W4213428796",
+      "to": "W2798701005",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4213428796"
+        }
+      ]
+    },
+    {
       "from": "W4226303479",
       "to": "W2798701005",
       "sources": [
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W4226303479"
+        }
+      ]
+    },
+    {
+      "from": "W4226303479",
+      "to": "W3015289839",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4226303479"
+        }
+      ]
+    },
+    {
+      "from": "W4281744649",
+      "to": "W2798701005",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4281744649"
         }
       ]
     },
@@ -1615,6 +1725,46 @@
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W4285011376"
+        }
+      ]
+    },
+    {
+      "from": "W4285090088",
+      "to": "W2798701005",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4285090088"
+        }
+      ]
+    },
+    {
+      "from": "W4285090088",
+      "to": "W2975079120",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4285090088"
+        }
+      ]
+    },
+    {
+      "from": "W4285090088",
+      "to": "W3015289839",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4285090088"
+        }
+      ]
+    },
+    {
+      "from": "W4285090088",
+      "to": "W3215487394",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4285090088"
         }
       ]
     },
@@ -1639,6 +1789,16 @@
       ]
     },
     {
+      "from": "W4296918426",
+      "to": "W3015289839",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4296918426"
+        }
+      ]
+    },
+    {
       "from": "W4308878366",
       "to": "W2113638573",
       "sources": [
@@ -1655,16 +1815,6 @@
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W4308878366"
-        }
-      ]
-    },
-    {
-      "from": "W4311802612",
-      "to": "W2798701005",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W4311802612"
         }
       ]
     },
@@ -1690,6 +1840,16 @@
     },
     {
       "from": "W4321499159",
+      "to": "W3015289839",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4321499159"
+        }
+      ]
+    },
+    {
+      "from": "W4321499159",
       "to": "W4226303479",
       "sources": [
         {
@@ -1699,8 +1859,108 @@
       ]
     },
     {
+      "from": "W4321499159",
+      "to": "W4281744649",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4321499159"
+        }
+      ]
+    },
+    {
+      "from": "W4323805727",
+      "to": "W2798701005",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4323805727"
+        }
+      ]
+    },
+    {
+      "from": "W4323805727",
+      "to": "W3015289839",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4323805727"
+        }
+      ]
+    },
+    {
+      "from": "W4323805727",
+      "to": "W4213428796",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4323805727"
+        }
+      ]
+    },
+    {
+      "from": "W4323805727",
+      "to": "W4281744649",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4323805727"
+        }
+      ]
+    },
+    {
+      "from": "W4362668254",
+      "to": "W2798701005",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4362668254"
+        }
+      ]
+    },
+    {
+      "from": "W4362668254",
+      "to": "W4281744649",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4362668254"
+        }
+      ]
+    },
+    {
       "from": "W4367060252",
       "to": "W2798701005",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4367060252"
+        }
+      ]
+    },
+    {
+      "from": "W4367060252",
+      "to": "W3015289839",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4367060252"
+        }
+      ]
+    },
+    {
+      "from": "W4367060252",
+      "to": "W4281744649",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4367060252"
+        }
+      ]
+    },
+    {
+      "from": "W4367060252",
+      "to": "W4362668254",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -1721,6 +1981,26 @@
     {
       "from": "W4367308976",
       "to": "W2798701005",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4367308976"
+        }
+      ]
+    },
+    {
+      "from": "W4367308976",
+      "to": "W3015289839",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4367308976"
+        }
+      ]
+    },
+    {
+      "from": "W4367308976",
+      "to": "W4281744649",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -1750,6 +2030,26 @@
     },
     {
       "from": "W4386156313",
+      "to": "W4281744649",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4386156313"
+        }
+      ]
+    },
+    {
+      "from": "W4386156313",
+      "to": "W4362668254",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4386156313"
+        }
+      ]
+    },
+    {
+      "from": "W4386156313",
       "to": "W4367060252",
       "sources": [
         {
@@ -1769,8 +2069,38 @@
       ]
     },
     {
+      "from": "W4387951891",
+      "to": "W2798701005",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387951891"
+        }
+      ]
+    },
+    {
       "from": "W4389172562",
       "to": "W2798701005",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4389172562"
+        }
+      ]
+    },
+    {
+      "from": "W4389172562",
+      "to": "W3015289839",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4389172562"
+        }
+      ]
+    },
+    {
+      "from": "W4389172562",
+      "to": "W4285090088",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -1795,6 +2125,76 @@
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W4391407019"
+        }
+      ]
+    },
+    {
+      "from": "W4391421128",
+      "to": "W2798701005",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391421128"
+        }
+      ]
+    },
+    {
+      "from": "W4391421128",
+      "to": "W3015289839",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391421128"
+        }
+      ]
+    },
+    {
+      "from": "W4391421128",
+      "to": "W4281744649",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391421128"
+        }
+      ]
+    },
+    {
+      "from": "W4391421128",
+      "to": "W4367060252",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391421128"
+        }
+      ]
+    },
+    {
+      "from": "W4391421128",
+      "to": "W4367308976",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391421128"
+        }
+      ]
+    },
+    {
+      "from": "W4391421128",
+      "to": "W4386156313",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391421128"
+        }
+      ]
+    },
+    {
+      "from": "W4391421128",
+      "to": "W4387951891",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391421128"
         }
       ]
     },
@@ -1850,7 +2250,27 @@
     },
     {
       "from": "W4393228534",
+      "to": "W3015289839",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4393228534"
+        }
+      ]
+    },
+    {
+      "from": "W4393228534",
       "to": "W3215487394",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4393228534"
+        }
+      ]
+    },
+    {
+      "from": "W4393228534",
+      "to": "W4285090088",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -1865,6 +2285,76 @@
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W4393228534"
+        }
+      ]
+    },
+    {
+      "from": "W4399072263",
+      "to": "W2798701005",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4399072263"
+        }
+      ]
+    },
+    {
+      "from": "W4399072263",
+      "to": "W3215487394",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4399072263"
+        }
+      ]
+    },
+    {
+      "from": "W4399072263",
+      "to": "W4285090088",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4399072263"
+        }
+      ]
+    },
+    {
+      "from": "W4399072263",
+      "to": "W4389172562",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4399072263"
+        }
+      ]
+    },
+    {
+      "from": "W4399647572",
+      "to": "W2798701005",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4399647572"
+        }
+      ]
+    },
+    {
+      "from": "W4399647572",
+      "to": "W4386156313",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4399647572"
+        }
+      ]
+    },
+    {
+      "from": "W4399647572",
+      "to": "W4391421128",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4399647572"
         }
       ]
     },
@@ -1890,16 +2380,6 @@
     },
     {
       "from": "W4399666068",
-      "to": "W2149755721",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W4399666068"
-        }
-      ]
-    },
-    {
-      "from": "W4399666068",
       "to": "W2798701005",
       "sources": [
         {
@@ -1920,7 +2400,7 @@
     },
     {
       "from": "W4400425814",
-      "to": "W3213736386",
+      "to": "W3015289839",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -1950,6 +2430,16 @@
     },
     {
       "from": "W4400425814",
+      "to": "W4362668254",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4400425814"
+        }
+      ]
+    },
+    {
+      "from": "W4400425814",
       "to": "W4367060252",
       "sources": [
         {
@@ -1960,7 +2450,7 @@
     },
     {
       "from": "W4400425814",
-      "to": "W4367672494",
+      "to": "W4387951891",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -1979,6 +2469,46 @@
       ]
     },
     {
+      "from": "W4400425814",
+      "to": "W4391421128",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4400425814"
+        }
+      ]
+    },
+    {
+      "from": "W4400425814",
+      "to": "W4399647572",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4400425814"
+        }
+      ]
+    },
+    {
+      "from": "W4400503389",
+      "to": "W2113638573",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4400503389"
+        }
+      ]
+    },
+    {
+      "from": "W4400503389",
+      "to": "W2798701005",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4400503389"
+        }
+      ]
+    },
+    {
       "from": "W4402763527",
       "to": "W2798701005",
       "sources": [
@@ -1989,12 +2519,142 @@
       ]
     },
     {
-      "from": "W4403495343",
-      "to": "W3199965690",
+      "from": "W4403567289",
+      "to": "W3015289839",
       "sources": [
         {
           "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W4403495343"
+          "url": "https://api.openalex.org/works/W4403567289"
+        }
+      ]
+    },
+    {
+      "from": "W4403567289",
+      "to": "W4285090088",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4403567289"
+        }
+      ]
+    },
+    {
+      "from": "W4403567289",
+      "to": "W4323805727",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4403567289"
+        }
+      ]
+    },
+    {
+      "from": "W4403567289",
+      "to": "W4380087848",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4403567289"
+        }
+      ]
+    },
+    {
+      "from": "W4403567289",
+      "to": "W4391421128",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4403567289"
+        }
+      ]
+    },
+    {
+      "from": "W4410359435",
+      "to": "W2798701005",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410359435"
+        }
+      ]
+    },
+    {
+      "from": "W4410359435",
+      "to": "W4285090088",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410359435"
+        }
+      ]
+    },
+    {
+      "from": "W4410359435",
+      "to": "W4362668254",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410359435"
+        }
+      ]
+    },
+    {
+      "from": "W4410359435",
+      "to": "W4367308976",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410359435"
+        }
+      ]
+    },
+    {
+      "from": "W4410359435",
+      "to": "W4389172562",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410359435"
+        }
+      ]
+    },
+    {
+      "from": "W4410359435",
+      "to": "W4391421128",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410359435"
+        }
+      ]
+    },
+    {
+      "from": "W4410359435",
+      "to": "W4399072263",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410359435"
+        }
+      ]
+    },
+    {
+      "from": "W4410359435",
+      "to": "W4400503389",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410359435"
+        }
+      ]
+    },
+    {
+      "from": "W4414658939",
+      "to": "W4399072263",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4414658939"
         }
       ]
     },
@@ -2010,7 +2670,27 @@
     },
     {
       "from": "W4417416362",
+      "to": "W4285090088",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4417416362"
+        }
+      ]
+    },
+    {
+      "from": "W4417416362",
       "to": "W4296918426",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4417416362"
+        }
+      ]
+    },
+    {
+      "from": "W4417416362",
+      "to": "W4323805727",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2039,32 +2719,12 @@
       ]
     },
     {
-      "from": "W7223176897",
-      "to": "W1998435731",
+      "from": "W4417416362",
+      "to": "W4391421128",
       "sources": [
         {
           "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W7223176897"
-        }
-      ]
-    },
-    {
-      "from": "W7223176897",
-      "to": "W2084055929",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W7223176897"
-        }
-      ]
-    },
-    {
-      "from": "W7223176897",
-      "to": "W2101658087",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W7223176897"
+          "url": "https://api.openalex.org/works/W4417416362"
         }
       ]
     },
@@ -2090,27 +2750,7 @@
     },
     {
       "from": "W7223176897",
-      "to": "W2149755721",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W7223176897"
-        }
-      ]
-    },
-    {
-      "from": "W7223176897",
       "to": "W2798701005",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W7223176897"
-        }
-      ]
-    },
-    {
-      "from": "W7223176897",
-      "to": "W2963351448",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2130,17 +2770,7 @@
     },
     {
       "from": "W7223176897",
-      "to": "W2983056308",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W7223176897"
-        }
-      ]
-    },
-    {
-      "from": "W7223176897",
-      "to": "W3005863531",
+      "to": "W3015289839",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2170,7 +2800,7 @@
     },
     {
       "from": "W7223176897",
-      "to": "W3213736386",
+      "to": "W3215487394",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2180,7 +2810,7 @@
     },
     {
       "from": "W7223176897",
-      "to": "W3215487394",
+      "to": "W4213428796",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2200,7 +2830,27 @@
     },
     {
       "from": "W7223176897",
+      "to": "W4281744649",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7223176897"
+        }
+      ]
+    },
+    {
+      "from": "W7223176897",
       "to": "W4285011376",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7223176897"
+        }
+      ]
+    },
+    {
+      "from": "W7223176897",
+      "to": "W4285090088",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2230,16 +2880,6 @@
     },
     {
       "from": "W7223176897",
-      "to": "W4311802612",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W7223176897"
-        }
-      ]
-    },
-    {
-      "from": "W7223176897",
       "to": "W4319985057",
       "sources": [
         {
@@ -2251,6 +2891,26 @@
     {
       "from": "W7223176897",
       "to": "W4321499159",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7223176897"
+        }
+      ]
+    },
+    {
+      "from": "W7223176897",
+      "to": "W4323805727",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7223176897"
+        }
+      ]
+    },
+    {
+      "from": "W7223176897",
+      "to": "W4362668254",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2280,16 +2940,6 @@
     },
     {
       "from": "W7223176897",
-      "to": "W4367672494",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W7223176897"
-        }
-      ]
-    },
-    {
-      "from": "W7223176897",
       "to": "W4380087848",
       "sources": [
         {
@@ -2301,6 +2951,16 @@
     {
       "from": "W7223176897",
       "to": "W4386156313",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7223176897"
+        }
+      ]
+    },
+    {
+      "from": "W7223176897",
+      "to": "W4387951891",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2330,6 +2990,16 @@
     },
     {
       "from": "W7223176897",
+      "to": "W4391421128",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7223176897"
+        }
+      ]
+    },
+    {
+      "from": "W7223176897",
       "to": "W4392364868",
       "sources": [
         {
@@ -2341,6 +3011,26 @@
     {
       "from": "W7223176897",
       "to": "W4393228534",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7223176897"
+        }
+      ]
+    },
+    {
+      "from": "W7223176897",
+      "to": "W4399072263",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7223176897"
+        }
+      ]
+    },
+    {
+      "from": "W7223176897",
+      "to": "W4399647572",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2370,6 +3060,16 @@
     },
     {
       "from": "W7223176897",
+      "to": "W4400503389",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7223176897"
+        }
+      ]
+    },
+    {
+      "from": "W7223176897",
       "to": "W4402763527",
       "sources": [
         {
@@ -2390,7 +3090,7 @@
     },
     {
       "from": "W7223176897",
-      "to": "W4403495343",
+      "to": "W4403567289",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2400,7 +3100,7 @@
     },
     {
       "from": "W7223176897",
-      "to": "W4413295131",
+      "to": "W4410359435",
       "sources": [
         {
           "provider": "OpenAlex",

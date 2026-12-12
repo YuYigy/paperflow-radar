@@ -3,16 +3,16 @@
   "record_id": "9bffd7f2-baa8-47b3-9f10-3c1e79641288",
   "root": "W7223182852",
   "status": "ok",
-  "checked_at": "2026-10-23T00:49:41.298695+00:00",
+  "checked_at": "2026-12-12T00:42:58.096390+00:00",
   "coverage": {
-    "references_found": 71,
-    "citing_found": 0,
+    "references_found": 98,
+    "citing_found": 1,
     "reference_limit": 100,
     "citing_limit": 30,
     "display_limit": 41,
-    "references_status": "ok",
+    "references_status": "partial",
     "citing_status": "ok",
-    "candidates_resolved": 71,
+    "candidates_resolved": 97,
     "displayed": 40
   },
   "issues": [],
@@ -34,9 +34,22 @@
       "venue": "ACS Photonics",
       "venue_abbr": "ACS Photonics",
       "rank_label": "CIE T1 · 2023",
-      "keywords": [],
+      "keywords": [
+        "benchmarking framework",
+        "effective number of bits",
+        "spurious-free dynamic range",
+        "integral nonlinearity",
+        "differential nonlinearity",
+        "silicon photonics",
+        "lithium niobate",
+        "indium phosphide",
+        "plasmonics",
+        "microwave photonics",
+        "arbitrary waveform generation",
+        "timing jitter"
+      ],
       "url": "https://doi.org/10.1021/acsphotonics.6c01723",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "importance": 1,
       "score_basis": {},
       "role": "root",
@@ -68,44 +81,12 @@
         "optical transmission"
       ],
       "url": "https://doi.org/10.1364/ol.39.005736",
-      "cited_by_count": 27,
+      "cited_by_count": 28,
       "importance": 0.6816,
       "score_basis": {
         "topic_overlap": 0.292,
         "shared_references": 5,
         "local_citations": 5
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4223989054",
-      "doi": "10.1364/ao.458295",
-      "title": "Noise analysis of photonic digital-to-analog converters",
-      "authors": [
-        "Jiading Li",
-        "Xiaoxiao Xue",
-        "Shangyuan Li",
-        "Xiaoping Zheng"
-      ],
-      "year": 2022,
-      "venue": "Applied Optics",
-      "venue_abbr": "AO",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "signal-to-noise ratio",
-        "effective number of bits",
-        "balanced detection"
-      ],
-      "url": "https://doi.org/10.1364/ao.458295",
-      "cited_by_count": 6,
-      "importance": 0.6638,
-      "score_basis": {
-        "topic_overlap": 0.386,
-        "shared_references": 8,
-        "local_citations": 2
       },
       "role": "reference",
       "reading_url": null,
@@ -138,11 +119,142 @@
         "high-speed sampling"
       ],
       "url": "https://doi.org/10.1364/ol.500668",
-      "cited_by_count": 11,
-      "importance": 0.6362,
+      "cited_by_count": 12,
+      "importance": 0.6705,
+      "score_basis": {
+        "topic_overlap": 0.268,
+        "shared_references": 11,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4223989054",
+      "doi": "10.1364/ao.458295",
+      "title": "Noise analysis of photonic digital-to-analog converters",
+      "authors": [
+        "Jiading Li",
+        "Xiaoxiao Xue",
+        "Shangyuan Li",
+        "Xiaoping Zheng"
+      ],
+      "year": 2022,
+      "venue": "Applied Optics",
+      "venue_abbr": "AO",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "signal-to-noise ratio",
+        "effective number of bits",
+        "balanced detection"
+      ],
+      "url": "https://doi.org/10.1364/ao.458295",
+      "cited_by_count": 6,
+      "importance": 0.6489,
+      "score_basis": {
+        "topic_overlap": 0.353,
+        "shared_references": 9,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2793939640",
+      "doi": "10.1109/jphot.2018.2818126",
+      "title": "Experimental Study on a 4-b Serial Optical Digital to Analog Convertor",
+      "authors": [
+        "Tianhang Zhang",
+        "Qi Qiu",
+        "Zhiqiang Fan",
+        "Jun Su",
+        "Mingzhu Xu"
+      ],
+      "year": 2018,
+      "venue": "IEEE Photonics Journal",
+      "venue_abbr": "IEEE Photon. J.",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "fiber dispersion",
+        "wavelength multiplexing",
+        "linear transfer function",
+        "effective number of bits"
+      ],
+      "url": "https://doi.org/10.1109/jphot.2018.2818126",
+      "cited_by_count": 22,
+      "importance": 0.6365,
       "score_basis": {
         "topic_overlap": 0.192,
-        "shared_references": 10,
+        "shared_references": 7,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4292260721",
+      "doi": "10.1109/jlt.2022.3199559",
+      "title": "Photocurrent-Summation-Based High-Speed Integrated Photonic Digital-to-Analog Converter",
+      "authors": [
+        "Shivangi Chugh",
+        "Shalabh Gupta"
+      ],
+      "year": 2022,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "integrated photonics",
+        "optical signal generation"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2022.3199559",
+      "cited_by_count": 6,
+      "importance": 0.6325,
+      "score_basis": {
+        "topic_overlap": 0.317,
+        "shared_references": 5,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2988967704",
+      "doi": "10.1002/adpr.202000033",
+      "title": "Electronic Bottleneck Suppression in Next‐Generation Networks with Integrated Photonic Digital‐to‐Analog Converters",
+      "authors": [
+        "Jiawei Meng",
+        "Mario Miscuglio",
+        "Jonathan George",
+        "Aydin Babakhani",
+        "Volker J. Sorger"
+      ],
+      "year": 2020,
+      "venue": "Advanced Photonics Research",
+      "venue_abbr": "Advanced Photonics Research",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "sampling efficiency",
+        "8-bit DAC",
+        "high sampling rate",
+        "next generation networks",
+        "data center interconnects",
+        "optical signal processing"
+      ],
+      "url": "https://doi.org/10.1002/adpr.202000033",
+      "cited_by_count": 49,
+      "importance": 0.6323,
+      "score_basis": {
+        "topic_overlap": 0.183,
+        "shared_references": 5,
         "local_citations": 5
       },
       "role": "reference",
@@ -174,11 +286,11 @@
         "high-speed data conversion"
       ],
       "url": "https://doi.org/10.3390/photonics11020112",
-      "cited_by_count": 9,
-      "importance": 0.6335,
+      "cited_by_count": 14,
+      "importance": 0.6168,
       "score_basis": {
-        "topic_overlap": 0.363,
-        "shared_references": 9,
+        "topic_overlap": 0.326,
+        "shared_references": 11,
         "local_citations": 1
       },
       "role": "reference",
@@ -187,165 +299,37 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W2793939640",
-      "doi": "10.1109/jphot.2018.2818126",
-      "title": "Experimental Study on a 4-b Serial Optical Digital to Analog Convertor",
+      "id": "W2520336577",
+      "doi": "10.1016/j.optcom.2016.08.083",
+      "title": "Experimental demonstration of arbitrary waveform generation by a 4-bit photonic digital-to-analog converter",
       "authors": [
-        "Tianhang Zhang",
-        "Qi Qiu",
-        "Zhiqiang Fan",
-        "Jun Su",
-        "Mingzhu Xu"
+        "Bindong Gao",
+        "Fangzheng Zhang",
+        "Shilong Pan"
       ],
-      "year": 2018,
-      "venue": "IEEE Photonics Journal",
-      "venue_abbr": "IEEE Photon. J.",
-      "rank_label": "CIE T2 · 2023",
+      "year": 2016,
+      "venue": "Optics Communications",
+      "venue_abbr": "Opt. Commun.",
+      "rank_label": "未匹配 CIE 2023",
       "keywords": [
+        "arbitrary waveform generation",
+        "optical pulse trains",
+        "phase modulation",
         "fiber dispersion",
-        "wavelength multiplexing",
-        "linear transfer function",
-        "effective number of bits"
+        "on-off keying",
+        "dispersion compensation",
+        "optical-to-electronic conversion",
+        "low-pass filtering",
+        "effective number of bits",
+        "high-speed data conversion"
       ],
-      "url": "https://doi.org/10.1109/jphot.2018.2818126",
-      "cited_by_count": 19,
-      "importance": 0.6291,
+      "url": "https://doi.org/10.1016/j.optcom.2016.08.083",
+      "cited_by_count": 22,
+      "importance": 0.6022,
       "score_basis": {
-        "topic_overlap": 0.176,
-        "shared_references": 6,
-        "local_citations": 5
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4292260721",
-      "doi": "10.1109/jlt.2022.3199559",
-      "title": "Photocurrent-Summation-Based High-Speed Integrated Photonic Digital-to-Analog Converter",
-      "authors": [
-        "Shivangi Chugh",
-        "Shalabh Gupta"
-      ],
-      "year": 2022,
-      "venue": "Journal of Lightwave Technology",
-      "venue_abbr": "JLT",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "integrated photonics",
-        "optical signal generation"
-      ],
-      "url": "https://doi.org/10.1109/jlt.2022.3199559",
-      "cited_by_count": 4,
-      "importance": 0.6266,
-      "score_basis": {
-        "topic_overlap": 0.348,
-        "shared_references": 5,
-        "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2988967704",
-      "doi": "10.1002/adpr.202000033",
-      "title": "Electronic Bottleneck Suppression in Next‐Generation Networks with Integrated Photonic Digital‐to‐Analog Converters",
-      "authors": [
-        "Jiawei Meng",
-        "Mario Miscuglio",
-        "Jonathan K. George",
-        "Aydin Babakhani",
-        "Volker J. Sorger"
-      ],
-      "year": 2020,
-      "venue": "Advanced Photonics Research",
-      "venue_abbr": "Advanced Photonics Research",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "sampling efficiency",
-        "8-bit DAC",
-        "high sampling rate",
-        "next generation networks",
-        "data center interconnects",
-        "optical signal processing"
-      ],
-      "url": "https://doi.org/10.1002/adpr.202000033",
-      "cited_by_count": 42,
-      "importance": 0.5975,
-      "score_basis": {
-        "topic_overlap": 0.217,
+        "topic_overlap": 0.227,
         "shared_references": 4,
         "local_citations": 5
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2149678501",
-      "doi": "10.1109/lpt.2008.2007502",
-      "title": "Photonic Digital-to-Analog Converter Based on Summing of Serial Weighted Multiwavelength Pulses",
-      "authors": [
-        "Yue Peng",
-        "Hongming Zhang",
-        "Yuancheng Zhang",
-        "Minyu Yao"
-      ],
-      "year": 2008,
-      "venue": "IEEE Photonics Technology Letters",
-      "venue_abbr": "PTL",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "chromatic dispersion",
-        "electro-optic modulator",
-        "high sampling rate",
-        "analog-to-digital conversion"
-      ],
-      "url": "https://doi.org/10.1109/lpt.2008.2007502",
-      "cited_by_count": 44,
-      "importance": 0.5907,
-      "score_basis": {
-        "topic_overlap": 0.201,
-        "shared_references": 4,
-        "local_citations": 5
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4383878030",
-      "doi": "10.1049/ote2.12099",
-      "title": "An optical digital‐to‐analog converter with a built‐in intensity converter consisting of silicon waveguide",
-      "authors": [
-        "Yohei Aikawa",
-        "Hiroyuki Uenohara"
-      ],
-      "year": 2023,
-      "venue": "IET Optoelectronics",
-      "venue_abbr": "IET Optoelectronics",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "silicon waveguides",
-        "delay-line interferometer",
-        "BPSK",
-        "QPSK",
-        "integrated photonics",
-        "10 Gb/s",
-        "low power consumption"
-      ],
-      "url": "https://doi.org/10.1049/ote2.12099",
-      "cited_by_count": 1,
-      "importance": 0.5784,
-      "score_basis": {
-        "topic_overlap": 0.285,
-        "shared_references": 8,
-        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -379,12 +363,12 @@
         "high-speed optical transmission"
       ],
       "url": "https://doi.org/10.1109/lpt.2014.2346958",
-      "cited_by_count": 18,
-      "importance": 0.5675,
+      "cited_by_count": 19,
+      "importance": 0.5894,
       "score_basis": {
-        "topic_overlap": 0.283,
+        "topic_overlap": 0.287,
         "shared_references": 4,
-        "local_citations": 2
+        "local_citations": 3
       },
       "role": "reference",
       "reading_url": null,
@@ -392,37 +376,98 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W2520336577",
-      "doi": "10.1016/j.optcom.2016.08.083",
-      "title": "Experimental demonstration of arbitrary waveform generation by a 4-bit photonic digital-to-analog converter",
+      "id": "W3168154782",
+      "doi": "10.1002/mop.32934",
+      "title": "Photonic digital‐to‐analog converter based on spectral encoding",
       "authors": [
-        "Bindong Gao",
-        "Fangzheng Zhang",
-        "Shilong Pan"
+        "Qiulin Zhang",
+        "Hao Chi"
       ],
-      "year": 2016,
-      "venue": "Optics Communications",
-      "venue_abbr": "Opt. Commun.",
+      "year": 2021,
+      "venue": "Microwave and Optical Technology Letters",
+      "venue_abbr": "Microwave and Optical Technology Letters",
       "rank_label": "未匹配 CIE 2023",
       "keywords": [
-        "arbitrary waveform generation",
-        "optical pulse trains",
-        "phase modulation",
-        "fiber dispersion",
-        "on-off keying",
-        "dispersion compensation",
-        "optical-to-electronic conversion",
-        "low-pass filtering",
-        "effective number of bits",
-        "high-speed data conversion"
+        "spectral encoding",
+        "mode-locked lasers",
+        "spectral segmentation",
+        "spectral weighting",
+        "coherent superposition"
       ],
-      "url": "https://doi.org/10.1016/j.optcom.2016.08.083",
-      "cited_by_count": 21,
-      "importance": 0.5376,
+      "url": "https://doi.org/10.1002/mop.32934",
+      "cited_by_count": 4,
+      "importance": 0.5834,
       "score_basis": {
-        "topic_overlap": 0.172,
-        "shared_references": 4,
+        "topic_overlap": 0.163,
+        "shared_references": 6,
         "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4383878030",
+      "doi": "10.1049/ote2.12099",
+      "title": "An optical digital‐to‐analog converter with a built‐in intensity converter consisting of silicon waveguide",
+      "authors": [
+        "Yohei Aikawa",
+        "Hiroyuki Uenohara"
+      ],
+      "year": 2023,
+      "venue": "IET Optoelectronics",
+      "venue_abbr": "IET Optoelectronics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "silicon waveguides",
+        "delay-line interferometer",
+        "BPSK",
+        "QPSK",
+        "integrated photonics",
+        "10 Gb/s",
+        "low power consumption"
+      ],
+      "url": "https://doi.org/10.1049/ote2.12099",
+      "cited_by_count": 1,
+      "importance": 0.5799,
+      "score_basis": {
+        "topic_overlap": 0.289,
+        "shared_references": 8,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2149678501",
+      "doi": "10.1109/lpt.2008.2007502",
+      "title": "Photonic Digital-to-Analog Converter Based on Summing of Serial Weighted Multiwavelength Pulses",
+      "authors": [
+        "Yue Peng",
+        "Hongming Zhang",
+        "Yuancheng Zhang",
+        "Minyu Yao"
+      ],
+      "year": 2008,
+      "venue": "IEEE Photonics Technology Letters",
+      "venue_abbr": "PTL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "chromatic dispersion",
+        "electro-optic modulator",
+        "high sampling rate",
+        "analog-to-digital conversion"
+      ],
+      "url": "https://doi.org/10.1109/lpt.2008.2007502",
+      "cited_by_count": 45,
+      "importance": 0.5712,
+      "score_basis": {
+        "topic_overlap": 0.158,
+        "shared_references": 4,
+        "local_citations": 5
       },
       "role": "reference",
       "reading_url": null,
@@ -451,12 +496,47 @@
         "phase noise"
       ],
       "url": "https://doi.org/10.1364/oe.427424",
-      "cited_by_count": 12,
-      "importance": 0.5288,
+      "cited_by_count": 14,
+      "importance": 0.567,
       "score_basis": {
-        "topic_overlap": 0.308,
+        "topic_overlap": 0.349,
         "shared_references": 3,
-        "local_citations": 2
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4388214418",
+      "doi": "10.1109/psc57974.2023.10297227",
+      "title": "40 Gb/s Operation of Photonic Digital-to-Analog Conversion Using Frequency Chirp in a QD-SOA",
+      "authors": [
+        "Tetsuyuki Itoh",
+        "Masaki Sagara",
+        "Motoharu Matsuura"
+      ],
+      "year": 2023,
+      "venue": "OptoElectronics and Communications Conference and International Conference on Photonics in Switching and Computing (OECC/PSC)",
+      "venue_abbr": "OptoElectronics and Communications Conference and International Conference on Photonics in Switching and Computing (OECC/PSC)",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "quantum dot semiconductor optical amplifier",
+        "frequency chirp",
+        "40 Gb/s",
+        "differential nonlinearity",
+        "integral nonlinearity",
+        "linearity",
+        "optical signal processing"
+      ],
+      "url": "https://doi.org/10.1109/psc57974.2023.10297227",
+      "cited_by_count": 6,
+      "importance": 0.5624,
+      "score_basis": {
+        "topic_overlap": 0.205,
+        "shared_references": 7,
+        "local_citations": 1
       },
       "role": "reference",
       "reading_url": null,
@@ -487,13 +567,226 @@
       ],
       "url": "https://doi.org/10.1109/lpt.2025.3592222",
       "cited_by_count": 3,
-      "importance": 0.5133,
+      "importance": 0.5469,
       "score_basis": {
-        "topic_overlap": 0.141,
+        "topic_overlap": 0.171,
         "shared_references": 8,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4401226451",
+      "doi": "10.1364/oe.532025",
+      "title": "Integrated plasmonic digital to analog converter based on broadband low-loss hybrid plasmonic switches having transparent conductive oxide layers",
+      "authors": [
+        "Rajib Ratan Ghosh",
+        "Anuj Dhawan"
+      ],
+      "year": 2024,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "hybrid plasmonic waveguide",
+        "transparent conducting oxides",
+        "indium tin oxide",
+        "MOS capacitors",
+        "electro-optic modulation",
+        "silicon photonics",
+        "optical signal processing"
+      ],
+      "url": "https://doi.org/10.1364/oe.532025",
+      "cited_by_count": 5,
+      "importance": 0.5311,
+      "score_basis": {
+        "topic_overlap": 0.291,
+        "shared_references": 4,
         "local_citations": 0
       },
       "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4411579584",
+      "doi": "10.1364/ol.561884",
+      "title": "Thin film lithium niobate photonic digital-to-analog converter with frequency-interleaving structure",
+      "authors": [
+        "Yuanchao Jin",
+        "Jinghan Yu",
+        "Mian Wang",
+        "Shangyuan Li",
+        "Xiaoxiao Xue",
+        "Xiaoping Zheng",
+        "Bingkun Zhou"
+      ],
+      "year": 2025,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "thin-film lithium niobate",
+        "frequency interleaving",
+        "integrated photonics",
+        "spurious-free dynamic range",
+        "linear frequency modulation",
+        "signal-to-clutter ratio"
+      ],
+      "url": "https://doi.org/10.1364/ol.561884",
+      "cited_by_count": 3,
+      "importance": 0.519,
+      "score_basis": {
+        "topic_overlap": 0.264,
+        "shared_references": 4,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4416359301",
+      "doi": "10.1002/lpor.202501525",
+      "title": "Optically‐Synthesized Digital‐To‐Analog Converter Based on a Multi‐Segmental TFLN Mach‐Zehnder Modulator",
+      "authors": [
+        "Shengqi Gong",
+        "Gengxin Chen",
+        "Haiqiang Wei",
+        "Haohua Wang",
+        "Kangping Zhong",
+        "Changjian Guo",
+        "Guowu Zhang",
+        "Liu Liu"
+      ],
+      "year": 2025,
+      "venue": "Laser & Photonics Reviews",
+      "venue_abbr": "LPR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "Mach-Zehnder modulator",
+        "PAM-8",
+        "intensity modulation and direct detection",
+        "high-speed optical transmission",
+        "modulation bandwidth"
+      ],
+      "url": "https://doi.org/10.1002/lpor.202501525",
+      "cited_by_count": 2,
+      "importance": 0.5142,
+      "score_basis": {
+        "topic_overlap": 0.143,
+        "shared_references": 6,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3128131559",
+      "doi": "10.3390/photonics8020038",
+      "title": "Accurate Power-Efficient Format-Scalable Multi-Parallel Optical Digital-to-Analogue Conversion",
+      "authors": [
+        "Moshe Nazarathy",
+        "Ioannis Tomkos"
+      ],
+      "year": 2021,
+      "venue": "Photonics",
+      "venue_abbr": "Photonics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "PAM-4",
+        "direct detection",
+        "coherent detection",
+        "energy efficiency"
+      ],
+      "url": "https://doi.org/10.3390/photonics8020038",
+      "cited_by_count": 26,
+      "importance": 0.5112,
+      "score_basis": {
+        "topic_overlap": 0.247,
+        "shared_references": 2,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4391755407",
+      "doi": "10.1364/ol.515301",
+      "title": "Low in-band spurious arbitrary waveform generator based on a 1-bit time-wavelength interleaved photonic digital-to-analog conversion",
+      "authors": [
+        "Jinghan Yu",
+        "Shangyuan Li",
+        "Zhuoya Bai",
+        "Weichen Hou",
+        "Xiaoxiao Xue",
+        "Xiaoping Zheng",
+        "Bingkun Zhou"
+      ],
+      "year": 2024,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "arbitrary waveform generation",
+        "time-interleaved sampling",
+        "spurious suppression",
+        "linear frequency modulation"
+      ],
+      "url": "https://doi.org/10.1364/ol.515301",
+      "cited_by_count": 11,
+      "importance": 0.508,
+      "score_basis": {
+        "topic_overlap": 0.218,
+        "shared_references": 3,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7166643875",
+      "doi": "10.3390/photonics13070625",
+      "title": "Single-Channel Two-Bit Photonic DAC via Delta-Sigma Noise Shaping and Talbot Enhancement",
+      "authors": [
+        "Fei Xu",
+        "Boxiao Han",
+        "Ya Li",
+        "Siliang Zhu",
+        "Shuna Yang",
+        "Hao Chi"
+      ],
+      "year": 2026,
+      "venue": "Photonics",
+      "venue_abbr": "Photonics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "Talbot effect",
+        "dual-drive Mach-Zehnder modulator",
+        "quantization noise suppression",
+        "linear frequency modulation",
+        "X-band"
+      ],
+      "url": "https://doi.org/10.3390/photonics13070625",
+      "cited_by_count": 0,
+      "importance": 0.5078,
+      "score_basis": {
+        "topic_overlap": 0.128,
+        "shared_references": 14,
+        "local_citations": 0
+      },
+      "role": "citing",
       "reading_url": null,
       "summary": "",
       "summary_basis": "仅题录；摘要尚未核对"
@@ -517,16 +810,84 @@
         "electro-optic modulator",
         "frequency synthesizer",
         "light-matter interaction",
+        "photonic integrated circuits",
         "quantum photonics",
         "neuromorphic photonics"
       ],
       "url": "https://doi.org/10.1038/s41566-018-0310-5",
-      "cited_by_count": 1387,
-      "importance": 0.4929,
+      "cited_by_count": 1749,
+      "importance": 0.4916,
       "score_basis": {
-        "topic_overlap": 0.295,
+        "topic_overlap": 0.292,
         "shared_references": 2,
         "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4301723229",
+      "doi": "10.23919/oecc/psc53152.2022.9849874",
+      "title": "Photonic Digital to Analog Conversion Using Supercontinuum Multi-Channel Clocks",
+      "authors": [
+        "Tetsuyuki Ito",
+        "Masaki Sagara",
+        "Junichi Tsuda",
+        "Motoharu Matsuura"
+      ],
+      "year": 2022,
+      "venue": "OptoElectronics and Communications Conference and International Conference on Photonics in Switching and Computing (OECC/PSC)",
+      "venue_abbr": "OptoElectronics and Communications Conference and International Conference on Photonics in Switching and Computing (OECC/PSC)",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "frequency chirp",
+        "quantum dot semiconductor optical amplifier",
+        "differential nonlinearity",
+        "integral nonlinearity",
+        "optical time-division multiplexing"
+      ],
+      "url": "https://doi.org/10.23919/oecc/psc53152.2022.9849874",
+      "cited_by_count": 1,
+      "importance": 0.4907,
+      "score_basis": {
+        "topic_overlap": 0.201,
+        "shared_references": 4,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2985805757",
+      "doi": "10.1109/mwp.2019.8892090",
+      "title": "A Segmented Photonic Digital-to-analog Converter with a High Effective Number of Bits",
+      "authors": [
+        "Jiading Li",
+        "Xiaoxiao Xue",
+        "Yu Zha",
+        "Dexin Wu",
+        "Shangyuan Li",
+        "Xiaoping Zheng"
+      ],
+      "year": 2019,
+      "venue": "International Topical Meeting on Microwave Photonics",
+      "venue_abbr": "MWP",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "effective number of bits",
+        "signal-to-noise ratio"
+      ],
+      "url": "https://doi.org/10.1109/mwp.2019.8892090",
+      "cited_by_count": 7,
+      "importance": 0.4887,
+      "score_basis": {
+        "topic_overlap": 0.219,
+        "shared_references": 3,
+        "local_citations": 2
       },
       "role": "reference",
       "reading_url": null,
@@ -568,81 +929,10 @@
         "instantaneous bandwidth"
       ],
       "url": "https://doi.org/10.1109/jlt.2025.3593265",
-      "cited_by_count": 7,
-      "importance": 0.4928,
+      "cited_by_count": 12,
+      "importance": 0.4806,
       "score_basis": {
-        "topic_overlap": 0.206,
-        "shared_references": 4,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2170183369",
-      "doi": "10.1109/lpt.2002.805844",
-      "title": "Digital-to-analog conversion using electrooptic modulators",
-      "authors": [
-        "Araz Yacoubian",
-        "Pankaj Kumar Das"
-      ],
-      "year": 2003,
-      "venue": "IEEE Photonics Technology Letters",
-      "venue_abbr": "PTL",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "digital-to-analog conversion",
-        "electro-optic modulator",
-        "optical signal processing",
-        "high-speed data conversion",
-        "photodetector bandwidth"
-      ],
-      "url": "https://doi.org/10.1109/lpt.2002.805844",
-      "cited_by_count": 75,
-      "importance": 0.4829,
-      "score_basis": {
-        "topic_overlap": 0.295,
-        "shared_references": 1,
-        "local_citations": 5
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4416359301",
-      "doi": "10.1002/lpor.202501525",
-      "title": "Optically‐Synthesized Digital‐To‐Analog Converter Based on a Multi‐Segmental TFLN Mach‐Zehnder Modulator",
-      "authors": [
-        "Shengqi Gong",
-        "Gengxin Chen",
-        "Haiqiang Wei",
-        "Haohua Wang",
-        "Kangping Zhong",
-        "Changjian Guo",
-        "Guowu Zhang",
-        "Liu Liu"
-      ],
-      "year": 2025,
-      "venue": "Laser & Photonics Reviews",
-      "venue_abbr": "LPR",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "Mach-Zehnder modulator",
-        "PAM-8",
-        "intensity modulation and direct detection",
-        "high-speed optical transmission",
-        "modulation bandwidth",
-        "modulation efficiency"
-      ],
-      "url": "https://doi.org/10.1002/lpor.202501525",
-      "cited_by_count": 1,
-      "importance": 0.4742,
-      "score_basis": {
-        "topic_overlap": 0.165,
+        "topic_overlap": 0.179,
         "shared_references": 4,
         "local_citations": 0
       },
@@ -681,9 +971,74 @@
       ],
       "url": "https://doi.org/10.1364/ol.42.004549",
       "cited_by_count": 19,
-      "importance": 0.4718,
+      "importance": 0.4787,
       "score_basis": {
-        "topic_overlap": 0.182,
+        "topic_overlap": 0.153,
+        "shared_references": 3,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2170183369",
+      "doi": "10.1109/lpt.2002.805844",
+      "title": "Digital-to-analog conversion using electrooptic modulators",
+      "authors": [
+        "Araz Yacoubian",
+        "Pankaj Kumar Das"
+      ],
+      "year": 2003,
+      "venue": "IEEE Photonics Technology Letters",
+      "venue_abbr": "PTL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "digital-to-analog conversion",
+        "electro-optic modulator",
+        "optical signal processing",
+        "high-speed data conversion",
+        "photodetector bandwidth"
+      ],
+      "url": "https://doi.org/10.1109/lpt.2002.805844",
+      "cited_by_count": 72,
+      "importance": 0.468,
+      "score_basis": {
+        "topic_overlap": 0.262,
+        "shared_references": 1,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2492059307",
+      "doi": "10.1109/wocc.2016.7506627",
+      "title": "Serial photonic digital-to-analog converter based on time and wavelength interleaving processing",
+      "authors": [
+        "Fangzheng Zhang",
+        "Bindong Gao",
+        "Shilong Pan"
+      ],
+      "year": 2016,
+      "venue": "Wireless and Optical Communications Conference",
+      "venue_abbr": "Wireless and Optical Communications Conference",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "optical phase modulation",
+        "fiber dispersion",
+        "dispersion compensation",
+        "on-off keying",
+        "high-speed analog-to-digital conversion"
+      ],
+      "url": "https://doi.org/10.1109/wocc.2016.7506627",
+      "cited_by_count": 4,
+      "importance": 0.4608,
+      "score_basis": {
+        "topic_overlap": 0.157,
         "shared_references": 3,
         "local_citations": 2
       },
@@ -693,61 +1048,45 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W4401226451",
-      "doi": "10.1364/oe.532025",
-      "title": "Integrated plasmonic digital to analog converter based on broadband low-loss hybrid plasmonic switches having transparent conductive oxide layers",
+      "id": "W4413506887",
+      "doi": "10.1038/s41566-025-01719-9",
+      "title": "Integrated electro-optic digital-to-analogue link for efficient computing and arbitrary waveform generation",
       "authors": [
-        "Rajib Ratan Ghosh",
-        "Anuj Dhawan"
+        "Yunxiang Song",
+        "Yaowen Hu",
+        "Xinrui Zhu",
+        "Keith B. Powell",
+        "Leticia S. Magalhaes",
+        "Fan Ye",
+        "Hana Warner",
+        "Shengyuan Lu",
+        "Xudong Li",
+        "Dylan L. Renaud",
+        "Norman Lippok",
+        "Di Zhu",
+        "Benjamin J. Vakoc",
+        "Mian Zhang",
+        "Neil E. Sinclair",
+        "Marko Lončar"
       ],
-      "year": 2024,
-      "venue": "Optics Express",
-      "venue_abbr": "OE",
-      "rank_label": "CIE T2 · 2023",
+      "year": 2025,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
+      "rank_label": "CIE T1 · 2023",
       "keywords": [
-        "hybrid plasmonic waveguide",
-        "transparent conducting oxides",
-        "indium tin oxide",
-        "MOS capacitors",
-        "electro-optic modulation",
-        "silicon photonics",
-        "optical signal processing"
+        "integrated photonics",
+        "optical computing",
+        "arbitrary waveform generation",
+        "microwave waveform generation",
+        "optical interconnects"
       ],
-      "url": "https://doi.org/10.1364/oe.532025",
-      "cited_by_count": 5,
-      "importance": 0.4717,
+      "url": "https://doi.org/10.1038/s41566-025-01719-9",
+      "cited_by_count": 48,
+      "importance": 0.4564,
       "score_basis": {
-        "topic_overlap": 0.27,
-        "shared_references": 3,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W3021271220",
-      "doi": "10.1364/oe.15.001955",
-      "title": "Photonic analog-to-digital converters",
-      "authors": [
-        "George C. Valley"
-      ],
-      "year": 2007,
-      "venue": "Optics Express",
-      "venue_abbr": "OE",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "photonic analog-to-digital converter",
-        "analog optical links"
-      ],
-      "url": "https://doi.org/10.1364/oe.15.001955",
-      "cited_by_count": 781,
-      "importance": 0.4695,
-      "score_basis": {
-        "topic_overlap": 0.377,
-        "shared_references": 0,
-        "local_citations": 5
+        "topic_overlap": 0.214,
+        "shared_references": 2,
+        "local_citations": 3
       },
       "role": "reference",
       "reading_url": null,
@@ -768,9 +1107,9 @@
         "Marcus S. Dahlem",
         "Michael Y. Peng",
         "Michael W. Geis",
-        "Nicole Ann Dilello",
+        "Nicole DiLello",
         "Jung Uk Yoon",
-        "Ali Motamedi",
+        "Ali R. Motamedi",
         "Jason S. Orcutt",
         "Jade Wang",
         "Cheryl M. Sorace-Agaskar",
@@ -800,10 +1139,10 @@
         "silicon photonics"
       ],
       "url": "https://doi.org/10.1364/oe.20.004454",
-      "cited_by_count": 485,
-      "importance": 0.4424,
+      "cited_by_count": 542,
+      "importance": 0.4513,
       "score_basis": {
-        "topic_overlap": 0.205,
+        "topic_overlap": 0.225,
         "shared_references": 1,
         "local_citations": 5
       },
@@ -837,9 +1176,9 @@
       ],
       "url": "https://doi.org/10.1364/oe.27.024914",
       "cited_by_count": 18,
-      "importance": 0.4401,
+      "importance": 0.4432,
       "score_basis": {
-        "topic_overlap": 0.311,
+        "topic_overlap": 0.318,
         "shared_references": 2,
         "local_citations": 0
       },
@@ -849,33 +1188,241 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W2958428171",
-      "doi": "10.1038/s41377-019-0176-4",
-      "title": "Deep-learning-powered photonic analog-to-digital conversion",
+      "id": "W4200022720",
+      "doi": "10.1109/mwp53341.2021.9639411",
+      "title": "Photonic-Assisted Digital-to-Analog Conversion taking advantage of Low frequency technology",
       "authors": [
-        "Shaofu Xu",
-        "Xiuting Zou",
-        "Bowen Ma",
-        "Jianping Chen",
-        "Lei Yu",
-        "Weiwen Zou"
+        "Tsuyoshi Konishi",
+        "Yuta Kaihori",
+        "Masayuki Makino",
+        "Yu Yamasaki"
       ],
-      "year": 2019,
-      "venue": "Light: Science & Applications",
-      "venue_abbr": "LSA",
-      "rank_label": "CIE T1 · 2023",
+      "year": 2021,
+      "venue": "International Topical Meeting on Microwave Photonics",
+      "venue_abbr": "MWP",
+      "rank_label": "不适用期刊等级",
       "keywords": [
-        "photonic analog-to-digital conversion",
-        "deep learning",
-        "deep neural network"
+        "high-speed DAC",
+        "effective number of bits",
+        "optical signal processing"
       ],
-      "url": "https://doi.org/10.1038/s41377-019-0176-4",
-      "cited_by_count": 88,
-      "importance": 0.4352,
+      "url": "https://doi.org/10.1109/mwp53341.2021.9639411",
+      "cited_by_count": 8,
+      "importance": 0.4424,
       "score_basis": {
-        "topic_overlap": 0.256,
-        "shared_references": 2,
+        "topic_overlap": 0.205,
+        "shared_references": 3,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4323914060",
+      "doi": "10.1109/lpt.2023.3255789",
+      "title": "2Serial-2Parallel Optical DAC for High-Resolution Photonic-Efficient Energy-Efficient 4|16|64|256 QAM",
+      "authors": [
+        "Moshe Nazarathy",
+        "Ioannis Tomkos"
+      ],
+      "year": 2023,
+      "venue": "IEEE Photonics Technology Letters",
+      "venue_abbr": "PTL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "256-QAM",
+        "energy efficiency",
+        "photonic efficiency",
+        "PAM-4"
+      ],
+      "url": "https://doi.org/10.1109/lpt.2023.3255789",
+      "cited_by_count": 18,
+      "importance": 0.4418,
+      "score_basis": {
+        "topic_overlap": 0.248,
+        "shared_references": 1,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4313467175",
+      "doi": "10.1109/jssc.2022.3210906",
+      "title": "A 100-Gb/s PAM4 Optical Transmitter in a 3-D-Integrated SiPh-CMOS Platform Using Segmented MOSCAP Modulators",
+      "authors": [
+        "Arian Hashemi Talkhooncheh",
+        "Weiwei Zhang",
+        "Minwo Wang",
+        "David J. Thomson",
+        "Martin Ebert",
+        "Ke Li",
+        "Graham T. Reed",
+        "Azita Emami"
+      ],
+      "year": 2022,
+      "venue": "IEEE Journal of Solid-State Circuits",
+      "venue_abbr": "IEEE Journal of Solid-State Circuits",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "predistortion",
+        "inductive peaking",
+        "CMOS driver",
+        "energy efficiency",
+        "feed-forward equalization",
+        "temperature dependence"
+      ],
+      "url": "https://doi.org/10.1109/jssc.2022.3210906",
+      "cited_by_count": 30,
+      "importance": 0.435,
+      "score_basis": {
+        "topic_overlap": 0.233,
+        "shared_references": 1,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2319641794",
+      "doi": "10.1109/lpt.2015.2466654",
+      "title": "Silicon Photonic Segmented Modulator-Based Electro-Optic DAC for 100 Gb/s PAM-4 Generation",
+      "authors": [
+        "David Patel",
+        "Alireza Samani",
+        "Venkat Veerasubramanian",
+        "Samir Kumar Ghosh",
+        "David V. Plant"
+      ],
+      "year": 2015,
+      "venue": "IEEE Photonics Technology Letters",
+      "venue_abbr": "PTL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "silicon photonics",
+        "Mach-Zehnder modulator",
+        "PAM-4",
+        "100 Gb/s transmission",
+        "silicon-on-insulator",
+        "traveling-wave modulator",
+        "electro-optic bandwidth"
+      ],
+      "url": "https://doi.org/10.1109/lpt.2015.2466654",
+      "cited_by_count": 105,
+      "importance": 0.4304,
+      "score_basis": {
+        "topic_overlap": 0.29,
+        "shared_references": 0,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4385656061",
+      "doi": "10.1109/icton59386.2023.10207379",
+      "title": "Optical DACs for Ultra-High-Speed Green Photonic Interconnects",
+      "authors": [
+        "Moshe Nazarathy",
+        "Ioannis Tomkos"
+      ],
+      "year": 2023,
+      "venue": "International Conference on Transparent Optical Networks",
+      "venue_abbr": "ICTON",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "optical transmitter",
+        "PAM-4",
+        "coherent detection",
+        "energy efficiency",
+        "reconfigurable transmitter",
+        "bit error rate"
+      ],
+      "url": "https://doi.org/10.1109/icton59386.2023.10207379",
+      "cited_by_count": 4,
+      "importance": 0.4286,
+      "score_basis": {
+        "topic_overlap": 0.13,
+        "shared_references": 3,
         "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2128925900",
+      "doi": "10.1109/iciprm.2006.1634099",
+      "title": "High Speed Integrated InP Photonic Digital-to-Analog Converter",
+      "authors": [
+        "A. Leven",
+        "Yan Yang",
+        "J. Lin",
+        "Piotr Konrad Kondratko",
+        "A. Tate",
+        "Ting-Chen Hu",
+        "Nils G. Weimann",
+        "Y.K. Chen"
+      ],
+      "year": 2006,
+      "venue": "Conference proceedings. ... International Conference on Indium Phosphide and Related Materials",
+      "venue_abbr": "Conference proceedings. ... International Conference on Indium Phosphide and Related Materials",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "digital-to-analog converter",
+        "InP photonic integrated circuits",
+        "high-speed DAC",
+        "spurious-free dynamic range"
+      ],
+      "url": "https://doi.org/10.1109/iciprm.2006.1634099",
+      "cited_by_count": 13,
+      "importance": 0.4275,
+      "score_basis": {
+        "topic_overlap": 0.35,
+        "shared_references": 1,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2128988189",
+      "doi": "10.1049/el:20010842",
+      "title": "Integrated optical digital-to-analogue converterand its application to pulse pattern recognition",
+      "authors": [
+        "Takashi Saida",
+        "K. Okamoto",
+        "Kentaro Uchiyama",
+        "Koichi Takiguchi",
+        "Tomohiro Shibata",
+        "A. Sugita"
+      ],
+      "year": 2001,
+      "venue": "Electronics Letters",
+      "venue_abbr": "Electronics Letters",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "planar lightwave circuit",
+        "silica photonics"
+      ],
+      "url": "https://doi.org/10.1049/el:20010842",
+      "cited_by_count": 68,
+      "importance": 0.4183,
+      "score_basis": {
+        "topic_overlap": 0.263,
+        "shared_references": 0,
+        "local_citations": 5
       },
       "role": "reference",
       "reading_url": null,
@@ -900,117 +1447,12 @@
         "binary codes"
       ],
       "url": "https://doi.org/10.1109/lpt.2006.871155",
-      "cited_by_count": 64,
-      "importance": 0.435,
+      "cited_by_count": 65,
+      "importance": 0.4164,
       "score_basis": {
-        "topic_overlap": 0.189,
+        "topic_overlap": 0.148,
         "shared_references": 1,
         "local_citations": 5
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4411579584",
-      "doi": "10.1364/ol.561884",
-      "title": "Thin film lithium niobate photonic digital-to-analog converter with frequency-interleaving structure",
-      "authors": [
-        "Yuanchao Jin",
-        "Jinghan Yu",
-        "Mian Wang",
-        "Shangyuan Li",
-        "Xiaoxiao Xue",
-        "Xiaoping Zheng",
-        "Bingkun Zhou"
-      ],
-      "year": 2025,
-      "venue": "Optics Letters",
-      "venue_abbr": "OL",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "thin-film lithium niobate",
-        "frequency interleaving",
-        "integrated photonics",
-        "spurious-free dynamic range",
-        "linear frequency modulation",
-        "signal-to-clutter ratio"
-      ],
-      "url": "https://doi.org/10.1364/ol.561884",
-      "cited_by_count": 2,
-      "importance": 0.435,
-      "score_basis": {
-        "topic_overlap": 0.189,
-        "shared_references": 3,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W3128131559",
-      "doi": "10.3390/photonics8020038",
-      "title": "Accurate Power-Efficient Format-Scalable Multi-Parallel Optical Digital-to-Analogue Conversion",
-      "authors": [
-        "Moshe Nazarathy",
-        "Ioannis Tomkos"
-      ],
-      "year": 2021,
-      "venue": "Photonics",
-      "venue_abbr": "Photonics",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "PAM-4",
-        "direct detection",
-        "coherent detection",
-        "energy efficiency"
-      ],
-      "url": "https://doi.org/10.3390/photonics8020038",
-      "cited_by_count": 24,
-      "importance": 0.4277,
-      "score_basis": {
-        "topic_overlap": 0.262,
-        "shared_references": 1,
-        "local_citations": 3
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4391755407",
-      "doi": "10.1364/ol.515301",
-      "title": "Low in-band spurious arbitrary waveform generator based on a 1-bit time-wavelength interleaved photonic digital-to-analog conversion",
-      "authors": [
-        "Jinghan Yu",
-        "Shangyuan Li",
-        "Zhuoya Bai",
-        "Weichen Hou",
-        "Xiaoxiao Xue",
-        "Xiaoping Zheng",
-        "Bingkun Zhou"
-      ],
-      "year": 2024,
-      "venue": "Optics Letters",
-      "venue_abbr": "OL",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "arbitrary waveform generation",
-        "time-interleaved sampling",
-        "spurious suppression",
-        "linear frequency modulation"
-      ],
-      "url": "https://doi.org/10.1364/ol.515301",
-      "cited_by_count": 11,
-      "importance": 0.4276,
-      "score_basis": {
-        "topic_overlap": 0.195,
-        "shared_references": 2,
-        "local_citations": 2
       },
       "role": "reference",
       "reading_url": null,
@@ -1052,480 +1494,11 @@
         "bit error rate"
       ],
       "url": "https://doi.org/10.1038/s41377-025-01778-1",
-      "cited_by_count": 18,
-      "importance": 0.4242,
+      "cited_by_count": 32,
+      "importance": 0.414,
       "score_basis": {
-        "topic_overlap": 0.165,
+        "topic_overlap": 0.142,
         "shared_references": 3,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2128925900",
-      "doi": "10.1109/iciprm.2006.1634099",
-      "title": "High Speed Integrated InP Photonic Digital-to-Analog Converter",
-      "authors": [
-        "A. Leven",
-        "Yan Yang",
-        "J. Lin",
-        "P. Kondratko",
-        "A. Tate",
-        "Ting-Chen Hu",
-        "Nils G. Weimann",
-        "Y.K. Chen"
-      ],
-      "year": 2006,
-      "venue": "刊会待核实",
-      "venue_abbr": "待核实",
-      "rank_label": "等级待核实",
-      "keywords": [
-        "digital-to-analog converter",
-        "InP photonic integrated circuits",
-        "high-speed DAC",
-        "spurious-free dynamic range"
-      ],
-      "url": "https://doi.org/10.1109/iciprm.2006.1634099",
-      "cited_by_count": 12,
-      "importance": 0.4212,
-      "score_basis": {
-        "topic_overlap": 0.336,
-        "shared_references": 1,
-        "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2128988189",
-      "doi": "10.1049/el:20010842",
-      "title": "Integrated optical digital-to-analogue converterand its application to pulse pattern recognition",
-      "authors": [
-        "Takashi Saida",
-        "K. Okamoto",
-        "Kentaro Uchiyama",
-        "Koichi Takiguchi",
-        "Tomohiro Shibata",
-        "A. Sugita"
-      ],
-      "year": 2001,
-      "venue": "Electronics Letters",
-      "venue_abbr": "Electronics Letters",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "planar lightwave circuit",
-        "silica photonics"
-      ],
-      "url": "https://doi.org/10.1049/el:20010842",
-      "cited_by_count": 70,
-      "importance": 0.4189,
-      "score_basis": {
-        "topic_overlap": 0.264,
-        "shared_references": 0,
-        "local_citations": 5
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2319641794",
-      "doi": "10.1109/lpt.2015.2466654",
-      "title": "Silicon Photonic Segmented Modulator-Based Electro-Optic DAC for 100 Gb/s PAM-4 Generation",
-      "authors": [
-        "David Patel",
-        "Alireza Samani",
-        "Venkat Veerasubramanian",
-        "Samir Kumar Ghosh",
-        "David V. Plant"
-      ],
-      "year": 2015,
-      "venue": "IEEE Photonics Technology Letters",
-      "venue_abbr": "PTL",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "silicon photonics",
-        "Mach-Zehnder modulator",
-        "PAM-4",
-        "100 Gb/s transmission",
-        "silicon-on-insulator",
-        "traveling-wave modulator",
-        "electro-optic bandwidth"
-      ],
-      "url": "https://doi.org/10.1109/lpt.2015.2466654",
-      "cited_by_count": 90,
-      "importance": 0.4167,
-      "score_basis": {
-        "topic_overlap": 0.259,
-        "shared_references": 0,
-        "local_citations": 5
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4323914060",
-      "doi": "10.1109/lpt.2023.3255789",
-      "title": "2Serial-2Parallel Optical DAC for High-Resolution Photonic-Efficient Energy-Efficient 4|16|64|256 QAM",
-      "authors": [
-        "Moshe Nazarathy",
-        "Ioannis Tomkos"
-      ],
-      "year": 2023,
-      "venue": "IEEE Photonics Technology Letters",
-      "venue_abbr": "PTL",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "256-QAM",
-        "energy efficiency",
-        "photonic efficiency",
-        "PAM-4"
-      ],
-      "url": "https://doi.org/10.1109/lpt.2023.3255789",
-      "cited_by_count": 19,
-      "importance": 0.4104,
-      "score_basis": {
-        "topic_overlap": 0.268,
-        "shared_references": 1,
-        "local_citations": 2
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2100682960",
-      "doi": "10.1109/ps.2009.5307785",
-      "title": "All-optical 2-bit digital-to-analog conversion with a single semiconductor optical amplifier",
-      "authors": [
-        "Claudio Porzi",
-        "Mirco Scaffardi",
-        "Antonella Bogoni"
-      ],
-      "year": 2009,
-      "venue": "International Conference on Photonics in Switching",
-      "venue_abbr": "International Conference on Photonics in Switching",
-      "rank_label": "不适用期刊等级",
-      "keywords": [
-        "semiconductor optical amplifier",
-        "amplitude shift keying",
-        "optical signal processing"
-      ],
-      "url": "https://doi.org/10.1109/ps.2009.5307785",
-      "cited_by_count": 4,
-      "importance": 0.3833,
-      "score_basis": {
-        "topic_overlap": 0.185,
-        "shared_references": 2,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4391971685",
-      "doi": "10.1038/s41467-024-45888-7",
-      "title": "General-purpose programmable photonic processor for advanced radiofrequency applications",
-      "authors": [
-        "Daniel Pérez",
-        "Ana Maria Gutierrez",
-        "David Sánchez-Jácome",
-        "Aitor López Hernández",
-        "Mikel Gutierrez",
-        "Erica Sánchez",
-        "Juan Fernández",
-        "Alejandro Cruz",
-        "Alberto Quirós",
-        "Zhenyun Xie",
-        "J. Benitez",
-        "Nándor Békési",
-        "Alejandro Santomé",
-        "Diego Pérez‐Galacho",
-        "Prometheus DasMahapatra",
-        "Andrés Macho",
-        "J. Capmany"
-      ],
-      "year": 2024,
-      "venue": "Nature Communications",
-      "venue_abbr": "Nat. Commun.",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "silicon photonics",
-        "microwave photonics",
-        "frequency conversion",
-        "arbitrary waveform generation",
-        "beamforming",
-        "photonic-electronic integration"
-      ],
-      "url": "https://doi.org/10.1038/s41467-024-45888-7",
-      "cited_by_count": 107,
-      "importance": 0.3784,
-      "score_basis": {
-        "topic_overlap": 0.285,
-        "shared_references": 1,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4313467175",
-      "doi": "10.1109/jssc.2022.3210906",
-      "title": "A 100-Gb/s PAM4 Optical Transmitter in a 3-D-Integrated SiPh-CMOS Platform Using Segmented MOSCAP Modulators",
-      "authors": [
-        "Arian Hashemi Talkhooncheh",
-        "Weiwei Zhang",
-        "Minwo Wang",
-        "David J. Thomson",
-        "Martin Ebert",
-        "Ke Li",
-        "Graham T. Reed",
-        "Azita Emami"
-      ],
-      "year": 2022,
-      "venue": "IEEE Journal of Solid-State Circuits",
-      "venue_abbr": "IEEE Journal of Solid-State Circuits",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "predistortion",
-        "inductive peaking",
-        "CMOS driver",
-        "energy efficiency",
-        "feed-forward equalization",
-        "temperature dependence"
-      ],
-      "url": "https://doi.org/10.1109/jssc.2022.3210906",
-      "cited_by_count": 23,
-      "importance": 0.375,
-      "score_basis": {
-        "topic_overlap": 0.233,
-        "shared_references": 1,
-        "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4413506887",
-      "doi": "10.1038/s41566-025-01719-9",
-      "title": "Integrated electro-optic digital-to-analogue link for efficient computing and arbitrary waveform generation",
-      "authors": [
-        "Yunxiang Song",
-        "Yaowen Hu",
-        "Xinrui Zhu",
-        "Keith B. Powell",
-        "Leticia S. Magalhaes",
-        "Fan Ye",
-        "Hana Warner",
-        "Shengyuan Lu",
-        "Xudong Li",
-        "Dylan L. Renaud",
-        "Norman Lippok",
-        "Di Zhu",
-        "Benjamin J. Vakoc",
-        "Mian Zhang",
-        "Neil E. Sinclair",
-        "Marko Lončar"
-      ],
-      "year": 2025,
-      "venue": "Nature Photonics",
-      "venue_abbr": "Nat. Photonics",
-      "rank_label": "CIE T1 · 2023",
-      "keywords": [
-        "integrated photonics",
-        "arbitrary waveform generation",
-        "microwave waveform generation",
-        "optical computing"
-      ],
-      "url": "https://doi.org/10.1038/s41566-025-01719-9",
-      "cited_by_count": 24,
-      "importance": 0.3671,
-      "score_basis": {
-        "topic_overlap": 0.149,
-        "shared_references": 2,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2293318046",
-      "doi": "10.1109/22.989971",
-      "title": "Microwave Photonics",
-      "authors": [
-        "Alwyn J. Seeds",
-        "C.P. Liu",
-        "Tabassam Ismail",
-        "Martyn J. Fice",
-        "Francesca Pozzi",
-        "Robert J. Steed",
-        "Efthymios Rouvalis",
-        "Cyril C. Renaud"
-      ],
-      "year": 2002,
-      "venue": "IEEE Transactions on Microwave Theory and Techniques",
-      "venue_abbr": "IEEE Transactions on Microwave Theory and Techniques",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "microwave photonics",
-        "photonic signal generation",
-        "microwave transmission",
-        "signal processing",
-        "photonics"
-      ],
-      "url": "https://doi.org/10.1109/22.989971",
-      "cited_by_count": 1354,
-      "importance": 0.3634,
-      "score_basis": {
-        "topic_overlap": 0.163,
-        "shared_references": 1,
-        "local_citations": 2
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4417478960",
-      "doi": "10.36227/techrxiv.176611771.15129284/v1",
-      "title": "Photonic Digital-to-Analog Converters (PDACs): Architectures, Performances, and Technology Roadmaps",
-      "authors": [
-        "Nassim Ahmed Mahammedi",
-        "Juan Andres Vásquez-Peralvo",
-        "Rizwan Masood",
-        "Juan Carlos Merlano Duncán",
-        "Robinson Cruzoe Guzmán Martínez",
-        "Symeon Chatzinotas"
-      ],
-      "year": 2025,
-      "venue": "刊会待核实",
-      "venue_abbr": "待核实",
-      "rank_label": "等级待核实",
-      "keywords": [
-        "lithium niobate modulator",
-        "lithium niobate on insulator",
-        "segmented DAC",
-        "plasmonic enhancement",
-        "photonic signal generation",
-        "optical transmitter",
-        "silicon photonics",
-        "effective number of bits",
-        "linearity"
-      ],
-      "url": "https://doi.org/10.36227/techrxiv.176611771.15129284/v1",
-      "cited_by_count": 2,
-      "importance": 0.3554,
-      "score_basis": {
-        "topic_overlap": 0.345,
-        "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W605564925",
-      "doi": "10.1002/9781119258308",
-      "title": "Understanding Delta‐Sigma Data Converters",
-      "authors": [
-        "Richard Schreier",
-        "Shanthi Pavan",
-        "Gábor C. Temes"
-      ],
-      "year": 2017,
-      "venue": "Wiley eBooks",
-      "venue_abbr": "Wiley eBooks",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "sigma-delta modulator",
-        "analog-to-digital converter",
-        "digital-to-analog converter",
-        "switched-capacitor circuits",
-        "noise shaping",
-        "spectral estimation"
-      ],
-      "url": "https://doi.org/10.1002/9781119258308",
-      "cited_by_count": 1969,
-      "importance": 0.3543,
-      "score_basis": {
-        "topic_overlap": 0.21,
-        "shared_references": 0,
-        "local_citations": 3
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4409225874",
-      "doi": "10.1109/mcom.001.2400283",
-      "title": "FLEX-SCALE: A Disruptive Approach Toward Flexibly Scalable Energy Efficient Networking",
-      "authors": [
-        "Josep M. Fàbrega",
-        "Raül Muñoz",
-        "Dan M. Marom",
-        "José Manuel Rivas-Moscoso",
-        "Michael Enrico",
-        "Luca Potì",
-        "Pantea Nadimi Goki",
-        "Daniel Rieben",
-        "David Moor",
-        "Juerg Leuthold",
-        "Marcel Destraz",
-        "Gabriel Otero",
-        "David Larrabeiti",
-        "Francisco Rodrigues",
-        "Antonio Teixeira",
-        "Hussein Zaid",
-        "Carsten Schmidt‐Langhorst",
-        "Alberto Bianchi",
-        "Fabio Cavaliere",
-        "Elias Giacoumidis",
-        "André Richter",
-        "Dimitrios Klonidis",
-        "Dimitris Uzunidis",
-        "Konstantinos Moschopoulos",
-        "Ioannis Tomkos"
-      ],
-      "year": 2025,
-      "venue": "IEEE Communications Magazine",
-      "venue_abbr": "IEEE Communications Magazine",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "space-division multiplexing",
-        "all-optical switch",
-        "energy-efficient networks",
-        "network orchestration",
-        "traffic engineering",
-        "network capacity"
-      ],
-      "url": "https://doi.org/10.1109/mcom.001.2400283",
-      "cited_by_count": 10,
-      "importance": 0.3525,
-      "score_basis": {
-        "topic_overlap": 0.117,
-        "shared_references": 2,
         "local_citations": 0
       },
       "role": "reference",
@@ -1535,16 +1508,6 @@
     }
   ],
   "edges": [
-    {
-      "from": "W1967062849",
-      "to": "W3021271220",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W1967062849"
-        }
-      ]
-    },
     {
       "from": "W2006748153",
       "to": "W1967062849",
@@ -1572,36 +1535,6 @@
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W2006748153"
-        }
-      ]
-    },
-    {
-      "from": "W2006748153",
-      "to": "W3021271220",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W2006748153"
-        }
-      ]
-    },
-    {
-      "from": "W2100682960",
-      "to": "W2128988189",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W2100682960"
-        }
-      ]
-    },
-    {
-      "from": "W2100682960",
-      "to": "W2160914648",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W2100682960"
         }
       ]
     },
@@ -1706,12 +1639,32 @@
       ]
     },
     {
-      "from": "W2322488642",
-      "to": "W3021271220",
+      "from": "W2492059307",
+      "to": "W2128988189",
       "sources": [
         {
           "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W2322488642"
+          "url": "https://api.openalex.org/works/W2492059307"
+        }
+      ]
+    },
+    {
+      "from": "W2492059307",
+      "to": "W2160914648",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2492059307"
+        }
+      ]
+    },
+    {
+      "from": "W2492059307",
+      "to": "W2170183369",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2492059307"
         }
       ]
     },
@@ -1827,7 +1780,7 @@
     },
     {
       "from": "W2793939640",
-      "to": "W2520336577",
+      "to": "W2492059307",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -1836,32 +1789,12 @@
       ]
     },
     {
-      "from": "W2909818755",
-      "to": "W2293318046",
+      "from": "W2793939640",
+      "to": "W2520336577",
       "sources": [
         {
           "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W2909818755"
-        }
-      ]
-    },
-    {
-      "from": "W2958428171",
-      "to": "W1967062849",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W2958428171"
-        }
-      ]
-    },
-    {
-      "from": "W2958428171",
-      "to": "W3021271220",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W2958428171"
+          "url": "https://api.openalex.org/works/W2793939640"
         }
       ]
     },
@@ -1882,6 +1815,36 @@
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W2967048229"
+        }
+      ]
+    },
+    {
+      "from": "W2985805757",
+      "to": "W2149678501",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2985805757"
+        }
+      ]
+    },
+    {
+      "from": "W2985805757",
+      "to": "W2170183369",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2985805757"
+        }
+      ]
+    },
+    {
+      "from": "W2985805757",
+      "to": "W2322488642",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2985805757"
         }
       ]
     },
@@ -1916,12 +1879,82 @@
       ]
     },
     {
+      "from": "W2988967704",
+      "to": "W2793939640",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2988967704"
+        }
+      ]
+    },
+    {
       "from": "W3128131559",
       "to": "W2319641794",
       "sources": [
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W3128131559"
+        }
+      ]
+    },
+    {
+      "from": "W3168154782",
+      "to": "W2006748153",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3168154782"
+        }
+      ]
+    },
+    {
+      "from": "W3168154782",
+      "to": "W2128988189",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3168154782"
+        }
+      ]
+    },
+    {
+      "from": "W3168154782",
+      "to": "W2149678501",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3168154782"
+        }
+      ]
+    },
+    {
+      "from": "W3168154782",
+      "to": "W2160914648",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3168154782"
+        }
+      ]
+    },
+    {
+      "from": "W3168154782",
+      "to": "W2170183369",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3168154782"
+        }
+      ]
+    },
+    {
+      "from": "W3168154782",
+      "to": "W2765490316",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3168154782"
         }
       ]
     },
@@ -1952,6 +1985,26 @@
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W3174476894"
+        }
+      ]
+    },
+    {
+      "from": "W4200022720",
+      "to": "W1967062849",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4200022720"
+        }
+      ]
+    },
+    {
+      "from": "W4200022720",
+      "to": "W3174476894",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4200022720"
         }
       ]
     },
@@ -1998,6 +2051,16 @@
     {
       "from": "W4223989054",
       "to": "W2793939640",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4223989054"
+        }
+      ]
+    },
+    {
+      "from": "W4223989054",
+      "to": "W2985805757",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2062,6 +2125,16 @@
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W4292260721"
+        }
+      ]
+    },
+    {
+      "from": "W4301723229",
+      "to": "W2793939640",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4301723229"
         }
       ]
     },
@@ -2146,6 +2219,36 @@
       ]
     },
     {
+      "from": "W4385656061",
+      "to": "W2988967704",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4385656061"
+        }
+      ]
+    },
+    {
+      "from": "W4385656061",
+      "to": "W3128131559",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4385656061"
+        }
+      ]
+    },
+    {
+      "from": "W4385656061",
+      "to": "W4323914060",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4385656061"
+        }
+      ]
+    },
+    {
       "from": "W4387617101",
       "to": "W2006748153",
       "sources": [
@@ -2207,6 +2310,16 @@
     },
     {
       "from": "W4387617101",
+      "to": "W3168154782",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387617101"
+        }
+      ]
+    },
+    {
+      "from": "W4387617101",
       "to": "W3174476894",
       "sources": [
         {
@@ -2232,6 +2345,56 @@
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W4387617101"
+        }
+      ]
+    },
+    {
+      "from": "W4388214418",
+      "to": "W2128988189",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4388214418"
+        }
+      ]
+    },
+    {
+      "from": "W4388214418",
+      "to": "W2149678501",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4388214418"
+        }
+      ]
+    },
+    {
+      "from": "W4388214418",
+      "to": "W2160914648",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4388214418"
+        }
+      ]
+    },
+    {
+      "from": "W4388214418",
+      "to": "W2170183369",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4388214418"
+        }
+      ]
+    },
+    {
+      "from": "W4388214418",
+      "to": "W2793939640",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4388214418"
         }
       ]
     },
@@ -2287,7 +2450,27 @@
     },
     {
       "from": "W4391257862",
+      "to": "W2793939640",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391257862"
+        }
+      ]
+    },
+    {
+      "from": "W4391257862",
       "to": "W2988967704",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391257862"
+        }
+      ]
+    },
+    {
+      "from": "W4391257862",
+      "to": "W3168154782",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2346,16 +2529,6 @@
       ]
     },
     {
-      "from": "W4391971685",
-      "to": "W2909818755",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W4391971685"
-        }
-      ]
-    },
-    {
       "from": "W4401226451",
       "to": "W2149678501",
       "sources": [
@@ -2386,22 +2559,12 @@
       ]
     },
     {
-      "from": "W4409225874",
-      "to": "W3128131559",
+      "from": "W4401226451",
+      "to": "W3168154782",
       "sources": [
         {
           "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W4409225874"
-        }
-      ]
-    },
-    {
-      "from": "W4409225874",
-      "to": "W4323914060",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W4409225874"
+          "url": "https://api.openalex.org/works/W4401226451"
         }
       ]
     },
@@ -2436,28 +2599,18 @@
       ]
     },
     {
+      "from": "W4411579584",
+      "to": "W4413506887",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4411579584"
+        }
+      ]
+    },
+    {
       "from": "W4412102353",
       "to": "W1967062849",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W4412102353"
-        }
-      ]
-    },
-    {
-      "from": "W4412102353",
-      "to": "W3021271220",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W4412102353"
-        }
-      ]
-    },
-    {
-      "from": "W4412102353",
-      "to": "W605564925",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2506,16 +2659,6 @@
       ]
     },
     {
-      "from": "W4412623431",
-      "to": "W605564925",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W4412623431"
-        }
-      ]
-    },
-    {
       "from": "W4412722154",
       "to": "W1967062849",
       "sources": [
@@ -2528,26 +2671,6 @@
     {
       "from": "W4412722154",
       "to": "W2909818755",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W4412722154"
-        }
-      ]
-    },
-    {
-      "from": "W4412722154",
-      "to": "W2958428171",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W4412722154"
-        }
-      ]
-    },
-    {
-      "from": "W4412722154",
-      "to": "W3021271220",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2616,6 +2739,146 @@
       ]
     },
     {
+      "from": "W4416359301",
+      "to": "W4388214418",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4416359301"
+        }
+      ]
+    },
+    {
+      "from": "W4416359301",
+      "to": "W4413506887",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4416359301"
+        }
+      ]
+    },
+    {
+      "from": "W7166643875",
+      "to": "W2149678501",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7166643875"
+        }
+      ]
+    },
+    {
+      "from": "W7166643875",
+      "to": "W2319641794",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7166643875"
+        }
+      ]
+    },
+    {
+      "from": "W7166643875",
+      "to": "W2492059307",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7166643875"
+        }
+      ]
+    },
+    {
+      "from": "W7166643875",
+      "to": "W2520336577",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7166643875"
+        }
+      ]
+    },
+    {
+      "from": "W7166643875",
+      "to": "W2988967704",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7166643875"
+        }
+      ]
+    },
+    {
+      "from": "W7166643875",
+      "to": "W3128131559",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7166643875"
+        }
+      ]
+    },
+    {
+      "from": "W7166643875",
+      "to": "W4292260721",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7166643875"
+        }
+      ]
+    },
+    {
+      "from": "W7166643875",
+      "to": "W4387617101",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7166643875"
+        }
+      ]
+    },
+    {
+      "from": "W7166643875",
+      "to": "W4391755407",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7166643875"
+        }
+      ]
+    },
+    {
+      "from": "W7166643875",
+      "to": "W4412623431",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7166643875"
+        }
+      ]
+    },
+    {
+      "from": "W7166643875",
+      "to": "W4413506887",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7166643875"
+        }
+      ]
+    },
+    {
+      "from": "W7166643875",
+      "to": "W7223182852",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7166643875"
+        }
+      ]
+    },
+    {
       "from": "W7223182852",
       "to": "W1967062849",
       "sources": [
@@ -2628,16 +2891,6 @@
     {
       "from": "W7223182852",
       "to": "W2006748153",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W7223182852"
-        }
-      ]
-    },
-    {
-      "from": "W7223182852",
-      "to": "W2100682960",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2697,16 +2950,6 @@
     },
     {
       "from": "W7223182852",
-      "to": "W2293318046",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W7223182852"
-        }
-      ]
-    },
-    {
-      "from": "W7223182852",
       "to": "W2319641794",
       "sources": [
         {
@@ -2718,6 +2961,16 @@
     {
       "from": "W7223182852",
       "to": "W2322488642",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7223182852"
+        }
+      ]
+    },
+    {
+      "from": "W7223182852",
+      "to": "W2492059307",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2767,7 +3020,7 @@
     },
     {
       "from": "W7223182852",
-      "to": "W2958428171",
+      "to": "W2967048229",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2777,7 +3030,7 @@
     },
     {
       "from": "W7223182852",
-      "to": "W2967048229",
+      "to": "W2985805757",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2797,16 +3050,6 @@
     },
     {
       "from": "W7223182852",
-      "to": "W3021271220",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W7223182852"
-        }
-      ]
-    },
-    {
-      "from": "W7223182852",
       "to": "W3128131559",
       "sources": [
         {
@@ -2817,7 +3060,27 @@
     },
     {
       "from": "W7223182852",
+      "to": "W3168154782",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7223182852"
+        }
+      ]
+    },
+    {
+      "from": "W7223182852",
       "to": "W3174476894",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7223182852"
+        }
+      ]
+    },
+    {
+      "from": "W7223182852",
+      "to": "W4200022720",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2838,6 +3101,16 @@
     {
       "from": "W7223182852",
       "to": "W4292260721",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7223182852"
+        }
+      ]
+    },
+    {
+      "from": "W7223182852",
+      "to": "W4301723229",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2877,7 +3150,27 @@
     },
     {
       "from": "W7223182852",
+      "to": "W4385656061",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7223182852"
+        }
+      ]
+    },
+    {
+      "from": "W7223182852",
       "to": "W4387617101",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7223182852"
+        }
+      ]
+    },
+    {
+      "from": "W7223182852",
+      "to": "W4388214418",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2907,27 +3200,7 @@
     },
     {
       "from": "W7223182852",
-      "to": "W4391971685",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W7223182852"
-        }
-      ]
-    },
-    {
-      "from": "W7223182852",
       "to": "W4401226451",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W7223182852"
-        }
-      ]
-    },
-    {
-      "from": "W7223182852",
-      "to": "W4409225874",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -2988,26 +3261,6 @@
     {
       "from": "W7223182852",
       "to": "W4416359301",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W7223182852"
-        }
-      ]
-    },
-    {
-      "from": "W7223182852",
-      "to": "W4417478960",
-      "sources": [
-        {
-          "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W7223182852"
-        }
-      ]
-    },
-    {
-      "from": "W7223182852",
-      "to": "W605564925",
       "sources": [
         {
           "provider": "OpenAlex",

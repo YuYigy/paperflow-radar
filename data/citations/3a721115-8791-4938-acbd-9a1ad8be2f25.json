@@ -3,17 +3,17 @@
   "record_id": "3a721115-8791-4938-acbd-9a1ad8be2f25",
   "root": "W7163154790",
   "status": "ok",
-  "checked_at": "2026-10-23T00:49:49.726759+00:00",
+  "checked_at": "2026-12-13T00:42:41.524212+00:00",
   "coverage": {
-    "references_found": 2,
-    "citing_found": 0,
+    "references_found": 3,
+    "citing_found": 1,
     "reference_limit": 100,
     "citing_limit": 30,
     "display_limit": 41,
     "references_status": "ok",
     "citing_status": "ok",
-    "candidates_resolved": 2,
-    "displayed": 2
+    "candidates_resolved": 4,
+    "displayed": 4
   },
   "issues": [],
   "refresh_failed": false,
@@ -46,13 +46,53 @@
         "network optimization"
       ],
       "url": "https://doi.org/10.1364/ofc.2026.m2c.4",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "importance": 1,
       "score_basis": {},
       "role": "root",
       "reading_url": "items/3a721115-8791-4938-acbd-9a1ad8be2f25.html",
       "summary": "研究面向下一代移动承载中的单纤、单激光器双向链路，对点到多点相干收发系统的传输模型进行了实验验证。摘要报告，模型在90%的案例中达到0.3 dB的预测精度，用于性能预测和网络优化。",
       "summary_basis": "本站解读 · abstract-only"
+    },
+    {
+      "id": "W7234034157",
+      "doi": "10.1109/lpt.2026.3754212",
+      "title": "Experimental Assessment of Dynamic Subcarrier Allocation for Bidirectional P2MP 400G Fronthaul Link",
+      "authors": [
+        "Tiago Silvério",
+        "Esteban Paz",
+        "Giuseppe Parisi",
+        "Pablo Torres‐Ferrera",
+        "Sasipim Srivallapanondh",
+        "Mohammad M. Hosseini",
+        "Miquel Masanas",
+        "Luis Velasco",
+        "Antonio Napoli"
+      ],
+      "year": 2026,
+      "venue": "IEEE Photonics Technology Letters",
+      "venue_abbr": "PTL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "dynamic subcarrier allocation",
+        "digital subcarrier multiplexing",
+        "fronthaul",
+        "transmission quality",
+        "power optimization",
+        "metro-access networks"
+      ],
+      "url": "https://doi.org/10.1109/lpt.2026.3754212",
+      "cited_by_count": 0,
+      "importance": 0.4341,
+      "score_basis": {
+        "topic_overlap": 0.409,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "citing",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
     },
     {
       "id": "W2588545171",
@@ -80,10 +120,46 @@
         "chromatic dispersion compensation"
       ],
       "url": "https://doi.org/10.1364/oe.25.004564",
-      "cited_by_count": 69,
-      "importance": 0.3227,
+      "cited_by_count": 85,
+      "importance": 0.3427,
       "score_basis": {
         "topic_overlap": 0.273,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2147316881",
+      "doi": "10.1109/jlt.2012.2189198",
+      "title": "Modeling of the Impact of Nonlinear Propagation Effects in Uncompensated Optical Coherent Transmission Links",
+      "authors": [
+        "Andrea Carena",
+        "Vittorio Curri",
+        "Gabriella Bosco",
+        "Pierluigi T. Poggiolini",
+        "F. Forghieri"
+      ],
+      "year": 2012,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "nonlinear propagation",
+        "four-wave mixing",
+        "nonlinear interference",
+        "PM-QPSK",
+        "PM-16QAM",
+        "polarization-maintaining fiber"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2012.2189198",
+      "cited_by_count": 496,
+      "importance": 0.3324,
+      "score_basis": {
+        "topic_overlap": 0.294,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -116,7 +192,7 @@
         "global optimization"
       ],
       "url": "https://doi.org/10.1137/s1052623496303470",
-      "cited_by_count": 7448,
+      "cited_by_count": 8937,
       "importance": 0.2077,
       "score_basis": {
         "topic_overlap": 0.017,
@@ -142,11 +218,41 @@
     },
     {
       "from": "W7163154790",
+      "to": "W2147316881",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7163154790"
+        }
+      ]
+    },
+    {
+      "from": "W7163154790",
       "to": "W2588545171",
       "sources": [
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W7163154790"
+        }
+      ]
+    },
+    {
+      "from": "W7234034157",
+      "to": "W2588545171",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7234034157"
+        }
+      ]
+    },
+    {
+      "from": "W7234034157",
+      "to": "W7163154790",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7234034157"
         }
       ]
     }

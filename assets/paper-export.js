@@ -7,7 +7,18 @@
   const md = value => String(value ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/[\\`*_[\]{}#!|]/g,'\\$&');
   const link = value => { try { const url = new URL(value); return ['https:','http:'].includes(url.protocol) ? '<' + url.href.replace(/</g,'%3C').replace(/>/g,'%3E') + '>' : md(value); } catch (_) { return md(value); } };
   const isPaper = item => item && ['paper','preprint'].includes(item.kind);
-  const type = item => item.kind === 'preprint' ? 'preprint' : item.venue_info?.kind || 'unknown';
+  function type(item) {
+    if (item.kind === 'preprint') return 'preprint';
+    const value = item.attributes?.bibliography?.type;
+    if (['thesis','dissertation','masters-thesis','doctoral-thesis'].includes(value)) return 'thesis';
+    if (['book-chapter','book-section'].includes(value)) return 'chapter';
+    if (['book','monograph'].includes(value)) return 'book';
+    if (['data-set','dataset'].includes(value)) return 'dataset';
+    if (['conference-abstract','meeting-abstract'].includes(value)) return 'abstract';
+    return item.venue_info?.kind || 'unknown';
+  }
+  const descriptors = {thesis:'Thesis',chapter:'Book chapter',book:'Book',dataset:'Dataset',
+                       abstract:'Conference abstract',preprint:'Preprint'};
   const year = item => /^\d{4}(?:-|$)/.test(item.published_at || '') ? item.published_at.slice(0,4) : '';
   const evidence = {'abstract-only':'仅摘要证据','abstract+pdf-link':'摘要与全文链接；全文尚未核查','fulltext-reviewed':'已核查全文','source-only':'仅来源信息'};
   const progress = {queued:'待读',reading:'在读',done:'已读'};
@@ -20,13 +31,14 @@
     if (item.venue) fields.push([kind === 'journal' ? 'journal' : kind === 'conference' ? 'booktitle' : 'howpublished', tex(item.venue)]);
     if (item.doi) fields.push(['doi', tex(item.doi)]);
     if (item.source_url) fields.push(['url', tex(item.source_url)]);
-    if (kind === 'preprint') fields.push(['note', 'Preprint']);
+    if (Object.hasOwn(descriptors,kind)) fields.push(['note', descriptors[kind]]);
     return '@' + entryType + '{pf' + year(item) + '_' + id + ',\n' + fields.map(([k,v]) => '  ' + k + ' = {' + v + '}').join(',\n') + '\n}';
   }
   function ris(item) {
     const kind = type(item), lines = [], add = (tag,value) => { const text=singleLine(value); if(text) lines.push(tag + '  - ' + text); };
     // GEN is interpreted as a journal article by some importers; use manuscript for unknown sources.
-    add('TY',kind === 'journal' ? 'JOUR' : kind === 'conference' ? 'CONF' : 'MANSCPT');
+    const risTypes = {journal:'JOUR',conference:'CONF',thesis:'THES',chapter:'CHAP',book:'BOOK',dataset:'DATA'};
+    add('TY',Object.hasOwn(risTypes,kind) ? risTypes[kind] : 'MANSCPT');
     add('TI',item.title); for (const author of item.authors || []) add('AU',author);
     if (kind === 'journal') { add('JF',item.venue); add('JA',item.venue_info?.abbr); }
     else if (kind === 'conference') add('T2',item.venue);
@@ -34,7 +46,7 @@
     add('PY',year(item));
     if (/^\d{4}-\d{2}-\d{2}$/.test(item.published_at || '')) add('DA',item.published_at.replace(/-/g,'/'));
     add('DO',item.doi); add('UR',item.source_url);
-    if (kind === 'preprint') add('N1','Preprint');
+    if (Object.hasOwn(descriptors,kind)) add('N1',descriptors[kind]);
     lines.push('ER  - '); return lines.join('\r\n');
   }
   function markdown(records, includeNotes) {

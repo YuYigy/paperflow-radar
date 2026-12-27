@@ -3,17 +3,17 @@
   "record_id": "5301d154-cd6b-4d95-aa30-dc22c9a5f24a",
   "root": "W7172382335",
   "status": "ok",
-  "checked_at": "2026-10-28T00:54:45.189654+00:00",
+  "checked_at": "2026-12-26T00:57:04.239977+00:00",
   "coverage": {
-    "references_found": 26,
+    "references_found": 39,
     "citing_found": 0,
     "reference_limit": 100,
     "citing_limit": 30,
     "display_limit": 41,
     "references_status": "ok",
     "citing_status": "ok",
-    "candidates_resolved": 26,
-    "displayed": 26
+    "candidates_resolved": 39,
+    "displayed": 39
   },
   "issues": [],
   "refresh_failed": false,
@@ -51,40 +51,87 @@
       "summary_basis": "本站解读 · abstract-only"
     },
     {
-      "id": "W4388557279",
-      "doi": "10.1016/j.neucom.2023.127009",
-      "title": "Topologies in distributed machine learning: Comprehensive survey, recommendations and future directions",
+      "id": "W4386365418",
+      "doi": "10.1145/3603269.3604836",
+      "title": "Lightwave Fabrics: At-Scale Optical Circuit Switching for Datacenter and Machine Learning Systems",
       "authors": [
-        "Ling Liu",
-        "Pan Zhou",
-        "Gang Sun",
-        "Xi Chen",
-        "Tao T. Wu",
-        "Hongfang Yu",
-        "Mohsen Guizani"
+        "Hong Liu",
+        "Ryohei Urata",
+        "Kevin Y. Yasumura",
+        "Xiang Zhou",
+        "Roy Bannon",
+        "Jill Berger",
+        "Pedram Zare Dashti",
+        "Norman Paul Jouppi",
+        "Cedric Fung Lam",
+        "Sheng Li",
+        "Erji Mao",
+        "Daniel Nelson",
+        "George C. Papen",
+        "Mukarram Tariq",
+        "Amin M. Vahdat"
       ],
       "year": 2023,
-      "venue": "Neurocomputing",
-      "venue_abbr": "Neurocomputing",
-      "rank_label": "未匹配 CIE 2023",
+      "venue": "ACM SIGCOMM Conference (SIGCOMM)",
+      "venue_abbr": "ACM SIGCOMM Conference (SIGCOMM)",
+      "rank_label": "不适用期刊等级",
       "keywords": [
-        "distributed learning",
-        "network topology",
-        "communication architecture",
-        "tree topology",
-        "ring topology",
-        "scalability",
-        "fault tolerance",
-        "training performance",
-        "network traffic patterns"
+        "optical circuit switching",
+        "data center networking",
+        "wavelength division multiplexing",
+        "optical circulator",
+        "optical transceivers",
+        "reconfigurable optical networks",
+        "tensor processing units",
+        "system availability"
       ],
-      "url": "https://doi.org/10.1016/j.neucom.2023.127009",
-      "cited_by_count": 12,
-      "importance": 0.5193,
+      "url": "https://doi.org/10.1145/3603269.3604836",
+      "cited_by_count": 122,
+      "importance": 0.6541,
       "score_basis": {
-        "topic_overlap": 0.265,
+        "topic_overlap": 0.431,
         "shared_references": 4,
-        "local_citations": 0
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4300973219",
+      "doi": "10.48550/arxiv.2202.00433",
+      "title": "TopoOpt: Co-optimizing Network Topology and Parallelization Strategy for Distributed Training Jobs",
+      "authors": [
+        "Weiyang Wang",
+        "Moein Khazraee",
+        "Zhizhen Zhong",
+        "Manya Ghobadi",
+        "Zhihao Jia",
+        "Dheevatsa Mudigere",
+        "Zhang, Ying",
+        "Anthony S. Kewitsch"
+      ],
+      "year": 2022,
+      "venue": "arXiv",
+      "venue_abbr": "arXiv",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "network topology optimization",
+        "distributed deep neural network training",
+        "parallelization strategies",
+        "route optimization",
+        "group theory",
+        "alternating optimization",
+        "RDMA"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2202.00433",
+      "cited_by_count": 225,
+      "importance": 0.6069,
+      "score_basis": {
+        "topic_overlap": 0.171,
+        "shared_references": 5,
+        "local_citations": 4
       },
       "role": "reference",
       "reading_url": null,
@@ -113,11 +160,11 @@
         "data center networks"
       ],
       "url": "https://doi.org/10.1016/j.knosys.2020.106002",
-      "cited_by_count": 19,
-      "importance": 0.5038,
+      "cited_by_count": 22,
+      "importance": 0.6038,
       "score_basis": {
         "topic_overlap": 0.408,
-        "shared_references": 2,
+        "shared_references": 4,
         "local_citations": 1
       },
       "role": "reference",
@@ -126,40 +173,46 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W3036907365",
-      "doi": "10.1109/jlt.2020.3002735",
-      "title": "ROTOS: A Reconfigurable and Cost-Effective Architecture for High-Performance Optical Data Center Networks",
+      "id": "W4413757104",
+      "doi": "10.1145/3718958.3750465",
+      "title": "MixNet: A Runtime Reconfigurable Optical-Electrical Fabric for Distributed Mixture-of-Experts Training",
       "authors": [
-        "Xuwei Xue",
-        "Fulong Yan",
-        "Kristif Prifti",
-        "Fu Wang",
-        "Bitao Pan",
-        "Xiaotao Guo",
-        "Shaojuan Zhang",
-        "Nicola Calabretta"
+        "Xudong Liao",
+        "Yijun Sun",
+        "Tian Han",
+        "Xinchen Wan",
+        "Yilun Jin",
+        "Zilong Wang",
+        "Zhenghang Ren",
+        "X. T. Huang",
+        "Wenxue Li",
+        "Kin Fai Tse",
+        "Zhizhen Zhong",
+        "Guyue Liu",
+        "Ying Zhang",
+        "Xiaofeng Ye",
+        "Yiming Zhang",
+        "Kai Chen"
       ],
-      "year": 2020,
-      "venue": "Journal of Lightwave Technology",
-      "venue_abbr": "JLT",
-      "rank_label": "CIE T2 · 2023",
+      "year": 2025,
+      "venue": "ACM SIGCOMM Conference (SIGCOMM)",
+      "venue_abbr": "ACM SIGCOMM Conference (SIGCOMM)",
+      "rank_label": "不适用期刊等级",
       "keywords": [
-        "optical data center networks",
-        "wavelength selective switch",
-        "software-defined networking",
-        "dynamic bandwidth allocation",
-        "optical transceivers",
-        "packet loss",
-        "network scalability",
-        "power efficiency",
-        "cost reduction"
+        "mixture of experts",
+        "distributed training",
+        "optical circuit switching",
+        "GPU interconnects",
+        "topology reconfiguration",
+        "fat-tree networks",
+        "high-bandwidth interconnects"
       ],
-      "url": "https://doi.org/10.1109/jlt.2020.3002735",
-      "cited_by_count": 67,
-      "importance": 0.477,
+      "url": "https://doi.org/10.1145/3718958.3750465",
+      "cited_by_count": 77,
+      "importance": 0.5956,
       "score_basis": {
-        "topic_overlap": 0.393,
-        "shared_references": 2,
+        "topic_overlap": 0.324,
+        "shared_references": 10,
         "local_citations": 0
       },
       "role": "reference",
@@ -168,81 +221,37 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W2743429249",
-      "doi": "10.1145/3098822.3098838",
-      "title": "RotorNet",
+      "id": "W4413756548",
+      "doi": "10.1145/3718958.3754342",
+      "title": "Unlocking Superior Performance in Reconfigurable Data Center Networks with Credit-Based Transport",
       "authors": [
-        "William Maxwell Mellette",
-        "Rob McGuinness",
-        "Arjun Roy",
-        "Alex Forencich",
-        "George C. Papen",
-        "Alex C. Snoeren",
-        "George Porter"
+        "Federico De Marchi",
+        "Jialong Li",
+        "Ying Zhang",
+        "Wei Bai",
+        "Yiting Xia"
       ],
-      "year": 2017,
+      "year": 2025,
       "venue": "ACM SIGCOMM Conference (SIGCOMM)",
       "venue_abbr": "ACM SIGCOMM Conference (SIGCOMM)",
       "rank_label": "不适用期刊等级",
       "keywords": [
-        "optical circuit switches",
-        "data center networks",
-        "demand estimation",
-        "centralized control plane",
-        "clock synchronization",
-        "network reconfiguration",
-        "bandwidth requirements"
+        "flares",
+        "Clos network",
+        "opportunistic routing",
+        "throughput",
+        "flow completion time",
+        "programmable switches",
+        "DPDK",
+        "network virtualization"
       ],
-      "url": "https://doi.org/10.1145/3098822.3098838",
-      "cited_by_count": 239,
-      "importance": 0.4719,
+      "url": "https://doi.org/10.1145/3718958.3754342",
+      "cited_by_count": 7,
+      "importance": 0.5769,
       "score_basis": {
-        "topic_overlap": 0.426,
-        "shared_references": 0,
-        "local_citations": 4
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W3046344355",
-      "doi": "10.1145/3387514.3406221",
-      "title": "Sirius",
-      "authors": [
-        "Hitesh Ballani",
-        "Paolo Costa",
-        "Raphael Behrendt",
-        "Daniel Cletheroe",
-        "Istvan Haller",
-        "Krzysztof Jozwik",
-        "Fotini Karinou",
-        "Sophie Lange",
-        "Kai Shi",
-        "Benn Charles Thomsen",
-        "Hugh E. Williams"
-      ],
-      "year": 2020,
-      "venue": "ACM SIGCOMM Conference (SIGCOMM)",
-      "venue_abbr": "ACM SIGCOMM Conference (SIGCOMM)",
-      "rank_label": "不适用期刊等级",
-      "keywords": [
-        "tunable lasers",
-        "wavelength routing",
-        "switch reconfiguration",
-        "congestion control",
-        "clock synchronization",
-        "end-to-end delay",
-        "energy efficiency"
-      ],
-      "url": "https://doi.org/10.1145/3387514.3406221",
-      "cited_by_count": 205,
-      "importance": 0.4675,
-      "score_basis": {
-        "topic_overlap": 0.35,
-        "shared_references": 1,
-        "local_citations": 3
+        "topic_overlap": 0.282,
+        "shared_references": 5,
+        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -273,11 +282,52 @@
         "parallelization strategies"
       ],
       "url": "https://doi.org/10.1109/hoti63208.2024.00013",
-      "cited_by_count": 57,
-      "importance": 0.4661,
+      "cited_by_count": 135,
+      "importance": 0.5761,
       "score_basis": {
         "topic_overlap": 0.147,
-        "shared_references": 4,
+        "shared_references": 6,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4388557279",
+      "doi": "10.1016/j.neucom.2023.127009",
+      "title": "Topologies in distributed machine learning: Comprehensive survey, recommendations and future directions",
+      "authors": [
+        "Ling Liu",
+        "Pan Zhou",
+        "Gang Sun",
+        "Xi Chen",
+        "Tao T. Wu",
+        "Hongfang Yu",
+        "Mohsen Guizani"
+      ],
+      "year": 2023,
+      "venue": "Neurocomputing",
+      "venue_abbr": "Neurocomputing",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "distributed learning",
+        "network topology",
+        "communication architecture",
+        "tree topology",
+        "ring topology",
+        "scalability",
+        "fault tolerance",
+        "training performance",
+        "network traffic patterns"
+      ],
+      "url": "https://doi.org/10.1016/j.neucom.2023.127009",
+      "cited_by_count": 14,
+      "importance": 0.5693,
+      "score_basis": {
+        "topic_overlap": 0.265,
+        "shared_references": 6,
         "local_citations": 0
       },
       "role": "reference",
@@ -312,11 +362,11 @@
         "heuristic scheduling algorithm"
       ],
       "url": "https://doi.org/10.1364/jocn.577375",
-      "cited_by_count": 2,
-      "importance": 0.465,
+      "cited_by_count": 6,
+      "importance": 0.515,
       "score_basis": {
         "topic_overlap": 0.367,
-        "shared_references": 2,
+        "shared_references": 3,
         "local_citations": 0
       },
       "role": "reference",
@@ -325,36 +375,42 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W7125820424",
-      "doi": "10.1364/jocn.581084",
-      "title": "Experimental demonstration of a collaborative centralized and distributed control plane for multi-granularity switching in an all-optical metro spine-leaf network",
+      "id": "W3046344355",
+      "doi": "10.1145/3387514.3406221",
+      "title": "Sirius: A Flat Datacenter Network with Nanosecond Optical Switching",
       "authors": [
-        "Bojun Zhang",
-        "Jiawei Zhang",
-        "Huitao Zhou",
-        "Xingyi Zhang",
-        "Zhiqun Gu",
-        "Yuanhang Shi",
-        "Yuefeng Ji"
+        "Hitesh Ballani",
+        "Paolo Costa",
+        "Raphael Behrendt",
+        "Daniel Cletheroe",
+        "Istvan Haller",
+        "Krzysztof Jozwik",
+        "Fotini Karinou",
+        "Sophie Lange",
+        "Kai Shi",
+        "Benn Charles Thomsen",
+        "Hugh E. Williams"
       ],
-      "year": 2026,
-      "venue": "Journal of Optical Communications and Networking",
-      "venue_abbr": "JOCN",
-      "rank_label": "CIE T2 · 2023",
+      "year": 2020,
+      "venue": "ACM SIGCOMM Conference (SIGCOMM)",
+      "venue_abbr": "ACM SIGCOMM Conference (SIGCOMM)",
+      "rank_label": "不适用期刊等级",
       "keywords": [
-        "network control plane",
-        "FPGA",
+        "tunable lasers",
+        "wavelength routing",
+        "network reconfiguration",
+        "congestion control",
         "clock synchronization",
-        "frequency synchronization",
-        "east-west traffic"
+        "end-to-end delay",
+        "energy efficiency"
       ],
-      "url": "https://doi.org/10.1364/jocn.581084",
-      "cited_by_count": 3,
-      "importance": 0.4524,
+      "url": "https://doi.org/10.1145/3387514.3406221",
+      "cited_by_count": 350,
+      "importance": 0.5125,
       "score_basis": {
-        "topic_overlap": 0.339,
+        "topic_overlap": 0.25,
         "shared_references": 2,
-        "local_citations": 0
+        "local_citations": 5
       },
       "role": "reference",
       "reading_url": null,
@@ -387,464 +443,12 @@
         "bisection bandwidth"
       ],
       "url": "https://doi.org/10.1109/tnet.2013.2253120",
-      "cited_by_count": 472,
-      "importance": 0.4341,
+      "cited_by_count": 473,
+      "importance": 0.5041,
       "score_basis": {
         "topic_overlap": 0.431,
-        "shared_references": 0,
-        "local_citations": 2
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4405586305",
-      "doi": "10.1364/oe.544474",
-      "title": "AWGR-based all-optical switching network for distributed machine learning",
-      "authors": [
-        "Yuanzhi Guo",
-        "Xuwei Xue",
-        "Bingli Guo",
-        "Daohang Dang",
-        "Shikui Shen",
-        "Yisong Zhao",
-        "Buzheng Wei",
-        "Changsheng Yang",
-        "Guangquan Wang",
-        "Shanguo Huang"
-      ],
-      "year": 2024,
-      "venue": "Optics Express",
-      "venue_abbr": "OE",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "distributed learning",
-        "communication bottleneck",
-        "optical packet switching",
-        "power efficiency",
-        "cost efficiency",
-        "ResNet",
-        "VGG19"
-      ],
-      "url": "https://doi.org/10.1364/oe.544474",
-      "cited_by_count": 21,
-      "importance": 0.3316,
-      "score_basis": {
-        "topic_overlap": 0.292,
-        "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W3187255235",
-      "doi": "10.1145/3458817.3476209",
-      "title": "Efficient large-scale language model training on GPU clusters using megatron-LM",
-      "authors": [
-        "Deepak Narayanan",
-        "Mohammad Shoeybi",
-        "Jared Casper",
-        "Patrick LeGresley",
-        "Mostofa Ali Patwary",
-        "Vijay Anand Korthikanti",
-        "Dmitri Vainbrand",
-        "Prethvi Kashinkunti",
-        "Julie Bernauer",
-        "Bryan Catanzaro",
-        "Amar Phanishayee",
-        "Matei Zaharia"
-      ],
-      "year": 2021,
-      "venue": "International Conference for High Performance Computing, Networking, Storage and Analysis (SC)",
-      "venue_abbr": "International Conference for High Performance Computing, Networking, Storage and Analysis (SC)",
-      "rank_label": "不适用期刊等级",
-      "keywords": [
-        "large language model training",
-        "GPU clusters",
-        "tensor parallelism",
-        "pipeline parallelism",
-        "data parallelism",
-        "memory efficiency",
-        "training throughput"
-      ],
-      "url": "https://doi.org/10.1145/3458817.3476209",
-      "cited_by_count": 637,
-      "importance": 0.3267,
-      "score_basis": {
-        "topic_overlap": 0.037,
         "shared_references": 1,
         "local_citations": 3
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4402124690",
-      "doi": "10.1109/mnet.2024.3449276",
-      "title": "Communication Optimization for Distributed Training: Architecture, Advances, and Opportunities",
-      "authors": [
-        "Yunze Wei",
-        "Tianshuo Hu",
-        "C. H. Liang",
-        "Yong Cui"
-      ],
-      "year": 2024,
-      "venue": "IEEE Network",
-      "venue_abbr": "IEEE Network",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "communication optimization",
-        "distributed training",
-        "parallelization strategies",
-        "network performance",
-        "co-design",
-        "heterogeneous resources",
-        "GPU training",
-        "training duration"
-      ],
-      "url": "https://doi.org/10.1109/mnet.2024.3449276",
-      "cited_by_count": 12,
-      "importance": 0.3258,
-      "score_basis": {
-        "topic_overlap": 0.057,
-        "shared_references": 2,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4400237250",
-      "doi": "10.1145/3663408.3663409",
-      "title": "Understanding Communication Characteristics of Distributed Training",
-      "authors": [
-        "Wenxue Li",
-        "Xiangzhou Liu",
-        "Yuxuan Li",
-        "Yilun Jin",
-        "Tian Han",
-        "Zhizhen Zhong",
-        "Guyue Liu",
-        "Ying Zhang",
-        "Kai Chen"
-      ],
-      "year": 2024,
-      "venue": "Asia-Pacific Workshop on Networking (APNet)",
-      "venue_abbr": "Asia-Pacific Workshop on Networking (APNet)",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "distributed training",
-        "communication characteristics",
-        "communication patterns",
-        "communication overhead",
-        "deep learning training efficiency"
-      ],
-      "url": "https://doi.org/10.1145/3663408.3663409",
-      "cited_by_count": 46,
-      "importance": 0.3202,
-      "score_basis": {
-        "topic_overlap": 0.045,
-        "shared_references": 2,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4389989295",
-      "doi": "10.1109/icnp59255.2023.10355574",
-      "title": "Preemptive Switch Memory Usage to Accelerate Training Jobs with Shared In-Network Aggregation",
-      "authors": [
-        "Hao Wang",
-        "Yuxuan Qin",
-        "ChonLam Lao",
-        "Yanfang Le",
-        "Wenfei Wu",
-        "Kai Chen"
-      ],
-      "year": 2023,
-      "venue": "IEEE International Conference on Network Protocols (ICNP)",
-      "venue_abbr": "IEEE International Conference on Network Protocols (ICNP)",
-      "rank_label": "不适用期刊等级",
-      "keywords": [
-        "in-network aggregation",
-        "preemption",
-        "distributed training",
-        "priority policies",
-        "gradient aggregation",
-        "communication efficiency",
-        "job completion time",
-        "data center networks"
-      ],
-      "url": "https://doi.org/10.1109/icnp59255.2023.10355574",
-      "cited_by_count": 20,
-      "importance": 0.31,
-      "score_basis": {
-        "topic_overlap": 0.2,
-        "shared_references": 0,
-        "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4409992267",
-      "doi": "10.1109/oecc54135.2024.10975545",
-      "title": "An All Optical Metro Spine-Leaf Network Architecture with Collaborative OCS and OTS",
-      "authors": [
-        "Bojun Zhang",
-        "Jiawei Zhang",
-        "Zhiqun Gu",
-        "Bitao Pan",
-        "Huitao Zhou",
-        "Yongcheng Li",
-        "Zeshan Chang",
-        "Yuefeng Ji"
-      ],
-      "year": 2024,
-      "venue": "OptoElectronics and Communications Conference",
-      "venue_abbr": "OECC",
-      "rank_label": "不适用期刊等级",
-      "keywords": [
-        "optical circuit switching",
-        "converged services",
-        "quality of service",
-        "optical switching"
-      ],
-      "url": "https://doi.org/10.1109/oecc54135.2024.10975545",
-      "cited_by_count": 6,
-      "importance": 0.3091,
-      "score_basis": {
-        "topic_overlap": 0.198,
-        "shared_references": 0,
-        "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2613694343",
-      "doi": "10.1145/1672308.1672325",
-      "title": "Understanding data center traffic characteristics",
-      "authors": [
-        "Theophilus Benson",
-        "Ashok Anand",
-        "Aditya Akella",
-        "Ming Zhang"
-      ],
-      "year": 2010,
-      "venue": "ACM SIGCOMM Computer Communication Review",
-      "venue_abbr": "ACM SIGCOMM Computer Communication Review",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "data center networks",
-        "on-off traffic",
-        "packet loss",
-        "packet traces",
-        "traffic engineering"
-      ],
-      "url": "https://doi.org/10.1145/1672308.1672325",
-      "cited_by_count": 555,
-      "importance": 0.3028,
-      "score_basis": {
-        "topic_overlap": 0.184,
-        "shared_references": 0,
-        "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4206666954",
-      "doi": "10.1109/jlt.2021.3138456",
-      "title": "Precise Time Distribution and Synchronization for Low Latency Slotted Optical Metro-Access Networks",
-      "authors": [
-        "Bitao Pan",
-        "Xuwei Xue",
-        "Xiaotao Guo",
-        "Nicola Calabretta"
-      ],
-      "year": 2021,
-      "venue": "Journal of Lightwave Technology",
-      "venue_abbr": "JLT",
-      "rank_label": "CIE T2 · 2023",
-      "keywords": [
-        "node synchronization",
-        "wavelength reuse",
-        "low latency",
-        "spectral efficiency",
-        "deterministic latency"
-      ],
-      "url": "https://doi.org/10.1109/jlt.2021.3138456",
-      "cited_by_count": 21,
-      "importance": 0.3006,
-      "score_basis": {
-        "topic_overlap": 0.135,
-        "shared_references": 0,
-        "local_citations": 2
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4401907575",
-      "doi": "10.1109/tnsm.2024.3450670",
-      "title": "Dynamic Flow Scheduling for DNN Training Workloads in Data Centers",
-      "authors": [
-        "Xiaoyang Zhao",
-        "Chuan Wu",
-        "Xia Zhu"
-      ],
-      "year": 2024,
-      "venue": "IEEE Transactions on Network and Service Management",
-      "venue_abbr": "IEEE Transactions on Network and Service Management",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "distributed deep learning training",
-        "data center networks",
-        "congestion control",
-        "network bandwidth utilization",
-        "parameter server",
-        "AllReduce",
-        "GPU servers"
-      ],
-      "url": "https://doi.org/10.1109/tnsm.2024.3450670",
-      "cited_by_count": 9,
-      "importance": 0.2987,
-      "score_basis": {
-        "topic_overlap": 0.219,
-        "shared_references": 0,
-        "local_citations": 0
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2057332538",
-      "doi": "10.1016/j.jpdc.2008.09.002",
-      "title": "Bandwidth optimal all-reduce algorithms for clusters of workstations",
-      "authors": [
-        "Pitch Patarasuk",
-        "Xin Yuan"
-      ],
-      "year": 2008,
-      "venue": "Journal of Parallel and Distributed Computing",
-      "venue_abbr": "Journal of Parallel and Distributed Computing",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "AllReduce",
-        "bandwidth optimization",
-        "clusters of workstations",
-        "communication complexity lower bounds"
-      ],
-      "url": "https://doi.org/10.1016/j.jpdc.2008.09.002",
-      "cited_by_count": 411,
-      "importance": 0.2908,
-      "score_basis": {
-        "topic_overlap": 0.157,
-        "shared_references": 0,
-        "local_citations": 1
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2973727699",
-      "doi": "10.48550/arxiv.1909.08053",
-      "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
-      "authors": [
-        "Mohammad Shoeybi",
-        "Mostofa Ali Patwary",
-        "Raul Puri",
-        "Patrick LeGresley",
-        "Jared Casper",
-        "Bryan Catanzaro"
-      ],
-      "year": 2019,
-      "venue": "arXiv",
-      "venue_abbr": "arXiv",
-      "rank_label": "不适用期刊等级",
-      "keywords": [
-        "large language models",
-        "transformer models",
-        "multi-GPU training",
-        "memory constraints",
-        "PyTorch",
-        "BERT",
-        "GPT-2",
-        "training efficiency"
-      ],
-      "url": "https://doi.org/10.48550/arxiv.1909.08053",
-      "cited_by_count": 858,
-      "importance": 0.2758,
-      "score_basis": {
-        "topic_overlap": 0.035,
-        "shared_references": 0,
-        "local_citations": 3
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W2158893758",
-      "doi": "10.1109/jproc.2006.887322",
-      "title": "Layering as Optimization Decomposition: A Mathematical Theory of Network Architectures",
-      "authors": [
-        "Mung Chiang",
-        "Steven H. Low",
-        "A.R. Calderbank",
-        "John C. Doyle"
-      ],
-      "year": 2007,
-      "venue": "Proceedings of the IEEE",
-      "venue_abbr": "Proceedings of the IEEE",
-      "rank_label": "不适用期刊等级",
-      "keywords": [
-        "network layering",
-        "optimization decomposition",
-        "protocol stack",
-        "network utility maximization",
-        "distributed optimization",
-        "cross-layer design",
-        "congestion control",
-        "routing",
-        "scheduling",
-        "random access",
-        "power control",
-        "channel coding"
-      ],
-      "url": "https://doi.org/10.1109/jproc.2006.887322",
-      "cited_by_count": 1352,
-      "importance": 0.2734,
-      "score_basis": {
-        "topic_overlap": 0.163,
-        "shared_references": 0,
-        "local_citations": 0
       },
       "role": "reference",
       "reading_url": null,
@@ -881,12 +485,857 @@
         "communication resource management"
       ],
       "url": "https://doi.org/10.48550/arxiv.2406.08115",
-      "cited_by_count": 7,
-      "importance": 0.2308,
+      "cited_by_count": 41,
+      "importance": 0.4808,
       "score_basis": {
         "topic_overlap": 0.068,
-        "shared_references": 0,
+        "shared_references": 5,
         "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2743429249",
+      "doi": "10.1145/3098822.3098838",
+      "title": "RotorNet: A Scalable, Low-complexity, Optical Datacenter Network",
+      "authors": [
+        "William Maxwell Mellette",
+        "Rob McGuinness",
+        "Arjun Roy",
+        "Alex Forencich",
+        "George C. Papen",
+        "Alex C. Snoeren",
+        "George Porter"
+      ],
+      "year": 2017,
+      "venue": "ACM SIGCOMM Conference (SIGCOMM)",
+      "venue_abbr": "ACM SIGCOMM Conference (SIGCOMM)",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "optical circuit switches",
+        "crossbar switch",
+        "network scalability",
+        "fat-tree topology",
+        "data center interconnects"
+      ],
+      "url": "https://doi.org/10.1145/3098822.3098838",
+      "cited_by_count": 337,
+      "importance": 0.4801,
+      "score_basis": {
+        "topic_overlap": 0.289,
+        "shared_references": 1,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7125820424",
+      "doi": "10.1364/jocn.581084",
+      "title": "Experimental demonstration of a collaborative centralized and distributed control plane for multi-granularity switching in an all-optical metro spine-leaf network",
+      "authors": [
+        "Bojun Zhang",
+        "Jiawei Zhang",
+        "Huitao Zhou",
+        "Xingyi Zhang",
+        "Zhiqun Gu",
+        "Yuanhang Shi",
+        "Yuefeng Ji"
+      ],
+      "year": 2026,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "network control plane",
+        "FPGA",
+        "clock synchronization",
+        "frequency synchronization",
+        "east-west traffic"
+      ],
+      "url": "https://doi.org/10.1364/jocn.581084",
+      "cited_by_count": 4,
+      "importance": 0.4524,
+      "score_basis": {
+        "topic_overlap": 0.339,
+        "shared_references": 2,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4401176799",
+      "doi": "10.1145/3651890.3672265",
+      "title": "Alibaba HPN: A Data Center Network for Large Language Model Training",
+      "authors": [
+        "Kun Qian",
+        "Yongqing Xi",
+        "Jiamin Cao",
+        "Jiaqi Gao",
+        "Yichi Xu",
+        "Yu Guan",
+        "Binzhang Fu",
+        "Xuemei Shi",
+        "Fangbo Zhu",
+        "Rui Miao",
+        "Chao Wang",
+        "Peng Wang",
+        "Pengcheng Zhang",
+        "Xianlong Zeng",
+        "Eddie Ruan",
+        "Zhiping Yao",
+        "Ennan Zhai",
+        "Dennis Cai"
+      ],
+      "year": 2024,
+      "venue": "ACM SIGCOMM Conference (SIGCOMM)",
+      "venue_abbr": "ACM SIGCOMM Conference (SIGCOMM)",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "large language model training",
+        "two-tier network architecture",
+        "single point of failure",
+        "traffic patterns",
+        "fault tolerance",
+        "path selection"
+      ],
+      "url": "https://doi.org/10.1145/3651890.3672265",
+      "cited_by_count": 348,
+      "importance": 0.445,
+      "score_basis": {
+        "topic_overlap": 0.167,
+        "shared_references": 3,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2119638333",
+      "doi": "10.1145/1851182.1851223",
+      "title": "Helios: a hybrid electrical/optical switch architecture for modular data centers",
+      "authors": [
+        "Nathan M. Farrington",
+        "George Porter",
+        "Sivasankar Radhakrishnan",
+        "Hamid Hajabdolali Bazzaz",
+        "Vikram Subramanya",
+        "Yeshaiahu Fainman",
+        "George C. Papen",
+        "Amin M. Vahdat"
+      ],
+      "year": 2010,
+      "venue": "ACM SIGCOMM Conference (SIGCOMM)",
+      "venue_abbr": "ACM SIGCOMM Conference (SIGCOMM)",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "data center networks",
+        "modular data centers",
+        "switch architecture",
+        "bisection bandwidth",
+        "power consumption",
+        "cabling reduction",
+        "prototype testing"
+      ],
+      "url": "https://doi.org/10.1145/1851182.1851223",
+      "cited_by_count": 870,
+      "importance": 0.4294,
+      "score_basis": {
+        "topic_overlap": 0.287,
+        "shared_references": 0,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3036907365",
+      "doi": "10.1109/jlt.2020.3002735",
+      "title": "ROTOS: A Reconfigurable and Cost-Effective Architecture for High-Performance Optical Data Center Networks",
+      "authors": [
+        "Xuwei Xue",
+        "Fulong Yan",
+        "Kristif Prifti",
+        "Fu Wang",
+        "Bitao Pan",
+        "Xiaotao Guo",
+        "Shaojuan Zhang",
+        "Nicola Calabretta"
+      ],
+      "year": 2020,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "optical data center networks",
+        "wavelength selective switch",
+        "software-defined networking",
+        "dynamic bandwidth allocation",
+        "optical transceivers",
+        "packet loss",
+        "network scalability",
+        "power efficiency",
+        "cost reduction"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2020.3002735",
+      "cited_by_count": 76,
+      "importance": 0.427,
+      "score_basis": {
+        "topic_overlap": 0.393,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4402124690",
+      "doi": "10.1109/mnet.2024.3449276",
+      "title": "Communication Optimization for Distributed Training: Architecture, Advances, and Opportunities",
+      "authors": [
+        "Yunze Wei",
+        "Tianshuo Hu",
+        "C. H. Liang",
+        "Yong Cui"
+      ],
+      "year": 2024,
+      "venue": "IEEE Network",
+      "venue_abbr": "IEEE Network",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "communication optimization",
+        "distributed training",
+        "parallelization strategies",
+        "network performance",
+        "co-design",
+        "heterogeneous resources",
+        "GPU training",
+        "training duration"
+      ],
+      "url": "https://doi.org/10.1109/mnet.2024.3449276",
+      "cited_by_count": 27,
+      "importance": 0.4258,
+      "score_basis": {
+        "topic_overlap": 0.057,
+        "shared_references": 4,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2922527104",
+      "doi": "10.48550/arxiv.1903.06701",
+      "title": "Scaling Distributed Machine Learning with In-Network Aggregation",
+      "authors": [
+        "Amedeo Sapio",
+        "Marco Canini",
+        "Chen-Yu Ho",
+        "Jacob Nelson",
+        "Panos Kalnis",
+        "Changhoon Kim",
+        "Arvind Krishnamurthy",
+        "Masoud Moshref",
+        "Dan R. K. Ports",
+        "Peter Richtárik"
+      ],
+      "year": 2019,
+      "venue": "arXiv",
+      "venue_abbr": "arXiv",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "distributed learning",
+        "in-network aggregation",
+        "programmable switches"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.1903.06701",
+      "cited_by_count": 478,
+      "importance": 0.4129,
+      "score_basis": {
+        "topic_overlap": 0.14,
+        "shared_references": 1,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4410995818",
+      "doi": "10.1364/ofc.2025.m1j.2",
+      "title": "Demonstration of Flexible Congestion Control Mechanism for Distributed ML Traffic in Metro All-Optical Collaborative Switching Networks",
+      "authors": [
+        "Huitao Zhou",
+        "Jiawei Zhang",
+        "Haoyang Chen",
+        "Yuanhang Shi",
+        "Ruikun Wang",
+        "Yuefeng Ji"
+      ],
+      "year": 2025,
+      "venue": "Optical Fiber Communication Conference",
+      "venue_abbr": "OFC",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "congestion control",
+        "all-optical networks",
+        "metro networks",
+        "flow completion time",
+        "latency jitter"
+      ],
+      "url": "https://doi.org/10.1364/ofc.2025.m1j.2",
+      "cited_by_count": 2,
+      "importance": 0.3993,
+      "score_basis": {
+        "topic_overlap": 0.332,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4405586305",
+      "doi": "10.1364/oe.544474",
+      "title": "AWGR-based all-optical switching network for distributed machine learning",
+      "authors": [
+        "Yuanzhi Guo",
+        "Xuwei Xue",
+        "Bingli Guo",
+        "Daohang Dang",
+        "Shikui Shen",
+        "Yisong Zhao",
+        "Buzheng Wei",
+        "Changsheng Yang",
+        "Guangquan Wang",
+        "Shanguo Huang"
+      ],
+      "year": 2025,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "distributed learning",
+        "communication bottleneck",
+        "optical packet switching",
+        "power efficiency",
+        "cost efficiency",
+        "ResNet",
+        "VGG19"
+      ],
+      "url": "https://doi.org/10.1364/oe.544474",
+      "cited_by_count": 29,
+      "importance": 0.3816,
+      "score_basis": {
+        "topic_overlap": 0.292,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4385966327",
+      "doi": "10.48550/arxiv.2308.00852",
+      "title": "CASSINI: Network-Aware Job Scheduling in Machine Learning Clusters",
+      "authors": [
+        "Sudarsanan Rajasekaran",
+        "Manya Ghobadi",
+        "Aditya Akella"
+      ],
+      "year": 2023,
+      "venue": "arXiv",
+      "venue_abbr": "arXiv",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "affinity graph",
+        "job completion time",
+        "tail latency",
+        "geometric abstraction"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2308.00852",
+      "cited_by_count": 101,
+      "importance": 0.3681,
+      "score_basis": {
+        "topic_overlap": 0.018,
+        "shared_references": 2,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3190037961",
+      "doi": "10.1364/ofc.2021.w1e.3",
+      "title": "Acceleration and Efficiency Warranty for Distributed Machine Learning Jobs over Data Center Network with Optical Circuit Switching",
+      "authors": [
+        "Cen Wang",
+        "Noboru Yoshikane",
+        "Filippos Balasis",
+        "Takehiro Tsuritani"
+      ],
+      "year": 2021,
+      "venue": "Optical Fiber Communication Conference",
+      "venue_abbr": "OFC",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "distributed learning",
+        "data center networks",
+        "optical circuit switching",
+        "job scheduling",
+        "convergence acceleration",
+        "job completion time"
+      ],
+      "url": "https://doi.org/10.1364/ofc.2021.w1e.3",
+      "cited_by_count": 10,
+      "importance": 0.3645,
+      "score_basis": {
+        "topic_overlap": 0.255,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4377082601",
+      "doi": "10.23919/ofc49934.2023.10117103",
+      "title": "X-NEST+: A High Bandwidth and Reconfigurable Optical Interconnects for Distributed Machine Learning and High-Performance Computing",
+      "authors": [
+        "Huaxi Gu",
+        "Xiaoshan Yu",
+        "Yunfeng Lu",
+        "Hong Zou",
+        "Shuo Li"
+      ],
+      "year": 2023,
+      "venue": "Optical Fiber Communication Conference",
+      "venue_abbr": "OFC",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "optical interconnects",
+        "high-bandwidth interconnects",
+        "distributed learning",
+        "high-performance computing",
+        "traffic demand"
+      ],
+      "url": "https://doi.org/10.23919/ofc49934.2023.10117103",
+      "cited_by_count": 10,
+      "importance": 0.3641,
+      "score_basis": {
+        "topic_overlap": 0.254,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4389989295",
+      "doi": "10.1109/icnp59255.2023.10355574",
+      "title": "Preemptive Switch Memory Usage to Accelerate Training Jobs with Shared In-Network Aggregation",
+      "authors": [
+        "Hao Wang",
+        "Yuxuan Qin",
+        "ChonLam Lao",
+        "Yanfang Le",
+        "Wenfei Wu",
+        "Kai Chen"
+      ],
+      "year": 2023,
+      "venue": "IEEE International Conference on Network Protocols (ICNP)",
+      "venue_abbr": "IEEE International Conference on Network Protocols (ICNP)",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "in-network aggregation",
+        "preemption",
+        "distributed training",
+        "priority policies",
+        "gradient aggregation",
+        "communication efficiency",
+        "job completion time",
+        "data center networks"
+      ],
+      "url": "https://doi.org/10.1109/icnp59255.2023.10355574",
+      "cited_by_count": 28,
+      "importance": 0.36,
+      "score_basis": {
+        "topic_overlap": 0.2,
+        "shared_references": 1,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4401907575",
+      "doi": "10.1109/tnsm.2024.3450670",
+      "title": "Dynamic Flow Scheduling for DNN Training Workloads in Data Centers",
+      "authors": [
+        "Xiaoyang Zhao",
+        "Chuan Wu",
+        "Xia Zhu"
+      ],
+      "year": 2024,
+      "venue": "IEEE Transactions on Network and Service Management",
+      "venue_abbr": "IEEE Transactions on Network and Service Management",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "distributed deep learning training",
+        "data center networks",
+        "congestion control",
+        "network bandwidth utilization",
+        "parameter server",
+        "AllReduce",
+        "GPU servers"
+      ],
+      "url": "https://doi.org/10.1109/tnsm.2024.3450670",
+      "cited_by_count": 10,
+      "importance": 0.3487,
+      "score_basis": {
+        "topic_overlap": 0.219,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3187255235",
+      "doi": "10.1145/3458817.3476209",
+      "title": "Efficient large-scale language model training on GPU clusters using megatron-LM",
+      "authors": [
+        "Deepak Narayanan",
+        "Mohammad Shoeybi",
+        "Jared Casper",
+        "Patrick LeGresley",
+        "Mostofa Patwary",
+        "Vijay Anand Korthikanti",
+        "Dmitri Vainbrand",
+        "Prethvi Kashinkunti",
+        "Julie Bernauer",
+        "Bryan Catanzaro",
+        "Amar Phanishayee",
+        "Matei A. Zaharia"
+      ],
+      "year": 2021,
+      "venue": "International Conference for High Performance Computing, Networking, Storage and Analysis (SC)",
+      "venue_abbr": "International Conference for High Performance Computing, Networking, Storage and Analysis (SC)",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "large language model training",
+        "GPU clusters",
+        "tensor parallelism",
+        "pipeline parallelism",
+        "data parallelism",
+        "memory efficiency",
+        "training throughput"
+      ],
+      "url": "https://doi.org/10.1145/3458817.3476209",
+      "cited_by_count": 2009,
+      "importance": 0.3467,
+      "score_basis": {
+        "topic_overlap": 0.037,
+        "shared_references": 1,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2919632853",
+      "doi": "10.1109/infocom.2019.8737595",
+      "title": "Impact of Network Topology on the Performance of DML: Theoretical Analysis and Practical Factors",
+      "authors": [
+        "Shuai Wang",
+        "Dan Li",
+        "Jinkun Geng",
+        "Yue Gu",
+        "Cheng Hong Yang"
+      ],
+      "year": 2019,
+      "venue": "IEEE Conference on Computer Communications (INFOCOM)",
+      "venue_abbr": "IEEE Conference on Computer Communications (INFOCOM)",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "distributed learning",
+        "network topology",
+        "fat-tree",
+        "BCube",
+        "RDMA",
+        "communication overhead",
+        "load balancing",
+        "parallel paths",
+        "data center networks"
+      ],
+      "url": "https://doi.org/10.1109/infocom.2019.8737595",
+      "cited_by_count": 61,
+      "importance": 0.341,
+      "score_basis": {
+        "topic_overlap": 0.18,
+        "shared_references": 0,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4400237250",
+      "doi": "10.1145/3663408.3663409",
+      "title": "Understanding Communication Characteristics of Distributed Training",
+      "authors": [
+        "Wenxue Li",
+        "Xiangzhou Liu",
+        "Yuxuan Li",
+        "Yilun Jin",
+        "Tian Han",
+        "Zhizhen Zhong",
+        "Guyue Liu",
+        "Ying Zhang",
+        "Kai Chen"
+      ],
+      "year": 2024,
+      "venue": "Asia-Pacific Workshop on Networking (APNet)",
+      "venue_abbr": "Asia-Pacific Workshop on Networking (APNet)",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "distributed training",
+        "communication characteristics",
+        "communication patterns",
+        "communication overhead",
+        "deep learning training efficiency"
+      ],
+      "url": "https://doi.org/10.1145/3663408.3663409",
+      "cited_by_count": 88,
+      "importance": 0.3402,
+      "score_basis": {
+        "topic_overlap": 0.045,
+        "shared_references": 2,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4401176521",
+      "doi": "10.1145/3651890.3672233",
+      "title": "RDMA over Ethernet for Distributed Training at Meta Scale",
+      "authors": [
+        "Adithya Gangidi",
+        "Rui Miao",
+        "Shengbao Zheng",
+        "Sai Jayesh Bondu",
+        "Guilherme Goes",
+        "Hany Morsy",
+        "Rohit Puri",
+        "Mohammad Riftadi",
+        "Ashmitha Jeevaraj Shetty",
+        "Jingyi Yang",
+        "Shuqiang Zhang",
+        "Mikel Jimenez Fernandez",
+        "Shashidhar Gandham",
+        "Hongyi Zeng"
+      ],
+      "year": 2024,
+      "venue": "ACM SIGCOMM Conference (SIGCOMM)",
+      "venue_abbr": "ACM SIGCOMM Conference (SIGCOMM)",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "RDMA over Converged Ethernet",
+        "RoCE",
+        "network topology",
+        "load balancing",
+        "congestion management",
+        "DCQCN",
+        "collective communication",
+        "network troubleshooting",
+        "Meta"
+      ],
+      "url": "https://doi.org/10.1145/3651890.3672233",
+      "cited_by_count": 363,
+      "importance": 0.3379,
+      "score_basis": {
+        "topic_overlap": 0.151,
+        "shared_references": 1,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2057332538",
+      "doi": "10.1016/j.jpdc.2008.09.002",
+      "title": "Bandwidth optimal all-reduce algorithms for clusters of workstations",
+      "authors": [
+        "Pitch Patarasuk",
+        "Xin Yuan"
+      ],
+      "year": 2008,
+      "venue": "Journal of Parallel and Distributed Computing",
+      "venue_abbr": "Journal of Parallel and Distributed Computing",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "AllReduce",
+        "bandwidth optimization",
+        "clusters of workstations",
+        "communication complexity lower bounds"
+      ],
+      "url": "https://doi.org/10.1016/j.jpdc.2008.09.002",
+      "cited_by_count": 601,
+      "importance": 0.3308,
+      "score_basis": {
+        "topic_overlap": 0.157,
+        "shared_references": 0,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4409992267",
+      "doi": "10.1109/oecc54135.2024.10975545",
+      "title": "An All Optical Metro Spine-Leaf Network Architecture with Collaborative OCS and OTS",
+      "authors": [
+        "Bojun Zhang",
+        "Jiawei Zhang",
+        "Zhiqun Gu",
+        "Bitao Pan",
+        "Huitao Zhou",
+        "Yongcheng Li",
+        "Zeshan Chang",
+        "Yuefeng Ji"
+      ],
+      "year": 2024,
+      "venue": "OptoElectronics and Communications Conference",
+      "venue_abbr": "OECC",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "optical circuit switching",
+        "converged services",
+        "quality of service",
+        "optical switching"
+      ],
+      "url": "https://doi.org/10.1109/oecc54135.2024.10975545",
+      "cited_by_count": 11,
+      "importance": 0.3291,
+      "score_basis": {
+        "topic_overlap": 0.198,
+        "shared_references": 0,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4206666954",
+      "doi": "10.1109/jlt.2021.3138456",
+      "title": "Precise Time Distribution and Synchronization for Low Latency Slotted Optical Metro-Access Networks",
+      "authors": [
+        "Bitao Pan",
+        "Xuwei Xue",
+        "Xiaotao Guo",
+        "Nicola Calabretta"
+      ],
+      "year": 2021,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "node synchronization",
+        "wavelength reuse",
+        "low latency",
+        "spectral efficiency",
+        "deterministic latency"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2021.3138456",
+      "cited_by_count": 29,
+      "importance": 0.3206,
+      "score_basis": {
+        "topic_overlap": 0.135,
+        "shared_references": 0,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2973727699",
+      "doi": "10.48550/arxiv.1909.08053",
+      "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
+      "authors": [
+        "Mohammad Shoeybi",
+        "Mostofa Patwary",
+        "Raul Puri",
+        "Patrick LeGresley",
+        "Jared Casper",
+        "Bryan Catanzaro"
+      ],
+      "year": 2019,
+      "venue": "arXiv",
+      "venue_abbr": "arXiv",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "large language models",
+        "transformer models",
+        "multi-GPU training",
+        "memory constraints",
+        "PyTorch",
+        "BERT",
+        "GPT-2",
+        "training efficiency"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.1909.08053",
+      "cited_by_count": 4327,
+      "importance": 0.3158,
+      "score_basis": {
+        "topic_overlap": 0.035,
+        "shared_references": 0,
+        "local_citations": 5
       },
       "role": "reference",
       "reading_url": null,
@@ -916,10 +1365,44 @@
         "communication-computation overlap"
       ],
       "url": "https://doi.org/10.1145/3472456.3472467",
-      "cited_by_count": 10,
-      "importance": 0.2258,
+      "cited_by_count": 17,
+      "importance": 0.2958,
       "score_basis": {
         "topic_overlap": 0.057,
+        "shared_references": 1,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2613694343",
+      "doi": "10.1145/1672308.1672325",
+      "title": "Understanding data center traffic characteristics",
+      "authors": [
+        "Theophilus A. Benson",
+        "Ashok Anand",
+        "Aditya Akella",
+        "Ming Zhang"
+      ],
+      "year": 2010,
+      "venue": "ACM SIGCOMM Computer Communication Review",
+      "venue_abbr": "ACM SIGCOMM Computer Communication Review",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "data center networks",
+        "on-off traffic",
+        "packet loss",
+        "packet traces",
+        "traffic engineering"
+      ],
+      "url": "https://doi.org/10.1145/1672308.1672325",
+      "cited_by_count": 448,
+      "importance": 0.2828,
+      "score_basis": {
+        "topic_overlap": 0.184,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -929,39 +1412,38 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W4388716388",
-      "doi": "10.48550/arxiv.2311.08105",
-      "title": "DiLoCo: Distributed Low-Communication Training of Language Models",
+      "id": "W2158893758",
+      "doi": "10.1109/jproc.2006.887322",
+      "title": "Layering as Optimization Decomposition: A Mathematical Theory of Network Architectures",
       "authors": [
-        "Arthur Douillard",
-        "Feng, Qixuan",
-        "Andrei A. Rusu",
-        "Rachita Chhaparia",
-        "Yani Donchev",
-        "Adhiguna Kuncoro",
-        "Marc’Aurelio Ranzato",
-        "Arthur D. Szlam",
-        "Jiajun Shen"
+        "Mung Chiang",
+        "Steven H. Low",
+        "Robert Calderbank",
+        "John C. Doyle"
       ],
-      "year": 2023,
-      "venue": "arXiv",
-      "venue_abbr": "arXiv",
+      "year": 2007,
+      "venue": "Proceedings of the IEEE",
+      "venue_abbr": "Proceedings of the IEEE",
       "rank_label": "不适用期刊等级",
       "keywords": [
-        "distributed training",
-        "large language models",
-        "FedAvg",
-        "Nesterov momentum",
-        "AdamW",
-        "heterogeneous clusters",
-        "asynchronous communication",
-        "resource availability"
+        "network layering",
+        "optimization decomposition",
+        "protocol stack",
+        "network utility maximization",
+        "distributed optimization",
+        "cross-layer design",
+        "congestion control",
+        "routing",
+        "scheduling",
+        "random access",
+        "power control",
+        "channel coding"
       ],
-      "url": "https://doi.org/10.48550/arxiv.2311.08105",
-      "cited_by_count": 9,
-      "importance": 0.2162,
+      "url": "https://doi.org/10.1109/jproc.2006.887322",
+      "cited_by_count": 1500,
+      "importance": 0.2734,
       "score_basis": {
-        "topic_overlap": 0.036,
+        "topic_overlap": 0.163,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -991,18 +1473,18 @@
         "distributed learning",
         "online scheduling",
         "job completion time",
-        "bandwidth sharing",
+        "bandwidth allocation",
         "shortest remaining processing time",
         "competitive ratio",
-        "NP-hardness"
+        "linear programming"
       ],
       "url": "https://doi.org/10.1109/tcc.2020.3040312",
-      "cited_by_count": 26,
-      "importance": 0.215,
+      "cited_by_count": 32,
+      "importance": 0.2508,
       "score_basis": {
-        "topic_overlap": 0.033,
+        "topic_overlap": 0.068,
         "shared_references": 0,
-        "local_citations": 0
+        "local_citations": 1
       },
       "role": "reference",
       "reading_url": null,
@@ -1035,10 +1517,52 @@
         "job completion time"
       ],
       "url": "https://doi.org/10.1109/tpds.2021.3138825",
-      "cited_by_count": 75,
-      "importance": 0.2143,
+      "cited_by_count": 102,
+      "importance": 0.2343,
       "score_basis": {
         "topic_overlap": 0.032,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4388716388",
+      "doi": "10.48550/arxiv.2311.08105",
+      "title": "DiLoCo: Distributed Low-Communication Training of Language Models",
+      "authors": [
+        "Arthur Douillard",
+        "Qixuan Feng",
+        "Andrei A. Rusu",
+        "Rachita Chhaparia",
+        "Yani Donchev",
+        "Adhiguna Kuncoro",
+        "Marc’Aurelio Ranzato",
+        "Arthur D. Szlam",
+        "Jiajun Shen"
+      ],
+      "year": 2023,
+      "venue": "arXiv",
+      "venue_abbr": "arXiv",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "distributed training",
+        "large language models",
+        "FedAvg",
+        "Nesterov momentum",
+        "AdamW",
+        "heterogeneous clusters",
+        "asynchronous communication",
+        "resource availability"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2311.08105",
+      "cited_by_count": 267,
+      "importance": 0.2162,
+      "score_basis": {
+        "topic_overlap": 0.036,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -1049,6 +1573,36 @@
     }
   ],
   "edges": [
+    {
+      "from": "W2141810662",
+      "to": "W2119638333",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2141810662"
+        }
+      ]
+    },
+    {
+      "from": "W2743429249",
+      "to": "W2119638333",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2743429249"
+        }
+      ]
+    },
+    {
+      "from": "W2922527104",
+      "to": "W2057332538",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2922527104"
+        }
+      ]
+    },
     {
       "from": "W3025347955",
       "to": "W2057332538",
@@ -1070,6 +1624,26 @@
       ]
     },
     {
+      "from": "W3025347955",
+      "to": "W2919632853",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3025347955"
+        }
+      ]
+    },
+    {
+      "from": "W3025347955",
+      "to": "W2922527104",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3025347955"
+        }
+      ]
+    },
+    {
       "from": "W3036907365",
       "to": "W2141810662",
       "sources": [
@@ -1080,12 +1654,12 @@
       ]
     },
     {
-      "from": "W3036907365",
-      "to": "W2613694343",
+      "from": "W3046344355",
+      "to": "W2119638333",
       "sources": [
         {
           "provider": "OpenAlex",
-          "url": "https://api.openalex.org/works/W3036907365"
+          "url": "https://api.openalex.org/works/W3046344355"
         }
       ]
     },
@@ -1110,6 +1684,146 @@
       ]
     },
     {
+      "from": "W3190037961",
+      "to": "W2057332538",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3190037961"
+        }
+      ]
+    },
+    {
+      "from": "W3202009823",
+      "to": "W2922527104",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3202009823"
+        }
+      ]
+    },
+    {
+      "from": "W4300973219",
+      "to": "W2119638333",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4300973219"
+        }
+      ]
+    },
+    {
+      "from": "W4300973219",
+      "to": "W2743429249",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4300973219"
+        }
+      ]
+    },
+    {
+      "from": "W4300973219",
+      "to": "W2919632853",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4300973219"
+        }
+      ]
+    },
+    {
+      "from": "W4300973219",
+      "to": "W2973727699",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4300973219"
+        }
+      ]
+    },
+    {
+      "from": "W4300973219",
+      "to": "W3046344355",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4300973219"
+        }
+      ]
+    },
+    {
+      "from": "W4377082601",
+      "to": "W2743429249",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4377082601"
+        }
+      ]
+    },
+    {
+      "from": "W4385966327",
+      "to": "W2973727699",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4385966327"
+        }
+      ]
+    },
+    {
+      "from": "W4385966327",
+      "to": "W4300973219",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4385966327"
+        }
+      ]
+    },
+    {
+      "from": "W4386365418",
+      "to": "W2119638333",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4386365418"
+        }
+      ]
+    },
+    {
+      "from": "W4386365418",
+      "to": "W2743429249",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4386365418"
+        }
+      ]
+    },
+    {
+      "from": "W4386365418",
+      "to": "W2973727699",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4386365418"
+        }
+      ]
+    },
+    {
+      "from": "W4386365418",
+      "to": "W3046344355",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4386365418"
+        }
+      ]
+    },
+    {
       "from": "W4388557279",
       "to": "W2141810662",
       "sources": [
@@ -1122,6 +1836,26 @@
     {
       "from": "W4388557279",
       "to": "W2743429249",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4388557279"
+        }
+      ]
+    },
+    {
+      "from": "W4388557279",
+      "to": "W2919632853",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4388557279"
+        }
+      ]
+    },
+    {
+      "from": "W4388557279",
+      "to": "W2922527104",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -1150,6 +1884,66 @@
       ]
     },
     {
+      "from": "W4389989295",
+      "to": "W2922527104",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4389989295"
+        }
+      ]
+    },
+    {
+      "from": "W4399657463",
+      "to": "W3106918569",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4399657463"
+        }
+      ]
+    },
+    {
+      "from": "W4399657463",
+      "to": "W3187255235",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4399657463"
+        }
+      ]
+    },
+    {
+      "from": "W4399657463",
+      "to": "W3202009823",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4399657463"
+        }
+      ]
+    },
+    {
+      "from": "W4399657463",
+      "to": "W4206790491",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4399657463"
+        }
+      ]
+    },
+    {
+      "from": "W4399657463",
+      "to": "W4385966327",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4399657463"
+        }
+      ]
+    },
+    {
       "from": "W4400237250",
       "to": "W3187255235",
       "sources": [
@@ -1170,6 +1964,56 @@
       ]
     },
     {
+      "from": "W4401176521",
+      "to": "W4402389838",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4401176521"
+        }
+      ]
+    },
+    {
+      "from": "W4401176799",
+      "to": "W2973727699",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4401176799"
+        }
+      ]
+    },
+    {
+      "from": "W4401176799",
+      "to": "W4386365418",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4401176799"
+        }
+      ]
+    },
+    {
+      "from": "W4401176799",
+      "to": "W4402389838",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4401176799"
+        }
+      ]
+    },
+    {
+      "from": "W4401907575",
+      "to": "W2922527104",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4401907575"
+        }
+      ]
+    },
+    {
       "from": "W4402124690",
       "to": "W2973727699",
       "sources": [
@@ -1182,6 +2026,26 @@
     {
       "from": "W4402124690",
       "to": "W3187255235",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4402124690"
+        }
+      ]
+    },
+    {
+      "from": "W4402124690",
+      "to": "W4300973219",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4402124690"
+        }
+      ]
+    },
+    {
+      "from": "W4402124690",
+      "to": "W4385966327",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -1230,6 +2094,196 @@
       ]
     },
     {
+      "from": "W4402389838",
+      "to": "W4300973219",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4402389838"
+        }
+      ]
+    },
+    {
+      "from": "W4402389838",
+      "to": "W4385966327",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4402389838"
+        }
+      ]
+    },
+    {
+      "from": "W4405586305",
+      "to": "W2119638333",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405586305"
+        }
+      ]
+    },
+    {
+      "from": "W4410995818",
+      "to": "W4206666954",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410995818"
+        }
+      ]
+    },
+    {
+      "from": "W4413756548",
+      "to": "W2119638333",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413756548"
+        }
+      ]
+    },
+    {
+      "from": "W4413756548",
+      "to": "W2141810662",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413756548"
+        }
+      ]
+    },
+    {
+      "from": "W4413756548",
+      "to": "W2743429249",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413756548"
+        }
+      ]
+    },
+    {
+      "from": "W4413756548",
+      "to": "W3046344355",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413756548"
+        }
+      ]
+    },
+    {
+      "from": "W4413756548",
+      "to": "W4386365418",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413756548"
+        }
+      ]
+    },
+    {
+      "from": "W4413757104",
+      "to": "W2119638333",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413757104"
+        }
+      ]
+    },
+    {
+      "from": "W4413757104",
+      "to": "W2743429249",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413757104"
+        }
+      ]
+    },
+    {
+      "from": "W4413757104",
+      "to": "W2973727699",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413757104"
+        }
+      ]
+    },
+    {
+      "from": "W4413757104",
+      "to": "W3046344355",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413757104"
+        }
+      ]
+    },
+    {
+      "from": "W4413757104",
+      "to": "W4300973219",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413757104"
+        }
+      ]
+    },
+    {
+      "from": "W4413757104",
+      "to": "W4386365418",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413757104"
+        }
+      ]
+    },
+    {
+      "from": "W4413757104",
+      "to": "W4400237250",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413757104"
+        }
+      ]
+    },
+    {
+      "from": "W4413757104",
+      "to": "W4401176521",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413757104"
+        }
+      ]
+    },
+    {
+      "from": "W4413757104",
+      "to": "W4401176799",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413757104"
+        }
+      ]
+    },
+    {
+      "from": "W4413757104",
+      "to": "W4402389838",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413757104"
+        }
+      ]
+    },
+    {
       "from": "W4416930694",
       "to": "W3046344355",
       "sources": [
@@ -1242,6 +2296,16 @@
     {
       "from": "W4416930694",
       "to": "W4206666954",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4416930694"
+        }
+      ]
+    },
+    {
+      "from": "W4416930694",
+      "to": "W4409992267",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -1272,6 +2336,16 @@
     {
       "from": "W7172382335",
       "to": "W2057332538",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7172382335"
+        }
+      ]
+    },
+    {
+      "from": "W7172382335",
+      "to": "W2119638333",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -1312,6 +2386,26 @@
     {
       "from": "W7172382335",
       "to": "W2743429249",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7172382335"
+        }
+      ]
+    },
+    {
+      "from": "W7172382335",
+      "to": "W2919632853",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7172382335"
+        }
+      ]
+    },
+    {
+      "from": "W7172382335",
+      "to": "W2922527104",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -1381,6 +2475,16 @@
     },
     {
       "from": "W7172382335",
+      "to": "W3190037961",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7172382335"
+        }
+      ]
+    },
+    {
+      "from": "W7172382335",
       "to": "W3202009823",
       "sources": [
         {
@@ -1402,6 +2506,46 @@
     {
       "from": "W7172382335",
       "to": "W4206790491",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7172382335"
+        }
+      ]
+    },
+    {
+      "from": "W7172382335",
+      "to": "W4300973219",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7172382335"
+        }
+      ]
+    },
+    {
+      "from": "W7172382335",
+      "to": "W4377082601",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7172382335"
+        }
+      ]
+    },
+    {
+      "from": "W7172382335",
+      "to": "W4385966327",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7172382335"
+        }
+      ]
+    },
+    {
+      "from": "W7172382335",
+      "to": "W4386365418",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -1461,6 +2605,26 @@
     },
     {
       "from": "W7172382335",
+      "to": "W4401176521",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7172382335"
+        }
+      ]
+    },
+    {
+      "from": "W7172382335",
+      "to": "W4401176799",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7172382335"
+        }
+      ]
+    },
+    {
+      "from": "W7172382335",
       "to": "W4401907575",
       "sources": [
         {
@@ -1502,6 +2666,36 @@
     {
       "from": "W7172382335",
       "to": "W4409992267",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7172382335"
+        }
+      ]
+    },
+    {
+      "from": "W7172382335",
+      "to": "W4410995818",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7172382335"
+        }
+      ]
+    },
+    {
+      "from": "W7172382335",
+      "to": "W4413756548",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7172382335"
+        }
+      ]
+    },
+    {
+      "from": "W7172382335",
+      "to": "W4413757104",
       "sources": [
         {
           "provider": "OpenAlex",

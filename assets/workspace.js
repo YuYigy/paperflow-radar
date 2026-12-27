@@ -28,7 +28,7 @@
   }
   (window.PaperFlowBackupAdapters ||= {}).reading={key,schema,label:'阅读清单与笔记',validate:validate,empty:()=>(empty())};
   function read() {
-    try { const raw = localStorage.getItem(key); return raw ? validate(JSON.parse(raw)) : empty(); }
+    try { const raw = localStorage.getItem(key); const result = raw === null ? empty() : validate(JSON.parse(raw)); blocked = false; return result; }
     catch (_) { blocked = true; notify('无法读取阅读存储，已停止写入以保留原数据。请检查浏览器存储权限或恢复备份。'); return empty(); }
   }
   function write(data) {
@@ -57,6 +57,17 @@
       button.textContent = yes ? '已加入阅读' : '加入阅读'; button.setAttribute('aria-pressed', String(yes));
     }
   }
+  let indexPromise;
+  function getReadingIndex() {
+    if (!indexPromise) indexPromise = fetch(new URL('data/reading-index.json', base)).then(r => {
+      if (!r.ok) throw Error('load');
+      return r.json();
+    }).then(items => {
+      if (!Array.isArray(items)) throw Error('index-format');
+      return items;
+    }).catch(() => { indexPromise = null; return getItems(); });
+    return indexPromise;
+  }
   function getItems() {
     if (!itemsPromise) itemsPromise = fetch(new URL('data/items.json', base)).then(r => {
       if (!r.ok) throw Error('load'); return r.json();
@@ -75,8 +86,22 @@
   let renderNumber = 0;
   const workspaceSearch = document.getElementById('workspace-search');
   const workspaceSort = document.getElementById('workspace-sort');
+  function restoreStatus() {
+    const status = new URLSearchParams(location.search).get('status');
+    activeStatus = Object.hasOwn(states, status) ? status : 'all';
+  }
+  function linkStatus() {
+    const url = new URL(location.href);
+    if (activeStatus === 'all') url.searchParams.delete('status');
+    else url.searchParams.set('status',activeStatus);
+    history.replaceState(history.state,'',url);
+  }
+  if (workspaceSearch) {
+    restoreStatus();
+    window.addEventListener('popstate',()=>{restoreStatus(); renderWorkspace();});
+  }
   function resetFilters() {
-    activeStatus = 'all'; workspaceSearch.value = '';
+    activeStatus = 'all'; workspaceSearch.value = ''; linkStatus();
     renderWorkspace(); workspaceSearch.focus();
   }
   workspaceSearch?.addEventListener('input', renderWorkspace);
@@ -86,9 +111,10 @@
     const list = document.getElementById('workspace-list'); if (!list) return;
     const thisRender = ++renderNumber;
     try {
-      const items = new Map((await getItems()).map(i => [i.record_id, i]));
-      if (thisRender !== renderNumber) return;
       const entries = read().entries;
+      document.querySelector('.workspace-controls')?.toggleAttribute('data-empty', !entries.length && !blocked);
+      const items = new Map((entries.length ? await getReadingIndex() : []).map(i => [i.record_id, i]));
+      if (thisRender !== renderNumber) return;
       const normalize = value => String(value || '').normalize('NFKC').toLocaleLowerCase();
       const terms = normalize(workspaceSearch.value).trim().split(/\s+/).filter(Boolean);
       const title = entry => { const item = items.get(entry.record_id); return item?.title_zh || item?.title || entry.record_id; };
@@ -120,8 +146,10 @@
           box.append(el('h2', '当前条件下没有论文'), el('p', '试试更短的关键词，或清除筛选查看已有的 ' + entries.length + ' 篇论文。'));
           const reset = el('button', '查看全部阅读', 'button'); reset.type = 'button'; reset.addEventListener('click', resetFilters); box.append(reset);
         } else {
-          box.append(el('h2', '给下一次阅读留一个位置'), el('p', '在论文库点击“加入阅读”，就能在这里安排进度、记录问题与证据。已有备份可在下方“备份与迁移”中导入。'));
+          box.append(el('h2', '从第一篇感兴趣的论文开始'), el('p', '在文章旁点击“加入阅读”，就可以在这里接着读、写笔记。已有清单可以从下方导入。'));
           const a = el('a', '浏览论文库', 'button'); a.href = new URL('index.html#research', base); box.append(a);
+          const practice = el('a', '先试中英练习', 'workspace-practice');
+          practice.href = new URL('practice.html#lesson', base); box.append(practice);
         }
         list.append(box);
       }
@@ -129,7 +157,7 @@
         const item = items.get(entry.record_id), article = el('article', undefined, 'workspace-entry');
         article.dataset.recordId = entry.record_id;
         const heading = el('h2');
-        if (item) { const a = el('a', item.title_zh || item.title); a.href = new URL('items/' + encodeURIComponent(item.record_id) + '.html#personal-note', base); heading.append(a); }
+        if (item) { const a = el('a', item.title_zh || item.title); a.href = new URL('items/' + encodeURIComponent(item.record_id) + '.html', base); heading.append(a); }
         else heading.textContent = '原条目当前不可用 · ' + entry.record_id;
         const meta = el('div', undefined, 'workspace-entry-meta');
         const badge = el('span', states[entry.status], 'workspace-state'); badge.dataset.state = entry.status; meta.append(badge);
@@ -147,7 +175,7 @@
           } else article.append(el('pre', entry.note, 'workspace-note-preview'));
         }
         const actions = el('div', undefined, 'actions'), select = el('select');
-        if (item) { const resume = el('a', entry.note ? '继续阅读与笔记 →' : '打开论文并记录 →', 'workspace-resume'); resume.href = new URL('items/' + encodeURIComponent(item.record_id) + '.html#personal-note', base); actions.append(resume); }
+        if (item) { const resume = el('a', entry.note ? '继续写笔记 →' : '写阅读笔记 →', 'workspace-resume'); resume.href = new URL('items/' + encodeURIComponent(item.record_id) + '.html#personal-note', base); actions.append(resume); }
         select.setAttribute('aria-label', '修改阅读状态：' + (item?.title_zh || item?.title || entry.record_id));
         for (const [value,label] of Object.entries(states)) { const option = el('option',label); option.value = value; select.append(option); }
         select.value = entry.status;
@@ -172,12 +200,16 @@
   document.addEventListener('click', event => {
     const save = event.target.closest('[data-save]');
     if (save) {
-      if (getEntry(save.dataset.save)) { notify('已在阅读清单中，可到阅读工作台管理。'); return; }
-      if (update(save.dataset.save, Number(save.dataset.revision), {})) notify('已加入阅读清单');
+      if (getEntry(save.dataset.save)) { notify('已在阅读清单中，可到阅读清单管理。'); return; }
+      if (update(save.dataset.save, Number(save.dataset.revision), {})) {
+        document.dispatchEvent(new CustomEvent('paperflow:queued-here', {detail:save.dataset.save}));
+        notify('已加入阅读清单');
+      }
     }
     const filter = event.target.closest('[data-workspace-filter]');
     if (filter) {
       activeStatus = filter.dataset.workspaceFilter;
+      linkStatus();
       for (const button of document.querySelectorAll('[data-workspace-filter]')) button.setAttribute('aria-pressed', String(button === filter));
       renderWorkspace();
     }
@@ -189,30 +221,49 @@
     const feedback = document.getElementById('note-feedback'), save = document.getElementById('save-note');
     const versionFeedback = document.getElementById('note-version-feedback');
     const counter = document.getElementById('note-length');
+    const revision = Number(editor.dataset.revision), verified = document.getElementById('note-rechecked');
     let baseline, baselineNote = '', baselineStatus = 'queued', externalChange = false;
+    const signature = entry => entry ? JSON.stringify([entry.updated_at, entry.note, entry.status, entry.revision]) : '';
     function showFeedback(message, state) { feedback.textContent = message; feedback.dataset.state = state; }
     function showLength() { counter.textContent = note.value.length.toLocaleString('zh-CN') + ' / 20,000 字符'; }
     function loadEditor() {
-      const entry = getEntry(id); baseline = entry?.updated_at;
+      const entry = getEntry(id); baseline = signature(entry);
       note.value = entry?.note || ''; status.value = entry?.status || 'queued';
       baselineNote = note.value; baselineStatus = status.value; dirty = false; externalChange = false;
-      versionFeedback.textContent = entry && entry.revision !== Number(editor.dataset.revision) ? '笔记基于旧版论文，请核查变化。' : '';
+      const outdated = entry && entry.revision !== revision;
+      versionFeedback.textContent = outdated ? '笔记基于旧版解读（修订 ' + entry.revision + '），本页为修订 ' + revision + '。普通保存会保留原版本标记。' : '';
+      if (verified) {
+        verified.checked = false;
+        verified.parentElement.hidden = !outdated;
+      }
       versionFeedback.hidden = !versionFeedback.textContent;
       showLength();
       showFeedback(blocked ? '本机存储不可用，请先复制保留笔记。' : entry ? '已保存到当前浏览器' : '尚未保存；写好后点击保存笔记。', blocked ? 'error' : entry ? 'saved' : 'idle');
     }
     loadEditor();
     function changed() {
-      dirty = note.value !== baselineNote || status.value !== baselineStatus; showLength();
+      dirty = note.value !== baselineNote || status.value !== baselineStatus || Boolean(verified?.checked); showLength();
       showFeedback(externalChange ? '其他标签页已修改此记录；保存时将核对冲突。' : dirty ? '有未保存的修改' : baseline ? '已保存到当前浏览器' : '尚未保存；写好后点击保存笔记。', externalChange ? 'conflict' : dirty ? 'dirty' : baseline ? 'saved' : 'idle');
     }
+    document.addEventListener('paperflow:queued-here', event => {
+      if (event.detail === id && !baseline) {
+        const queued = getEntry(id);
+        if (queued?.note === '' && queued.status === 'queued' && queued.revision === revision) {
+          baseline = signature(queued);
+          changed();
+        }
+      }
+    });
+    verified?.addEventListener('change', changed);
     note.addEventListener('input', changed); status.addEventListener('change', changed);
     save.addEventListener('click', () => {
       const current = getEntry(id);
-      if (current?.updated_at !== baseline && (current?.note !== note.value || current?.status !== status.value) && !confirm('此记录已在其他操作中更新或移除。是否用当前编辑内容保存？')) {
+      if (signature(current) !== baseline && !confirm('此记录已在其他操作中更新或移除。是否用当前编辑内容保存？')) {
         externalChange = true; showFeedback('已保留当前草稿，尚未覆盖其他修改。', 'conflict'); return;
       }
-      if (update(id, Number(editor.dataset.revision), {note:note.value, status:status.value})) {
+      const changes = {note:note.value, status:status.value};
+      if (verified?.checked) changes.revision = revision;
+      if (update(id, revision, changes)) {
         loadEditor(); notify('笔记已保存到本机');
       } else showFeedback('保存失败，草稿仍在编辑框中。请先复制保留，再检查浏览器存储。', 'error');
     });
@@ -223,32 +274,78 @@
     window.addEventListener('storage', event => {
       if (event.key !== key && event.key !== null) return;
       if (!dirty) loadEditor();
-      else if (getEntry(id)?.updated_at !== baseline) { externalChange = true; changed(); }
+      else if (signature(getEntry(id)) !== baseline) { externalChange = true; changed(); }
     });
   }
   document.getElementById('export-workspace')?.addEventListener('click', () => {
     const data = read(); if (!blocked) download(data);
   });
-  document.getElementById('import-workspace')?.addEventListener('change', async event => {
-    const file = event.target.files[0]; if (!file) return;
-    try {
-      if (file.size > 5 * 1024 * 1024) throw Error('size');
-      const incoming = validate(JSON.parse(await file.text()));
-      const current = read(), merged = new Map(current.entries.map(e => [e.record_id,e]));
-      for (const e of incoming.entries) {
-        const old = merged.get(e.record_id);
-        if (!old || Date.parse(e.updated_at) > Date.parse(old.updated_at)) merged.set(e.record_id,e);
+  const importer = document.getElementById('import-workspace');
+  if (importer) {
+    const preview = document.getElementById('workspace-preview');
+    const conflicts = document.getElementById('workspace-conflicts');
+    const status = document.getElementById('workspace-import-status');
+    let pending = null, generation = 0;
+    function cancel(text) {
+      pending = null;
+      preview.hidden = true;
+      conflicts.replaceChildren();
+      status.textContent = text;
+    }
+    function apply() {
+      if (!pending) return;
+      try {
+        if (pending.before !== localStorage.getItem(key)) {
+          cancel('本机笔记已变化，请重新选择文件预览。');
+          return;
+        }
+        const value = pending.plan.resolve();
+        if (write(value)) {
+          cancel('已合并到当前浏览器。');
+          notify('已合并到当前浏览器。');
+        } else status.textContent = '本次未保存。请检查浏览器存储空间或权限。';
+      } catch (_) {
+        status.textContent = '合并未完成。请检查笔记数量、长度和存储权限。';
       }
-      if (write({schema, entries:[...merged.values()]})) notify('备份已合并，较新的笔记已保留');
-    } catch (_) { notify('导入失败：需要有效的知流阅读备份（不超过 5 MB），原数据未更改。'); }
-    event.target.value = '';
-  });
+    }
+    importer.addEventListener('change', async () => {
+      const file = importer.files[0];
+      if (!file) return;
+      const request = ++generation;
+      importer.value = '';
+      cancel('正在检查备份内容…');
+      try {
+        if (file.size > 5 * 1024 * 1024) throw Error('size');
+        const incoming = validate(JSON.parse(await file.text()));
+        if (generation !== request) return;
+        const before = localStorage.getItem(key);
+        const plan = PaperFlowNoteMerge.plan(before === null ? empty() : validate(JSON.parse(before)), incoming);
+        plan.resolve();
+        pending = {before,plan};
+        if (!plan.conflicts.length) { apply(); return; }
+        PaperFlowNoteMerge.show(conflicts, plan);
+        preview.hidden = false;
+        status.textContent = '有不同版本的笔记。请核对后确认，本机尚未写入。';
+        conflicts.querySelector('summary')?.focus();
+      } catch (_) {
+        if (generation === request) {
+          cancel('导入未完成。需有效的知流阅读备份，文件和合并结果均限 5 MB，原数据未更改。');
+          notify(status.textContent);
+        }
+      }
+    });
+    document.getElementById('workspace-apply').onclick = apply;
+    document.getElementById('workspace-cancel').onclick = () => cancel('已取消，原数据未更改。');
+    window.addEventListener('paperflow:reading-changed', () => {
+      if (pending) cancel('本机笔记已变化，请重新选择文件预览。');
+    });
+  }
   window.addEventListener('paperflow:reading-changed', renderWorkspace);
-  window.addEventListener('storage', event => { if (event.key === key || event.key === null) { syncButtons(); renderWorkspace(); window.dispatchEvent(new Event('paperflow:reading-changed')); } });
+  window.addEventListener('storage', event => { if (event.key === key || event.key === null) { syncButtons(); window.dispatchEvent(new Event('paperflow:reading-changed')); } });
   // Extensions are shipped as reviewed same-origin assets, never loaded from a query URL.
   const extensionNames = new Set();
   window.PaperFlow = Object.freeze({
-    version: 1, getItems, getReadingEntry: getEntry,
+    version: 1, getItems, getReadingIndex, getReadingEntry: getEntry,
     getReadingEntries() { const data = read(); if (blocked) throw Error('Reading storage unavailable'); return data.entries; },
     registerTool({id, slot, label, onActivate}) {
       if (!/^[a-z][a-z0-9-]{0,63}$/.test(id) || extensionNames.has(id) || !['paper.detail.tools','reading.workspace.tools'].includes(slot) || typeof label !== 'string' || !label.trim() || typeof onActivate !== 'function') throw Error('Invalid PaperFlow tool');

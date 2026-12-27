@@ -1,11 +1,17 @@
 /* Directory URLs have real index files. Old bookmarks and storage keys remain valid. */
 "use strict";
 (() => {
+  if(location.host==='127.0.0.1:8776'){
+    const edition=document.querySelector('[data-reading-edition]');
+    if(edition)edition.prepend('本机阅读版 · ');
+    const caption=document.querySelector('.brand-caption');
+    if(caption)caption.textContent='本机阅读版';
+  }
   const originalBase=document.baseURI;
   const baseElement=document.querySelector('base');
   if(baseElement)baseElement.href=originalBase;
   const root=new URL(document.body.dataset.prefix||'./',originalBase);
-  const pages=new Set(['compare','authors','preferences','triage','requests','processing','snapshots','my-data','today','catalog','conferences','explore','workspace','venues','discovery','research','reader','lab','versions','updates','archive','about']);
+  const pages=new Set(['practice','compare','authors','preferences','triage','requests','processing','snapshots','my-data','today','catalog','conferences','explore','workspace','venues','discovery','research','reader','lab','versions','updates','archive','about']);
   function clean(url){
     if(url.origin!==root.origin||!url.pathname.startsWith(root.pathname))return url;
     let local=url.pathname.slice(root.pathname.length);
@@ -21,6 +27,12 @@
   if(current.href!==location.href)history.replaceState(history.state,'',current);
   function update(a){
     const value=a.getAttribute('href');if(!value)return;
+    if(a.hasAttribute('data-page-anchor') && a.hash){
+      const here=new URL(location.href);
+      here.hash=a.hash;
+      if(a.href!==here.href)a.href=here.href;
+      return;
+    }
     const url=clean(new URL(value,value.startsWith('#')?location.href:originalBase));
     if(a.href!==url.href)a.href=url.href;
   }

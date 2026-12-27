@@ -21,13 +21,16 @@
     }
     return [];
   }
-  function calculate(papers,filters,controls,eligible){
+  function calculate(papers,filters,controls,eligible,matching){
     const counts={},relaxed={},today=Date.parse(new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai'}).format(new Date())+'T00:00:00Z');
+    // Relaxing an inactive field does not change the result. Reuse this render's
+    // exact matches, including the saved-search baseline, across those fields.
+    const shared = (matching || papers.filter(p => PaperFlowDiscovery.match(p,filters))).filter(eligible);
     for(const [key,control] of Object.entries(controls)){
       if(control.tagName!=='SELECT'&&!filters[key])continue;
       const others={...filters,[key]:''},totals=new Map();let total=0;
-      for(const p of papers){
-        if(!eligible(p)||!PaperFlowDiscovery.match(p,others))continue;
+      const relaxedRows = filters[key] ? papers.filter(p => eligible(p) && PaperFlowDiscovery.match(p,others)) : shared;
+      for(const p of relaxedRows){
         total++;
         for(const value of new Set(values(p,key,today))){
           if(key==='keyword_source'&&filters.keyword&&!PaperFlowDiscovery.match(p,{...others,keyword_source:value}))continue;
@@ -39,7 +42,7 @@
         if(option.value&&!totals.has(option.value)){
           let n=0;for(const [topic,count] of totals)if(PaperAttributes.topicMatch([topic],option.value))n+=count;
           // A legacy direction can map to two overlapping categories; count papers once.
-          if(n)totals.set(option.value,papers.filter(p=>eligible(p)&&PaperFlowDiscovery.match(p,{...others,topic:option.value})).length);
+          if(n)totals.set(option.value,relaxedRows.filter(p=>PaperAttributes.topicMatch(p.theme_hints,option.value)).length);
         }
       }
       if(control.tagName==='SELECT')for(const option of control.options){

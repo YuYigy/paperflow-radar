@@ -3,18 +3,34 @@
   const conferenceMode=document.body.dataset.page==='conferences';
   const ids=['author','keyword','keyword_source','metadata','focus','search','venue','kind','year','evidence','presentation','rank','hust','exchange','session','topic','review','period'];
   const controls=Object.fromEntries(ids.map(k=>[k,document.getElementById('catalog-'+k)]));
-  const list=document.getElementById('catalog-list');
-  const searchUI=PaperSearchControls.bind(controls,()=>{if(data){page=1;render();}}),cv=PaperSearchControls.value;
-  const norm=t=>String(t||'').normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim();
-  const aliases=[['硅光','silicon photonic'],['相干','coherent'],['光互连','interconnect'],['共封装','co-packaged','cpo'],['空芯','hollow-core','hollow core'],['微波光子','microwave photonic'],['光网络','optical network'],['量子','quantum'],['自由空间','free-space','free space'],['调制器','modulator'],['光纤','fiber','fibre'],['均衡','equaliz'],['波束','beamform','beam steer']];
+  const list=document.getElementById('catalog-list'),chinese=document.getElementById('has-chinese');
+  chinese.addEventListener('change',()=>{
+    controls.review.value=chinese.checked?'yes':'';
+    controls.review.dispatchEvent(new Event('input',{bubbles:true}));
+  });
+  const searchUI=PaperSearchControls.bind(controls,()=>{page=1;if(data)render();}),cv=PaperSearchControls.value;
   const el=(tag,value,cls)=>{const n=document.createElement(tag);if(value!==undefined)n.textContent=value;if(cls)n.className=cls;return n;};
   const labels={author:'作者',keyword:'关键词',keyword_source:'关键词来源',metadata:'资料',focus:'关注级',search:'搜索',venue:'刊会',kind:'类型',year:'年份',evidence:'摘要',presentation:'报告',rank:'学会等级',hust:'院规参考级',exchange:'交流目录',session:'分会',topic:'主题',review:'解读',period:'日期'};
   let data, papers=[],page=1,briefs={};
   function sessions(value=controls.session.value){const options=[...new Set(papers.filter(({paper:p})=>(!controls.venue.value||p.venue_key===controls.venue.value)&&(!controls.year.value||String(p.year)===controls.year.value)).map(({paper:p})=>p.session).filter(Boolean))].sort();controls.session.replaceChildren(new Option('全部分会',''));for(const name of options)controls.session.add(new Option(name,name));controls.session.value=options.includes(value)?value:'';}
-  function readUrl(){const params=new URLSearchParams(location.search);for(const [key,c] of Object.entries(controls)){if(key==='session')continue;c.value=params.get(key==='search'?'q':key)||'';if(key==='topic')PaperAttributes.restoreTopic(c,params.get('topic')||'');if(c.tagName==='SELECT'&&c.selectedIndex<0)c.value='';}if(conferenceMode)controls.kind.value='conference';sessions(params.get('session')||'');page=Math.max(1,Number(params.get('page'))||1);document.getElementById('catalog-new-only').checked=params.get('new')==='1';searchUI.reset();}
+  function readUrl(){
+    const params=new URLSearchParams(location.search);
+    for(const [key,c] of Object.entries(controls)){
+      if(key==='session')continue;
+      c.value=params.get(key==='search'?'q':key)||'';
+      if(key==='topic')PaperAttributes.restoreTopic(c,params.get('topic')||'');
+      if(c.tagName==='SELECT' && c.selectedIndex<0)c.value='';
+    }
+    if(conferenceMode)controls.kind.value='conference';
+    sessions(params.get('session')||'');
+    page=Math.max(1,Number(params.get('page'))||1);
+    document.getElementById('catalog-new-only').checked=params.get('new')==='1';
+    searchUI.reset();
+  }
   function mountProperties(article,p){
     const disclosure=el('details',undefined,'paper-properties');
-    disclosure.append(el('summary','论文属性 · 作者、关键词与发表信息'));
+    disclosure.append(el('summary','论文属性'));
+    if(p.doi)disclosure.append(el('p','DOI '+p.doi,'fine'));
     const details=el('div');disclosure.append(details);article.append(disclosure);
     let ready=false,busy=false;
     async function load(){
@@ -62,15 +78,17 @@
     if(conferenceMode)controls.kind.value='conference';sessions();
     const savedFilters=Object.fromEntries(Object.entries(controls).map(([k,c])=>[k,cv(c)]));
     const matching=papers.filter(({paper:p})=>PaperFlowDiscovery.match(p,savedFilters));
-    PaperFlowDiscovery.catalogChanged(matching.map(x=>x.paper));
+    const matchedPapers = matching.map(x=>x.paper);
+    PaperFlowDiscovery.catalogChanged(matchedPapers);
     const found=matching.filter(({paper:p})=>!document.getElementById('catalog-new-only').checked||PaperFlowDiscovery.isNew(p));
     const onlyNew=document.getElementById('catalog-new-only').checked;
-    const facets=PaperCatalogFacets.calculate(papers.map(x=>x.paper),savedFilters,controls,p=>!onlyNew||PaperFlowDiscovery.isNew(p));
+    const facets=PaperCatalogFacets.calculate(papers.map(x=>x.paper),savedFilters,controls,p=>!onlyNew||PaperFlowDiscovery.isNew(p),matchedPapers);
     const pages=Math.max(1,Math.ceil(found.length/30));page=Math.min(Math.max(1,Math.floor(page)),pages);
     list.replaceChildren();
     for(const {paper:p} of found.slice((page-1)*30,page*30)){
       const article=el('article',undefined,'card catalog-card');
-      const meta=el('div',undefined,'meta');meta.append(el('strong',p.abbr,'venue-badge'),el('span',String(p.year)),el('span',p.paper_code||p.date));
+      const meta=el('div',undefined,'meta');meta.append(el('strong',p.abbr,'venue-badge'),el('span',p.date||String(p.year||'')));
+      if(p.paper_code && p.paper_code!==p.date)meta.append(el('span',p.paper_code));
       const ratings=el('div',undefined,'catalog-ratings');
       ratings.append(el('span',p.hust_label,'institution-badge'));
       if(p.exchange_label)ratings.append(el('span',p.exchange_label,'exchange-badge'));
@@ -81,15 +99,24 @@
       if(PaperFlowDiscovery.isNew(p))meta.append(el('span','未确认新增','venue-badge'));
       const brief=p.reading_url?briefs[p.reading_url.split('/').pop().replace('.html','')]:null;
       const h=el('h3'),a=el('a',brief?.title_zh||p.title);a.href=p.source_url;a.rel='noreferrer';h.append(a);
-      article.append(meta,h,el('p',p.authors.slice(0,4).join(' · ')+(p.authors.length>4?` 等 ${p.authors.length} 位作者`:'')||'作者信息待补充','byline'),ratings);
-      mountProperties(article,p);
+      const status=el('span',p.reading_url?'有中文解读':p.has_abstract?'已有摘要':'仅题录','catalog-coverage-label');
+      if(p.reading_url)status.classList.add('can-read');
+      meta.append(status);
+      article.append(meta,h);
+      if(brief?.title_zh && p.title!==brief.title_zh){
+        const en=el('p',p.title,'paper-original');en.lang='en';article.append(en);
+      }
+      article.append(el('p',p.authors.slice(0,4).join(' · ')+(p.authors.length>4?' 等 '+p.authors.length+' 位作者':'')||'作者信息待补充','byline'));
+      ratings.append(el('span',p.provenance));
+      article.append(ratings);
+      const actions=el('div',undefined,'catalog-actions');
       if(p.session)article.append(el('p',p.session,'fine'));
-      article.append(el('p',(p.reading_url?'已有经审核解读':p.has_abstract?'已取得摘要 · 尚待解读':'仅题录 · 尚待补充摘要')+' · '+p.provenance,'fine'));
       if(p.date_basis==='publication-year')article.append(el('p','出版日期仅提供年份，不计作近30天新发表。','fine'));
-      if(brief){const box=el('details',undefined,'quick-brief');box.append(el('summary','中文速览 · 已审核解读'));box.append(el('p',brief.summary));for(const s of brief.sections){box.append(el('h4',s.label),el('p',s.text));}box.append(el('h4','精读需要补齐'));for(const limit of brief.limits)box.append(el('p',limit));article.append(box);}
-      if(p.reading_url){const reading=el('a','阅读中文解读 →','button secondary');reading.href=p.reading_url;article.append(reading);}
-      if(p.doi)article.append(el('p','DOI '+p.doi,'fine'));
-      PaperFlowDiscovery.mount(article,p.reading_url?'item':'catalog',p.reading_url?p.reading_url.split('/').pop().replace('.html',''):p.index_id,brief?.title_zh||p.title,brief?.revision||1);
+      if(brief){const box=el('details',undefined,'quick-brief');box.append(el('summary','中文速览'));box.append(el('p',brief.summary));for(const s of brief.sections){box.append(el('h4',s.label),el('p',s.text));}box.append(el('h4','精读需要补齐'));for(const limit of brief.limits)box.append(el('p',limit));actions.append(box);}
+      if(p.reading_url){const reading=el('a','阅读中文解读 →','button secondary');reading.href=p.reading_url;actions.prepend(reading);}
+      mountProperties(actions,p);
+      article.append(actions);
+      PaperFlowDiscovery.mount(actions,p.reading_url?'item':'catalog',p.reading_url?p.reading_url.split('/').pop().replace('.html',''):p.index_id,brief?.title_zh||p.title,brief?.revision||1);
       list.append(article);
     }
     const scope=coverageStatus(),scopePanel=document.getElementById('catalog-scope-status');
@@ -134,20 +161,47 @@
       const onlyNew=document.getElementById('catalog-new-only');
       if(onlyNew.checked){const chip=el('button','仅未确认新增 ×');chip.type='button';chip.setAttribute('aria-label','移除仅未确认新增筛选');chip.onclick=()=>{onlyNew.checked=false;page=1;render();};chips.append(chip);}
     }
+    chinese.checked=controls.review.value==='yes';
     document.dispatchEvent(new Event('paperflow:catalog-filtered'));
     if(update){const url=new URL(location.href);for(const [k,c] of Object.entries(controls)){const key=k==='search'?'q':k;if(cv(c))url.searchParams.set(key,cv(c));else url.searchParams.delete(key);}if(document.getElementById('catalog-new-only').checked)url.searchParams.set('new','1');else url.searchParams.delete('new');if(page>1)url.searchParams.set('page',String(page));else url.searchParams.delete('page');history.replaceState(null,'',url);}
   }
+  // Restore bookmarks before fetching the index. Typing during a slow load must
+  // never be overwritten by the response, or submit a draft without consent.
+  readUrl();
+  let restoreSession=new URLSearchParams(location.search).get('session')||'';
   async function load(){
-    list.setAttribute('aria-busy','true');list.replaceChildren(el('p','正在读取题录与解读索引…'));document.getElementById('catalog-count').textContent='正在加载…';
-    try{data=await PaperCatalogData.load();try{const r=await fetch('data/reading-dashboard.json');if(r.ok)briefs=(await r.json()).briefs||{};}catch(_){}for(const p of data.papers){const b=briefs[p.reading_url?.split('/').pop().replace('.html','')];if(b){p.title_zh=b.title_zh;p.search_summary=b.summary;}}papers=data.papers.filter(p=>!conferenceMode||p.kind==='conference').map(p=>({paper:p,search:norm([p.title,...p.authors,p.doi,p.paper_code,p.abbr,p.venue,p.session,briefs[p.reading_url?.split('/').pop().replace('.html','')]?.summary||''].join(' '))}));searchUI.setAuthors(papers.map(x=>x.paper));readUrl();PaperFlowDiscovery.attachCatalog({papers:()=>papers.map(x=>x.paper),render});render();document.dispatchEvent(new Event('paperflow:filters-restored'));}
-    catch(_){list.replaceChildren(el('p','题录加载失败，请重试。精选解读仍可从主导航打开。'));const retry=el('button','重新加载');retry.addEventListener('click',load);list.append(retry);document.getElementById('catalog-count').textContent='暂不可用';}
-    finally{list.setAttribute('aria-busy','false');}
+    list.setAttribute('aria-busy','true');
+    list.replaceChildren(el('p','正在读取题录与解读索引…'));
+    document.getElementById('catalog-count').textContent='正在加载…';
+    try{
+      const index=await PaperCatalogData.load();
+      try{
+        const r=await fetch('data/reading-dashboard.json');
+        if(r.ok)briefs=(await r.json()).briefs||{};
+      }catch{ /* Bibliographic results can be read without a preview. */ }
+      for(const paper of index.papers){
+        const brief=briefs[paper.reading_url?.split('/').pop().replace('.html','')];
+        if(brief){paper.title_zh=brief.title_zh;paper.search_summary=brief.summary;}
+      }
+      data=index;
+      papers=data.papers.filter(p=>!conferenceMode||p.kind==='conference').map(p=>({paper:p}));
+      searchUI.setAuthors(papers.map(x=>x.paper));
+      sessions(restoreSession);
+      PaperFlowDiscovery.attachCatalog({papers:()=>papers.map(x=>x.paper),render});
+      render();
+      document.dispatchEvent(new Event('paperflow:filters-restored'));
+    }catch{
+      data=null;
+      list.replaceChildren(el('p','题录加载失败。你也可以先从学习首页阅读中文解读。'));
+      const retry=el('button','重新加载');retry.addEventListener('click',load);list.append(retry);
+      document.getElementById('catalog-count').textContent='暂不可用';
+    }finally{list.setAttribute('aria-busy','false');}
   }
   controls.kind.addEventListener('input',()=>PaperAttributes.constrainVenues(controls.venue,controls.kind.value,true));
-  for(const c of Object.values(controls))if(c.tagName==='SELECT')c.addEventListener('input',()=>{if(data){page=1;render();}});
+  for(const c of Object.values(controls))if(c.tagName==='SELECT')c.addEventListener('input',()=>{page=1;if(data)render();});
   document.addEventListener('click',event=>{const b=event.target.closest('[data-catalog-venue]');if(b&&data){controls.venue.value=b.dataset.catalogVenue;page=1;render();}});
   document.getElementById('catalog-new-only').addEventListener('change',()=>{page=1;if(data)render();});
-  document.getElementById('catalog-reset').addEventListener('click',()=>{for(const c of Object.values(controls))PaperSearchControls.set(c,'');searchUI.sync();document.getElementById('catalog-new-only').checked=false;page=1;if(data)render();});
+  document.getElementById('catalog-reset').addEventListener('click',()=>{restoreSession='';for(const c of Object.values(controls))PaperSearchControls.set(c,'');searchUI.sync();document.getElementById('catalog-new-only').checked=false;page=1;if(data)render();});
   function goPage(target){
     if(!data)return;const max=Number(document.querySelector('[data-page-jump] input').max)||1;
     const next=Math.min(max,Math.max(1,Math.floor(Number(target))||1));if(next===page)return;

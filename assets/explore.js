@@ -49,7 +49,7 @@
         has_abstract:i.evidence_status!=='metadata-only'};
     });
     const byId=new Map((items||[]).map(i=>[i.record_id,i]));
-    if(items)for(const b of topics){const count=b.querySelector('.explore-topic-count');if(count){const n=readings.filter(p=>PaperAttributes.topicMatch(p.theme_hints,b.dataset.exploreTopic)).length;count.textContent=String(n);count.setAttribute('aria-label',n+'条精选解读');}}
+    if(items)for(const b of topics){const count=b.querySelector('.explore-topic-count');if(count){const n=readings.filter(p=>PaperAttributes.topicMatch(p.theme_hints,b.dataset.exploreTopic)).length;count.textContent=String(n);b.setAttribute('aria-label',b.dataset.exploreTopic+'，'+n+' 条精选解读');}}
     for(const p of catalog?.papers||[]){
       const id=(p.reading_url||'').match(/items\/([\w-]+)/)?.[1],i=byId.get(id);
       if(i){p.title_zh=i.title_zh;p.search_summary=i.summary_zh;}

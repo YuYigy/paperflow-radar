@@ -1,0 +1,126 @@
+/* Guided reading. §4.3 / §4.5 / §5.7. Distinguish the English text from the prompts.
+   Keep the answer optional and the student's draft available during review. */
+.desk .practice {display:block;max-width:1100px;width:100%;margin:0 auto}
+.desk .practice .page-heading {align-items:baseline}
+.desk .practice-instructions {max-width:29em;font-size:14px}
+.desk .practice-instructions summary {color:var(--accent-strong);font-weight:500;cursor:pointer}
+.desk .practice-instructions[open] {padding:12px 16px;background:var(--accent-soft);border-radius:8px;color:var(--secondary)}
+.desk .practice-instructions p {margin:8px 0}
+.desk .practice-select.panel {padding:0 24px;margin:0 0 20px;box-shadow:var(--surface-shadow)}
+.desk .lesson-select-row {padding:16px 0 0;display:flex;align-items:center;justify-content:space-between;gap:12px 20px}
+.desk .lesson-select-row #practice-pick {display:flex;align-items:center;flex-direction:row;gap:12px;flex:1;min-width:0;margin:0;white-space:nowrap;line-height:1.55}
+.desk #lesson-number {color:var(--accent-strong);background:var(--accent-soft);font-weight:600;flex:none;padding:6px 12px;border-radius:8px;font-size:14px;font-variant-numeric:tabular-nums}
+.desk #practice-select {flex:1;min-width:0;width:0;margin:0;height:44px;min-height:44px;overflow:hidden;padding-right:10px;font-size:14px;white-space:nowrap;text-overflow:ellipsis}
+.desk #practice-select option {white-space:normal;line-height:1.5;overflow-wrap:anywhere}
+.desk .practice-select .actions {display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;gap:8px;flex:none}
+.desk .practice-select #forget-list {border:0;background:transparent;font-size:13px;font-weight:500;color:var(--muted)}
+.desk .practice-select #forget-list:hover {background:var(--canvas)}
+.desk .practice-select #practice-result {font-size:13px;margin:8px 0 14px;line-height:1.6;overflow-wrap:anywhere}
+.desk #practice-current {margin:0;padding:20px 0 22px;display:block;border-top:1px solid var(--line);min-width:0}
+.desk #practice-title {font-size:22px;line-height:1.55;margin-bottom:6px;color:var(--ink);max-width:40em}
+.desk #practice-meta {color:var(--muted);font-size:13px;margin-bottom:8px}
+.desk #practice-context {font-size:15px;line-height:1.8;margin:0 0 12px;color:var(--secondary);max-width:46em}
+.desk #practice-current .actions {gap:16px;margin:14px 0 0}
+.desk #practice-current .actions:not(:has(:not([hidden]))) {display:none}
+.desk #practice-link {font-size:14px;text-decoration:underline;color:var(--accent-strong)}
+.desk .practice .study-guide {padding:28px 32px;margin:0;border:1px solid var(--line);box-shadow:var(--surface-shadow);border-radius:var(--radius)}
+.desk .study-guide p.kicker {display:flex;align-items:center;gap:8px;font-size:14px;color:var(--accent-strong);font-weight:600;letter-spacing:normal}
+.desk .study-guide p.kicker::before {display:none}
+.desk .study-guide h2 {margin:4px 0 20px;font-size:21px}
+.desk .study-step+.study-step {padding-top:24px;margin-top:24px}
+.desk .study-step h3 {display:flex;align-items:baseline;line-height:1.55;gap:8px;font-weight:700;font-size:17px;margin:0 0 12px}
+.desk .step-number {display:inline-flex;align-self:start;align-items:center;justify-content:center;flex:none;font:600 14px/1 var(--font);width:27px;height:27px;color:var(--accent-strong);border-radius:8px;background:var(--accent-soft)}
+.desk .study-step #study-question {font-size:16px;line-height:1.85;margin:0 0 10px;color:var(--secondary)}
+.desk .study-step details summary {font-size:14px;line-height:1.7;color:var(--accent-strong);font-weight:500;min-height:40px;padding:8px 0;overflow-wrap:anywhere}
+.desk .study-step details:not([open]) {background:none}
+.desk .study-step details[open] {margin:10px 0 12px;padding:10px 18px 16px;background:var(--canvas);border:0;border-radius:10px}
+.desk :is(.practice, .detail-layout) #study-english,.desk #study-sentences [lang=en],.desk #study-sentences>li>p:first-child {font:400 20px/1.65 var(--serif);max-width:60ch;color:var(--ink);overflow-wrap:anywhere}
+.desk #study-translation {font-size:14px;line-height:1.75;color:var(--muted)}
+.desk .study-guide .word-notes,.desk .array-facts {margin:12px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:0;align-items:stretch}
+.desk .study-guide .word-notes :is(dt,dd),.desk .array-facts :is(dt,dd) {margin:0;padding:12px 16px 12px 0;font-size:14px;line-height:1.75;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.desk .study-guide :is(.word-notes,.array-facts) dt {color:var(--ink)}
+.desk .study-guide :is(.word-notes,.array-facts) dd {color:var(--secondary);padding-right:0}
+.desk .study-guide .word-notes dt span {font-size:16px;color:var(--accent-strong)}
+.desk #english-lab {margin-top:12px;min-width:0}
+.desk #english-lab>summary {font-size:16px;font-weight:600;min-height:44px}
+.desk #english-lab #study-input {font:400 18px/1.65 var(--serif);background:white;min-height:110px;margin-top:8px}
+.desk #lesson-editor {padding:0;margin:4px 0 8px;border:0;background:transparent}
+.desk #lesson-editor[open] {padding:0 0 14px;border-bottom:1px solid var(--line);border-radius:0}
+.desk #lesson-editor>summary {font-size:14px;color:var(--accent-strong);min-height:40px;line-height:1.65;padding:8px 0}
+.desk #lesson-editor:not([open])+#study-hint {margin:0 0 6px}
+.desk #english-lab>label,.desk #lesson-editor>label {margin:14px 0 0;font-size:14px;color:var(--secondary);display:block}
+.desk #study-hint {font-size:13px}
+.desk #english-lab>#study-sentences {list-style:none;padding:0;margin:10px 0}
+.desk #study-sentences>li {max-width:none;margin:0;padding:16px 20px;background:white;border-radius:10px;border:1px solid var(--line)}
+.desk #study-sentences>li+li {margin-top:12px}
+.desk #study-sentences>li p.fine {margin:6px 0;line-height:1.8}
+.desk #study-sentences>li p.fine strong {color:var(--secondary);font-weight:600}
+.desk #study-sentences mark {color:var(--ink);background:#ffdaa4;padding-inline:2px;border-radius:4px}
+.desk #study-sentences .word-notes {grid-template-columns:1fr}
+.desk #study-sentences .word-notes dt {border:0;padding-bottom:0}
+.desk #study-sentences .word-notes dd {padding-top:4px}
+.desk #english-lab .actions {display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0}
+.desk #english-lab .actions>button {font-size:14px;font-weight:500;min-height:38px;padding:8px 12px}
+.desk #english-lab #study-analyze,.desk #practice-next {background:var(--accent-soft);color:var(--accent-strong);border-color:#b9c7ff}
+.desk .study-guide #excerpt-groups[open],.desk .study-guide #practice-translation[open] {background:white;padding:14px 18px;border:1px solid var(--line);border-radius:10px}
+.desk .study-guide #excerpt-groups dt {font-size:16px;color:var(--secondary);font-weight:600}
+.desk #try-translation {margin-top:20px;max-width:none}
+.desk #try-translation label {font-weight:600}
+.desk #translation-draft {font:400 16px/1.8 var(--font);min-height:116px;padding:12px 16px}
+.desk #translation-help {font-size:13px}
+.desk #practice-translation summary {font-weight:600}
+.desk .study-guide :is(#study-check,#paper-check) legend {font-size:16px;line-height:1.7;overflow-wrap:anywhere}
+.desk #study-check button,.desk #paper-check-choices button {min-height:44px;height:auto;white-space:normal;padding:11px 16px;line-height:1.8;font-weight:500}
+.desk #paper-check h4 {margin-top:14px;font-size:15px;color:var(--secondary)}
+.desk :is(#paper-check-feedback,#check-feedback):not(:empty) {margin:12px 0;padding:12px 16px;border:0;border-left:3px solid var(--warm);border-radius:8px;background:#fff7eb;color:var(--warm);font-size:15px}
+.desk :is(#paper-check-feedback,#check-feedback)[data-result=correct]:not(:empty) {border-color:var(--positive);background:#e2f6f1;color:#04675a}
+.desk .practice .study-step :is(#title-practice,#english-lab,summary) {scroll-margin-top:12px}
+.desk #check-choices button,.desk #paper-check-choices button {white-space:normal;overflow-wrap:anywhere}
+@media(min-width:1190px){
+  .desk .practice .study-guide {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:24px 32px;align-items:start}
+  .desk .practice .study-guide>.kicker,.desk .practice .study-guide>h2 {grid-column:1/-1}
+  .desk .practice .study-guide>h2 {margin:-18px 0 0}
+  .desk .practice .study-guide>.study-step:first-of-type {grid-column:1;grid-row:3;position:sticky;top:calc(var(--bar) + 22px);max-height:calc(100dvh - var(--bar) - 48px);overflow:auto;scrollbar-width:thin;padding-right:8px}
+  .desk .practice .study-guide>.study-step:nth-of-type(2) {grid-column:2;grid-row:3;margin:0;padding:0;border:0}
+  .desk .practice .study-guide>.study-step:nth-of-type(3) {grid-column:2;grid-row:4;margin:0}
+  .desk .practice .study-step:first-of-type .array-facts {display:block}
+  .desk .practice .study-step:first-of-type .array-facts dt {border:0;padding-bottom:0}
+  .desk .practice .study-step:first-of-type .array-facts dd {padding-top:4px}
+}
+@media(max-width:930px) {
+  .desk .lesson-select-row {flex-wrap:wrap;gap:10px 12px}
+  .desk .lesson-select-row #practice-pick {flex-basis:100%}
+  .desk .practice-instructions {max-width:none}
+}
+@media(max-width:760px){
+  .desk .practice-select.panel {padding:0 16px}
+  .desk .lesson-select-row {padding-top:14px}
+  .desk .practice .page-heading {padding-bottom:12px}
+  .desk .practice .page-heading .intro {font-size:14px}
+  .desk .practice-instructions {font-size:13px}
+  .desk .practice-instructions summary {min-height:32px}
+  .desk #lesson-number {font-size:13px;padding:6px 8px}
+  .desk #practice-title {font-size:19px}
+  .desk #practice-meta {font-size:13px}
+  .desk #practice-context {font-size:14px}
+  .desk .lesson-select-row #practice-pick {gap:8px;display:grid;grid-template-columns:auto minmax(0,1fr)}
+  .desk .lesson-select-row #practice-select {width:100%;white-space:nowrap}
+  .desk .lesson-select-row .actions :is(button,.button) {min-height:38px;font-size:13px;padding:7px 10px}
+  .desk .practice-select #practice-result {margin:8px 0 10px;font-size:12px}
+  .desk #practice-current {padding:14px 0 16px}
+  .desk .practice .study-guide {padding:16px}
+  .desk .study-guide h2 {font-size:19px}
+  .desk .study-step h3 {font-size:16px}
+  .desk .study-step details[open] {padding:8px 12px 12px}
+  .desk .study-step #study-question {font-size:15px}
+  .desk .study-guide .word-notes,.desk .array-facts {display:block}
+  .desk .study-guide .word-notes dt,.desk .array-facts dt {border:0;padding-bottom:0;margin:0}
+  .desk .study-guide .word-notes dd,.desk .array-facts dd {padding-top:4px}
+  .desk #study-sentences>li {padding:12px 14px}
+  .desk #study-sentences>li>p:first-child,.desk :is(.practice,.detail-layout) #study-english {font-size:18px}
+  .desk #study-sentences>li p.fine {font-size:14px}
+  .desk #english-lab #study-input {min-height:144px}
+  .desk #english-lab .actions>button {font-size:13px;padding:8px 10px}
+  .desk .study-guide #excerpt-groups[open],.desk .study-guide #practice-translation[open] {padding:10px 12px}
+  .desk #try-translation textarea {font-size:16px}
+}

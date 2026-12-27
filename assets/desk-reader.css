@@ -1,0 +1,204 @@
+/* Reading surface. §2.4 / §4.3 / §4.5 / §6.2. The paper and the side notebook
+   share a baseline. No nested tinted panels competing with the manuscript. */
+.desk[data-at=detail] .shell {max-width:1220px}
+.desk .breadcrumbs {margin:0 0 16px;padding:0;gap:12px;color:var(--muted);font-size:14px;min-height:28px;display:flex;align-items:center}
+.desk #return-to-list,.desk .inline-note-link {display:inline-flex;align-items:center;gap:6px;color:var(--accent-strong)}
+.desk .breadcrumbs .pf-icon,.inline-note-link .pf-icon {width:17px;height:17px}
+.desk .paper-detail {min-width:0;margin:0;padding:0}
+.desk .detail-heading {margin:0;padding:0 0 20px;max-width:none;border:0}
+.desk .detail-heading .meta {font-size:14px;color:var(--muted);display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin:0 0 10px}
+.desk .detail-heading .meta>span:nth-child(2) {color:var(--accent-strong);font-weight:600}
+.desk .detail-heading .reading-badge {color:var(--warm);background:#fff7eb;font-size:12px;font-weight:600;padding:2px 9px;border-radius:6px}
+.desk .detail-heading h1 {margin:0 0 6px;font-size:clamp(24px,2.1vw,32px);max-width:34em;line-height:1.45}
+.desk .detail-heading .original-title {font:400 18px/1.5 var(--serif);color:var(--secondary);max-width:52em;margin:0 0 6px}
+.desk .desk-byline {font-size:14px;color:var(--muted);margin:0;line-height:1.7}
+.desk .detail-heading .actions {display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;margin:16px 0 0}
+.desk .detail-heading .actions a:not(.button) {color:var(--accent-strong);font-size:14px;font-weight:500;min-height:40px;line-height:1.5;display:inline-flex;align-items:center}
+.desk .detail-heading .source-entry span {margin-left:2px}
+.desk .detail-heading .actions .fine {flex-basis:100%;order:10}
+.desk .reading-toolbar {
+  position:sticky;top:var(--bar);z-index:16;display:flex;align-items:center;flex-wrap:nowrap;gap:16px;height:58px;
+  margin:0;padding:0 0 12px;border:0;border-radius:0;background:var(--canvas);box-shadow:none;backdrop-filter:none
+}
+.desk .reading-position {display:flex;flex-direction:row;align-items:center;gap:12px;min-width:0;font-size:13px;font-weight:500;color:var(--muted)}
+.desk .reading-position span {white-space:nowrap;min-width:8em;font-variant-numeric:tabular-nums}
+.desk .reading-position progress {width:120px;height:4px;accent-color:var(--accent);border:0}
+.desk .reading-position progress::-webkit-progress-bar {background:var(--line)}
+.desk .reading-position progress::-webkit-progress-value {background:var(--accent)}
+.desk .reading-jump-label {display:flex;flex-direction:row;gap:10px;align-items:center;flex:none;margin:0 0 0 auto;color:var(--muted);font-size:13px;font-weight:500}
+.desk #reading-jump,.desk #reading-focus {font-size:14px;min-height:38px;margin:0;border-color:var(--line);border-radius:8px;line-height:1.4;padding:8px 12px}
+.desk #reading-jump {width:154px}
+.desk #reading-focus {font-weight:500}
+.desk #reading-size {font-size:14px;min-height:38px;border:1px solid var(--line);font-weight:500;line-height:1.4;padding:8px 12px;flex:none;white-space:nowrap;margin:0}
+.desk #reading-size[aria-pressed=true] {background:var(--accent-soft);color:var(--accent-strong);border-color:#b9c7ff}
+.desk.large-type .detail-content :is(p:not(.fine,.kicker),li,dd,label,textarea) {font-size:19px;line-height:1.95}
+.desk.large-type .detail-content .key-finding>p:not(.fine,.notice),
+.desk.large-type .detail-content .study-step #study-question {font-size:20px;line-height:1.95}
+.desk.large-type .detail-content :is(#study-english,#study-sentences>li>p:first-child,#study-input) {font-size:23px;line-height:1.75}
+.desk.large-type .detail-content .fine {font-size:16px}
+.desk.focus-reading .back-to-top {display:none}
+
+.desk .detail-layout {display:grid;align-items:start;grid-template-columns:minmax(0,1fr) clamp(272px,28%,328px);gap:20px;min-width:0;margin:0}
+.desk .detail-content {background:white;border:1px solid var(--line);box-shadow:var(--surface-shadow);border-radius:var(--radius);
+  min-width:0;padding:0 clamp(24px,2.5vw,40px) 28px;font-size:16px;line-height:1.95}
+.desk .detail-content>section {margin:0;padding:28px 0;border:0;border-bottom:1px solid var(--line);background:transparent}
+.desk .detail-content>section:last-child {border-bottom:0;padding-bottom:0}
+.desk .detail-content>section.key-finding {padding:28px clamp(24px,2.5vw,40px);margin:0 clamp(-40px,-2.5vw,-24px);
+  border:0;border-radius:var(--radius) var(--radius) 0 0;background:none;box-shadow:none;border-bottom:1px solid var(--line)}
+.desk .reading-section-head {display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between;margin-bottom:16px}
+.desk .reading-section-head h2 {margin:0;font-size:21px}
+.desk .reading-section-head .evidence-label {margin:0;background:var(--accent-soft);color:var(--accent-strong);border:none;font-size:13px;letter-spacing:0;border-radius:6px;padding:4px 10px;line-height:1.5;font-weight:500;display:inline-block}
+.desk .key-finding>p:not(.fine,.notice) {font-size:17px;color:var(--ink);font-weight:400;line-height:2;margin:0;max-width:38em}
+.desk .key-finding>p.fine {display:block;padding:12px 16px;margin:16px 0 0;max-width:100%;font-size:14px;line-height:1.8;background:var(--canvas);color:var(--muted);border-radius:8px}
+.desk .detail-content p,.desk .detail-content li,.desk .study-step p,.desk .study-step dd {overflow-wrap:anywhere;max-width:38em}
+.desk .detail-content :where(.fine,.byline) {font-size:14px;line-height:1.8}
+.desk .detail-content :where(h2,h3) {color:var(--ink)}
+.desk .detail-content .study-bibliography {padding-block:24px;margin:0;border:0;border-bottom:1px solid var(--line)}
+.desk .detail-content .actions {flex-wrap:wrap;gap:10px 12px}
+.desk .study-bibliography :is(summary,.actions a) {font-size:14px}
+.desk .study-bibliography details[open] {min-width:0;width:100%}
+.desk .study-bibliography .actions button {overflow-wrap:anywhere}
+.desk .detail-content .evidence-row {border:0;border-radius:8px;margin:12px 0;padding:16px 20px;background:var(--canvas)}
+.desk .detail-content .evidence-row p {margin:0 0 6px}
+.desk .detail-content .evidence-row a {color:var(--accent-strong);text-decoration:underline}
+.desk .detail-content .attribute-grid,.desk .detail-content .attribute-grid>div {min-width:0}
+.desk .detail-content .attribute-grid {border-color:var(--line);color:var(--ink);background:var(--canvas);padding:16px;border-radius:10px}
+.desk .detail-content .attribute-grid>div {overflow-wrap:anywhere;border-color:var(--line)}
+.desk .detail-content .attribute-grid dt {font-size:13px}
+.desk .detail-content .attribute-grid dd {font-size:15px}
+.desk .detail-content .topic-papers a {font-weight:600}
+.desk .detail-content .topic-papers li {padding:12px 0}
+.desk .paper-detail :where(.detail-content [id],.detail-content>section,.citation-map),
+.desk .paper-detail .detail-content :is(a,button,summary,textarea,select,input,details),
+.desk .paper-detail #citation-map {scroll-margin-top:58px;scroll-margin-bottom:12px}
+.desk .detail-aside {
+  display:block;position:sticky;top:calc(var(--bar) + 58px);height:auto;max-height:calc(100dvh - var(--bar) - 78px);
+  overflow:auto;scrollbar-width:thin;scrollbar-color:var(--line) transparent;min-width:0;margin:0;padding:0;
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--surface-shadow)
+}
+.desk .detail-aside .panel {position:static;top:auto;border:0;border-top:1px solid var(--line);border-radius:0;box-shadow:none;margin:0;padding:20px;overflow:visible}
+.desk .detail-aside .panel h2 {font-size:16px;margin:0 0 12px;color:var(--ink)}
+.desk .detail-aside .panel p {font-size:14px;margin:8px 0 0;line-height:1.7;color:var(--secondary);overflow-wrap:anywhere}
+.desk .detail-aside .panel p.fine {font-size:13px;color:var(--muted)}
+.desk .detail-aside .panel>a {display:inline-flex;margin-top:8px;font-size:14px;text-decoration:underline}
+.desk .detail-aside .panel .tags a {white-space:normal;overflow-wrap:anywhere;max-width:100%}
+.desk .side-reading-head {display:none}
+.desk .detail-aside .panel.reading-toc-panel {padding:16px 14px;border:0}
+.desk .toc {display:flex;flex-direction:column;gap:3px;margin:0;position:relative;top:auto}
+.desk .toc a {font-weight:500;line-height:1.4;padding:10px 14px;min-height:38px;
+  background:none;color:var(--muted);font-size:14px;border:0;border-radius:7px;box-shadow:none}
+.desk .toc a:hover,.desk .toc a[aria-current=location] {background:var(--accent-soft);color:var(--accent-strong);font-weight:600;box-shadow:inset 3px 0 var(--accent)}
+.desk .toc a[href*="title-practice"] {padding-left:30px;font-size:13px}
+.desk .detail-aside.editing-alongside>.panel {display:none}
+.desk #personal-note {min-width:0;background:none;padding:24px 0;margin:0;border:0;box-shadow:none}
+.desk #personal-note :is(textarea, select) {margin:8px 0 12px;width:100%;max-width:100%;line-height:1.7}
+.desk #personal-note textarea {padding:14px 16px;resize:vertical;min-height:170px}
+.desk #personal-note .note-input-meta {display:flex;justify-content:space-between;align-items:start;flex-wrap:wrap;gap:6px 12px;color:var(--muted);font-size:13px}
+.desk #personal-note .triage-control {border-top:1px solid var(--line);padding-top:12px;margin-top:16px}
+.desk #personal-note #note-feedback {font-weight:500;color:var(--secondary);margin-top:8px;font-size:14px}
+.desk #note-dock #personal-note {padding:16px;line-height:1.65}
+.desk #note-dock #personal-note h2 {font-size:16px;margin-bottom:8px}
+.desk #note-dock #personal-note .fine,.desk #note-dock .note-input-meta,.desk #note-dock #personal-note label {font-size:13px}
+.desk #note-dock #personal-note textarea {height:clamp(152px,24vh,280px);min-height:120px;font-size:15px;padding:10px 12px}
+.desk #note-dock #personal-note .actions {display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:14px;margin-top:14px}
+.desk #note-dock #personal-note .note-verify {overflow-wrap:anywhere}
+.desk #note-dock #personal-note .triage-control {gap:8px;display:grid;grid-template-columns:1fr;min-width:0}
+.desk #note-dock .triage-control select {max-width:none;min-width:0}
+.desk #note-dock #note-feedback {background:var(--canvas);line-height:1.55;border-radius:8px;margin-bottom:0}
+.desk .detail-layout #study-english {text-wrap:balance}
+@media(min-width:1100px) and (max-height:790px) {
+  .desk #note-dock #personal-note {padding:12px}
+  .desk #note-dock #personal-note textarea {height:clamp(128px,20vh,175px)}
+  .desk #note-dock #personal-note .actions {margin-top:8px}
+  .desk #note-dock #personal-note label {margin-top:4px}
+}
+@media(min-width:1100px){
+  .desk.has-desk .side-reading-head {
+    position:sticky;top:0;z-index:2;display:grid;grid-template-columns:1fr 1.18fr;gap:4px;
+    padding:10px 12px;background:white;border-bottom:1px solid var(--line)
+  }
+  .desk.has-desk .reading-toc-panel h2 {display:none}
+  .desk .side-reading-head .side-tab {display:flex;align-items:center;gap:6px;padding:8px;font-size:14px;border:0;background:none;color:var(--muted);font-weight:500}
+  .desk .side-reading-head .side-tab[aria-pressed=true] {color:var(--accent-strong);background:var(--accent-soft);font-weight:600}
+  .desk .side-reading-head .pf-icon {width:17px;height:17px}
+}
+.desk.focus-reading .detail-aside,.desk.focus-reading .site-header,.desk.focus-reading .phone-dock,.desk.focus-reading .breadcrumbs {display:none}
+.desk.focus-reading .shell {max-width:840px}
+.desk.focus-reading .detail-layout {display:block;width:100%;max-width:none}
+.desk.focus-reading .reading-toolbar {top:0}
+.desk.focus-reading .desk-body {padding:0}
+html:has(body.focus-reading) {scroll-padding-top:12px}
+.desk .desk-local-info {display:flex;align-items:start;gap:8px;font-size:14px;color:var(--muted);margin:18px 0}
+.desk .desk-local-info svg {margin-top:2px;width:17px;height:17px}
+@media(max-width:1099px){
+  .desk .detail-layout {grid-template-columns:minmax(0,1fr) 212px;gap:16px}
+}
+@media(max-width:980px){
+  .desk .detail-layout {display:block}
+  .desk .detail-aside {position:static;margin-top:20px;height:auto;max-height:none;overflow:visible;display:grid;grid-template-columns:1fr 1fr}
+  .desk .detail-aside .panel {border-top:0;width:100%;min-width:0}
+  .desk .detail-aside .reading-toc-panel {display:none}
+  .desk .detail-heading h1 {font-size:24px}
+}
+@media(max-width:760px){
+  .desk .breadcrumbs {font-size:13px;margin:0 0 12px}
+  .desk .detail-heading {padding-bottom:12px}
+  .desk .detail-heading h1 {font-size:22px}
+  .desk .detail-heading .meta {font-size:12px;gap:5px 10px}
+  .desk .detail-heading .original-title {font-size:16px}
+  .desk .detail-heading .desk-byline {font-size:13px}
+  .desk .detail-heading .actions {gap:6px 14px;margin-top:12px}
+  .desk .detail-heading .actions :is(button,.button) {padding:8px 12px}
+  .desk .detail-heading .actions .inline-note-link .pf-icon {width:17px;height:17px}
+  .desk .reading-toolbar {height:58px;padding:6px 0 10px;gap:8px}
+  .desk .reading-position {display:flex;flex:auto;min-width:0}
+  .desk .reading-position progress {min-width:0}
+  .desk .reading-position progress {display:block;width:100%;flex:1}
+  .desk .reading-position span {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .desk .reading-jump-label {margin:0;gap:6px;font-size:13px;flex:0 1 auto;min-width:0}
+  .desk #reading-size {min-height:40px;padding:8px 10px;font-size:13px}
+  .desk #reading-focus,.desk #reading-jump {min-height:40px;height:auto;padding:8px 10px;font-size:13px;flex:none}
+  .desk #reading-jump {width:124px;gap:4px}
+  .desk .detail-content {padding-inline:20px;padding-bottom:16px}
+  .desk .detail-content>section {padding:20px 0}
+  .desk .detail-content>section.key-finding {padding:20px;margin:0 -20px}
+  .desk .key-finding>p:not(.fine,.notice) {font-size:16px;line-height:1.9}
+  .desk .key-finding>p.fine {padding:10px 12px;font-size:13px}
+  .desk .reading-section-head {margin:0 0 12px;gap:6px 10px}
+  .desk .reading-section-head h2 {font-size:18px}
+  .desk .reading-section-head .evidence-label {font-size:12px;padding:4px 7px}
+  .desk .detail-content .attribute-grid {padding:12px}
+  .desk .detail-aside {display:block}
+  .desk .detail-content .evidence-row {padding:12px 14px}
+  .desk .detail-content .actions {gap:8px 12px}
+  .desk .detail-content .actions :is(button,a) {overflow-wrap:anywhere;white-space:normal}
+}
+@media(max-width:400px) {
+  .desk .detail-heading .actions {display:grid;grid-template-columns:max-content minmax(0,1fr);align-items:center;gap:6px 16px}
+  .desk .detail-heading .actions .fine {grid-column:1/-1}
+  .desk .reading-jump-label {font-size:0;gap:0}
+  .desk .reading-position {position:absolute;inset:auto 0 3px}
+  .desk .reading-position progress {height:3px}
+  .desk .reading-jump-label {flex:1}
+  .desk .reading-jump-label #reading-jump {width:min(100%,160px);flex-shrink:1}
+}
+
+/* Keep the focus action above the bottom navigation in landscape. */
+@media screen and (min-width:540px) and (max-width:900px) and (max-height:480px) {
+  .desk .breadcrumbs {margin:0 0 5px}
+  .desk .detail-heading {padding-bottom:4px}
+  .desk .detail-heading .meta {margin-bottom:4px;font-size:12px}
+  .desk .detail-heading h1 {margin-bottom:4px;font-size:20px}
+  .desk .detail-heading .original-title {font-size:16px;margin-bottom:4px}
+  .desk .detail-heading .actions {margin-top:8px}
+  .desk .reading-toolbar {height:50px;padding:4px 0 6px}
+}
+@media screen and (min-width:540px) and (max-width:900px) and (max-height:350px) {
+  .desk .breadcrumbs {min-height:22px;margin-bottom:3px}
+  .desk .detail-heading .meta {margin-bottom:3px}
+  .desk .detail-heading h1 {font-size:19px;line-height:1.35;margin-bottom:3px}
+  .desk .detail-heading .original-title {font-size:15px;line-height:1.4;margin-bottom:3px}
+  .desk .detail-heading .desk-byline {font-size:13px;line-height:1.45}
+  .desk .detail-heading .actions {margin-top:5px}
+  .desk .detail-heading {padding-bottom:0}
+}

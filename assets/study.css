@@ -1,0 +1,195 @@
+/* §2.1 / §2.8 / §3.6. A single recommended title and reading action.
+   §4.3 / §5.6. Use the existing light theme with darker secondary copy. */
+:root { --muted: #53645a; }
+.study-start {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(320px, 1fr);
+  gap: var(--space-12);
+  align-items: center;
+  margin: var(--space-8) 0 var(--space-4);
+  padding: var(--space-8);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.study-pick { min-width: 0; }
+.study-pick h1 {
+  margin: var(--space-3) 0;
+  font: 650 clamp(25px, 2.45vw, 36px)/1.45 var(--font);
+  letter-spacing: -.025em;
+  overflow-wrap: anywhere;
+}
+.study-pick .kicker, .study-guide .kicker { font-size: var(--type-meta); color: var(--accent); margin: 0; }
+.study-pick .actions { margin: var(--space-6) 0 0; gap: var(--space-4); }
+#study-reason { color: var(--muted); font-size: var(--type-meta); margin: 0; }
+.study-plan { padding-left: var(--space-8); border-left: 1px solid var(--line); font-size: var(--type-meta); }
+.study-plan h2 { font-size: 17px; margin: 0; }
+.study-plan ol { list-style: none; padding: 0; margin: var(--space-4) 0; display: grid; gap: var(--space-2); }
+.study-plan li { display: grid; grid-template-columns: 5em 1fr; }
+.study-plan li span { color: var(--accent); font-variant-numeric: tabular-nums; font-weight: 600; }
+.study-plan a, .study-pick a:not(.button) { font-weight: 600; }
+.today-summary { margin: 0 0 var(--space-4); }
+.today-summary > summary, .study-guide summary { cursor: pointer; color: var(--accent); padding: 10px 0; min-height: 44px; font-size: var(--type-meta); font-weight: 600; }
+.today-summary[open] > summary { margin-bottom: var(--space-3); }
+body[data-page="today"] .page-heading { padding-top: var(--space-6); padding-bottom: var(--space-3); }
+.card.card-pending { min-height: 360px; }
+.card[hidden], [hidden].note-verify, #study-next[hidden] { display: none; }
+.paper-detail .detail-heading h1 { margin: var(--space-3) 0; }
+.paper-detail .detail-heading .actions { margin-top: var(--space-4); }
+.paper-detail .reading-toolbar { margin-top: var(--space-4); }
+.paper-detail .detail-content p, .study-guide dd { overflow-wrap: anywhere; }
+.paper-detail .key-finding > p, .study-guide p, .study-guide dd { max-width: 35em; }
+.study-bibliography { padding: var(--space-3) 0 var(--space-6); }
+.study-bibliography .byline { overflow-wrap: anywhere; margin: 0 0 var(--space-3); }
+.study-guide > h2 { font-size: 23px; margin: var(--space-2) 0 var(--space-6); }
+.study-step + .study-step { margin-top: var(--space-6); padding-top: var(--space-6); border-top: 1px solid var(--line); }
+.study-step h3 { font-size: 18px; font-weight: 650; color: var(--ink); margin: 0 0 var(--space-3); }
+.study-step p, .study-step dd { font-size: var(--type-body); line-height: 1.9; margin: 0 0 var(--space-2); }
+.study-step .fine, .study-step dd, .study-step details > p { font-size: var(--type-meta); color: var(--muted); }
+.study-step details[open] { background: var(--canvas); border-radius: var(--radius-control); padding: var(--space-2) var(--space-4) var(--space-4); margin-bottom: var(--space-3); }
+.study-step details[open] > summary { margin-bottom: var(--space-2); }
+#study-english, #study-sentences [lang=en] { font-size: 18px; line-height: 1.7; max-width: 65ch; }
+#study-terms dl, .study-step .array-facts, #study-sentences .word-notes { margin: var(--space-4) 0 var(--space-2); }
+.study-step dt { font-weight: 600; font-size: var(--type-meta); margin-top: var(--space-3); }
+.word-notes dt span { color: var(--accent); font-size: var(--type-body); }
+#english-lab textarea, #try-translation textarea { display: block; width: 100%; font: var(--type-body)/1.65 var(--font); padding: var(--space-3); resize: vertical; }
+.study-step .actions { margin: var(--space-4) 0 var(--space-3); }
+.study-step button, .study-pick button, .study-pick .button { min-height: 44px; }
+#study-sentences { padding-left: var(--space-6); }
+#study-sentences > li { padding: var(--space-3) 0; }
+#study-sentences mark { color: var(--ink); background: #d7ebd9; border-radius: 3px; }
+#study-sentences .practice-answer { color: var(--accent); font-size: var(--type-meta); }
+#personal-note .note-verify { font-weight: 500; margin: var(--space-3) 0; }
+#personal-note .note-verify input { width: auto; min-height: auto; vertical-align: middle; }
+#personal-note .note-verify:not([hidden]) { display: block; }
+/* The chapter bar remains sticky, including during keyboard navigation. */
+.study-step details, .paper-detail .detail-content :is(a,button,summary,textarea,select,input) {
+  scroll-margin-block: 86px var(--space-6);
+}
+#study-guide :focus-visible, .study-start :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 940px) {
+  .study-start { grid-template-columns: 1fr; padding: var(--space-6); gap: var(--space-6); }
+  .study-plan { padding: var(--space-4) 0 0; border-top: 1px solid var(--line); border-left: 0; }
+}
+@media (max-width: 760px) {
+  .study-start { padding: var(--space-4); gap: var(--space-4); margin-top: var(--space-4); }
+  .study-pick h1 { font-size: 23px; }
+  .study-pick .actions { margin-top: var(--space-4); gap: var(--space-3); }
+  .study-pick .button, .study-pick button { padding: var(--space-2) var(--space-3); }
+  .study-plan ol { margin: var(--space-3) 0; }
+  .study-plan h2 { font-size: var(--type-body); }
+  .study-plan li { grid-template-columns: 4.7em 1fr; }
+  .paper-detail .detail-heading h1 { font-size: 24px; }
+  .paper-detail .detail-heading .original-title, .paper-detail .reading-toolbar .reading-position { font-size: var(--type-meta); }
+  .paper-detail .reading-toolbar .reading-position { font-size: var(--type-small); }
+  .study-step details[open] { padding: var(--space-2) var(--space-3); }
+  .study-guide > h2 { font-size: 20px; }
+  .study-step .actions { gap: var(--space-2); }
+  .study-step .actions button { white-space: normal; }
+  .card.card-pending { min-height: 440px; }
+}
+@media (max-width: 364px) {
+  .paper-detail .reading-toolbar { flex-wrap: nowrap; gap: var(--space-2); }
+  .paper-detail .reading-toolbar .reading-position { display: none; }
+  .paper-detail .reading-toolbar .reading-jump-label { margin-right: auto; }
+}
+@media print {
+  #english-lab, #study-check, .study-step .actions, #draft-help, #study-next { display: none; }
+}
+
+#study-check[hidden], #check-next[hidden] { display: none; }
+:is(#study-check,#paper-check) fieldset { border: 0; padding: 0; margin: var(--space-3) 0; min-width: 0; }
+:is(#check-prompt,#paper-check-prompt) { font-size: var(--type-body); color: var(--ink); font-weight: 600; line-height: 1.7; padding: 0; }
+:is(#check-choices,#paper-check-choices) { display: grid; gap: var(--space-2); margin: var(--space-3) 0 0; }
+:is(#check-choices,#paper-check-choices) button { height: auto; white-space: normal; text-align: left; justify-content: flex-start; line-height: 1.65; }
+:is(#check-choices,#paper-check-choices) button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+#study-check #check-feedback { color: var(--ink); line-height: 1.8; }
+
+body[data-page="today"] .page-heading h1 { margin: 0 0 var(--space-2); }
+body[data-page="today"] .page-heading .intro { font-size: var(--type-meta); margin: 0; }
+body[data-page="today"] .today-summary { margin: 0 0 var(--space-3); }
+body[data-page="today"] .filter-panel { margin-top: 0; }
+@media (max-width:760px) {
+  body[data-page="today"] .daily-toolbar { display: grid; grid-template-columns: 1fr auto; gap: var(--space-2); align-items: end; }
+  body[data-page="today"] #today-ack { font-size: var(--type-small); padding: 8px; }
+  body[data-page="today"] #today-count { grid-column: span 2; }
+}
+/* §3.3.1 / §4.3 / §8.4. One readable column, with a working example before import. */
+.study-links { display:flex; flex-wrap:wrap; gap:var(--space-2) var(--space-4); }
+.practice { max-width: 760px; margin: 0 auto; overflow-wrap: anywhere; }
+.practice .page-heading { padding: var(--space-6) 0; }
+.practice .page-heading .intro { max-width: 35em; }
+.practice [hidden] { display: none; }
+.practice-select .actions { margin: 0; gap: var(--space-3); }
+#practice-result { margin: var(--space-3) 0; color: var(--muted); line-height: 1.8; }
+#practice-current { border-top: 1px solid var(--line); margin-top: var(--space-4); padding-top: var(--space-4); }
+#practice-title { font-size: 21px; line-height: 1.55; margin: 0 0 var(--space-2); }
+#practice-pick, #practice-select { max-width: 100%; min-width: 0; width: 100%; }
+#practice-select { margin-top: var(--space-2); min-height: 44px; text-overflow: ellipsis; }
+.practice .study-guide { margin: var(--space-6) 0; padding: var(--space-6); background: var(--paper); border-radius: var(--radius); }
+@media (max-width: 760px) {
+  .practice .study-guide, .practice .practice-select { padding: var(--space-4); }
+}
+.practice .study-step :is(#title-practice, #english-lab) { scroll-margin-top: var(--space-4); }
+#practice-begin:not([hidden]) { display: inline-flex; min-height: 44px; align-items: center; }
+#practice-title.practice-selected { font-size: 19px; }
+@media (max-width: 760px) {
+  .practice-select .actions { gap: var(--space-2); }
+  .practice-select .actions :is(button,.button) { font-size: 13px; padding: 8px; min-height: 44px; }
+}
+
+#paper-check { margin: var(--space-4) 0; }
+#paper-check h4 { font-size: var(--type-meta); color: var(--accent); margin: var(--space-4) 0; }
+#paper-check-choices button { min-height: 44px; padding: 10px var(--space-3); }
+#paper-check-feedback:not(:empty) { padding: var(--space-3); color: var(--ink); background: var(--canvas); border-left: 3px solid var(--accent); }
+#practice-groups dt, #excerpt-groups dt { font-size: var(--type-body); line-height: 1.65; }
+
+/* §3.3.1 / §4.3. Read both note versions before a local merge. */
+.note-merge { margin-block: var(--space-4); overflow-wrap: anywhere; min-width: 0; }
+.note-merge:empty { display: none; }
+.note-merge details { border-top: 1px solid var(--line); padding-block: var(--space-3); }
+.note-merge summary { min-height: 44px; cursor: pointer; color: var(--accent); font-weight: 600; }
+.note-merge pre { white-space: pre-wrap; overflow-wrap: anywhere; overflow: auto; max-height: 20em;
+  font: var(--type-body)/1.8 var(--font); padding: var(--space-3); margin-block: var(--space-2) var(--space-4);
+  background: var(--canvas); border-radius: var(--radius-control); }
+.note-merge strong { display: block; font-size: var(--type-meta); line-height: 1.8; }
+.note-merge label { display: grid; gap: var(--space-2); }
+.note-merge select { width: 100%; max-width: 32em; min-width: 0; min-height: 44px; }
+#workspace-preview[hidden], #data-preview[hidden] { display: none; }
+
+/* §5.6. Keep titles readable on the canvas. Inline links need a non-colour cue. */
+main :is(input,textarea)::placeholder { color: var(--muted); opacity: 1; }
+.paper-detail .detail-heading .original-title { color: var(--muted); }
+main :is(p, dd, .notice, .task-footnote, .version-update, .version-proof, .coverage-entry h3) a:not(.button),
+#array-check > a, #data-center > a, .venue-directory > div > a,
+#citation-requests > a:not(.button), #practice-link, .paper-detail .detail-aside .panel > a:not(.button) {
+  text-decoration: underline;
+  text-decoration-thickness: .075em;
+  text-underline-offset: .18em;
+}
+main a:focus-visible, main button:focus-visible, main summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* §3.6 / §4.3. Pair an unsaved attempt with the reference, with no second panel. */
+#try-translation { margin: var(--space-4) 0; max-width: 35em; }
+#try-translation label { display: block; font-size: var(--type-body); color: var(--ink); }
+#try-translation textarea { margin-block: var(--space-2); background: var(--paper); color: var(--ink); }
+#practice-translation #practice-zh { color: var(--ink); font-size: var(--type-body); }
+#practice-next[hidden], #practice-stop[hidden] { display: none; }
+@media print { #try-translation { display: none; } }
+
+/* §3.6 Keep the chosen source readable, even when a native option is truncated. */
+.research-grid .paper-picker { min-width: 0; overflow-wrap: anywhere; }
+.paper-picker details > label { margin-top: var(--space-2); }
+.paper-picker summary { min-height: 44px; padding-block: 10px; cursor: pointer; color: var(--accent); font-weight: 600; }
+.paper-picker [role="status"]:empty { display: none; }
+.paper-picker [id$="-picked"] { color: var(--ink); margin: 0 0 var(--space-2); }
+.paper-picker [hidden] { display: none; }
+
+/* §8.4 The static reading list is available until controls mount. */
+#paper-fallback { min-width: 0; overflow-wrap: anywhere; }
+#paper-fallback ol { padding-left: 1.5em; content-visibility: auto; }
+#paper-fallback li { margin-bottom: var(--space-3); }
+.cards:has(#paper-fallback) > .card { display: none; }

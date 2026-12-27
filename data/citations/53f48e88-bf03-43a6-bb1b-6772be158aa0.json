@@ -2,19 +2,18 @@
   "schema": "paperflow.citation-graph/v1",
   "record_id": "53f48e88-bf03-43a6-bb1b-6772be158aa0",
   "root": "W7222916208",
-  "status": "empty",
-  "checked_at": "2026-10-25T00:49:11.385245+00:00",
+  "status": "ok",
+  "checked_at": "2026-12-17T00:46:22.289544+00:00",
   "coverage": {
-    "references_found": 0,
+    "references_found": 19,
     "citing_found": 0,
     "reference_limit": 100,
     "citing_limit": 30,
     "display_limit": 41,
     "references_status": "ok",
     "citing_status": "ok",
-    "references_without_doi": 0,
-    "candidates_resolved": 0,
-    "displayed": 0
+    "candidates_resolved": 19,
+    "displayed": 19
   },
   "issues": [],
   "refresh_failed": false,
@@ -40,11 +39,12 @@
       "rank_label": "未匹配 CIE 2023",
       "keywords": [
         "photonic beamforming",
-        "phased array antenna",
         "monolithic integration",
-        "integrated photonics",
-        "optical receiver",
-        "beam steering"
+        "RF-to-optical conversion",
+        "down-conversion",
+        "local oscillator",
+        "conversion loss",
+        "millimeter-wave receivers"
       ],
       "url": "https://doi.org/10.1038/s41598-026-74578-1",
       "cited_by_count": 0,
@@ -54,7 +54,1064 @@
       "reading_url": "items/53f48e88-bf03-43a6-bb1b-6772be158aa0.html",
       "summary": "论文报告一种制作于8×4平方毫米磷化铟芯片上的单片集成光子波束形成器，设计接收四路射频信号和一路射频本振，经光域复权重处理、合路与下变频输出中频信号。激光产生级无需隔离、注入锁定或光学滤波。实验测得转换损耗为79 dB，摘要将其主要归因于高损耗无源器件。在虚拟线性相控阵接收场景下，使用四个设计通道中的三个，在射频10 GHz、本振14 GHz、中频4 GHz条件下演示了0°及±30°三个方向的波束形成。",
       "summary_basis": "本站解读 · abstract+pdf-link"
+    },
+    {
+      "id": "W2160262398",
+      "doi": "10.1109/jlt.2009.2032137",
+      "title": "Novel Ring Resonator-Based Integrated Photonic Beamformer for Broadband Phased Array Receive Antennas—Part II: Experimental Prototype",
+      "authors": [
+        "Leimeng Zhuang",
+        "Chris G. H. Roeloffzen",
+        "Arjan Meijerink",
+        "Maurizio Burla",
+        "David A. I. Marpaung",
+        "Arne Leinse",
+        "Marcel Hoekman",
+        "René Heideman",
+        "Wim van Etten"
+      ],
+      "year": 2009,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "ring resonator",
+        "integrated photonics",
+        "phased array antenna",
+        "thermo-optic tuning",
+        "satellite television reception",
+        "coherent beam combining",
+        "electro-optical conversion"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2009.2032137",
+      "cited_by_count": 195,
+      "importance": 0.5425,
+      "score_basis": {
+        "topic_overlap": 0.45,
+        "shared_references": 2,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3142514844",
+      "doi": "10.1109/jlt.2021.3089881",
+      "title": "True Time Delay Optical Beamforming Network Based on Hybrid Inp-Silicon Nitride Integration",
+      "authors": [
+        "Christos Tsokos",
+        "Efstathios Andrianopoulos",
+        "Adam Raptakis",
+        "Nikolaos K. Lyras",
+        "Lefteris Gounaridis",
+        "Panos Groumas",
+        "Roelof Bernardus Timens",
+        "Ilka Visscher",
+        "Robert Grootjans",
+        "Lennart Wefers",
+        "Dimitri Geskus",
+        "Edwin Jan Klein",
+        "H. Avramopoulos",
+        "René Heideman",
+        "Christos Kouloumentas",
+        "Chris G. H. Roeloffzen"
+      ],
+      "year": 2021,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "optical beamforming networks",
+        "true-time delay",
+        "silicon nitride photonics",
+        "indium phosphide",
+        "microwave beam steering",
+        "noise figure",
+        "spurious-free dynamic range",
+        "multi-element antenna arrays",
+        "5G downlink"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2021.3089881",
+      "cited_by_count": 69,
+      "importance": 0.5279,
+      "score_basis": {
+        "topic_overlap": 0.395,
+        "shared_references": 3,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2088021593",
+      "doi": "10.1109/jlt.2014.2332426",
+      "title": "Multiwavelength-Integrated Optical Beamformer Based on Wavelength Division Multiplexing for 2-D Phased Array Antennas",
+      "authors": [
+        "Maurizio Burla",
+        "David A. I. Marpaung",
+        "Leimeng Zhuang",
+        "Md Rezaul Hoque Khan",
+        "Arne Leinse",
+        "Willem P. Beeker",
+        "Marcel Hoekman",
+        "René Heideman",
+        "Chris G. H. Roeloffzen"
+      ],
+      "year": 2014,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "true-time delay",
+        "phased array antenna",
+        "wavelength division multiplexing",
+        "wideband beamforming",
+        "tunable delay line",
+        "CMOS-compatible photonics"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2014.2332426",
+      "cited_by_count": 99,
+      "importance": 0.4718,
+      "score_basis": {
+        "topic_overlap": 0.448,
+        "shared_references": 1,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4391920817",
+      "doi": "10.1038/s41467-024-45743-9",
+      "title": "Ultrabroadband high-resolution silicon RF-photonic beamformer",
+      "authors": [
+        "Pablo Martínez-Carrasco Romero",
+        "Tan Huy Ho",
+        "David Wessel",
+        "J. Capmany"
+      ],
+      "year": 2024,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "photonic beamforming",
+        "silicon photonics",
+        "microwave photonics",
+        "beam steering",
+        "broadband operation",
+        "5G/6G networks",
+        "Internet of Things"
+      ],
+      "url": "https://doi.org/10.1038/s41467-024-45743-9",
+      "cited_by_count": 84,
+      "importance": 0.4233,
+      "score_basis": {
+        "topic_overlap": 0.274,
+        "shared_references": 2,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2537099623",
+      "doi": "10.1109/jlt.2016.2620146",
+      "title": "Photonic True-Time-Delay Beamformer for a Phased Array Antenna Receiver based on Self-Heterodyne Detection",
+      "authors": [
+        "Vanessa C. Duarte",
+        "Miguel V. Drummond",
+        "Rogerio Nunes Nogueira"
+      ],
+      "year": 2016,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "photonic beamforming",
+        "true-time delay",
+        "self-heterodyne detection",
+        "coherent detection",
+        "tunable optical delay line",
+        "beam steering"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2016.2620146",
+      "cited_by_count": 42,
+      "importance": 0.4135,
+      "score_basis": {
+        "topic_overlap": 0.363,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2167129882",
+      "doi": "10.1109/mwp.2007.4378143",
+      "title": "Phased Array Receive Antenna Steering System Using a Ring Resonator-Based Optical Beam Forming Network and Filter-Based Optical SSB-SC Modulation",
+      "authors": [
+        "Leimeng Zhuang",
+        "Arjan Meijerink",
+        "Chris G. H. Roeloffzen",
+        "David A. I. Marpaung",
+        "J. Peña Hevilla",
+        "Wim van Etten",
+        "René Heideman",
+        "Arne Leinse",
+        "Marcel Hoekman"
+      ],
+      "year": 2007,
+      "venue": "International Topical Meeting on Microwave Photonics",
+      "venue_abbr": "MWP",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "antenna steering",
+        "ring resonator",
+        "optical single-sideband modulation",
+        "suppressed carrier modulation"
+      ],
+      "url": "https://doi.org/10.1109/mwp.2007.4378143",
+      "cited_by_count": 21,
+      "importance": 0.4016,
+      "score_basis": {
+        "topic_overlap": 0.292,
+        "shared_references": 1,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2127217238",
+      "doi": "10.1109/lpt.2007.900313",
+      "title": "Single-Chip Ring Resonator-Based 1 $\\times$ 8 Optical Beam Forming Network in CMOS-Compatible Waveguide Technology",
+      "authors": [
+        "Leimeng Zhuang",
+        "Chris G. H. Roeloffzen",
+        "René Heideman",
+        "Albert Borreman",
+        "Arjan Meijerink",
+        "Wim van Etten"
+      ],
+      "year": 2007,
+      "venue": "IEEE Photonics Technology Letters",
+      "venue_abbr": "PTL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "ring resonator",
+        "tunable optical delay",
+        "phased array antenna",
+        "binary tree topology",
+        "integrated photonics",
+        "cascaded ring resonators"
+      ],
+      "url": "https://doi.org/10.1109/lpt.2007.900313",
+      "cited_by_count": 119,
+      "importance": 0.3958,
+      "score_basis": {
+        "topic_overlap": 0.302,
+        "shared_references": 0,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4401507974",
+      "doi": "10.1109/jlt.2024.3441711",
+      "title": "Multibeam Beamforming Demonstration of a Hybrid Integrated Photonic Module for a Synthetic Aperture Radar Receiver",
+      "authors": [
+        "Federico Camponeschi",
+        "Valentina Gemmato",
+        "Filippo Scotti",
+        "Luca Rinaldi",
+        "Ahmad W. Mohammad",
+        "Chris G. H. Roeloffzen",
+        "Paul W. L. van Dijk",
+        "Paolo Ghelfi"
+      ],
+      "year": 2024,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "synthetic aperture radar",
+        "photonic beamforming",
+        "optical beamforming networks",
+        "hybrid integrated photonics",
+        "indium phosphide",
+        "silicon nitride",
+        "antenna arrays",
+        "wideband signal processing",
+        "X-band",
+        "beam steering"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2024.3441711",
+      "cited_by_count": 19,
+      "importance": 0.3935,
+      "score_basis": {
+        "topic_overlap": 0.319,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2909818755",
+      "doi": "10.1038/s41566-018-0310-5",
+      "title": "Integrated microwave photonics",
+      "authors": [
+        "David A. I. Marpaung",
+        "Jianping Yao",
+        "J. Capmany"
+      ],
+      "year": 2019,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "integrated microwave photonics",
+        "photonic integration",
+        "electro-optic modulator",
+        "frequency synthesizer",
+        "light-matter interaction",
+        "photonic integrated circuits",
+        "quantum photonics",
+        "neuromorphic photonics"
+      ],
+      "url": "https://doi.org/10.1038/s41566-018-0310-5",
+      "cited_by_count": 1756,
+      "importance": 0.3933,
+      "score_basis": {
+        "topic_overlap": 0.296,
+        "shared_references": 0,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2939341704",
+      "doi": "10.3390/app9081588",
+      "title": "InP-Based Foundry PICs for Optical Interconnects",
+      "authors": [
+        "Francisco M. Soares",
+        "Moritz Baier",
+        "Tom Gaertner",
+        "N. Grote",
+        "Martin Moehrle",
+        "Tobias Beckerwerth",
+        "Patrick Runge",
+        "Martin A. Schell"
+      ],
+      "year": 2019,
+      "venue": "Applied Sciences",
+      "venue_abbr": "Appl. Sci.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "indium phosphide",
+        "photonic integrated circuits",
+        "foundry processes",
+        "optical interconnects",
+        "electroabsorption modulator",
+        "avalanche photodiode",
+        "balanced detection",
+        "hybrid integration",
+        "surface coupling",
+        "grating couplers",
+        "edge coupling",
+        "20 Gb/s"
+      ],
+      "url": "https://doi.org/10.3390/app9081588",
+      "cited_by_count": 68,
+      "importance": 0.3781,
+      "score_basis": {
+        "topic_overlap": 0.285,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2022617835",
+      "doi": "10.1364/oe.22.022707",
+      "title": "Seven-bit reconfigurable optical true time delay line based on silicon integration",
+      "authors": [
+        "Jingya Xie",
+        "Linjie Zhou",
+        "Zuxiang Li",
+        "Jinting Wang",
+        "Jianping Chen"
+      ],
+      "year": 2014,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "silicon photonics",
+        "variable optical attenuator",
+        "extinction ratio",
+        "pseudo-random binary sequence",
+        "power penalty",
+        "optical time-division multiplexing"
+      ],
+      "url": "https://doi.org/10.1364/oe.22.022707",
+      "cited_by_count": 153,
+      "importance": 0.3525,
+      "score_basis": {
+        "topic_overlap": 0.25,
+        "shared_references": 0,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3091851330",
+      "doi": "10.1038/s41586-020-2764-0",
+      "title": "Programmable photonic circuits",
+      "authors": [
+        "Wim Bogaerts",
+        "Daniel Pérez",
+        "J. Capmany",
+        "David A. B. Miller",
+        "Joyce K. S. Poon",
+        "Dirk Robert Englund",
+        "Francesco Morichetti",
+        "Andrea Ivano Melloni"
+      ],
+      "year": 2020,
+      "venue": "Nature",
+      "venue_abbr": "Nature",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "programmable photonic circuits",
+        "integrated photonics",
+        "optical phase shifter",
+        "quantum information processing",
+        "microwave photonics"
+      ],
+      "url": "https://doi.org/10.1038/s41586-020-2764-0",
+      "cited_by_count": 1817,
+      "importance": 0.3242,
+      "score_basis": {
+        "topic_overlap": 0.165,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2245455797",
+      "doi": "10.1109/cleopr.2015.7376063",
+      "title": "Development of a versatile InP-based photonic platform based on Butt-Joint integration",
+      "authors": [
+        "Francisco M. Soares",
+        "Moritz Baier",
+        "Tom Gaertner",
+        "Daniel J. Franke",
+        "Martin Moehrle",
+        "N. Grote"
+      ],
+      "year": 2015,
+      "venue": "Conference on Lasers and Electro-Optics Pacific Rim (CLEO-PR)",
+      "venue_abbr": "Conference on Lasers and Electro-Optics Pacific Rim (CLEO-PR)",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "indium phosphide",
+        "photonic integration",
+        "coupling loss"
+      ],
+      "url": "https://doi.org/10.1109/cleopr.2015.7376063",
+      "cited_by_count": 6,
+      "importance": 0.305,
+      "score_basis": {
+        "topic_overlap": 0.189,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4392979505",
+      "doi": "10.1109/lssc.2024.3379562",
+      "title": "A 4-Element Ka-Band Phased-Array Receiver With Code-Domain Hybrid Beamforming",
+      "authors": [
+        "Zhishu Lin",
+        "Haikun Jia",
+        "Chuanming Zhu",
+        "Wei Deng",
+        "Huabing Liao",
+        "Bao Shi",
+        "Lujie Hao",
+        "Xiangrong Huang",
+        "Baoyong Chi"
+      ],
+      "year": 2024,
+      "venue": "IEEE Solid-State Circuits Letters",
+      "venue_abbr": "IEEE Solid-State Circuits Letters",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "phased-array receiver",
+        "Ka-band",
+        "code division multiplexing",
+        "RF chain reduction",
+        "analog beamformer",
+        "digital beamformer",
+        "65 nm CMOS",
+        "over-the-air measurement"
+      ],
+      "url": "https://doi.org/10.1109/lssc.2024.3379562",
+      "cited_by_count": 3,
+      "importance": 0.2869,
+      "score_basis": {
+        "topic_overlap": 0.193,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2343049100",
+      "doi": "10.18725/oparu-362",
+      "title": "Frequency chirping properties of electroabsorption modulators integrated with laser diodes",
+      "authors": [
+        "B.K. Saravanan"
+      ],
+      "year": 2006,
+      "venue": "OPen Access Repositorium der Universität Ulm (OPARU) (Ulm University)",
+      "venue_abbr": "OPen Access Repositorium der Universität Ulm (OPARU) (Ulm University)",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "electroabsorption modulator",
+        "distributed feedback lasers",
+        "frequency chirp",
+        "monolithic integration",
+        "Kramers-Kronig transformation",
+        "quantum-confined Stark effect",
+        "temperature sensitivity",
+        "semiconductor optical amplifier",
+        "optical transmitter",
+        "long-haul optical communication",
+        "40 Gb/s"
+      ],
+      "url": "https://doi.org/10.18725/oparu-362",
+      "cited_by_count": 6,
+      "importance": 0.272,
+      "score_basis": {
+        "topic_overlap": 0.16,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3112318059",
+      "doi": "10.1017/s1759078720001622",
+      "title": "5G beamforming techniques for the coverage of intended directions in modern wireless communication: in-depth review",
+      "authors": [
+        "Leevanshi Rao",
+        "Mohit Pant",
+        "Leeladhar Malviya",
+        "Ajay Parmar",
+        "S.V. Charhate"
+      ],
+      "year": 2020,
+      "venue": "International Journal of Microwave and Wireless Technologies",
+      "venue_abbr": "International Journal of Microwave and Wireless Technologies",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "smart antennas",
+        "hybrid beamforming",
+        "analog beamforming",
+        "digital beamforming",
+        "adaptive beamforming",
+        "millimeter wave",
+        "compact antenna",
+        "beamwidth",
+        "hybrid coupler",
+        "branch-line coupler",
+        "Wilkinson power divider",
+        "Butler matrix"
+      ],
+      "url": "https://doi.org/10.1017/s1759078720001622",
+      "cited_by_count": 107,
+      "importance": 0.2272,
+      "score_basis": {
+        "topic_overlap": 0.06,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4205618577",
+      "doi": "10.1016/j.pmcj.2022.101544",
+      "title": "Power consumption analysis of access network in 5G mobile communication infrastructures — An analytical quantification model",
+      "authors": [
+        "Adil Israr",
+        "Qiang Yang",
+        "Ali Israr"
+      ],
+      "year": 2022,
+      "venue": "Pervasive and Mobile Computing",
+      "venue_abbr": "Pervasive and Mobile Computing",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "5G",
+        "heterogeneous networks",
+        "cloud radio access network",
+        "heterogeneous cloud radio access networks",
+        "millimeter-wave communication",
+        "power efficiency",
+        "baseband unit pool",
+        "fronthaul",
+        "small cells",
+        "low power nodes",
+        "traffic load"
+      ],
+      "url": "https://doi.org/10.1016/j.pmcj.2022.101544",
+      "cited_by_count": 50,
+      "importance": 0.2133,
+      "score_basis": {
+        "topic_overlap": 0.03,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2038788324",
+      "doi": "10.1364/ol.36.002713",
+      "title": "Phase noise measurement of a narrow linewidth CW laser using delay line approaches",
+      "authors": [
+        "Olivier Llopis",
+        "Pierre-Henri Merrer",
+        "Houda Brahimi",
+        "Khaldoun Saleh",
+        "Pierre Lacroix"
+      ],
+      "year": 2011,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "laser phase noise",
+        "narrow-linewidth laser",
+        "continuous-wave laser",
+        "semiconductor lasers",
+        "computer-aided design"
+      ],
+      "url": "https://doi.org/10.1364/ol.36.002713",
+      "cited_by_count": 154,
+      "importance": 0.2089,
+      "score_basis": {
+        "topic_overlap": 0.02,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3121283975",
+      "doi": "10.30538/psrp-easl2020.0038",
+      "title": "New perspectives on internet electricity use in 2030",
+      "authors": [
+        "Anders S. G. Andrae"
+      ],
+      "year": 2020,
+      "venue": "Engineering and Applied Science Letters",
+      "venue_abbr": "Engineering and Applied Science Letters",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "data traffic growth",
+        "energy efficiency",
+        "data centers",
+        "Moore's law",
+        "cooling power",
+        "bottom-up energy model",
+        "2030 scenarios"
+      ],
+      "url": "https://doi.org/10.30538/psrp-easl2020.0038",
+      "cited_by_count": 195,
+      "importance": 0.2,
+      "score_basis": {
+        "topic_overlap": 0.0,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "W2088021593",
+      "to": "W2160262398",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2088021593"
+        }
+      ]
+    },
+    {
+      "from": "W2160262398",
+      "to": "W2127217238",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2160262398"
+        }
+      ]
+    },
+    {
+      "from": "W2160262398",
+      "to": "W2167129882",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2160262398"
+        }
+      ]
+    },
+    {
+      "from": "W2167129882",
+      "to": "W2127217238",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2167129882"
+        }
+      ]
+    },
+    {
+      "from": "W2537099623",
+      "to": "W2160262398",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2537099623"
+        }
+      ]
+    },
+    {
+      "from": "W2939341704",
+      "to": "W2245455797",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2939341704"
+        }
+      ]
+    },
+    {
+      "from": "W3091851330",
+      "to": "W2909818755",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3091851330"
+        }
+      ]
+    },
+    {
+      "from": "W3142514844",
+      "to": "W2022617835",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3142514844"
+        }
+      ]
+    },
+    {
+      "from": "W3142514844",
+      "to": "W2088021593",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3142514844"
+        }
+      ]
+    },
+    {
+      "from": "W3142514844",
+      "to": "W2127217238",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3142514844"
+        }
+      ]
+    },
+    {
+      "from": "W4391920817",
+      "to": "W2022617835",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391920817"
+        }
+      ]
+    },
+    {
+      "from": "W4391920817",
+      "to": "W2909818755",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391920817"
+        }
+      ]
+    },
+    {
+      "from": "W4401507974",
+      "to": "W2909818755",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4401507974"
+        }
+      ]
+    },
+    {
+      "from": "W7222916208",
+      "to": "W2022617835",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222916208"
+        }
+      ]
+    },
+    {
+      "from": "W7222916208",
+      "to": "W2038788324",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222916208"
+        }
+      ]
+    },
+    {
+      "from": "W7222916208",
+      "to": "W2088021593",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222916208"
+        }
+      ]
+    },
+    {
+      "from": "W7222916208",
+      "to": "W2127217238",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222916208"
+        }
+      ]
+    },
+    {
+      "from": "W7222916208",
+      "to": "W2160262398",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222916208"
+        }
+      ]
+    },
+    {
+      "from": "W7222916208",
+      "to": "W2167129882",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222916208"
+        }
+      ]
+    },
+    {
+      "from": "W7222916208",
+      "to": "W2245455797",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222916208"
+        }
+      ]
+    },
+    {
+      "from": "W7222916208",
+      "to": "W2343049100",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222916208"
+        }
+      ]
+    },
+    {
+      "from": "W7222916208",
+      "to": "W2537099623",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222916208"
+        }
+      ]
+    },
+    {
+      "from": "W7222916208",
+      "to": "W2909818755",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222916208"
+        }
+      ]
+    },
+    {
+      "from": "W7222916208",
+      "to": "W2939341704",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222916208"
+        }
+      ]
+    },
+    {
+      "from": "W7222916208",
+      "to": "W3091851330",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222916208"
+        }
+      ]
+    },
+    {
+      "from": "W7222916208",
+      "to": "W3112318059",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222916208"
+        }
+      ]
+    },
+    {
+      "from": "W7222916208",
+      "to": "W3121283975",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222916208"
+        }
+      ]
+    },
+    {
+      "from": "W7222916208",
+      "to": "W3142514844",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222916208"
+        }
+      ]
+    },
+    {
+      "from": "W7222916208",
+      "to": "W4205618577",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222916208"
+        }
+      ]
+    },
+    {
+      "from": "W7222916208",
+      "to": "W4391920817",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222916208"
+        }
+      ]
+    },
+    {
+      "from": "W7222916208",
+      "to": "W4392979505",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222916208"
+        }
+      ]
+    },
+    {
+      "from": "W7222916208",
+      "to": "W4401507974",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7222916208"
+        }
+      ]
+    }
+  ]
 }

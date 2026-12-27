@@ -18,6 +18,7 @@
     function show(){
       const candidates=choices(input.value);rows=candidates.slice(0,limit);list.replaceChildren();active=-1;input.removeAttribute('aria-activedescendant');
       rows.forEach((row,i)=>{const node=el('div',undefined,'search-option');node.id=list.id+'-'+i;node.setAttribute('role','option');node.setAttribute('aria-selected','false');node.append(el('strong',row.label));if(row.detail)node.append(el('small',row.detail));node.addEventListener('mousedown',e=>e.preventDefault());node.addEventListener('click',e=>{e.preventDefault();pick(i);});list.append(node);});
+      if(!rows.length && !empty){close();return;}
       if(!rows.length)list.append(el('p',empty,'search-option-note'));
       if(candidates.length>limit)list.append(el('p','显示前 '+limit+' 项，请继续输入缩小范围','search-option-note'));
       list.hidden=false;opened=true;input.setAttribute('aria-expanded','true');
@@ -40,23 +41,52 @@
     return {show,close,refresh:()=>{if(opened)show();}};
   }
   function bind(controls,onSubmit){
-    const panel=controls.search.closest('.paper-filters'),texts=['search','author','keyword'].map(k=>controls[k]).filter(Boolean);
+    const panel=controls.search.closest('.desk-search,.paper-filters'),texts=['search','author','keyword'].map(k=>controls[k]).filter(Boolean);
     const status=panel.querySelector('[data-search-status]'),button=panel.querySelector('[data-search-submit]');
-    let authorIndex=[];
+    let authorIndex=[],titles=[];
+    function suggest(text,authorOnly){
+      const q=PaperAttributes.norm(text);
+      if(!q)return [];
+      const names=[];
+      // No full name scan on the first keystroke. More than ten choices are
+      // never rendered. The committed search always checks the full index.
+      if(q.length<2 && !authorOnly && /^[a-z0-9]$/.test(q))return names;
+      for(const author of authorIndex){
+        if(PaperAttributes.authorMatch(author.label,q))names.push(author);
+        if(names.length===11)break;
+      }
+      if(authorOnly||q.length<2)return names;
+      const matches=[];
+      for(const paper of titles){
+        if(paper.title_zh&&PaperAttributes.norm(paper.title_zh).includes(q))
+          matches.push({label:paper.title_zh,detail:'中文题名'});
+        else if(paper.doi&&PaperAttributes.norm(paper.doi).includes(q))
+          matches.push({label:paper.doi,detail:paper.title});
+        else if(paper.title&&PaperAttributes.norm(paper.title).includes(q))
+          matches.push({label:paper.title,detail:'论文题名'});
+        if(matches.length>=6)break;
+      }
+      return [...names.slice(0,3),...matches,...names.slice(3)];
+    }
     function dirty(){return texts.some(c=>c.value.trim()!==value(c));}
-    function sync(){status.textContent=dirty()?'输入尚未应用，按 Enter 或点击“确定检索”。':'输入匹配候选，确认后检索；其他筛选选中即生效。';}
+    function sync(){
+      const pending=dirty();
+      panel.classList.toggle('has-draft',pending);
+      status.textContent=pending?'文字尚未应用，按回车或点箭头检索。':'可输入题名或作者。选择提示后再按回车检索。';
+    }
     function reset(){for(const c of texts)applied.set(c,c.value.trim());sync();}
     function commit(){reset();for(const c of texts)c.dispatchEvent(new Event('paperflow:close-candidates'));onSubmit();}
     reset();button.addEventListener('click',commit);
+    document.querySelector('[data-finish-filter]')?.addEventListener('click',commit);
     for(const c of texts){
       if(c!==controls.keyword){
-        const menu=popup(c,q=>q.trim()?authorIndex.filter(a=>PaperAttributes.authorMatch(a.label,q)):[],row=>{c.value=row.label;sync();},{empty:'没有匹配姓名；可输入原词确认检索。英文姓名可连写或交换姓、名顺序。'});
+        const menu=popup(c,q=>suggest(q,c===controls.author),row=>{c.value=row.label;sync();},{empty:''});
         c.addEventListener('focus',()=>{if(c.value.trim())menu.show();});c.addEventListener('paperflow:close-candidates',menu.close);
       }
       c.addEventListener('input',sync);
       c.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing&&e.keyCode!==229){e.preventDefault();commit();}});
     }
-    const api={reset,commit,sync,setAuthors(papers){const counts=new Map();for(const p of papers)for(const name of new Set(p.authors||[]))counts.set(name,(counts.get(name)||0)+1);authorIndex=[...counts].map(([label,n])=>({label,detail:'作者姓名 · 当前范围 '+n+' 条记录（同名未合并身份）'})).sort((a,b)=>a.label.localeCompare(b.label,'en',{sensitivity:'base'}));}};
+    const api={reset,commit,sync,setAuthors(papers,works=papers){titles=works;const counts=new Map();for(const p of papers)for(const name of new Set(p.authors||[]))counts.set(name,(counts.get(name)||0)+1);authorIndex=[...counts].map(([label,n])=>({label,detail:'作者姓名 · 当前范围 '+n+' 条记录（同名未合并身份）'})).sort((a,b)=>a.label.localeCompare(b.label,'en',{sensitivity:'base'}));}};
     return api;
   }
   function enhanceSelect(select){

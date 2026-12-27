@@ -28,19 +28,32 @@
   }
   (window.PaperFlowBackupAdapters ||= {}).discovery={key,schema,label:'保存检索与筛选队列',validate:validate,empty:()=>(blank())};
   function message(text){const node=document.getElementById('discovery-status')||document.getElementById('app-notice');if(node){node.hidden=false;node.textContent=text;}}
-  function read(){try{const raw=localStorage.getItem(key);state=raw?validate(JSON.parse(raw)):blank();blocked=false;}catch(_){blocked=true;state=blank();message('检索与筛选存储不可用，已停止写入并保留原始数据。请导出原始备份检查。');}}
-  function save(next){if(blocked){message('存储不可用，未覆盖原始数据。');return false;}try{const clean=validate(next);localStorage.setItem(key,JSON.stringify(clean));state=clean;syncSelectors();renderPersonal();window.dispatchEvent(new Event('paperflow:discovery-changed'));return true;}catch(_){message('保存失败，请检查存储空间或备份格式；原记录未更改。');return false;}}
+  let stored, importGeneration=0;
+  function read(){try{const raw=localStorage.getItem(key);stored=raw;state=raw===null?blank():validate(JSON.parse(raw));blocked=false;}catch(_){blocked=true;state=blank();message('检索与筛选存储不可用，已停止写入并保留原始数据。请导出原始备份检查。');}}
+  function save(next){if(blocked){message('存储不可用，未覆盖原始数据。');return false;}try{const clean=validate(next);
+    if(localStorage.getItem(key)!==stored){read();syncSelectors();renderPersonal();message('检索记录已在其他页面变化，请核对后重试。');return false;}
+    const raw=JSON.stringify(clean);localStorage.setItem(key,raw);stored=raw;state=clean;syncSelectors();renderPersonal();window.dispatchEvent(new Event('paperflow:discovery-changed'));return true;}catch(_){message('保存失败，请检查存储空间或备份格式；原记录未更改。');return false;}}
+  // Compute one calendar day, not one locale formatter per paper.
+  const shanghaiDay = new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai'});
+  let currentSecond, dayUtc;
+  function todayUtc(){
+    const now = Math.floor(Date.now()/1000);
+    if(now !== currentSecond){
+      dayUtc = Date.parse(shanghaiDay.format(new Date(now*1000))+'T00:00:00Z');
+      currentSecond = now;
+    }
+    return dayUtc;
+  }
   function match(p,f,searchText){
     const text=f.search?norm(searchText??[p.title,p.title_zh,p.search_summary,p.doi,p.paper_code,p.abbr,p.venue,...(p.venue_aliases||[]),p.hust_label,p.exchange_label,p.session,...(p.attributes?.content.topic_tags||[]),...(p.attributes?.content.author_keywords||[])].join(' ')):'';
-    if(!PaperAttributes.match(p.attributes,f))return false;
+    if((f.author || f.keyword || f.keyword_source || f.metadata) && !PaperAttributes.match(p.attributes,f))return false;
     if(f.focus&&(p.focus_tier||'unrated')!==f.focus)return false;
     if(f.search&&!PaperAttributes.searchMatch(text,p.authors||[],f.search))return false;
     if(f.hust&&(p.hust_rule_grade||(p.kind==='journal'||p.kind==='conference'?'unverified':'na'))!==f.hust||f.exchange&&(p.exchange_grade||'unlisted')!==f.exchange)return false;
     if(f.venue&&p.venue_key!==f.venue||f.kind&&p.kind!==f.kind||f.year&&String(p.year)!==f.year||f.evidence&&p.has_abstract!==(f.evidence==='yes')||f.presentation&&p.presentation_type!==f.presentation||f.rank&&p.rank_label!==f.rank||f.session&&p.session!==f.session||f.topic&&!PaperAttributes.topicMatch(p.theme_hints,f.topic)||f.review&&Boolean(p.reading_url)!==(f.review==='yes'))return false;
     if(f.period){
       if(!/^\d{4}-\d\d-\d\d$/.test(p.date)||['publication-year','publication-month'].includes(p.date_basis))return false;
-      const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai'}).format(new Date());
-      const age=(Date.parse(today+'T00:00:00Z')-Date.parse(p.date+'T00:00:00Z'))/86400000;
+      const age=(todayUtc()-Date.parse(p.date+'T00:00:00Z'))/86400000;
       if(!Number.isFinite(age)||age<0||age>=Number(f.period))return false;
     }
     return true;
@@ -61,13 +74,30 @@
   }
   function syncSelectors(){for(const select of document.querySelectorAll('[data-triage-select]'))select.value=state.triage.find(t=>t.id===select.dataset.triageSelect)?.decision||'';}
   function linkFor(s){const url=new URL(s.filters.kind==='conference'?'conferences.html':'catalog.html',base);for(const [k,v] of Object.entries(s.filters))if(v)url.searchParams.set(k==='search'?'q':k,v);url.searchParams.set('saved',s.id);return url;}
-  async function loadData(){
-    if(!dataset)dataset=await PaperCatalogData.load();
-    if(!itemset){itemset=await PaperFlow.getItems();const byId=new Map(itemset.map(i=>[i.record_id,i]));for(const p of dataset.papers){const i=byId.get(p.reading_url?.split('/').pop().replace('.html',''));if(i){p.title_zh=i.title_zh;p.search_summary=i.summary_zh;}}}
+  async function loadData(saved, queue){
+    if (queue && state.triage.some(t=>t.type==='item') && !itemset) {
+      itemset = new Map((await PaperFlow.getReadingIndex()).map(i=>[i.record_id,i]));
+    }
+    if (!saved && !(queue && state.triage.some(t=>t.type==='catalog'))) return;
+    if (!dataset) {
+      const data = await PaperCatalogData.load();
+      dataset = {...data, byId:new Map(data.papers.map(p=>[p.index_id,p]))};
+    }
+    if (saved && state.searches.some(s=>s.filters.search) && !dataset.enriched) {
+      // The exact same approved summary text is used on the live catalog page.
+      const res = await fetch(new URL('data/reading-dashboard.json',base));
+      if(!res.ok) throw Error('dashboard-load');
+      const briefs = (await res.json()).briefs || {};
+      for(const p of dataset.papers){
+        const b=briefs[p.reading_url?.split('/').pop().replace('.html','')];
+        if(b){p.title_zh=b.title_zh;p.search_summary=b.summary;}
+      }
+      dataset.enriched=true;
+    }
   }
   async function renderPersonal(){
     const host=document.getElementById('saved-search-list'),queue=document.getElementById('triage-list');if(!host&&!queue)return;const serial=++renderSerial;
-    try{if(host||state.triage.length)await loadData();if(serial!==renderSerial)return;if(host){host.replaceChildren();
+    try{await loadData(Boolean(host&&state.searches.length),queue);if(serial!==renderSerial)return;if(host){host.replaceChildren();
       if(!state.searches.length)host.append(el('p','还没有保存检索。在题录库设置筛选后，给检索起一个名字即可。','fine'));
       for(const s of state.searches){
         const found=dataset.papers.filter(p=>match(p,s.filters)),seen=new Set(s.seen),fresh=found.filter(p=>!seen.has(p.index_id));
@@ -84,7 +114,7 @@
       const list=queue;if(!list)return;list.replaceChildren();const rows=state.triage.filter(t=>view==='all'||t.decision===view).sort((a,b)=>b.updated_at.localeCompare(a.updated_at));
       document.getElementById('triage-count').textContent=`${rows.length} / ${state.triage.length} 篇`;
       if(!rows.length)list.append(el('p','这个队列还没有论文，可从题录库或今日阅读标记。','fine'));
-      for(const t of rows){const source=t.type==='item'?itemset.find(i=>i.record_id===t.record_id):dataset.papers.find(p=>p.index_id===t.record_id);
+      for(const t of rows){const source=t.type==='item'?itemset.get(t.record_id):dataset.byId.get(t.record_id);
         const box=el('article',undefined,'triage-card'),h=el('h3');
         if(source){const a=el('a',source.title_zh||source.title);a.href=t.type==='item'?new URL('items/'+t.record_id+'.html',base):source.source_url;a.rel='noreferrer';h.append(a);}else h.textContent=t.title;
         box.append(h,el('p',labels[t.decision]+' · '+(t.type==='item'?'公开解读':'题录，未必已有解读'),'fine'));
@@ -120,24 +150,51 @@
       if(saveSearch(name,filters(),controller.papers()).ok)input.value='';
     });
   }
+  let baseline = null;
   function catalogChanged(found){
+    baseline = null;
     const savedId=new URL(location.href).searchParams.get('saved'),s=state.searches.find(s=>s.id===savedId),node=document.getElementById('saved-search-context');if(!node)return;
     const onlyNew=document.getElementById('catalog-new-only');
     node.replaceChildren();if(!s){if(onlyNew){onlyNew.disabled=true;onlyNew.checked=false;}return;}
-    const same=fields.every(k=>(s.filters[k]||'')===(filters()[k]||''));
+    const current=filters();
+    const same=fields.every(k=>(s.filters[k]||'')===(current[k]||''));
     if(onlyNew)onlyNew.disabled=!same;
     if(!same){if(onlyNew)onlyNew.checked=false;node.append(el('p','筛选条件已改变，保存的“'+s.name+'”保持原条件。'));return;}
-    const seen=new Set(s.seen),fresh=found.filter(p=>!seen.has(p.index_id));node.append(el('p',`“${s.name}”：${fresh.length} 条未确认新增。`));
+    const seen=new Set(s.seen),fresh=found.filter(p=>!seen.has(p.index_id));
+    baseline=seen;node.append(el('p',`“${s.name}”：${fresh.length} 条未确认新增。`));
     const ack=el('button','确认当前匹配');ack.addEventListener('click',()=>{read();if(save({...state,searches:state.searches.map(x=>x.id===s.id?{...x,seen:found.map(p=>p.index_id),updated_at:stamp(),checked_at:stamp()}:x)}))controller?.render();});node.append(ack);
   }
-  function isNew(p){const s=state.searches.find(s=>s.id===new URL(location.href).searchParams.get('saved'));return !!s&&fields.every(k=>(s.filters[k]||'')===(filters()[k]||''))&&!s.seen.includes(p.index_id);}
+  function isNew(p){return baseline !== null && !baseline.has(p.index_id);}
   read();
   for(const card of document.querySelectorAll('.card[data-id]'))mount(card,'item',card.dataset.id,card.querySelector('h3')?.textContent.trim()||card.dataset.id,Number(card.dataset.revision));
   const detail=document.querySelector('[data-note-editor]');if(detail)mount(detail,'item',detail.dataset.noteEditor,document.querySelector('h1')?.textContent||detail.dataset.noteEditor,Number(detail.dataset.revision));
   document.addEventListener('click',e=>{const b=e.target.closest('[data-triage-view]');if(b){view=b.dataset.triageView;for(const button of document.querySelectorAll('[data-triage-view]'))button.setAttribute('aria-pressed',String(button===b));renderPersonal();}});
-  document.getElementById('discovery-export')?.addEventListener('click',()=>{const raw=blocked?localStorage.getItem(key):JSON.stringify(state);const url=URL.createObjectURL(new Blob([raw||''],{type:'application/json'}));const a=el('a');a.href=url;a.download=blocked?'paperflow-discovery-recovery.txt':'paperflow-discovery.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
-  document.getElementById('discovery-import')?.addEventListener('change',async e=>{try{const f=e.target.files[0];if(!f)return;if(f.size>5*1024*1024)throw Error();const incoming=validate(JSON.parse(await f.text()));read();const merge=(a,b)=>{const m=new Map(a.map(v=>[v.id,v]));for(const v of b)if(!m.has(v.id)||Date.parse(v.updated_at)>Date.parse(m.get(v.id).updated_at))m.set(v.id,v);return [...m.values()];};if(save({schema,searches:merge(state.searches,incoming.searches),triage:merge(state.triage,incoming.triage)}))message('检索与筛选备份已合并。');}catch(_){message('导入失败：请使用有效的检索与筛选备份（不超过5 MB），原数据未更改。');}e.target.value='';});
-  window.addEventListener('storage',e=>{if(e.key===key||e.key===null){read();syncSelectors();renderPersonal();window.dispatchEvent(new Event('paperflow:discovery-changed'));}});
+  document.getElementById('discovery-export')?.addEventListener('click',()=>{try{read();const raw=blocked?localStorage.getItem(key):JSON.stringify(state);const url=URL.createObjectURL(new Blob([raw||''],{type:'application/json'}));const a=el('a');a.href=url;a.download=blocked?'paperflow-discovery-recovery.txt':'paperflow-discovery.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}catch(_){message('无法导出，请检查浏览器读取和下载权限。');}});
+  document.getElementById('discovery-import')?.addEventListener('change',async e=>{
+    const f=e.target.files[0];if(!f)return;
+    const request=++importGeneration;e.target.value='';
+    try{
+      if(f.size>5*1024*1024)throw Error();
+      const raw=await f.text();
+      if(request!==importGeneration)return;
+      const incoming=validate(JSON.parse(raw.replace(/^\uFEFF/,'')));read();if(blocked)return;
+      let changes=0;
+      const merge=(a,b)=>{
+        const m=new Map(a.map(v=>[v.id,v]));
+        for(const v of b){
+          if(!m.has(v.id))m.set(v.id,v);
+          else if(Date.parse(v.updated_at)>Date.parse(m.get(v.id).updated_at)){changes++;m.set(v.id,v);}
+        }
+        return [...m.values()];
+      };
+      const next=validate({schema,searches:merge(state.searches,incoming.searches),triage:merge(state.triage,incoming.triage)});
+      if(changes&&!confirm('备份会更新 '+changes+' 条已有的检索或筛选记录。确认采用较新版本吗？')){
+        message('已取消，原记录保留。');return;
+      }
+      if(save(next))message('检索与筛选备份已合并。');
+    }catch(_){if(request===importGeneration)message('导入失败。请使用不超过 5 MB 的检索与筛选备份，原记录保留。');}
+  });
+  window.addEventListener('storage',e=>{if(e.key===key||e.key===null){read();syncSelectors();renderPersonal();controller?.render();window.dispatchEvent(new Event('paperflow:discovery-changed'));}});
   window.PaperFlowDiscovery=Object.freeze({match,mount,attachCatalog,catalogChanged,isNew,decision,saveSearch,getState:()=>JSON.parse(JSON.stringify(state))});
   window.addEventListener('paperflow:reading-changed',()=>{if(document.getElementById('triage-list'))renderPersonal();});
   renderPersonal();

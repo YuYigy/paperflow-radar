@@ -3,17 +3,17 @@
   "record_id": "9e136a4c-b4b6-488c-84a8-9dbbacc9d871",
   "root": "W7213882381",
   "status": "ok",
-  "checked_at": "2026-10-27T00:50:18.623075+00:00",
+  "checked_at": "2026-12-22T01:01:07.708538+00:00",
   "coverage": {
-    "references_found": 14,
+    "references_found": 34,
     "citing_found": 0,
     "reference_limit": 100,
     "citing_limit": 30,
     "display_limit": 41,
     "references_status": "ok",
     "citing_status": "ok",
-    "candidates_resolved": 14,
-    "displayed": 14
+    "candidates_resolved": 34,
+    "displayed": 34
   },
   "issues": [],
   "refresh_failed": false,
@@ -41,7 +41,6 @@
       "keywords": [
         "perovskite photodetectors",
         "lead halide perovskites",
-        "nonlinear response",
         "free-space optical communication",
         "lead sulfide",
         "lead iodide"
@@ -54,6 +53,42 @@
       "reading_url": "items/9e136a4c-b4b6-488c-84a8-9dbbacc9d871.html",
       "summary": "摘要报告：探测器日益需要按应用定义的传递特性而非单纯高响应。提出频域响应调控策略：把基于时间积分电荷的AC–DC映射与跨拮抗光响应异质结区内建电场的连续调谐结合，使传递函数在频域可定制。以铅卤钙钛矿为平台演示：双极响应用于图像处理、非线性响应用于神经形态激活函数模拟、选择性响应用于抗干扰自由空间光通信；选择性器件对杂散光抑制超三个数量级，发射端仅需函数发生器驱动的常规激光二极管；策略可扩展至PbS与PbI₂体系。",
       "summary_basis": "本站解读 · abstract-only"
+    },
+    {
+      "id": "W4392558882",
+      "doi": "10.1038/s41467-024-46468-5",
+      "title": "Frequency-selective perovskite photodetector for anti-interference optical communications",
+      "authors": [
+        "Liangliang Min",
+        "Haoxuan Sun",
+        "Linqi Guo",
+        "Meng Wang",
+        "Fengren Cao",
+        "Jun Zhong",
+        "Liang Li"
+      ],
+      "year": 2024,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "perovskite photodetectors",
+        "ambient light interference",
+        "ultrafast response",
+        "free-space optical communication"
+      ],
+      "url": "https://doi.org/10.1038/s41467-024-46468-5",
+      "cited_by_count": 148,
+      "importance": 0.6125,
+      "score_basis": {
+        "topic_overlap": 0.45,
+        "shared_references": 3,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
     },
     {
       "id": "W3112295300",
@@ -82,51 +117,17 @@
         "band gap tuning",
         "methylammonium lead iodide",
         "near-infrared photodetection",
-        "narrow-band imaging",
-        "fast response time"
+        "detectivity",
+        "fast response time",
+        "narrow-band imaging"
       ],
       "url": "https://doi.org/10.1002/adma.202005557",
-      "cited_by_count": 206,
-      "importance": 0.4682,
+      "cited_by_count": 215,
+      "importance": 0.5582,
       "score_basis": {
         "topic_overlap": 0.352,
-        "shared_references": 1,
-        "local_citations": 3
-      },
-      "role": "reference",
-      "reading_url": null,
-      "summary": "",
-      "summary_basis": "仅题录；摘要尚未核对"
-    },
-    {
-      "id": "W4285042962",
-      "doi": "10.1002/inf2.12348",
-      "title": "Self‐powered bifunctional perovskite photodetectors with both broadband and narrowband photoresponse",
-      "authors": [
-        "Wenjie Cheng",
-        "Wei Tian",
-        "Fengren Cao",
-        "Liang Li"
-      ],
-      "year": 2022,
-      "venue": "InfoMat",
-      "venue_abbr": "InfoMat",
-      "rank_label": "未匹配 CIE 2023",
-      "keywords": [
-        "perovskite photodetectors",
-        "polyvinylpyrrolidone additive",
-        "defect engineering",
-        "near-infrared photodetection",
-        "zero-bias photodetection",
-        "self-powered devices"
-      ],
-      "url": "https://doi.org/10.1002/inf2.12348",
-      "cited_by_count": 76,
-      "importance": 0.4439,
-      "score_basis": {
-        "topic_overlap": 0.275,
         "shared_references": 2,
-        "local_citations": 1
+        "local_citations": 5
       },
       "role": "reference",
       "reading_url": null,
@@ -156,18 +157,19 @@
         "halide perovskites",
         "trap states",
         "carrier multiplication",
-        "charge collection",
-        "ultrafast carrier dynamics",
+        "response amplification",
+        "anti-interference detection",
         "external quantum efficiency",
         "detectivity",
+        "ultrafast carrier dynamics",
         "dopant selection"
       ],
       "url": "https://doi.org/10.1126/sciadv.adq1127",
-      "cited_by_count": 31,
-      "importance": 0.4366,
+      "cited_by_count": 40,
+      "importance": 0.5468,
       "score_basis": {
-        "topic_overlap": 0.304,
-        "shared_references": 2,
+        "topic_overlap": 0.326,
+        "shared_references": 4,
         "local_citations": 0
       },
       "role": "reference",
@@ -176,34 +178,154 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W1811054879",
-      "doi": "10.1038/nphoton.2015.156",
-      "title": "Highly narrowband perovskite single-crystal photodetectors enabled by surface-charge recombination",
+      "id": "W4285042962",
+      "doi": "10.1002/inf2.12348",
+      "title": "Self‐powered bifunctional perovskite photodetectors with both broadband and narrowband photoresponse",
       "authors": [
-        "Yanjun Fang",
-        "Qingfeng Dong",
-        "Yuchuan Shao",
-        "Yongbo Yuan",
-        "Jinsong Huang"
+        "Wenjie Cheng",
+        "Wei Tian",
+        "Fengren Cao",
+        "Liang Li"
       ],
-      "year": 2015,
-      "venue": "Nature Photonics",
-      "venue_abbr": "Nat. Photonics",
+      "year": 2022,
+      "venue": "InfoMat",
+      "venue_abbr": "InfoMat",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "perovskite photodetectors",
+        "polyvinylpyrrolidone additive",
+        "defect engineering",
+        "near-infrared photodetection",
+        "zero-bias photodetection",
+        "self-powered devices"
+      ],
+      "url": "https://doi.org/10.1002/inf2.12348",
+      "cited_by_count": 79,
+      "importance": 0.5445,
+      "score_basis": {
+        "topic_overlap": 0.277,
+        "shared_references": 4,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4417361087",
+      "doi": "10.1038/s41928-025-01517-9",
+      "title": "The development of customized perovskite photodetectors",
+      "authors": [
+        "Haoxuan Sun",
+        "Chen Li",
+        "Liang Li",
+        "Xiang Zhang",
+        "Jiajun Luo",
+        "Nur Najiha binti Ahmad Rasid",
+        "Nur Wardina Syahirah binti Mohamad Fadil",
+        "Maria Vasilopoulou",
+        "Abd. Rashid bin Mohd Yusoff"
+      ],
+      "year": 2025,
+      "venue": "Nature Electronics",
+      "venue_abbr": "Nat. Electron.",
       "rank_label": "CIE T1 · 2023",
       "keywords": [
-        "perovskite single crystals",
-        "narrowband photodetection",
-        "band gap tuning",
-        "spectral response tuning",
-        "carrier collection",
-        "background noise suppression"
+        "perovskite photodetectors",
+        "halide perovskites",
+        "dynamic tracking",
+        "commercialization",
+        "device reliability",
+        "production yield"
       ],
-      "url": "https://doi.org/10.1038/nphoton.2015.156",
-      "cited_by_count": 1471,
-      "importance": 0.4116,
+      "url": "https://doi.org/10.1038/s41928-025-01517-9",
+      "cited_by_count": 64,
+      "importance": 0.5082,
       "score_basis": {
-        "topic_overlap": 0.292,
-        "shared_references": 0,
+        "topic_overlap": 0.352,
+        "shared_references": 3,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4402951000",
+      "doi": "10.1038/s41377-024-01636-6",
+      "title": "Carrier dynamic identification enables wavelength and intensity sensitivity in perovskite photodetectors",
+      "authors": [
+        "Liangliang Min",
+        "Yicheng Zhou",
+        "Haoxuan Sun",
+        "Linqi Guo",
+        "Meng Wang",
+        "Fengren Cao",
+        "Wei Tian",
+        "Liang Li"
+      ],
+      "year": 2024,
+      "venue": "Light: Science & Applications",
+      "venue_abbr": "LSA",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "perovskite photodetectors",
+        "carrier dynamics",
+        "wavelength identification",
+        "light-dark transition",
+        "interfacial electric field",
+        "absorber thickness",
+        "spectrum imaging"
+      ],
+      "url": "https://doi.org/10.1038/s41377-024-01636-6",
+      "cited_by_count": 47,
+      "importance": 0.4739,
+      "score_basis": {
+        "topic_overlap": 0.275,
+        "shared_references": 3,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2914649180",
+      "doi": "10.1038/s41467-019-08768-z",
+      "title": "Self-trapped state enabled filterless narrowband photodetections in 2D layered perovskite single crystals",
+      "authors": [
+        "Junze Li",
+        "Jun Wang",
+        "Jiaqi Ma",
+        "Hongzhi Shen",
+        "Lu Li",
+        "Xiangfeng Duan",
+        "Dehui Li"
+      ],
+      "year": 2019,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "self-trapped states",
+        "2D layered perovskites",
+        "perovskite single crystals",
+        "spectral response tuning",
+        "external quantum efficiency",
+        "low dark current",
+        "on/off current ratio",
+        "color discrimination",
+        "optoelectronics"
+      ],
+      "url": "https://doi.org/10.1038/s41467-019-08768-z",
+      "cited_by_count": 324,
+      "importance": 0.4587,
+      "score_basis": {
+        "topic_overlap": 0.286,
+        "shared_references": 1,
         "local_citations": 4
       },
       "role": "reference",
@@ -239,17 +361,17 @@
         "optoelectronic logic gates",
         "perovskite photovoltaics",
         "methylammonium lead iodide",
-        "poly-L-lysine",
         "nonlinear photoresponse",
         "polarity switching",
-        "reconfigurable logic"
+        "poly-L-lysine",
+        "energy-efficient logic"
       ],
       "url": "https://doi.org/10.1002/adma.202509566",
-      "cited_by_count": 3,
-      "importance": 0.3978,
+      "cited_by_count": 6,
+      "importance": 0.4358,
       "score_basis": {
-        "topic_overlap": 0.44,
-        "shared_references": 0,
+        "topic_overlap": 0.413,
+        "shared_references": 1,
         "local_citations": 0
       },
       "role": "reference",
@@ -274,17 +396,51 @@
       "rank_label": "未匹配 CIE 2023",
       "keywords": [
         "perovskite photodiodes",
-        "secure optical communication",
-        "secure image transmission",
-        "information leakage"
+        "secure optical communication"
       ],
       "url": "https://doi.org/10.1021/acsnano.5c12585",
-      "cited_by_count": 8,
-      "importance": 0.3775,
+      "cited_by_count": 11,
+      "importance": 0.4329,
       "score_basis": {
-        "topic_overlap": 0.283,
-        "shared_references": 1,
+        "topic_overlap": 0.295,
+        "shared_references": 2,
         "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1811054879",
+      "doi": "10.1038/nphoton.2015.156",
+      "title": "Highly narrowband perovskite single-crystal photodetectors enabled by surface-charge recombination",
+      "authors": [
+        "Yanjun Fang",
+        "Qingfeng Dong",
+        "Yuchuan Shao",
+        "Yongbo Yuan",
+        "Jinsong Huang"
+      ],
+      "year": 2015,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "perovskite single crystals",
+        "organic-inorganic hybrid perovskites",
+        "narrowband photodetection",
+        "band gap tuning",
+        "background noise suppression",
+        "carrier collection"
+      ],
+      "url": "https://doi.org/10.1038/nphoton.2015.156",
+      "cited_by_count": 1548,
+      "importance": 0.4308,
+      "score_basis": {
+        "topic_overlap": 0.291,
+        "shared_references": 0,
+        "local_citations": 5
       },
       "role": "reference",
       "reading_url": null,
@@ -314,15 +470,14 @@
         "halide perovskites",
         "impedance",
         "carrier dynamics",
-        "electron capture and emission",
         "optoelectronic devices"
       ],
       "url": "https://doi.org/10.1002/adom.202500213",
-      "cited_by_count": 2,
-      "importance": 0.3453,
+      "cited_by_count": 4,
+      "importance": 0.4018,
       "score_basis": {
-        "topic_overlap": 0.323,
-        "shared_references": 0,
+        "topic_overlap": 0.337,
+        "shared_references": 1,
         "local_citations": 0
       },
       "role": "reference",
@@ -331,41 +486,40 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W4388157156",
-      "doi": "10.1002/adfm.202307471",
-      "title": "Semitransparent Perovskite Solar Cells with an Evaporated Ultra‐Thin Perovskite Absorber",
+      "id": "W3033926776",
+      "doi": "10.1038/s41467-020-16675-x",
+      "title": "Self-filtering narrowband high performance organic photodetectors enabled by manipulating localized Frenkel exciton dissociation",
       "authors": [
-        "Zongbao Zhang",
-        "Ran Ji",
-        "Xiangkun Jia",
-        "Shu‐Jen Wang",
-        "Marielle Deconinck",
-        "Elena Siliavka",
-        "Yana Vaynzof"
+        "Boming Xie",
+        "Ruihao Xie",
+        "Kai Zhang",
+        "Qingwu Yin",
+        "Zhicheng Hu",
+        "Gang Yu",
+        "Fei Huang",
+        "Yong Cao"
       ],
-      "year": 2023,
-      "venue": "Advanced Functional Materials",
-      "venue_abbr": "Adv. Funct. Mater.",
+      "year": 2020,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
       "rank_label": "未匹配 CIE 2023",
       "keywords": [
-        "semitransparent perovskite solar cells",
-        "halide perovskites",
-        "CsPbI3",
-        "thermal evaporation",
-        "co-evaporation",
-        "average visible transmittance",
-        "open-circuit voltage",
-        "power conversion efficiency",
-        "smart windows",
-        "tandem solar cells"
+        "organic photodetectors",
+        "narrowband photodetection",
+        "self-filtering",
+        "Frenkel excitons",
+        "exciton dissociation",
+        "bulk heterojunction",
+        "external quantum efficiency",
+        "detectivity"
       ],
-      "url": "https://doi.org/10.1002/adfm.202307471",
-      "cited_by_count": 50,
-      "importance": 0.3294,
+      "url": "https://doi.org/10.1038/s41467-020-16675-x",
+      "cited_by_count": 284,
+      "importance": 0.3914,
       "score_basis": {
-        "topic_overlap": 0.287,
-        "shared_references": 0,
-        "local_citations": 0
+        "topic_overlap": 0.136,
+        "shared_references": 1,
+        "local_citations": 4
       },
       "role": "reference",
       "reading_url": null,
@@ -405,11 +559,50 @@
         "optical communication"
       ],
       "url": "https://doi.org/10.1002/adfm.202212523",
-      "cited_by_count": 68,
-      "importance": 0.3283,
+      "cited_by_count": 76,
+      "importance": 0.3792,
       "score_basis": {
-        "topic_overlap": 0.063,
-        "shared_references": 2,
+        "topic_overlap": 0.065,
+        "shared_references": 3,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4400324791",
+      "doi": "10.1038/s41560-024-01529-3",
+      "title": "Molecular cation and low-dimensional perovskite surface passivation in perovskite solar cells",
+      "authors": [
+        "Sam Teale",
+        "Matteo Degani",
+        "Bin Chen",
+        "Edward Hartley Sargent",
+        "Giulia Grancini"
+      ],
+      "year": 2024,
+      "venue": "Nature Energy",
+      "venue_abbr": "Nature Energy",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "perovskite solar cells",
+        "ammonium cations",
+        "defect passivation",
+        "low-dimensional perovskites",
+        "contact recombination",
+        "surface passivation",
+        "solar cell efficiency",
+        "device stability",
+        "electronic properties"
+      ],
+      "url": "https://doi.org/10.1038/s41560-024-01529-3",
+      "cited_by_count": 412,
+      "importance": 0.3733,
+      "score_basis": {
+        "topic_overlap": 0.274,
+        "shared_references": 1,
         "local_citations": 0
       },
       "role": "reference",
@@ -445,12 +638,275 @@
         "charge recombination"
       ],
       "url": "https://doi.org/10.1002/adma.202400279",
-      "cited_by_count": 69,
-      "importance": 0.3217,
+      "cited_by_count": 73,
+      "importance": 0.3622,
       "score_basis": {
-        "topic_overlap": 0.27,
+        "topic_overlap": 0.272,
+        "shared_references": 0,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4387130548",
+      "doi": "10.1038/s41560-023-01362-0",
+      "title": "Ammonium cations with high pKa in perovskite solar cells for improved high-temperature photostability",
+      "authors": [
+        "Mengru Wang",
+        "Zhifang Shi",
+        "Chengbin Fei",
+        "Zhewen J. D. Deng",
+        "Guang Yang",
+        "Sean P. Dunfield",
+        "David P. Fenning",
+        "Jinsong Huang"
+      ],
+      "year": 2023,
+      "venue": "Nature Energy",
+      "venue_abbr": "Nature Energy",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "perovskite solar cells",
+        "ammonium cations",
+        "pKa",
+        "phenethylammonium",
+        "butylammonium",
+        "formamidinium",
+        "layered perovskites",
+        "grain boundary passivation",
+        "surface passivation",
+        "light soaking",
+        "deprotonation",
+        "p-i-n solar cells"
+      ],
+      "url": "https://doi.org/10.1038/s41560-023-01362-0",
+      "cited_by_count": 314,
+      "importance": 0.3427,
+      "score_basis": {
+        "topic_overlap": 0.273,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4224268301",
+      "doi": "10.1007/s40820-022-00854-0",
+      "title": "Surface Passivation and Energetic Modification Suppress Nonradiative Recombination in Perovskite Solar Cells",
+      "authors": [
+        "Dong Wei",
+        "Wen‐Cheng Qiao",
+        "Shaobing Xiong",
+        "Jianming Yang",
+        "Xuelu Wang",
+        "Liming Ding",
+        "Ye‐Feng Yao",
+        "Qinye Bao"
+      ],
+      "year": 2022,
+      "venue": "Nano-Micro Letters",
+      "venue_abbr": "Nano-Micro Lett.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "perovskite solar cells",
+        "surface passivation",
+        "nonradiative recombination",
+        "methylammonium lead iodide",
+        "perovskite lattice",
+        "p-i-n structure",
+        "power conversion efficiency",
+        "operational stability"
+      ],
+      "url": "https://doi.org/10.1007/s40820-022-00854-0",
+      "cited_by_count": 78,
+      "importance": 0.3343,
+      "score_basis": {
+        "topic_overlap": 0.298,
         "shared_references": 0,
         "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4388157156",
+      "doi": "10.1002/adfm.202307471",
+      "title": "Semitransparent Perovskite Solar Cells with an Evaporated Ultra‐Thin Perovskite Absorber",
+      "authors": [
+        "Zongbao Zhang",
+        "Ran Ji",
+        "Xiangkun Jia",
+        "Shu‐Jen Wang",
+        "Marielle Deconinck",
+        "Elena S. Siliavka",
+        "Yana Vaynzof"
+      ],
+      "year": 2023,
+      "venue": "Advanced Functional Materials",
+      "venue_abbr": "Adv. Funct. Mater.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "semitransparent perovskite solar cells",
+        "halide perovskites",
+        "CsPbI3",
+        "thermal evaporation",
+        "co-evaporation",
+        "average visible transmittance",
+        "open-circuit voltage",
+        "power conversion efficiency",
+        "smart windows",
+        "tandem solar cells"
+      ],
+      "url": "https://doi.org/10.1002/adfm.202307471",
+      "cited_by_count": 60,
+      "importance": 0.3301,
+      "score_basis": {
+        "topic_overlap": 0.289,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7130932001",
+      "doi": "10.1002/adma.202519096",
+      "title": "High‐Precision In‐Sensor Computing Reaching Up to 10 Bits",
+      "authors": [
+        "Linqi Guo",
+        "Haoxuan Sun",
+        "Siping Yang",
+        "Chi Zhang",
+        "Liangliang Min",
+        "Abd. Rashid bin Mohd Yusoff",
+        "Liang Li"
+      ],
+      "year": 2026,
+      "venue": "Advanced Materials",
+      "venue_abbr": "Adv. Mater.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "in-sensor computing",
+        "ferroelectric memory",
+        "polarization switching",
+        "ferroelectric-semiconductor heterostructures",
+        "image processing"
+      ],
+      "url": "https://doi.org/10.1002/adma.202519096",
+      "cited_by_count": 9,
+      "importance": 0.3025,
+      "score_basis": {
+        "topic_overlap": 0.117,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2954567224",
+      "doi": "10.1038/s41467-019-10985-5",
+      "title": "Atomic-level passivation mechanism of ammonium salts enabling highly efficient perovskite solar cells",
+      "authors": [
+        "Essa A. Alharbi",
+        "Ahmed Y. Alyamani",
+        "Dominik Józef Kubicki",
+        "Alexander R. Uhl",
+        "Brennan J. Walder",
+        "Anwar Q. Alanazi",
+        "Jingshan Luo",
+        "Andrés Burgos‐Caminal",
+        "Abdulrahman Albadri",
+        "Hamad Albrithen",
+        "Mohammad Hayal Alotaibi",
+        "Jacques‐E. Moser",
+        "Shaik Mohammed Zakeeruddin",
+        "Fabrizio Giordano",
+        "Lyndon Emsley",
+        "Michaël Grätzel"
+      ],
+      "year": 2019,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "perovskite solar cells",
+        "defect passivation",
+        "halide perovskites",
+        "imidazolium iodide",
+        "power conversion efficiency",
+        "device stability"
+      ],
+      "url": "https://doi.org/10.1038/s41467-019-10985-5",
+      "cited_by_count": 401,
+      "importance": 0.2902,
+      "score_basis": {
+        "topic_overlap": 0.201,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4318046961",
+      "doi": "10.1038/s41467-023-36117-8",
+      "title": "Enhanced gain and detectivity of unipolar barrier solar blind avalanche photodetector via lattice and band engineering",
+      "authors": [
+        "Qingyi Zhang",
+        "Ning Li",
+        "Tao Zhang",
+        "Dianmeng Dong",
+        "Yongtao Yang",
+        "Yuehui Wang",
+        "Zhengang Dong",
+        "Jiaying Shen",
+        "Tianhong Zhou",
+        "Yuanlin Liang",
+        "Weihua Tang",
+        "Zhenping Wu",
+        "Yang Zhang",
+        "Jianhua Hao"
+      ],
+      "year": 2023,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "solar-blind photodetectors",
+        "avalanche photodetectors",
+        "β-Ga2O3",
+        "lattice engineering",
+        "band structure engineering",
+        "heterojunction",
+        "conduction band offset",
+        "valence band offset",
+        "Nb-doped SrTiO3",
+        "MgO barrier",
+        "avalanche gain",
+        "detectivity"
+      ],
+      "url": "https://doi.org/10.1038/s41467-023-36117-8",
+      "cited_by_count": 393,
+      "importance": 0.2811,
+      "score_basis": {
+        "topic_overlap": 0.136,
+        "shared_references": 0,
+        "local_citations": 1
       },
       "role": "reference",
       "reading_url": null,
@@ -479,17 +935,96 @@
       "rank_label": "未匹配 CIE 2023",
       "keywords": [
         "broadband photodetectors",
+        "self-powered photodetectors",
         "bipolar modulation",
-        "self-powered photodetection",
-        "multispectral detection",
-        "secure optical communication"
+        "multispectral detection"
       ],
       "url": "https://doi.org/10.1002/adma.202416935",
-      "cited_by_count": 65,
-      "importance": 0.2708,
+      "cited_by_count": 83,
+      "importance": 0.2727,
       "score_basis": {
-        "topic_overlap": 0.157,
+        "topic_overlap": 0.161,
         "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4402454700",
+      "doi": "10.1038/s41586-024-07902-2",
+      "title": "Linear symmetric self-selecting 14-bit kinetic molecular memristors",
+      "authors": [
+        "Deepak Sharma",
+        "Santi Prasad Rath",
+        "Bidyabhusan Kundu",
+        "Anil Korkmaz",
+        "S Harivignesh",
+        "Damien Thompson",
+        "Navakanta Bhat",
+        "Sreebrata Goswami",
+        "Richard Stanley Williams",
+        "Sreetosh Goswami"
+      ],
+      "year": 2024,
+      "venue": "Nature",
+      "venue_abbr": "Nature",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "14-bit resolution",
+        "analog computing",
+        "neuromorphic hardware",
+        "crossbar arrays",
+        "matrix-vector multiplication",
+        "Fourier transform",
+        "signal-to-noise ratio",
+        "energy-efficient computing",
+        "edge computing"
+      ],
+      "url": "https://doi.org/10.1038/s41586-024-07902-2",
+      "cited_by_count": 113,
+      "importance": 0.2725,
+      "score_basis": {
+        "topic_overlap": 0.117,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4412940616",
+      "doi": "10.1038/s41467-025-62394-6",
+      "title": "Dual-mode narrowband organic photodetectors for self-aligned imaging in NIR-I and NIR-II",
+      "authors": [
+        "Yu Tang",
+        "Zhuangmiao Wang",
+        "Mingsheng Gao",
+        "Jiayin Han",
+        "Leiming Yuan",
+        "Furong Zhu"
+      ],
+      "year": 2025,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "organic photodetectors",
+        "near-infrared imaging",
+        "second near-infrared window",
+        "spectral selectivity",
+        "bioimaging"
+      ],
+      "url": "https://doi.org/10.1038/s41467-025-62394-6",
+      "cited_by_count": 66,
+      "importance": 0.2604,
+      "score_basis": {
+        "topic_overlap": 0.023,
+        "shared_references": 1,
         "local_citations": 0
       },
       "role": "reference",
@@ -531,10 +1066,10 @@
         "power conversion efficiency"
       ],
       "url": "https://doi.org/10.1002/adma.202310080",
-      "cited_by_count": 64,
-      "importance": 0.26,
+      "cited_by_count": 70,
+      "importance": 0.2602,
       "score_basis": {
-        "topic_overlap": 0.133,
+        "topic_overlap": 0.134,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -544,34 +1079,239 @@
       "summary_basis": "仅题录；摘要尚未核对"
     },
     {
-      "id": "W7130932001",
-      "doi": "10.1002/adma.202519096",
-      "title": "High‐Precision In‐Sensor Computing Reaching Up to 10 Bits",
+      "id": "W3089228519",
+      "doi": "10.1038/s41377-020-00406-4",
+      "title": "Light-modulated vertical heterojunction phototransistors with distinct logical photocurrents",
       "authors": [
-        "Linqi Guo",
-        "Haoxuan Sun",
-        "Siping Yang",
-        "Chi Zhang",
-        "Liangliang Min",
-        "Abd. Rashid bin Mohd Yusoff",
-        "Liang Li"
+        "Jiayue Han",
+        "Meiyu He",
+        "Ming Yang",
+        "Qi Han",
+        "Fang Wang",
+        "Fang Zhong",
+        "Mengjian Xu",
+        "Qing Li",
+        "He Lei Zhu",
+        "Chongxin Shan",
+        "Weida Hu",
+        "Xiaoqing Chen",
+        "Xinran Wang",
+        "Jun Gou",
+        "Zhiming Wu",
+        "Jun Wang"
       ],
-      "year": 2026,
-      "venue": "Advanced Materials",
-      "venue_abbr": "Adv. Mater.",
-      "rank_label": "未匹配 CIE 2023",
+      "year": 2020,
+      "venue": "Light: Science & Applications",
+      "venue_abbr": "LSA",
+      "rank_label": "CIE T1 · 2023",
       "keywords": [
-        "in-sensor computing",
-        "ferroelectric memory",
-        "polarization switching",
-        "ferroelectric-semiconductor heterostructures",
-        "image processing"
+        "phototransistor",
+        "vertical heterojunction",
+        "optical modulation",
+        "photoresponsivity",
+        "photoresponse time",
+        "carrier dynamics",
+        "graphene",
+        "C60",
+        "pentacene"
       ],
-      "url": "https://doi.org/10.1002/adma.202519096",
-      "cited_by_count": 5,
+      "url": "https://doi.org/10.1038/s41377-020-00406-4",
+      "cited_by_count": 65,
       "importance": 0.2525,
       "score_basis": {
         "topic_overlap": 0.117,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4304957538",
+      "doi": "10.1038/s41467-022-33877-7",
+      "title": "Nonlinear germanium-silicon photodiode for activation and monitoring in photonic neuromorphic networks",
+      "authors": [
+        "Yang Shi",
+        "Junyu Ren",
+        "Guanyu Chen",
+        "Wei Liu",
+        "Chuqi Jin",
+        "Xiangyu Guo",
+        "Yu Yu",
+        "Xinliang Zhang"
+      ],
+      "year": 2022,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "all-optical neural networks",
+        "neuromorphic photonics",
+        "in situ training",
+        "self-monitoring",
+        "object classification",
+        "semantic segmentation",
+        "handwriting recognition",
+        "silicon photonics"
+      ],
+      "url": "https://doi.org/10.1038/s41467-022-33877-7",
+      "cited_by_count": 130,
+      "importance": 0.2525,
+      "score_basis": {
+        "topic_overlap": 0.117,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4401729360",
+      "doi": "10.1038/s41467-024-51221-z",
+      "title": "Fast and robust analog in-memory deep neural network training",
+      "authors": [
+        "Malte J. Rasch",
+        "Fabio Carta",
+        "Omobayode I. Fagbohungbe",
+        "Tayfun Gokmen"
+      ],
+      "year": 2024,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "analog in-memory computing",
+        "deep neural network training",
+        "conductance noise",
+        "device endurance",
+        "training acceleration"
+      ],
+      "url": "https://doi.org/10.1038/s41467-024-51221-z",
+      "cited_by_count": 87,
+      "importance": 0.2525,
+      "score_basis": {
+        "topic_overlap": 0.117,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4417118989",
+      "doi": "10.1038/s41467-025-66891-6",
+      "title": "Near-infrared organic photoelectrochemical synaptic transistors by wafer-scale photolithography for neuromorphic visual system",
+      "authors": [
+        "Xü Liu",
+        "Shilei Dai",
+        "Yiyang Jin",
+        "Junyao Zhang",
+        "Ziyi Guo",
+        "Tongrui Sun",
+        "Li Li",
+        "Pu Guo",
+        "Huaiyu Gao",
+        "Haixia Liang",
+        "Shiqi Zhang",
+        "Lize Xiong",
+        "Yanmin Zhou",
+        "Jia Dong Huang"
+      ],
+      "year": 2025,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "organic photoelectrochemical transistor",
+        "optoelectronic synapses",
+        "near-infrared light",
+        "organic electrochemical transistors",
+        "multilevel memory",
+        "handwritten digit recognition",
+        "image sensing"
+      ],
+      "url": "https://doi.org/10.1038/s41467-025-66891-6",
+      "cited_by_count": 66,
+      "importance": 0.2525,
+      "score_basis": {
+        "topic_overlap": 0.117,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3005668620",
+      "doi": "10.1038/s41467-020-14675-5",
+      "title": "Light intensity-induced photocurrent switching effect",
+      "authors": [
+        "Agnieszka Podborska",
+        "Maciej Suchecki",
+        "Krzysztof Mech",
+        "Mateusz Marek Marzec",
+        "Kacper Pilarczyk",
+        "Konrad T. Szacilowski"
+      ],
+      "year": 2020,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "light intensity dependence",
+        "ternary nanocomposite",
+        "persistent photocurrent",
+        "semiconductor nanocomposites",
+        "optoelectronic devices",
+        "photocatalysts",
+        "photovoltaic devices"
+      ],
+      "url": "https://doi.org/10.1038/s41467-020-14675-5",
+      "cited_by_count": 76,
+      "importance": 0.24,
+      "score_basis": {
+        "topic_overlap": 0.0,
+        "shared_references": 0,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3183495151",
+      "doi": "10.1038/s41467-021-24891-2",
+      "title": "Semiconductor thermionics for next generation solar cells: photon enhanced or pure thermionic?",
+      "authors": [
+        "Ehsanur Rahman",
+        "Alireza Nojeh"
+      ],
+      "year": 2021,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "thermionics",
+        "photon-enhanced thermionic emission",
+        "solar energy conversion",
+        "p-type semiconductors",
+        "quasi-Fermi level splitting",
+        "solar concentration"
+      ],
+      "url": "https://doi.org/10.1038/s41467-021-24891-2",
+      "cited_by_count": 58,
+      "importance": 0.2,
+      "score_basis": {
+        "topic_overlap": 0.0,
         "shared_references": 0,
         "local_citations": 0
       },
@@ -604,7 +1344,89 @@
         "wireless power transfer"
       ],
       "url": "https://doi.org/10.1016/j.joule.2021.11.014",
-      "cited_by_count": 154,
+      "cited_by_count": 188,
+      "importance": 0.2,
+      "score_basis": {
+        "topic_overlap": 0.0,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4394610104",
+      "doi": "10.1038/s41566-024-01421-2",
+      "title": "Avalanche photodiode with ultrahigh gain–bandwidth product of 1,033 GHz",
+      "authors": [
+        "Yang Shi",
+        "Xiang Li",
+        "Guanyu Chen",
+        "Mingjie Zou",
+        "Hongjun Cai",
+        "Yu Yu",
+        "Xinliang Zhang"
+      ],
+      "year": 2024,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "avalanche photodiode",
+        "gain-bandwidth product",
+        "Si/SiGe heterostructures",
+        "electric field shaping",
+        "high-speed optical transmission",
+        "optical interconnects",
+        "1550 nm photodetection"
+      ],
+      "url": "https://doi.org/10.1038/s41566-024-01421-2",
+      "cited_by_count": 127,
+      "importance": 0.2,
+      "score_basis": {
+        "topic_overlap": 0.0,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4409531874",
+      "doi": "10.1038/s41467-025-58837-9",
+      "title": "Estimating the quasi-Fermi level of holes at the surface of semiconductor photoanodes using outer-sphere redox couples",
+      "authors": [
+        "Yuu Shioiri",
+        "Keisuke Obata",
+        "Yudai Kawase",
+        "Tomohiro Higashi",
+        "Masao Katayama",
+        "Markus Schleuning",
+        "Roel van de Krol",
+        "Dennis Friedrich",
+        "Fatwa F. Abdi",
+        "Kazuhiro Takanabe"
+      ],
+      "year": 2025,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quasi-Fermi level",
+        "holes",
+        "outer-sphere electron transfer",
+        "photoelectrochemical reactions",
+        "CdS",
+        "photocurrent",
+        "photocorrosion",
+        "surface redox reactions"
+      ],
+      "url": "https://doi.org/10.1038/s41467-025-58837-9",
+      "cited_by_count": 26,
       "importance": 0.2,
       "score_basis": {
         "topic_overlap": 0.0,
@@ -619,8 +1441,38 @@
   ],
   "edges": [
     {
+      "from": "W2914649180",
+      "to": "W1811054879",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2914649180"
+        }
+      ]
+    },
+    {
+      "from": "W3033926776",
+      "to": "W1811054879",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3033926776"
+        }
+      ]
+    },
+    {
       "from": "W3112295300",
       "to": "W1811054879",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3112295300"
+        }
+      ]
+    },
+    {
+      "from": "W3112295300",
+      "to": "W2914649180",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -640,6 +1492,26 @@
     },
     {
       "from": "W4285042962",
+      "to": "W2914649180",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4285042962"
+        }
+      ]
+    },
+    {
+      "from": "W4285042962",
+      "to": "W3033926776",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4285042962"
+        }
+      ]
+    },
+    {
+      "from": "W4285042962",
       "to": "W3112295300",
       "sources": [
         {
@@ -660,11 +1532,101 @@
     },
     {
       "from": "W4313357473",
+      "to": "W2914649180",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4313357473"
+        }
+      ]
+    },
+    {
+      "from": "W4313357473",
       "to": "W3112295300",
       "sources": [
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W4313357473"
+        }
+      ]
+    },
+    {
+      "from": "W4392558882",
+      "to": "W3033926776",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4392558882"
+        }
+      ]
+    },
+    {
+      "from": "W4392558882",
+      "to": "W3112295300",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4392558882"
+        }
+      ]
+    },
+    {
+      "from": "W4392558882",
+      "to": "W4318046961",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4392558882"
+        }
+      ]
+    },
+    {
+      "from": "W4400324791",
+      "to": "W4387130548",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4400324791"
+        }
+      ]
+    },
+    {
+      "from": "W4402951000",
+      "to": "W3112295300",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4402951000"
+        }
+      ]
+    },
+    {
+      "from": "W4402951000",
+      "to": "W4392558882",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4402951000"
+        }
+      ]
+    },
+    {
+      "from": "W4402951000",
+      "to": "W4393315386",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4402951000"
+        }
+      ]
+    },
+    {
+      "from": "W4409369704",
+      "to": "W3005668620",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4409369704"
         }
       ]
     },
@@ -680,11 +1642,51 @@
     },
     {
       "from": "W4410886539",
+      "to": "W2914649180",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410886539"
+        }
+      ]
+    },
+    {
+      "from": "W4410886539",
+      "to": "W3033926776",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410886539"
+        }
+      ]
+    },
+    {
+      "from": "W4410886539",
       "to": "W3112295300",
       "sources": [
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W4410886539"
+        }
+      ]
+    },
+    {
+      "from": "W4412940616",
+      "to": "W3033926776",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4412940616"
+        }
+      ]
+    },
+    {
+      "from": "W4415923708",
+      "to": "W3005668620",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4415923708"
         }
       ]
     },
@@ -695,6 +1697,56 @@
         {
           "provider": "OpenAlex",
           "url": "https://api.openalex.org/works/W4417349483"
+        }
+      ]
+    },
+    {
+      "from": "W4417349483",
+      "to": "W4392558882",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4417349483"
+        }
+      ]
+    },
+    {
+      "from": "W4417361087",
+      "to": "W1811054879",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4417361087"
+        }
+      ]
+    },
+    {
+      "from": "W4417361087",
+      "to": "W4392558882",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4417361087"
+        }
+      ]
+    },
+    {
+      "from": "W4417361087",
+      "to": "W4393315386",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4417361087"
+        }
+      ]
+    },
+    {
+      "from": "W7130932001",
+      "to": "W4402454700",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7130932001"
         }
       ]
     },
@@ -710,7 +1762,67 @@
     },
     {
       "from": "W7213882381",
+      "to": "W2914649180",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213882381"
+        }
+      ]
+    },
+    {
+      "from": "W7213882381",
+      "to": "W2954567224",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213882381"
+        }
+      ]
+    },
+    {
+      "from": "W7213882381",
+      "to": "W3005668620",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213882381"
+        }
+      ]
+    },
+    {
+      "from": "W7213882381",
+      "to": "W3033926776",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213882381"
+        }
+      ]
+    },
+    {
+      "from": "W7213882381",
+      "to": "W3089228519",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213882381"
+        }
+      ]
+    },
+    {
+      "from": "W7213882381",
       "to": "W3112295300",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213882381"
+        }
+      ]
+    },
+    {
+      "from": "W7213882381",
+      "to": "W3183495151",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -730,7 +1842,27 @@
     },
     {
       "from": "W7213882381",
+      "to": "W4224268301",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213882381"
+        }
+      ]
+    },
+    {
+      "from": "W7213882381",
       "to": "W4285042962",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213882381"
+        }
+      ]
+    },
+    {
+      "from": "W7213882381",
+      "to": "W4304957538",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -750,7 +1882,37 @@
     },
     {
       "from": "W7213882381",
+      "to": "W4318046961",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213882381"
+        }
+      ]
+    },
+    {
+      "from": "W7213882381",
+      "to": "W4387130548",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213882381"
+        }
+      ]
+    },
+    {
+      "from": "W7213882381",
       "to": "W4388157156",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213882381"
+        }
+      ]
+    },
+    {
+      "from": "W7213882381",
+      "to": "W4392558882",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -780,6 +1942,56 @@
     },
     {
       "from": "W7213882381",
+      "to": "W4394610104",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213882381"
+        }
+      ]
+    },
+    {
+      "from": "W7213882381",
+      "to": "W4400324791",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213882381"
+        }
+      ]
+    },
+    {
+      "from": "W7213882381",
+      "to": "W4401729360",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213882381"
+        }
+      ]
+    },
+    {
+      "from": "W7213882381",
+      "to": "W4402454700",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213882381"
+        }
+      ]
+    },
+    {
+      "from": "W7213882381",
+      "to": "W4402951000",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213882381"
+        }
+      ]
+    },
+    {
+      "from": "W7213882381",
       "to": "W4405822857",
       "sources": [
         {
@@ -800,7 +2012,27 @@
     },
     {
       "from": "W7213882381",
+      "to": "W4409531874",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213882381"
+        }
+      ]
+    },
+    {
+      "from": "W7213882381",
       "to": "W4410886539",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213882381"
+        }
+      ]
+    },
+    {
+      "from": "W7213882381",
+      "to": "W4412940616",
       "sources": [
         {
           "provider": "OpenAlex",
@@ -820,7 +2052,27 @@
     },
     {
       "from": "W7213882381",
+      "to": "W4417118989",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213882381"
+        }
+      ]
+    },
+    {
+      "from": "W7213882381",
       "to": "W4417349483",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213882381"
+        }
+      ]
+    },
+    {
+      "from": "W7213882381",
+      "to": "W4417361087",
       "sources": [
         {
           "provider": "OpenAlex",

@@ -798,3 +798,26 @@ html {scroll-padding:calc(var(--bar) + 12px) 0 calc(var(--dock) + 16px)}
   .desk .detail-heading h1 {font-size:22px}
   .desk :is(a,h1,h2,h3,p) {color:black}
 }
+
+/* The library uses two short rows. Keep readable labels at tablet width. */
+.desk .desk-directions {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:stretch;gap:4px;
+  width:100%;max-width:760px;padding:4px 0 10px}
+.desk .desk-directions button,.desk .desk-directions .direction-more {
+  display:flex;align-items:center;justify-content:center;min-height:40px;padding:7px 3px;border-radius:8px;
+  line-height:1.55;font-size:14px;text-decoration:none;white-space:nowrap;letter-spacing:normal}
+.desk .desk-directions .direction-more {color:var(--accent-strong)}
+.desk .desk-directions button:hover,.desk .desk-directions .direction-more:hover {background:var(--tint)}
+.desk .desk-directions button[aria-pressed=true]{background:var(--accent-soft)}
+.desk .desk-directions button[aria-pressed=true]::after{display:none}
+@media(min-width:761px) and (max-width:1180px){
+  .desk .desk-filter .desk-tabline{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+  .desk .desk-directions{max-width:none;padding-bottom:4px}
+  .desk .desk-filter .desk-tools{padding-bottom:8px}
+}
+@media(max-width:620px){
+  .desk .desk-directions{grid-template-columns:repeat(4,minmax(0,1fr));padding-top:0}
+  .desk .desk-directions button,.desk .desk-directions .direction-more{font-size:13px;padding:7px 0}
+}
+@media(max-width:350px){
+  .desk .desk-directions{grid-template-columns:repeat(3,minmax(0,1fr))}
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "paperflow.citation-graph/v1",
+  "record_id": "7e18eb65-0335-4e23-9cd2-bd1df1d64706",
+  "root": "doi:10.1364/jocn.606889",
+  "status": "pending",
+  "checked_at": null,
+  "coverage": {},
+  "issues": [],
+  "refresh_failed": false,
+  "nodes": [
+    {
+      "id": "doi:10.1364/jocn.606889",
+      "doi": "10.1364/jocn.606889",
+      "title": "Learning-based receiver benchmarking for millimeter-wave analog radio-over-fiber with an open experimental dataset",
+      "authors": [
+        "Qianyi Zhao",
+        "Ampalavanapillai Nirmalathas",
+        "Christina Lim"
+      ],
+      "year": "2026",
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [],
+      "url": "https://doi.org/10.1364/jocn.606889",
+      "cited_by_count": null,
+      "importance": 1,
+      "score_basis": {},
+      "role": "root",
+      "reading_url": "items/7e18eb65-0335-4e23-9cd2-bd1df1d64706.html",
+      "summary": "研究针对毫米波模拟光纤无线传输（A-RoF），建立了开放实测数据集和统一的机器学习接收机评测基准。数据集包含1 GBaud下的正交相移键控（QPSK）及16、32、64阶正交幅度调制（QAM）收发波形。通过改变射频载波频率、光纤长度和接收光功率，研究覆盖了108种实测场景。研究在统一条件下比较线性回归和多层感知机，逐步用学习模型替代传统数字信号处理（DSP）环节。结果表明，波形级神经网络接收机能够承担符号选择和类似匹配滤波的操作，同时补偿实测链路损伤。按调制格式构建统一模型后，所有QPSK场景的误码率均低于前向纠错（FEC）门限，无需针对各场景重新训练。高阶调制仍需进一步改进模型或进行适配。",
+      "summary_basis": "本站解读 · abstract-only"
+    }
+  ],
+  "edges": []
+}

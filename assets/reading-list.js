@@ -170,7 +170,11 @@
       .sort((a,b) => b.weight - a.weight || b.pref.score - a.pref.score);
     const recommended = pool.slice(0, 6);
     const conference = pool.find(r => r.kind === 'conference');
-    if (conference && !recommended.includes(conference)) recommended[5] = conference;
+    if (conference && recommended.length === 6 && !recommended.some(r => r.kind === 'conference')) {
+      const last = recommended[5];
+      if (conference.weight === last.weight && conference.pref.score === last.pref.score)
+        recommended[5] = conference;
+    }
     const active = pending.filter(r => r.entry.status === 'reading' && !r.background && allowed(r));
     const first = [...new Set([...active, ...pool])].filter(r => !r.i.is_demo &&
       ['abstract-only','abstract+pdf-link','fulltext-reviewed'].includes(r.i.evidence_status));
@@ -185,6 +189,19 @@
     const practice = $('open-practice');
     const original = $('pick-en');
     if (practice && location.origin === 'http://127.0.0.1:8776') {
+      // §2.8 Keep the private direction guide next to the library filters.
+      // Only a loopback server with a verified local copy offers this entry.
+      fetch('/research-map/', {method:'HEAD',credentials:'omit',redirect:'error'}).then(response => {
+        const title = $('library-title');
+        if (response.status !== 200 || response.headers.get('X-PaperFlow-Map') !== '1' ||
+            !title || $('local-research-map')) return;
+        const link = document.createElement('a');
+        link.id = 'local-research-map';
+        link.className = 'desk-all';
+        link.href = '/research-map/';
+        link.textContent = '研究方向地图';
+        title.after(link);
+      }).catch(() => {});
       fetch('/local-lesson.json', {method:'HEAD',credentials:'omit',redirect:'error'}).then(response => {
         const count = Number(response.headers.get('X-Exercise-Count'));
         const date = response.headers.get('X-Exercise-Date');

@@ -5,6 +5,12 @@
   const guide = $('study-guide');
   if (!guide) return;
   const terms = [
+    [/\b(?:co[- ]?packaged optics|cpo)\b/i, '共封装光学', '先找到交换芯片、光引擎和光纤接口，查看作者缩短了哪段电连接。'],
+    [/\bvcsels?\b/i, '垂直腔面发射激光器', '读框图先找光源，再看波长、单路速率和驱动方式。'],
+    [/\bpam[- ]?4\b/i, '四电平脉冲幅度调制', '四个电平可表示四种取值，每个符号承载 2 比特。算净速率还要扣除开销。'],
+    [/\b(?:im[ /-]?dd|intensity modulation (?:and |with )?direct detection)\b/i, '强度调制与直接检测', '发端改变光强，接收端用探测器把光信号转为电信号。'],
+    [/\b(?:insertion loss|coupling loss)\b/i, '插入损耗或耦合损耗', '先找输入和输出的参考位置。单个端面的损耗与两端加整段波导的损耗要分开。'],
+    [/\b(?:gbauds?|gbd)\b/i, '十亿符号每秒', '符号率乘以每个符号的比特数得到毛速率。确认这里是单路还是多路。'],
     [/\b(?:a[- ]?rof|radio[- ]over[- ]fib(?:er|re)|rof)\b/i, '光载无线', '沿光纤传送无线信号。确认作者采用模拟、数字还是其他编码方案。'],
     [/\b(?:pon|passive optical networks?)\b/i, '无源光网络', '找出局端、分光器和用户端，核对是仿真还是搭建了实物链路。'],
     [/\b(?:qam|\d+[- ]?qam|quadrature amplitude modulation)\b/i, '正交幅度调制', '先找星座图。16-QAM 有 16 种理想符号取值，和天线数量无关。'],
@@ -143,16 +149,34 @@
       q:'“Simulations suggest that the method may reduce errors.” 哪种复述保留了原意？',
       options:['仿真提示，这个方法可能减少错误。','实验证明，这个方法能消除错误。','作者已经确认所有系统都能受益。'],
       right:0, why:'Simulations 指仿真，suggest 和 may 都留有不确定性，reduce 只说减少。先保留这三点，再找仿真条件。'},
-    {topics:['linear','engine'],
+    {topics:['linear'],
       q:'甲文报告 EVM 为 2%，乙文为 3%。可以据此认定甲的收发机更好吗？',
       options:['可以，2% 一定更好。','可以，只要两篇都用百分数。','还要核对调制格式、功率、带宽、归一化参考等条件。'],
       right:2, why:'两项数值的大小可以比较，但评价方案还要确认测量方法和运行条件可比。先补齐条件表。'},
+    {topics:['engine','interconnect'],
+      q:'一个模块同时工作四路，每路 28 Gbaud，使用 PAM4。未扣除编码开销的合计速率是多少？',
+      options:['112 Gb/s。','224 Gb/s。','224 Gbaud，等于 4 路空间流。'],
+      right:1, why:'PAM4 有四个电平，每个符号可承载 2 比特。每路 28 × 2 = 56 Gb/s，四路合计 224 Gb/s。仅凭光通道数无法确定无线空间流。'},
+    {topics:['packaging'],
+      q:'论文给出了 1 dB 对准容差。能否直接把这个数字当成整个模块的总损耗？',
+      options:['能，整个模块只损耗 1 dB。','能，所有接口加起来都是 1 dB。','要先核实偏移方向、相对损耗阈值和实际测量位置。'],
+      right:2, why:'对准容差描述在指定损耗变化范围内允许偏移多远。模块的总损耗还可能包括其他接口与传输损耗。'},
+    {topics:['integration'],
+      q:'器件的 3 dB 带宽是 23 GHz。仅凭这一项能确定链路的净数据速率吗？',
+      options:['不能，还要核对调制格式、信号质量、均衡与编码开销。','能，净速率固定为 23 Gb/s。','能，净速率固定为 46 Gb/s。'],
+      right:0, why:'带宽描述器件响应，净数据速率还要看整条链路在给定误码率要求下能可靠传输多少数据。'},
+    {topics:['access'],
+      q:'一条演示网络经过三段光纤，每段接口不同。把三段距离相加能说明什么？',
+      options:['任意一个模块都能无中继地传这么远。','说明演示路径的光纤总长度，单个模块的传输范围需另查。','说明三段都使用同一种调制。'],
+      right:1, why:'沿图核对每段起止设备以及是否存在中继和光电转换，再判断一个接口能跨过多长的链路。'},
     {topics:[],
       q:'一篇文章附有全文链接。你读过摘要，没看到传输距离。笔记怎样写最准确？',
       options:['文章没有报告距离。','摘要未说明距离，下一步查图注和实验设置。','按同类论文的距离补上。'],
       right:1, why:'用实际读到的范围限定结论。附有链接只说明有入口，不能推断全文内容。'}
   ];
-  let question = Math.max(0, checks.findIndex(c => c.topics.includes(guide.dataset.topic)));
+  const quizFor = key => checks.findIndex(c => c.topics.includes(key));
+  const selectQuiz = key => quizFor(key) >= 0 ? quizFor(key) : quizFor('general');
+  let question = selectQuiz(guide.dataset.topic);
   function showQuestion() {
     const current = checks[question], answers = $('check-choices'), feedback = $('check-feedback');
     $('check-prompt').textContent = current.q;
@@ -195,7 +219,12 @@
       $('study-check').open = false;
       $('draw-practice').open = false;
       if (sentence) analyze(sentence, false);
-      question = array ? 0 : 1;
+      const key = array ? 'array' :
+        /\b(?:fiber.to.chip|photonic packaging|alignment tolerance)\b|耦合|光电封装/i.test(title) ? 'packaging' :
+        /\b(?:transceivers?|optical modules?|optical interconnects?|pam[- ]?4|co.packaged optics)\b|光模块|光互连|光收发机/i.test(title) ? 'engine' :
+        /\b(?:passive optical network|optical networks?|otdr|pon)\b|光网络/i.test(title) ? 'access' :
+        /\b(?:silicon photonic\w*|photonic integrated circuits?)\b|硅光/i.test(title) ? 'integration' : 'general';
+      question = selectQuiz(key);
       showQuestion();
     }});
     return;

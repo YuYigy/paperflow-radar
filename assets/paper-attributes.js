@@ -47,7 +47,12 @@
     ['多天线','multi-antenna','multiple antennas','multiantenna'],
     ['波束赋形','波束成形','beamforming','beam forming','beam-forming'],
     ['空间复用','spatial multiplexing'], ['光电二极管','pd','photodiode','photo-diode'],
-    ['光引擎','optical engine','photonic engine'], ['光模块','optical module','optical transceiver'],
+    ['光引擎','optical engine','photonic engine'], ['光模块','光收发模块','optical module','optical transceiver','pluggable optics'],
+    ['光电封装','光子封装','photonic packaging','optoelectronic packaging','optical packaging'],
+    ['光纤耦合','fiber coupling','fibre coupling','fiber-to-chip coupling','fiber to chip coupling'],
+    ['插入损耗','插损','insertion loss'], ['对准容差','alignment tolerance'],
+    ['垂直腔面发射激光器','vcsel'], ['强度调制直接检测','im/dd','im-dd','imdd'],
+    ['四电平脉冲幅度调制','pam4','pam-4'], ['光时域反射仪','otdr','optical time domain reflectometry'],
     ['线性化','linearization','linearisation'], ['预失真','predistortion','pre-distortion','dpd'],
     ['互调失真','交调失真','imd','intermodulation distortion'], ['三阶互调','imd3','im3','third-order intermodulation'],
     ['无杂散动态范围','sfdr','spurious-free dynamic range'],
@@ -59,7 +64,7 @@
   terms.set('arof', ['arof','a-rof','analog radio-over-fiber','analogue radio-over-fibre','模拟光载无线','模拟射频光传输']);
   terms.set('a-rof', terms.get('arof'));
   const whole = new Set(['cpo','dsp','pon','fso','vlc','sdm','rof','a-rof','arof','mimo','aau','rru','rrh',
-    'pd','dpd','imd','im3','imd3','evm','sfdr','ber','sbs','wdm','coherent','16t16r']);
+    'pd','dpd','imd','im3','imd3','evm','sfdr','ber','sbs','wdm','coherent','16t16r','otdr','imdd','pam4','vcsel']);
   const boundaries = new Map([...whole].map(t=>[t, new RegExp('(^|[^a-z0-9])'+t+'(?=$|[^a-z0-9])')]));
   const legacyTopics={'相干传输与光互连':['光通信与光互连'],'硅光与集成器件':['通信光子器件与集成'],'DSP与编码':['DSP、编码与智能算法'],'光网络与交换':['光网络与控制'],'光纤与传感':['光纤与传输介质','光学传感与测量'],'微波与太赫兹光子':['微波与太赫兹光子学'],'自由空间光通信':['自由空间、可见光与空间光通信'],'量子与新型光计算':['量子通信与网络','光计算与交叉光子学'],'其他光子学 / 待归类':['待分类'],'系统与传输':['光通信与光互连'],'收发机、光模块与光互连':['光通信与光互连']};
   const topicMatch=(values,topic)=>(legacyTopics[topic]||[topic]).some(t=>values.includes(t));

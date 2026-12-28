@@ -105,9 +105,16 @@
     }
     const tip = document.getElementById('direction-note');
     tip.textContent = ({
+      engine:'光模块、光收发机和光引擎。先在框图上找到电转光与光转电的位置，再区分单路速率、总速率和净载荷。',
+      packaging:'封装与光纤耦合。插入损耗在哪两个位置之间测得？比较对准容差前，先核对损耗阈值和偏移方向。',
+      interconnect:'光互连与直接检测。区分 Gbaud（每秒多少个符号）与 Gb/s（每秒多少比特），先看单路，再算合计。',
+      integration:'硅光、调制器、光源与探测器。先看器件输入输出，再查数据来自仿真、裸芯片还是封装后的实验。',
+      access:'光网络与链路监测。先画出两端和中间节点，区分每一段的长度、速率、损耗和测量方法。',
       array:'阵列线索包括相位相干和阵列校准。先分开记录射频链、阵元、光通道和独立空间流，再判断是否符合 16T16R。',
       mimo:'这里也收录波束赋形和空间复用的线索。要判断是否为 MIMO，需核对收发结构、信道和信号映射。'
     })[direction] || '';
+    if (direction && !visible) tip.textContent += (tip.textContent ? ' ' : '') +
+      '当前筛选没有匹配的解读，可以清除附加条件，或到「全部题录」查找更多论文。';
     tip.hidden = !tip.textContent;
     reset.hidden = !direction && !Object.keys(controls).some(isActive);
     document.dispatchEvent(new Event('paperflow:library-filtered'));

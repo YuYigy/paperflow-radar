@@ -6,7 +6,7 @@
       "title": "从链路到算力互连",
       "description": "关注传输容量、链路预算与互连代价。",
       "question": "容量与距离是否在相同功率和带宽条件下比较？",
-      "count": 82,
+      "count": 81,
       "latest": "2026-12-24",
       "items": [
         {
@@ -463,58 +463,50 @@
         },
         {
           "schema_version": 1,
-          "record_id": "760c2b6e-5403-4f10-b10d-a68a7a643e67",
+          "record_id": "69c0d487-04c1-4798-b068-9651ecb7602e",
           "revision": 2,
           "is_demo": false,
-          "kind": "paper",
-          "title": "Coherent composite-vortex fields for multi-mode high-order OAM spatial coding in atmospheric turbulence links",
+          "kind": "preprint",
+          "title": "Phase-Quadrant Tracking: Transmission- and Storage-Efficient Acoustic Sensing over Coherent Optical Transceivers",
           "authors": [
-            "Wenyu Liu",
-            "Wenjun Ni",
-            "Chunyong Yang",
-            "Chuanwen Qian",
-            "Ran Xia",
-            "Shiyu Long",
-            "Wenjia Wang",
-            "Perry Ping Shum"
+            "Max Brenner",
+            "Alice V. Drozdov",
+            "Mikael Mazur",
+            "Mitchell A. Cox"
           ],
-          "doi": "10.1364/prj.608880",
-          "venue": "Photonics Research",
+          "doi": null,
+          "venue": "arXiv",
           "venue_info": {
             "catalog_version": "optical-venues-2026-10-22-v2",
-            "id": "277b271b5ffa36a4",
-            "name": "Photonics Research",
-            "original_name": "Photonics Research",
-            "abbr": "PR",
-            "kind": "journal",
-            "match_status": "matched",
+            "id": "43ef3159143b717e",
+            "name": "arXiv",
+            "original_name": "arXiv",
+            "abbr": "arXiv",
+            "kind": "preprint",
+            "match_status": "platform",
             "aliases": [
-              "Photonics Research",
-              "PR",
-              "Photonics Res.",
-              "PRJ",
-              "光子学研究",
-              "光子学研究（英文）"
+              "arXiv",
+              "arXiv"
             ],
             "rank_scheme": "cie-electronics-communications-2023",
             "rank_source": "中国电子学会 2023",
             "rank_version": "2023",
             "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
             "rank_grade": null,
-            "rank_label": "未匹配 CIE 2023",
+            "rank_label": "不适用期刊等级",
             "rank_order": 99,
-            "focus_tier": "P1",
-            "focus_label": "知流 P1 · 前沿重点",
-            "focus_order": 1,
+            "focus_tier": null,
+            "focus_label": "知流关注级未定",
+            "focus_order": 99,
             "hust_grade": null,
-            "hust_rule_grade": "A",
-            "hust_status": "minimum",
-            "hust_label": "院规 ≥A · 2020",
-            "hust_note": "2019 卓越计划重点期刊；至少 A，仍需核对近三年中科院大类是否可取更高等级。",
-            "hust_source": "院字[2020]10号文-光学与电子信息学院期刊与会议分类列表（研究生）.pdf",
-            "hust_page": 5,
+            "hust_rule_grade": null,
+            "hust_status": "not-applicable",
+            "hust_label": "不适用院规等级",
+            "hust_note": "",
+            "hust_source": "",
+            "hust_page": null,
             "hust_year": 2020,
-            "hust_order": 3,
+            "hust_order": 99,
             "exchange_grade": null,
             "exchange_year": null,
             "exchange_code": "",
@@ -522,88 +514,87 @@
             "exchange_label": "",
             "exchange_source": ""
           },
-          "published_at": "2026-12-17",
+          "published_at": "2026-12-11",
           "topics": [
             "光通信与光互连"
           ],
-          "summary_zh": "研究提出结合相干复合涡旋场与神经网络解码的自由空间光通信方案。通过高斯参考光束与拉盖尔–高斯光束相干叠加，将轨道角动量（OAM）相关的相位信息转换为可观测的干涉条纹，并利用共路传播降低对湍流相位扰动的敏感性。该方案采用8比特编码，支持256态传输。在模拟的1 km湍流信道及所测试的传播与解码条件下，卷积神经网络实现了99.71%的识别准确率和4.55×10⁻⁴的误码率。",
-          "title_zh": "相干复合涡旋场实现大气湍流链路多模高阶OAM空间编码",
+          "summary_zh": "利用相干光收发机进行声学感知时，完整记录载波相位或偏振态会产生大量数据。作者提出仅用2比特记录恢复载波相位所在的象限，作为声学感知的读出信号。在基于现场可编程门阵列（FPGA）的实验室相干光收发机上，作者搭建了20 m自零差链路。三项独立实验表明，在读出信号的奈奎斯特频率上限以内，象限跟踪的检测性能与全分辨率相位读出相当，所需数据量明显更少。作者指出，微弱声学扰动会改变噪声引起的象限边界跨越概率，降采样读出可将这种时序偏差转换为幅度信号。依据实测量进行标定的仿真复现了这一行为。该方法可检测单音信号是否存在及其频率。",
+          "title_zh": "利用2比特载波相位象限跟踪实现低数据量相干光声学感知",
           "missing_evidence": [
-            "仅提供摘要，缺少全文及具体湍流模型、强度参数和训练测试数据划分。",
-            "缺少实际大气链路实验验证及与其他解码方案的对比结果。"
+            "仅提供预印本摘要，未核对全文及实验图表。",
+            "摘要未给出具体数据压缩比例、检测灵敏度、奈奎斯特频率数值及饱和范围。",
+            "尚缺长距离实际通信链路、复杂声学信号及通信业务共存条件下的验证。"
           ],
           "facts": [
             {
               "locator": "abstract",
-              "source_url": "https://doi.org/10.1364/prj.608880",
-              "text": "研究提出结合相干复合涡旋场与神经网络解码的自由空间光通信方案。通过高斯参考光束与拉盖尔–高斯光束相干叠加，将轨道角动量（OAM）相关的相位信息转换为可观测的干涉条纹，并利用共路传播降低对湍流相位扰动的敏感性。该方案采用8比特编码，支持256态传输。在模拟的1 km湍流信道及所测试的传播与解码条件下，卷积神经网络实现了99.71%的识别准确率和4.55×10⁻⁴的误码率。"
+              "source_url": "https://arxiv.org/abs/2612.18480v1",
+              "text": "利用相干光收发机进行声学感知时，完整记录载波相位或偏振态会产生大量数据。作者提出仅用2比特记录恢复载波相位所在的象限，作为声学感知的读出信号。在基于现场可编程门阵列（FPGA）的实验室相干光收发机上，作者搭建了20 m自零差链路。三项独立实验表明，在读出信号的奈奎斯特频率上限以内，象限跟踪的检测性能与全分辨率相位读出相当，所需数据量明显更少。作者指出，微弱声学扰动会改变噪声引起的象限边界跨越概率，降采样读出可将这种时序偏差转换为幅度信号。依据实测量进行标定的仿真复现了这一行为。该方法可检测单音信号是否存在及其频率。"
             }
           ],
           "ai_inference": [
-            "可探索共路相干参考光与神经网络联合解码在高阶OAM自由空间光通信中的抗湍流能力。",
-            "值得进一步验证不同湍流强度下的解码泛化能力及实际大气链路性能。"
+            "可探索在现有相干光通信收发机中加入低比特感知读出，降低长期监测的数据传输与存储负担。",
+            "由于检测机制依赖噪声引起的象限边界跨越，值得进一步研究不同链路噪声条件下的检测灵敏度和稳定性。"
           ],
           "metrics": [],
-          "evidence_status": "abstract-only",
-          "source_url": "https://doi.org/10.1364/prj.608880",
+          "evidence_status": "abstract+pdf-link",
+          "source_url": "https://arxiv.org/abs/2612.18480v1",
           "related_ids": [],
           "relevance_class": "direct",
           "reading_level": "B",
           "news_priority": null,
-          "review_note": "AI 审核通过 · 摘要范围 · 2026-12-19T00:43:49.449303+00:00",
+          "review_note": "AI 审核通过 · 摘要范围 · 2026-12-27T00:44:50.803737+00:00",
           "attributes": {
             "schema": "paperflow.paper-attributes/v1",
-            "id": "760c2b6e-5403-4f10-b10d-a68a7a643e67",
-            "work_key": "doi:10.1364/prj.608880",
+            "id": "69c0d487-04c1-4798-b068-9651ecb7602e",
+            "work_key": "arxiv:2612.18480",
             "identifiers": {
-              "doi": "10.1364/prj.608880",
-              "arxiv": null,
+              "doi": null,
+              "arxiv": "2612.18480",
               "paper_code": null,
-              "issn": [
-                "2327-9125"
-              ]
+              "issn": []
             },
             "bibliography": {
-              "title": "Coherent composite-vortex fields for multi-mode high-order OAM spatial coding in atmospheric turbulence links",
-              "type": "journal-article",
-              "venue_id": "277b271b5ffa36a4",
-              "venue_name": "Photonics Research",
-              "venue_abbr": "PR",
-              "date": "2026-12-17",
+              "title": "Phase-Quadrant Tracking: Transmission- and Storage-Efficient Acoustic Sensing over Coherent Optical Transceivers",
+              "type": "preprint",
+              "venue_id": "43ef3159143b717e",
+              "venue_name": "arXiv",
+              "venue_abbr": "arXiv",
+              "date": "2026-12-11",
               "date_precision": "day",
               "year": 2026,
-              "volume": "15",
-              "issue": "1",
-              "pages": "209",
+              "volume": null,
+              "issue": null,
+              "pages": null,
               "article_number": null,
-              "publisher": "Optica Publishing Group",
+              "publisher": null,
               "language": null,
               "published_online": null,
               "published_print": null
             },
             "authors": [
-              "Wenyu Liu",
-              "Wenjun Ni",
-              "Chunyong Yang",
-              "Chuanwen Qian",
-              "Ran Xia",
-              "Shiyu Long",
-              "Wenjia Wang",
-              "Perry Ping Shum"
+              "Max Brenner",
+              "Alice V. Drozdov",
+              "Mikael Mazur",
+              "Mitchell A. Cox"
             ],
-            "first_author": "Wenyu Liu",
-            "author_count": 8,
+            "first_author": "Max Brenner",
+            "author_count": 4,
             "contributors": [],
             "content": {
               "author_keywords": [],
-              "source_subjects": [],
+              "source_subjects": [
+                "physics.optics"
+              ],
               "topic_tags": [
-                "相干通信"
+                "相干通信",
+                "光收发机",
+                "光学传感"
               ],
               "directions": [
                 "光通信与光互连"
               ],
-              "direction_basis": "title-session-rule",
+              "direction_basis": "source-classification",
               "tag_basis": "title-session-rule"
             },
             "conference": {
@@ -613,18 +604,18 @@
             "ratings": {
               "cie": null,
               "cie_year": 2023,
-              "hust_reference": "A",
+              "hust_reference": null,
               "hust_confirmed": null,
-              "hust_status": "minimum",
+              "hust_status": "not-applicable",
               "hust_year": 2020,
               "exchange": null,
               "exchange_year": null,
-              "focus": "P1"
+              "focus": null
             },
             "reading": {
               "priority": "B",
               "relevance": "direct",
-              "evidence": "abstract-only"
+              "evidence": "abstract+pdf-link"
             },
             "access": {
               "oa_status": "unknown",
@@ -637,12 +628,13 @@
               "observed_at": null
             },
             "provenance": {
-              "source_url": "https://doi.org/10.1364/prj.608880",
+              "source_url": "https://arxiv.org/abs/2612.18480v1",
               "normalizer": "paper-attributes-v1",
               "metadata_source": null,
               "metadata_observed_at": null,
               "missing": [
                 "author_keywords",
+                "doi",
                 "open_access"
               ]
             }
@@ -655,9 +647,266 @@
       "title": "从器件到系统可用性",
       "description": "关注硅光、调制器、微环与集成平台。",
       "question": "器件性能能否在损耗、驱动和制造约束下转化为系统收益？",
-      "count": 129,
-      "latest": "2026-12-27",
+      "count": 131,
+      "latest": "2026-12-29",
       "items": [
+        {
+          "schema_version": 1,
+          "record_id": "372945c4-7edd-4215-9c9d-0e0d9b98ff57",
+          "revision": 2,
+          "is_demo": false,
+          "kind": "paper",
+          "title": "Tunable Topological Photonic Crystal Filter Based on Thin Film Lithium Niobate",
+          "authors": [
+            "Yushan Liu",
+            "Siyuan Zhou",
+            "Bangtong Ge",
+            "Chunde Li",
+            "Wenqu Su",
+            "Jindong Lu",
+            "Guang Wei",
+            "Hua Yu"
+          ],
+          "doi": "10.1021/acsphotonics.6c02420",
+          "venue": "ACS Photonics",
+          "venue_info": {
+            "catalog_version": "optical-venues-2026-10-22-v2",
+            "id": "7816fff088c7f79d",
+            "name": "ACS Photonics",
+            "original_name": "ACS Photonics",
+            "abbr": "ACS Photonics",
+            "kind": "journal",
+            "match_status": "matched",
+            "aliases": [
+              "ACS Photonics"
+            ],
+            "rank_scheme": "cie-electronics-communications-2023",
+            "rank_source": "中国电子学会 2023",
+            "rank_version": "2023",
+            "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
+            "rank_grade": "T1",
+            "rank_label": "CIE T1 · 2023",
+            "rank_order": 1,
+            "focus_tier": "P2",
+            "focus_label": "知流 P2 · 领域核心",
+            "focus_order": 2,
+            "hust_grade": null,
+            "hust_rule_grade": null,
+            "hust_status": "unverified",
+            "hust_label": "院规待核 · 2020",
+            "hust_note": "需补近三年中科院大类分区证据，按最高等级匹配。",
+            "hust_source": "",
+            "hust_page": null,
+            "hust_year": 2020,
+            "hust_order": 99,
+            "exchange_grade": null,
+            "exchange_year": null,
+            "exchange_code": "",
+            "exchange_page": null,
+            "exchange_label": "",
+            "exchange_source": ""
+          },
+          "published_at": "2026-12-29",
+          "topics": [
+            "通信光子器件与集成"
+          ],
+          "summary_zh": "现有薄膜铌酸锂滤波器面临器件尺寸较大、调谐方式有限的问题。作者采用拓扑光子晶体设计紧凑型滤波器，报告器件占地为1.2 × 131 μm²，插入损耗为1.5 dB。通过改变晶格位移和周期，分别实现波长细调和粗调，灵敏度分别为0.0343 nm/nm和2.96 nm/nm。作者还集成了集总电极和微加热器，实现动态调谐。电光调谐效率为14.05 pm/V，热光调谐效率为8.1 pm/mW。在接近开路的条件下，作者报告电光调谐功耗为0.0278 nW/pm。",
+          "title_zh": "薄膜铌酸锂拓扑光子晶体可调滤波器",
+          "missing_evidence": [
+            "仅有摘要，无法逐项确认性能数据来自实验测量还是仿真计算。",
+            "未提供滤波带宽、消光比、动态调谐范围和响应速度。",
+            "未提供电光调谐功耗的测量或计算方法，以及动态驱动条件下的功耗。"
+          ],
+          "facts": [
+            {
+              "locator": "abstract",
+              "source_url": "https://doi.org/10.1021/acsphotonics.6c02420",
+              "text": "现有薄膜铌酸锂滤波器面临器件尺寸较大、调谐方式有限的问题。作者采用拓扑光子晶体设计紧凑型滤波器，报告器件占地为1.2 × 131 μm²，插入损耗为1.5 dB。通过改变晶格位移和周期，分别实现波长细调和粗调，灵敏度分别为0.0343 nm/nm和2.96 nm/nm。作者还集成了集总电极和微加热器，实现动态调谐。电光调谐效率为14.05 pm/V，热光调谐效率为8.1 pm/mW。在接近开路的条件下，作者报告电光调谐功耗为0.0278 nW/pm。"
+            }
+          ],
+          "ai_inference": [
+            "可探索将该滤波器用于波分复用光通信系统的片上波长选择。",
+            "可研究利用结构参数预设工作波长，再通过电光或热光调谐补偿波长偏差。"
+          ],
+          "metrics": [],
+          "evidence_status": "abstract-only",
+          "source_url": "https://doi.org/10.1021/acsphotonics.6c02420",
+          "related_ids": [],
+          "relevance_class": "enabling",
+          "reading_level": "B",
+          "news_priority": null,
+          "review_note": "AI 审核通过 · 摘要范围 · 2026-12-30T00:42:39.047552+00:00",
+          "attributes": {
+            "schema": "paperflow.paper-attributes/v1",
+            "id": "372945c4-7edd-4215-9c9d-0e0d9b98ff57",
+            "work_key": "doi:10.1021/acsphotonics.6c02420",
+            "identifiers": {
+              "doi": "10.1021/acsphotonics.6c02420",
+              "arxiv": null,
+              "paper_code": null,
+              "issn": [
+                "2330-4022"
+              ]
+            },
+            "bibliography": {
+              "title": "Tunable Topological Photonic Crystal Filter Based on Thin Film Lithium Niobate",
+              "type": "journal-article",
+              "venue_id": "7816fff088c7f79d",
+              "venue_name": "ACS Photonics",
+              "venue_abbr": "ACS Photonics",
+              "date": "2026-12-29",
+              "date_precision": "day",
+              "year": 2026,
+              "volume": null,
+              "issue": null,
+              "pages": null,
+              "article_number": null,
+              "publisher": "American Chemical Society (ACS)",
+              "language": "en",
+              "published_online": "2026-12-29",
+              "published_print": null
+            },
+            "authors": [
+              "Yushan Liu",
+              "Siyuan Zhou",
+              "Bangtong Ge",
+              "Chunde Li",
+              "Wenqu Su",
+              "Jindong Lu",
+              "Guang Wei",
+              "Hua Yu"
+            ],
+            "first_author": "Yushan Liu",
+            "author_count": 8,
+            "contributors": [
+              {
+                "name": "Yushan Liu",
+                "orcid": "https://orcid.org/0009-0002-1320-7038",
+                "affiliations": [
+                  "Chongqing University , , ,"
+                ]
+              },
+              {
+                "name": "Siyuan Zhou",
+                "orcid": null,
+                "affiliations": [
+                  "Chongqing University , , ,"
+                ]
+              },
+              {
+                "name": "Bangtong Ge",
+                "orcid": "https://orcid.org/0000-0001-7090-6017",
+                "affiliations": [
+                  "Chongqing University , , ,",
+                  "Chongqing United Microelectronics Center (CUMEC) , No. 20 Xiyuannan Road , ,"
+                ]
+              },
+              {
+                "name": "Chunde Li",
+                "orcid": null,
+                "affiliations": [
+                  "Chongqing University , , ,"
+                ]
+              },
+              {
+                "name": "Wenqu Su",
+                "orcid": null,
+                "affiliations": [
+                  "Chongqing University , , ,"
+                ]
+              },
+              {
+                "name": "Jindong Lu",
+                "orcid": null,
+                "affiliations": [
+                  "Chongqing Optoelectronics Research Institute , ,"
+                ]
+              },
+              {
+                "name": "Guang Wei",
+                "orcid": null,
+                "affiliations": [
+                  "Chongqing University , , ,"
+                ]
+              },
+              {
+                "name": "Hua Yu",
+                "orcid": "https://orcid.org/0000-0002-5367-4733",
+                "affiliations": [
+                  "Chongqing University , , ,"
+                ]
+              }
+            ],
+            "content": {
+              "author_keywords": [],
+              "source_subjects": [],
+              "topic_tags": [
+                "铌酸锂"
+              ],
+              "directions": [
+                "通信光子器件与集成"
+              ],
+              "direction_basis": "source-classification",
+              "tag_basis": "title-session-rule"
+            },
+            "conference": {
+              "session": null,
+              "presentation_type": null
+            },
+            "ratings": {
+              "cie": "T1",
+              "cie_year": 2023,
+              "hust_reference": null,
+              "hust_confirmed": null,
+              "hust_status": "unverified",
+              "hust_year": 2020,
+              "exchange": null,
+              "exchange_year": null,
+              "focus": "P2"
+            },
+            "reading": {
+              "priority": "B",
+              "relevance": "enabling",
+              "evidence": "abstract-only"
+            },
+            "access": {
+              "oa_status": "unknown",
+              "licenses": [
+                {
+                  "start": "2026-12-29",
+                  "url": "https://doi.org/10.15223/policy-029",
+                  "version": "stm-asf"
+                },
+                {
+                  "start": "2026-12-29",
+                  "url": "https://doi.org/10.15223/policy-037",
+                  "version": "stm-asf"
+                },
+                {
+                  "start": "2026-12-29",
+                  "url": "https://doi.org/10.15223/policy-045",
+                  "version": "stm-asf"
+                }
+              ]
+            },
+            "citation_counts": {
+              "references": 28,
+              "cited_by": 0,
+              "source": "Crossref",
+              "observed_at": "2026-12-30T00:26:16.232994+00:00"
+            },
+            "provenance": {
+              "source_url": "https://doi.org/10.1021/acsphotonics.6c02420",
+              "normalizer": "paper-attributes-v1",
+              "metadata_source": "https://api.crossref.org/works/10.1021/acsphotonics.6c02420",
+              "metadata_observed_at": "2026-12-30T00:26:16.232994+00:00",
+              "missing": [
+                "author_keywords",
+                "open_access"
+              ]
+            }
+          }
+        },
         {
           "schema_version": 1,
           "record_id": "47642984-cfdb-45f7-9f82-5a509880c3d5",
@@ -1003,189 +1252,6 @@
             },
             "provenance": {
               "source_url": "https://doi.org/10.1364/optica.613272",
-              "normalizer": "paper-attributes-v1",
-              "metadata_source": null,
-              "metadata_observed_at": null,
-              "missing": [
-                "author_keywords",
-                "open_access"
-              ]
-            }
-          }
-        },
-        {
-          "schema_version": 1,
-          "record_id": "51cdea26-88c8-49ee-82e5-cac45133bded",
-          "revision": 2,
-          "is_demo": false,
-          "kind": "paper",
-          "title": "Dual-band thin-film lithium niobate electro-optic modulator with bandwidths beyond 110 GHz fabricated using deep-ultraviolet lithography",
-          "authors": [
-            "Jia Zhao Li",
-            "Ye Li",
-            "Lingzhi Peng",
-            "Zhiyuan Li"
-          ],
-          "doi": "10.1088/1674-1056/aed116",
-          "venue": "Chinese Physics B",
-          "venue_info": {
-            "catalog_version": "optical-venues-2026-10-22-v2",
-            "id": "8d6df3048ac498a6",
-            "name": "Chinese Physics B",
-            "original_name": "Chinese Physics B",
-            "abbr": "Chin. Phys. B",
-            "kind": "journal",
-            "match_status": "matched",
-            "aliases": [
-              "Chinese Physics B",
-              "Chin. Phys. B",
-              "中国物理B",
-              "CPB"
-            ],
-            "rank_scheme": "cie-electronics-communications-2023",
-            "rank_source": "中国电子学会 2023",
-            "rank_version": "2023",
-            "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
-            "rank_grade": null,
-            "rank_label": "未匹配 CIE 2023",
-            "rank_order": 99,
-            "focus_tier": null,
-            "focus_label": "知流关注级未定",
-            "focus_order": 99,
-            "hust_grade": null,
-            "hust_rule_grade": "B",
-            "hust_status": "minimum",
-            "hust_label": "院规 ≥B · 2020",
-            "hust_note": "2019 卓越计划梯队期刊；至少 B，仍需核对近三年中科院大类是否可取更高等级。",
-            "hust_source": "院字[2020]10号文-光学与电子信息学院期刊与会议分类列表（研究生）.pdf",
-            "hust_page": 10,
-            "hust_year": 2020,
-            "hust_order": 4,
-            "exchange_grade": null,
-            "exchange_year": null,
-            "exchange_code": "",
-            "exchange_page": null,
-            "exchange_label": "",
-            "exchange_source": ""
-          },
-          "published_at": "2026-12-21",
-          "topics": [
-            "通信光子器件与集成"
-          ],
-          "summary_zh": "研究团队采用深紫外光刻工艺制备了8 mm长的薄膜铌酸锂马赫–曾德尔电光调制器，并在1310 nm和1550 nm两个波长下进行实验表征。两者的静态消光比均超过30 dB，实测3 dB电光带宽均超过110 GHz。半波电压分别为2 V和2.47 V，对应调制效率分别为1.6 V·cm和1.976 V·cm。在未经链路校准的条件下，两个波长的112 Gbaud NRZ眼图均呈现清晰开口，动态消光比分别为8.11 dB和5.12 dB。",
-          "title_zh": "深紫外光刻薄膜铌酸锂双波段调制器实测带宽均超110 GHz",
-          "missing_evidence": [
-            "仅提供摘要，缺少完整测试配置、频率响应曲线及测量不确定度。",
-            "摘要未提供插入损耗、误码率、传输距离及批量制造良率，尚无法评估系统级传输性能和规模化制造能力。"
-          ],
-          "facts": [
-            {
-              "locator": "abstract",
-              "source_url": "https://doi.org/10.1088/1674-1056/aed116",
-              "text": "研究团队采用深紫外光刻工艺制备了8 mm长的薄膜铌酸锂马赫–曾德尔电光调制器，并在1310 nm和1550 nm两个波长下进行实验表征。两者的静态消光比均超过30 dB，实测3 dB电光带宽均超过110 GHz。半波电压分别为2 V和2.47 V，对应调制效率分别为1.6 V·cm和1.976 V·cm。在未经链路校准的条件下，两个波长的112 Gbaud NRZ眼图均呈现清晰开口，动态消光比分别为8.11 dB和5.12 dB。"
-            }
-          ],
-          "ai_inference": [
-            "可探索利用同一调制器设计兼容O波段与C波段高速光通信系统，提高光子平台的复用性。",
-            "两个波长下动态消光比存在差异，值得进一步研究波长相关的调制性能及驱动条件优化。"
-          ],
-          "metrics": [],
-          "evidence_status": "abstract-only",
-          "source_url": "https://doi.org/10.1088/1674-1056/aed116",
-          "related_ids": [],
-          "relevance_class": "direct",
-          "reading_level": "B",
-          "news_priority": null,
-          "review_note": "AI 审核通过 · 摘要范围 · 2026-12-25T01:05:06.571980+00:00",
-          "attributes": {
-            "schema": "paperflow.paper-attributes/v1",
-            "id": "51cdea26-88c8-49ee-82e5-cac45133bded",
-            "work_key": "doi:10.1088/1674-1056/aed116",
-            "identifiers": {
-              "doi": "10.1088/1674-1056/aed116",
-              "arxiv": null,
-              "paper_code": null,
-              "issn": [
-                "1674-1056",
-                "2058-3834"
-              ]
-            },
-            "bibliography": {
-              "title": "Dual-band thin-film lithium niobate electro-optic modulator with bandwidths beyond 110 GHz fabricated using deep-ultraviolet lithography",
-              "type": "journal-article",
-              "venue_id": "8d6df3048ac498a6",
-              "venue_name": "Chinese Physics B",
-              "venue_abbr": "Chin. Phys. B",
-              "date": "2026-12-21",
-              "date_precision": "day",
-              "year": 2026,
-              "volume": null,
-              "issue": null,
-              "pages": null,
-              "article_number": null,
-              "publisher": null,
-              "language": null,
-              "published_online": null,
-              "published_print": null
-            },
-            "authors": [
-              "Jia Zhao Li",
-              "Ye Li",
-              "Lingzhi Peng",
-              "Zhiyuan Li"
-            ],
-            "first_author": "Jia Zhao Li",
-            "author_count": 4,
-            "contributors": [],
-            "content": {
-              "author_keywords": [],
-              "source_subjects": [
-                "Photorefractive and Nonlinear Optics",
-                "Photonic and Optical Devices",
-                "Nonlinear Optical Crystals and Chromophores"
-              ],
-              "topic_tags": [
-                "调制器",
-                "铌酸锂"
-              ],
-              "directions": [
-                "通信光子器件与集成"
-              ],
-              "direction_basis": "source-classification",
-              "tag_basis": "title-session-rule"
-            },
-            "conference": {
-              "session": null,
-              "presentation_type": null
-            },
-            "ratings": {
-              "cie": null,
-              "cie_year": 2023,
-              "hust_reference": "B",
-              "hust_confirmed": null,
-              "hust_status": "minimum",
-              "hust_year": 2020,
-              "exchange": null,
-              "exchange_year": null,
-              "focus": null
-            },
-            "reading": {
-              "priority": "B",
-              "relevance": "direct",
-              "evidence": "abstract-only"
-            },
-            "access": {
-              "oa_status": "unknown",
-              "licenses": []
-            },
-            "citation_counts": {
-              "references": null,
-              "cited_by": null,
-              "source": null,
-              "observed_at": null
-            },
-            "provenance": {
-              "source_url": "https://doi.org/10.1088/1674-1056/aed116",
               "normalizer": "paper-attributes-v1",
               "metadata_source": null,
               "metadata_observed_at": null,
@@ -3629,7 +3695,7 @@
       "title": "从单链路到网络协同",
       "description": "关注资源分配、控制与业务可靠性。",
       "question": "仿真增益是否包含控制开销、故障与真实业务变化？",
-      "count": 39,
+      "count": 40,
       "latest": "2026-12-21",
       "items": [
         {
@@ -3879,6 +3945,182 @@
         },
         {
           "schema_version": 1,
+          "record_id": "8773e475-1cdd-4c57-95d0-b5b1bd2bd135",
+          "revision": 3,
+          "is_demo": false,
+          "kind": "paper",
+          "title": "Physics-first architecture for safe, uncertainty-aware, and explainable optical network automation [Invited]",
+          "authors": [
+            "Camille Delezoide"
+          ],
+          "doi": "10.1364/jocn.609898",
+          "venue": "Journal of Optical Communications and Networking",
+          "venue_info": {
+            "catalog_version": "optical-venues-2026-10-22-v2",
+            "id": "53eaffdabf95cc1b",
+            "name": "Journal of Optical Communications and Networking",
+            "original_name": "Journal of Optical Communications and Networking",
+            "abbr": "JOCN",
+            "kind": "journal",
+            "match_status": "matched",
+            "aliases": [
+              "Journal of Optical Communications and Networking",
+              "JOCN",
+              "IEEE/OSA Journal of Optical Communications and Networking",
+              "J. Opt. Commun. Netw."
+            ],
+            "rank_scheme": "cie-electronics-communications-2023",
+            "rank_source": "中国电子学会 2023",
+            "rank_version": "2023",
+            "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
+            "rank_grade": "T2",
+            "rank_label": "CIE T2 · 2023",
+            "rank_order": 2,
+            "focus_tier": "P2",
+            "focus_label": "知流 P2 · 领域核心",
+            "focus_order": 2,
+            "hust_grade": null,
+            "hust_rule_grade": null,
+            "hust_status": "unverified",
+            "hust_label": "院规待核 · 2020",
+            "hust_note": "需补近三年中科院大类分区证据，按最高等级匹配。",
+            "hust_source": "",
+            "hust_page": null,
+            "hust_year": 2020,
+            "hust_order": 99,
+            "exchange_grade": null,
+            "exchange_year": null,
+            "exchange_code": "",
+            "exchange_page": null,
+            "exchange_label": "",
+            "exchange_source": ""
+          },
+          "published_at": "2026-12-18",
+          "topics": [
+            "光网络与控制"
+          ],
+          "summary_zh": "本文是一篇受邀架构研究论文，针对光网络自主运行中不同算法、物理约束和评价标准难以统一的问题，提出光层自动化框架。作者将监测、分析、规划、执行与共享知识（MAPE-K）分层参考模型引入光层，提出四项设计约束，包括物理优先、感知不确定性、保障安全操作的嵌套控制环稳定性，以及支持决策解释的透明机制。作者还提出可信度分级体系，并汇总常见评价误区，用于规范研究结论的证据评价。",
+          "title_zh": "物理优先的安全可解释光网络自动化架构",
+          "missing_evidence": [
+            "仅提供摘要，无法核对架构实现细节、嵌套控制环的稳定性条件及可信度分级标准。",
+            "摘要未报告仿真、实验或实际网络部署结果，无法判断安全性、可解释性及运行性能的实际改善程度。"
+          ],
+          "facts": [
+            {
+              "locator": "abstract",
+              "source_url": "https://doi.org/10.1364/jocn.609898",
+              "text": "本文是一篇受邀架构研究论文，针对光网络自主运行中不同算法、物理约束和评价标准难以统一的问题，提出光层自动化框架。作者将监测、分析、规划、执行与共享知识（MAPE-K）分层参考模型引入光层，提出四项设计约束，包括物理优先、感知不确定性、保障安全操作的嵌套控制环稳定性，以及支持决策解释的透明机制。作者还提出可信度分级体系，并汇总常见评价误区，用于规范研究结论的证据评价。"
+            }
+          ],
+          "ai_inference": [
+            "可将光传输物理模型与机器学习的不确定性估计结合，研究模型预测可信度不足时的控制策略。",
+            "可参考其可信度分级思路，区分光网络自动化算法的仿真验证、实验验证与实际部署证据。"
+          ],
+          "metrics": [],
+          "evidence_status": "abstract-only",
+          "source_url": "https://doi.org/10.1364/jocn.609898",
+          "related_ids": [],
+          "relevance_class": "direct",
+          "reading_level": "B",
+          "news_priority": null,
+          "review_note": "AI 审核通过 · 摘要范围 · 2026-12-30T00:51:28.263703+00:00",
+          "attributes": {
+            "schema": "paperflow.paper-attributes/v1",
+            "id": "8773e475-1cdd-4c57-95d0-b5b1bd2bd135",
+            "work_key": "doi:10.1364/jocn.609898",
+            "identifiers": {
+              "doi": "10.1364/jocn.609898",
+              "arxiv": null,
+              "paper_code": null,
+              "issn": [
+                "1943-0620",
+                "1943-0639"
+              ]
+            },
+            "bibliography": {
+              "title": "Physics-first architecture for safe, uncertainty-aware, and explainable optical network automation [Invited]",
+              "type": "journal-article",
+              "venue_id": "53eaffdabf95cc1b",
+              "venue_name": "Journal of Optical Communications and Networking",
+              "venue_abbr": "JOCN",
+              "date": "2026-12-18",
+              "date_precision": "day",
+              "year": 2026,
+              "volume": "19",
+              "issue": "1",
+              "pages": "A116",
+              "article_number": null,
+              "publisher": "Optica Publishing Group",
+              "language": null,
+              "published_online": null,
+              "published_print": null
+            },
+            "authors": [
+              "Camille Delezoide"
+            ],
+            "first_author": "Camille Delezoide",
+            "author_count": 1,
+            "contributors": [],
+            "content": {
+              "author_keywords": [],
+              "source_subjects": [
+                "Advanced Optical Network Technologies",
+                "Software-Defined Networks and 5G",
+                "Optical Network Technologies"
+              ],
+              "topic_tags": [
+                "光网络"
+              ],
+              "directions": [
+                "光网络与控制"
+              ],
+              "direction_basis": "source-classification",
+              "tag_basis": "title-session-rule"
+            },
+            "conference": {
+              "session": null,
+              "presentation_type": null
+            },
+            "ratings": {
+              "cie": "T2",
+              "cie_year": 2023,
+              "hust_reference": null,
+              "hust_confirmed": null,
+              "hust_status": "unverified",
+              "hust_year": 2020,
+              "exchange": null,
+              "exchange_year": null,
+              "focus": "P2"
+            },
+            "reading": {
+              "priority": "B",
+              "relevance": "direct",
+              "evidence": "abstract-only"
+            },
+            "access": {
+              "oa_status": "unknown",
+              "licenses": []
+            },
+            "citation_counts": {
+              "references": null,
+              "cited_by": null,
+              "source": null,
+              "observed_at": null
+            },
+            "provenance": {
+              "source_url": "https://doi.org/10.1364/jocn.609898",
+              "normalizer": "paper-attributes-v1",
+              "metadata_source": null,
+              "metadata_observed_at": null,
+              "missing": [
+                "author_keywords",
+                "open_access"
+              ]
+            }
+          }
+        },
+        {
+          "schema_version": 1,
           "record_id": "1e1a039d-2dad-4654-922b-7fa65fde67f2",
           "revision": 2,
           "is_demo": false,
@@ -4066,267 +4308,6 @@
               "missing": [
                 "author_keywords",
                 "doi",
-                "open_access"
-              ]
-            }
-          }
-        },
-        {
-          "schema_version": 1,
-          "record_id": "0cb7adae-d24f-4d0c-a7d4-72d61dcd6b5a",
-          "revision": 2,
-          "is_demo": false,
-          "kind": "paper",
-          "title": "Resource-shared dechirp processing for channel synchronization in next-generation burst-mode coherent PON",
-          "authors": [
-            "Miao Yu",
-            "Lirong Bai",
-            "Zebang Pi",
-            "Yuhan Gong",
-            "Zihe Hu",
-            "Jie Li",
-            "Yi Cai",
-            "Ming Luo",
-            "Hanbing Li"
-          ],
-          "doi": "10.1364/oe.616093",
-          "venue": "Optics Express",
-          "venue_info": {
-            "catalog_version": "optical-venues-2026-10-22-v2",
-            "id": "20fe917b3f1c57bc",
-            "name": "Optics Express",
-            "original_name": "Optics Express",
-            "abbr": "OE",
-            "kind": "journal",
-            "match_status": "matched",
-            "aliases": [
-              "Optics Express",
-              "OE",
-              "Opt. Express"
-            ],
-            "rank_scheme": "cie-electronics-communications-2023",
-            "rank_source": "中国电子学会 2023",
-            "rank_version": "2023",
-            "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
-            "rank_grade": "T2",
-            "rank_label": "CIE T2 · 2023",
-            "rank_order": 2,
-            "focus_tier": "P2",
-            "focus_label": "知流 P2 · 领域核心",
-            "focus_order": 2,
-            "hust_grade": null,
-            "hust_rule_grade": null,
-            "hust_status": "unverified",
-            "hust_label": "院规待核 · 2020",
-            "hust_note": "需补近三年中科院大类分区证据，按最高等级匹配。",
-            "hust_source": "",
-            "hust_page": null,
-            "hust_year": 2020,
-            "hust_order": 99,
-            "exchange_grade": null,
-            "exchange_year": null,
-            "exchange_code": "",
-            "exchange_page": null,
-            "exchange_label": "",
-            "exchange_source": ""
-          },
-          "published_at": "2026-12-07",
-          "topics": [
-            "光网络与控制"
-          ],
-          "summary_zh": "论文提出用于相干无源光网络上行突发传输的 384 符号前导和共享解啁啾处理方案。前导包含用于帧检测和时钟恢复的 128 符号 16QAM 序列，以及用于信道同步的 256 符号共轭配对 Zadoff–Chu 序列。该方案利用同一解啁啾处理所得峰值的不同特征，实现帧同步、频偏同步和偏振态同步。摘要报告了 32 GBaud 双偏振 16QAM 传输的数值验证和实验验证。",
-          "title_zh": "相干 PON 上行突发同步的共享解啁啾处理",
-          "missing_evidence": [
-            "所提供材料仅含摘要，缺少实验配置、同步性能的定量结果及硬件资源和处理时延的对比数据。"
-          ],
-          "facts": [
-            {
-              "locator": "abstract",
-              "source_url": "https://doi.org/10.1364/oe.616093",
-              "text": "论文提出用于相干无源光网络上行突发传输的 384 符号前导和共享解啁啾处理方案。前导包含用于帧检测和时钟恢复的 128 符号 16QAM 序列，以及用于信道同步的 256 符号共轭配对 Zadoff–Chu 序列。该方案利用同一解啁啾处理所得峰值的不同特征，实现帧同步、频偏同步和偏振态同步。摘要报告了 32 GBaud 双偏振 16QAM 传输的数值验证和实验验证。"
-            }
-          ],
-          "ai_inference": [
-            "可将共享解啁啾处理作为突发接收机的候选架构，比较共用处理模块与各同步功能独立实现时的资源占用和处理时延。"
-          ],
-          "metrics": [],
-          "evidence_status": "abstract-only",
-          "source_url": "https://doi.org/10.1364/oe.616093",
-          "related_ids": [],
-          "relevance_class": "enabling",
-          "reading_level": "C",
-          "news_priority": null,
-          "review_note": "AI 审核通过 · 摘要范围 · 2026-12-09T00:44:07.133692+00:00",
-          "attributes": {
-            "schema": "paperflow.paper-attributes/v1",
-            "id": "0cb7adae-d24f-4d0c-a7d4-72d61dcd6b5a",
-            "work_key": "doi:10.1364/oe.616093",
-            "identifiers": {
-              "doi": "10.1364/oe.616093",
-              "arxiv": null,
-              "paper_code": null,
-              "issn": [
-                "1094-4087"
-              ]
-            },
-            "bibliography": {
-              "title": "Resource-shared dechirp processing for channel synchronization in next-generation burst-mode coherent PON",
-              "type": "journal-article",
-              "venue_id": "20fe917b3f1c57bc",
-              "venue_name": "Optics Express",
-              "venue_abbr": "OE",
-              "date": "2026-12-07",
-              "date_precision": "day",
-              "year": 2026,
-              "volume": "34",
-              "issue": "25",
-              "pages": "48225",
-              "article_number": null,
-              "publisher": "Optica Publishing Group",
-              "language": "en",
-              "published_online": "2026-12-07",
-              "published_print": "2026-12-14"
-            },
-            "authors": [
-              "Miao Yu",
-              "Lirong Bai",
-              "Zebang Pi",
-              "Yuhan Gong",
-              "Zihe Hu",
-              "Jie Li",
-              "Yi Cai",
-              "Ming Luo",
-              "Hanbing Li"
-            ],
-            "first_author": "Miao Yu",
-            "author_count": 9,
-            "contributors": [
-              {
-                "name": "Miao Yu",
-                "orcid": null,
-                "affiliations": [
-                  "China Mobile Communications Group Co., Ltd.,"
-                ]
-              },
-              {
-                "name": "Lirong Bai",
-                "orcid": null,
-                "affiliations": [
-                  "China Mobile Communications Group Co., Ltd.,"
-                ]
-              },
-              {
-                "name": "Zebang Pi",
-                "orcid": null,
-                "affiliations": [
-                  "China Information Communication Technologies Group"
-                ]
-              },
-              {
-                "name": "Yuhan Gong",
-                "orcid": null,
-                "affiliations": [
-                  "China Information Communication Technologies Group"
-                ]
-              },
-              {
-                "name": "Zihe Hu",
-                "orcid": null,
-                "affiliations": [
-                  "China Information Communication Technologies Group",
-                  "Soochow University"
-                ]
-              },
-              {
-                "name": "Jie Li",
-                "orcid": "https://orcid.org/0000-0003-2614-5892",
-                "affiliations": [
-                  "China Information Communication Technologies Group"
-                ]
-              },
-              {
-                "name": "Yi Cai",
-                "orcid": null,
-                "affiliations": [
-                  "Soochow University"
-                ]
-              },
-              {
-                "name": "Ming Luo",
-                "orcid": null,
-                "affiliations": [
-                  "China Mobile Communications Group Co., Ltd.,"
-                ]
-              },
-              {
-                "name": "Hanbing Li",
-                "orcid": null,
-                "affiliations": [
-                  "China Mobile Communications Group Co., Ltd.,"
-                ]
-              }
-            ],
-            "content": {
-              "author_keywords": [],
-              "source_subjects": [],
-              "topic_tags": [
-                "相干通信",
-                "PON"
-              ],
-              "directions": [
-                "光网络与控制"
-              ],
-              "direction_basis": "source-classification",
-              "tag_basis": "title-session-rule"
-            },
-            "conference": {
-              "session": null,
-              "presentation_type": null
-            },
-            "ratings": {
-              "cie": "T2",
-              "cie_year": 2023,
-              "hust_reference": null,
-              "hust_confirmed": null,
-              "hust_status": "unverified",
-              "hust_year": 2020,
-              "exchange": null,
-              "exchange_year": null,
-              "focus": "P2"
-            },
-            "reading": {
-              "priority": "C",
-              "relevance": "enabling",
-              "evidence": "abstract-only"
-            },
-            "access": {
-              "oa_status": "unknown",
-              "licenses": [
-                {
-                  "start": "2026-12-07",
-                  "url": "https://doi.org/10.1364/OA_License_v2#VOR-OA",
-                  "version": "vor"
-                },
-                {
-                  "start": "2026-12-07",
-                  "url": "https://opg.optica.org/policies/opg-tdm-policy.json",
-                  "version": "tdm"
-                }
-              ]
-            },
-            "citation_counts": {
-              "references": 21,
-              "cited_by": 0,
-              "source": "Crossref",
-              "observed_at": "2026-12-09T00:19:22.639776+00:00"
-            },
-            "provenance": {
-              "source_url": "https://doi.org/10.1364/oe.616093",
-              "normalizer": "paper-attributes-v1",
-              "metadata_source": "https://api.crossref.org/works/10.1364/oe.616093",
-              "metadata_observed_at": "2026-12-09T00:19:22.639776+00:00",
-              "missing": [
-                "author_keywords",
                 "open_access"
               ]
             }
@@ -7445,10 +7426,10 @@
       ]
     }
   ],
-  "unclassified": 185,
+  "unclassified": 187,
   "evidence_counts": {
-    "abstract+pdf-link": 176,
-    "abstract-only": 452,
+    "abstract+pdf-link": 177,
+    "abstract-only": 455,
     "official-announcement": 2
   }
 }

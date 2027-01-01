@@ -179,7 +179,7 @@
   {
     "schema_version": 1,
     "record_id": "291e674b-bc29-46d3-ad1f-4204122f99ee",
-    "revision": 2,
+    "revision": 4,
     "is_demo": false,
     "kind": "paper",
     "title": "Performance analysis of RIS-assisted incremental relaying in underwater optical wireless communication",
@@ -230,22 +230,23 @@
     "topics": [
       "自由空间、可见光与空间光通信"
     ],
-    "summary_zh": "水下光无线通信（UWOC）的传输距离和可靠性受到吸收、散射及湍流衰落的限制。作者提出结合译码转发中继与光学可重构智能表面（RIS）的增量中继方案。数据包先直接发送，失败后通过中继重传，再次失败时联合使用中继和RIS。各阶段的接收信号不进行合并。作者采用比尔–朗伯衰减模型和Gamma–Gamma湍流模型，评估清澈远洋水域、近岸水域和港口水域中的中断概率、吞吐量及能效。仿真结果显示，使用16个RIS反射单元时，相比仅使用中继和直接传输，所提方案在清澈远洋水域分别节省约25 dB和27.5 dB的发射功率，在近岸水域分别节省约19 dB和25 dB。研究假设采用相干检测且RIS相位理想对齐，结果代表该模型下的性能上界。",
-    "title_zh": "光学智能反射面辅助的水下光无线增量中继",
+    "summary_zh": "水下光无线通信（UWOC）的传输距离和可靠性受到吸收、散射及湍流衰落的限制。研究提出结合译码转发中继与光学可重构智能表面（RIS）的增量中继方案。系统先直接传输，失败后通过中继重传，若再次失败则联合中继与RIS重传。各阶段的接收信号不进行合并。研究采用比尔–朗伯衰减模型和Gamma–Gamma湍流模型，评估清澈海水、近岸水和港湾水中的中断概率、吞吐量及能量效率。仿真结果显示，使用16个RIS反射单元时，在清澈海水中，相比仅使用中继和直接传输，所需发射功率分别降低约25 dB和27.5 dB；在近岸水中分别降低约19 dB和25 dB。研究假设采用相干检测且RIS相位理想对齐，所得性能代表理想条件下的上限。",
+    "title_zh": "光学可重构智能表面辅助水下光无线增量中继",
     "missing_evidence": [
-      "仅提供摘要，缺少对应发射功率节省数值的目标中断概率、链路距离及其他仿真参数。",
-      "摘要未给出港口水域的具体性能结果，也未提供实际水下实验验证。"
+      "仅有摘要，未提供全文及水下实验验证。",
+      "摘要未说明发射功率比较所对应的目标中断概率、传输距离等具体条件。",
+      "摘要未给出港湾水中的功率节省数值，也未提供吞吐量和能量效率的定量结果。"
     ],
     "facts": [
       {
         "locator": "abstract",
         "source_url": "https://doi.org/10.1515/joc-2026-0602",
-        "text": "水下光无线通信（UWOC）的传输距离和可靠性受到吸收、散射及湍流衰落的限制。作者提出结合译码转发中继与光学可重构智能表面（RIS）的增量中继方案。数据包先直接发送，失败后通过中继重传，再次失败时联合使用中继和RIS。各阶段的接收信号不进行合并。作者采用比尔–朗伯衰减模型和Gamma–Gamma湍流模型，评估清澈远洋水域、近岸水域和港口水域中的中断概率、吞吐量及能效。仿真结果显示，使用16个RIS反射单元时，相比仅使用中继和直接传输，所提方案在清澈远洋水域分别节省约25 dB和27.5 dB的发射功率，在近岸水域分别节省约19 dB和25 dB。研究假设采用相干检测且RIS相位理想对齐，结果代表该模型下的性能上界。"
+        "text": "水下光无线通信（UWOC）的传输距离和可靠性受到吸收、散射及湍流衰落的限制。研究提出结合译码转发中继与光学可重构智能表面（RIS）的增量中继方案。系统先直接传输，失败后通过中继重传，若再次失败则联合中继与RIS重传。各阶段的接收信号不进行合并。研究采用比尔–朗伯衰减模型和Gamma–Gamma湍流模型，评估清澈海水、近岸水和港湾水中的中断概率、吞吐量及能量效率。仿真结果显示，使用16个RIS反射单元时，在清澈海水中，相比仅使用中继和直接传输，所需发射功率分别降低约25 dB和27.5 dB；在近岸水中分别降低约19 dB和25 dB。研究假设采用相干检测且RIS相位理想对齐，所得性能代表理想条件下的上限。"
       }
     ],
     "ai_inference": [
-      "可进一步研究RIS相位误差对发射功率节省幅度的影响。",
-      "可将反馈、重传和RIS控制的额外开销纳入评估，考察实际系统的能效收益。"
+      "可研究RIS相位对齐误差对发射功率节省幅度的影响，评估方案在实际水下环境中的可行性。",
+      "可将反馈、重传和RIS控制开销纳入能耗分析，检验按需启用中继与RIS的实际节能效果。"
     ],
     "metrics": [],
     "evidence_status": "abstract-only",
@@ -254,7 +255,7 @@
     "relevance_class": "direct",
     "reading_level": "B",
     "news_priority": null,
-    "review_note": "AI 审核通过 · 摘要范围 · 2026-12-31T01:58:27.761873+00:00",
+    "review_note": "AI 审核通过 · 摘要范围 · 2027-01-01T00:34:23.490461+00:00",
     "attributes": {
       "schema": "paperflow.paper-attributes/v1",
       "id": "291e674b-bc29-46d3-ad1f-4204122f99ee",
@@ -294,7 +295,11 @@
       "contributors": [],
       "content": {
         "author_keywords": [],
-        "source_subjects": [],
+        "source_subjects": [
+          "Optical Wireless Communication Technologies",
+          "Reconfigurable Intelligent Surfaces and NOMA",
+          "Random lasers and scattering media"
+        ],
         "topic_tags": [],
         "directions": [
           "自由空间、可见光与空间光通信"
@@ -724,7 +729,7 @@
   {
     "schema_version": 1,
     "record_id": "c166443d-dc4e-4024-8cd2-9a5ebdaf859f",
-    "revision": 2,
+    "revision": 4,
     "is_demo": false,
     "kind": "paper",
     "title": "A study on the debugging process of optical components for optical communication lasers",
@@ -775,23 +780,24 @@
     "topics": [
       "光源与通用光子器件"
     ],
-    "summary_zh": "研究针对光通信激光器封装过程中光学组件的调试稳定性问题，采用计算机视觉和光电反馈控制，研究准直透镜、隔离器及单模保偏光纤的调试方法。测试结果显示，在25 °C、−45 °C和85 °C下，隔离器插入损耗控制在0.20～0.35 dB。准直透镜离焦4 μm后，全温范围内的光功率波动由13%降至5%。采用分次点胶方式固化中心轴光纤后，功率变化降至0.1 dB。",
-    "title_zh": "光通信激光器光学组件的视觉反馈调试与稳定性优化",
+    "summary_zh": "研究针对光通信激光器封装中的光学元件调试问题，采用计算机视觉与光电反馈控制，研究准直透镜、隔离器和单模保偏光纤的调试方法。测试结果显示，在25 °C、−45 °C和85 °C下，隔离器插入损耗控制在0.20～0.35 dB。准直透镜离焦4 μm后，全温范围内的光功率波动由13%降至5%。采用分次点胶方式固化中心轴光纤后，光功率变化降至0.1 dB。",
+    "title_zh": "视觉反馈与离焦优化提升光通信激光器封装稳定性",
     "missing_evidence": [
-      "仅有摘要，未提供全文、测试样本数量及重复性数据。",
-      "未说明全温光功率波动的计算方法及具体测试条件。",
-      "未报告分次点胶前的功率变化基线及长期可靠性测试结果。"
+      "仅有摘要，缺少测试样本数量、重复性及测量不确定度。",
+      "未说明全温光功率波动的计算方法及完整温度测试流程。",
+      "未报告分次点胶固化前的功率变化基准及长期可靠性测试结果。",
+      "未提供光纤耦合稳定性预测模型的准确性指标。"
     ],
     "facts": [
       {
         "locator": "abstract",
         "source_url": "https://doi.org/10.1117/12.3140404",
-        "text": "研究针对光通信激光器封装过程中光学组件的调试稳定性问题，采用计算机视觉和光电反馈控制，研究准直透镜、隔离器及单模保偏光纤的调试方法。测试结果显示，在25 °C、−45 °C和85 °C下，隔离器插入损耗控制在0.20～0.35 dB。准直透镜离焦4 μm后，全温范围内的光功率波动由13%降至5%。采用分次点胶方式固化中心轴光纤后，功率变化降至0.1 dB。"
+        "text": "研究针对光通信激光器封装中的光学元件调试问题，采用计算机视觉与光电反馈控制，研究准直透镜、隔离器和单模保偏光纤的调试方法。测试结果显示，在25 °C、−45 °C和85 °C下，隔离器插入损耗控制在0.20～0.35 dB。准直透镜离焦4 μm后，全温范围内的光功率波动由13%降至5%。采用分次点胶方式固化中心轴光纤后，光功率变化降至0.1 dB。"
       }
     ],
     "ai_inference": [
-      "可将光斑特征、插入损耗和温度变化下的光功率波动共同作为激光器自动化封装的优化指标。",
-      "可进一步研究准直透镜离焦量与光纤固化工艺对耦合稳定性的共同影响。"
+      "可将准直透镜离焦量作为封装优化参数，研究常温耦合效率与全温光功率稳定性之间的权衡。",
+      "可进一步比较不同点胶和固化工艺对光纤耦合稳定性的影响。"
     ],
     "metrics": [],
     "evidence_status": "abstract-only",
@@ -800,7 +806,7 @@
     "relevance_class": "direct",
     "reading_level": "B",
     "news_priority": null,
-    "review_note": "AI 审核通过 · 摘要范围 · 2026-12-31T02:05:11.085870+00:00",
+    "review_note": "AI 审核通过 · 摘要范围 · 2027-01-01T00:43:12.352526+00:00",
     "attributes": {
       "schema": "paperflow.paper-attributes/v1",
       "id": "c166443d-dc4e-4024-8cd2-9a5ebdaf859f",
@@ -837,7 +843,11 @@
       "contributors": [],
       "content": {
         "author_keywords": [],
-        "source_subjects": [],
+        "source_subjects": [
+          "Semiconductor Lasers and Optical Devices",
+          "Optical Systems and Laser Technology",
+          "Advanced Measurement and Detection Methods"
+        ],
         "topic_tags": [
           "激光器"
         ],
@@ -879,6 +889,924 @@
       },
       "provenance": {
         "source_url": "https://doi.org/10.1117/12.3140404",
+        "normalizer": "paper-attributes-v1",
+        "metadata_source": null,
+        "metadata_observed_at": null,
+        "missing": [
+          "author_keywords",
+          "open_access"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": 1,
+    "record_id": "5bf0a300-4d35-4d6d-bfca-daec9e6fb090",
+    "revision": 2,
+    "is_demo": false,
+    "kind": "paper",
+    "title": "High‐Efficiency and Compact Lithium Niobate Non‐Resonant Recirculating Phase Modulator and Its Applications",
+    "authors": [
+      "Feiyu Wang",
+      "Liheng Wang",
+      "Mingrui Yuan",
+      "Zhen Han",
+      "Binjie Wang",
+      "Yong Zheng",
+      "Pu Zhang",
+      "Yongheng Jiang",
+      "Huifu Xiao",
+      "Mei Xian Low",
+      "Aditya Dubey",
+      "Thach Giang Nguyen",
+      "Guanghui Ren",
+      "Arnan Mitchell",
+      "Yonghui Tian"
+    ],
+    "doi": "10.1002/lpor.72434",
+    "venue": "Laser & Photonics Reviews",
+    "venue_info": {
+      "catalog_version": "optical-venues-2026-10-22-v2",
+      "id": "4d348a50e2c95ba5",
+      "name": "Laser & Photonics Reviews",
+      "original_name": "Laser & Photonics Reviews",
+      "abbr": "LPR",
+      "kind": "journal",
+      "match_status": "matched",
+      "aliases": [
+        "Laser & Photonics Reviews",
+        "LPR",
+        "Laser & Photonics Review",
+        "Laser Photonics Rev."
+      ],
+      "rank_scheme": "cie-electronics-communications-2023",
+      "rank_source": "中国电子学会 2023",
+      "rank_version": "2023",
+      "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
+      "rank_grade": null,
+      "rank_label": "未匹配 CIE 2023",
+      "rank_order": 99,
+      "focus_tier": "P1",
+      "focus_label": "知流 P1 · 前沿重点",
+      "focus_order": 1,
+      "hust_grade": null,
+      "hust_rule_grade": null,
+      "hust_status": "unverified",
+      "hust_label": "院规待核 · 2020",
+      "hust_note": "需补近三年中科院大类分区证据，按最高等级匹配。",
+      "hust_source": "",
+      "hust_page": null,
+      "hust_year": 2020,
+      "hust_order": 99,
+      "exchange_grade": null,
+      "exchange_year": null,
+      "exchange_code": "",
+      "exchange_page": null,
+      "exchange_label": "",
+      "exchange_source": ""
+    },
+    "published_at": "2026-12-30",
+    "topics": [
+      "通信光子器件与集成"
+    ],
+    "summary_zh": "为提高电光相位调制效率并缩小器件尺寸，研究团队提出并实验验证了一种铌酸锂非谐振循环相位调制器。该器件让光场在同一条非谐振波导中反复受到调制。团队据此实现了四抽头矩形窗有限冲激响应（FIR）滤波器和级联调制器光频梳。固定响应滤波器的工作带宽最高达110 GHz，占地面积为1.68 mm²。光频梳方案的低半波电压（Vπ）带宽为3.40 GHz，谐振电光带宽最高达110 GHz，半波电压与调制长度的乘积（VπL）最低为0.7 V·cm。作者明确指出，谐振电光带宽与常规连续电光带宽不同。",
+    "title_zh": "铌酸锂非谐振循环相位调制器及其滤波与光频梳应用",
+    "missing_evidence": [
+      "仅有摘要，缺少完整频率响应曲线、低半波电压带宽的判定标准及测试条件。",
+      "摘要未报告器件插入损耗、光频梳谱线平坦度及实际通信链路的传输性能。"
+    ],
+    "facts": [
+      {
+        "locator": "abstract",
+        "source_url": "https://doi.org/10.1002/lpor.72434",
+        "text": "为提高电光相位调制效率并缩小器件尺寸，研究团队提出并实验验证了一种铌酸锂非谐振循环相位调制器。该器件让光场在同一条非谐振波导中反复受到调制。团队据此实现了四抽头矩形窗有限冲激响应（FIR）滤波器和级联调制器光频梳。固定响应滤波器的工作带宽最高达110 GHz，占地面积为1.68 mm²。光频梳方案的低半波电压（Vπ）带宽为3.40 GHz，谐振电光带宽最高达110 GHz，半波电压与调制长度的乘积（VπL）最低为0.7 V·cm。作者明确指出，谐振电光带宽与常规连续电光带宽不同。"
+      }
+    ],
+    "ai_inference": [
+      "可探索利用光场重复调制来缩小集成光通信调制器的尺寸，并降低驱动电压需求。",
+      "评估其对宽带通信信号的适用性时，应重点考察连续频率响应，不能直接将110 GHz谐振电光带宽视为连续调制带宽。"
+    ],
+    "metrics": [],
+    "evidence_status": "abstract-only",
+    "source_url": "https://doi.org/10.1002/lpor.72434",
+    "related_ids": [],
+    "relevance_class": "enabling",
+    "reading_level": "B",
+    "news_priority": null,
+    "review_note": "AI 审核通过 · 摘要范围 · 2027-01-01T00:45:25.682796+00:00",
+    "attributes": {
+      "schema": "paperflow.paper-attributes/v1",
+      "id": "5bf0a300-4d35-4d6d-bfca-daec9e6fb090",
+      "work_key": "doi:10.1002/lpor.72434",
+      "identifiers": {
+        "doi": "10.1002/lpor.72434",
+        "arxiv": null,
+        "paper_code": null,
+        "issn": [
+          "1863-8880",
+          "1863-8899"
+        ]
+      },
+      "bibliography": {
+        "title": "High‐Efficiency and Compact Lithium Niobate Non‐Resonant Recirculating Phase Modulator and Its Applications",
+        "type": "journal-article",
+        "venue_id": "4d348a50e2c95ba5",
+        "venue_name": "Laser & Photonics Reviews",
+        "venue_abbr": "LPR",
+        "date": "2026-12-30",
+        "date_precision": "day",
+        "year": 2026,
+        "volume": null,
+        "issue": null,
+        "pages": null,
+        "article_number": "e72434",
+        "publisher": "Wiley",
+        "language": "en",
+        "published_online": "2026-12-30",
+        "published_print": null
+      },
+      "authors": [
+        "Feiyu Wang",
+        "Liheng Wang",
+        "Mingrui Yuan",
+        "Zhen Han",
+        "Binjie Wang",
+        "Yong Zheng",
+        "Pu Zhang",
+        "Yongheng Jiang",
+        "Huifu Xiao",
+        "Mei Xian Low",
+        "Aditya Dubey",
+        "Thach Giang Nguyen",
+        "Guanghui Ren",
+        "Arnan Mitchell",
+        "Yonghui Tian"
+      ],
+      "first_author": "Feiyu Wang",
+      "author_count": 15,
+      "contributors": [
+        {
+          "name": "Feiyu Wang",
+          "orcid": null,
+          "affiliations": [
+            "School of Physical Science and Technology Lanzhou University Lanzhou Gansu China"
+          ]
+        },
+        {
+          "name": "Liheng Wang",
+          "orcid": null,
+          "affiliations": [
+            "School of Physical Science and Technology Lanzhou University Lanzhou Gansu China"
+          ]
+        },
+        {
+          "name": "Mingrui Yuan",
+          "orcid": "https://orcid.org/0009-0005-0332-6254",
+          "affiliations": [
+            "School of Physical Science and Technology Lanzhou University Lanzhou Gansu China"
+          ]
+        },
+        {
+          "name": "Zhen Han",
+          "orcid": null,
+          "affiliations": [
+            "School of Physical Science and Technology Lanzhou University Lanzhou Gansu China"
+          ]
+        },
+        {
+          "name": "Binjie Wang",
+          "orcid": null,
+          "affiliations": [
+            "School of Physical Science and Technology Lanzhou University Lanzhou Gansu China"
+          ]
+        },
+        {
+          "name": "Yong Zheng",
+          "orcid": null,
+          "affiliations": [
+            "School of Physical Science and Technology Lanzhou University Lanzhou Gansu China"
+          ]
+        },
+        {
+          "name": "Pu Zhang",
+          "orcid": null,
+          "affiliations": [
+            "School of Physical Science and Technology Lanzhou University Lanzhou Gansu China"
+          ]
+        },
+        {
+          "name": "Yongheng Jiang",
+          "orcid": null,
+          "affiliations": [
+            "School of Physical Science and Technology Lanzhou University Lanzhou Gansu China"
+          ]
+        },
+        {
+          "name": "Huifu Xiao",
+          "orcid": "https://orcid.org/0000-0002-5017-4653",
+          "affiliations": [
+            "School of Physical Science and Technology Lanzhou University Lanzhou Gansu China"
+          ]
+        },
+        {
+          "name": "Mei Xian Low",
+          "orcid": null,
+          "affiliations": [
+            "Integrated Photonics and Applications Centre (InPAC) School of Engineering RMIT University Melbourne Victoria Australia",
+            "ARC Centre of Excellence in Optical Microcombs for Breakthrough Science (COMBS) Melbourne Victoria Australia"
+          ]
+        },
+        {
+          "name": "Aditya Dubey",
+          "orcid": "https://orcid.org/0000-0003-4240-0478",
+          "affiliations": [
+            "Integrated Photonics and Applications Centre (InPAC) School of Engineering RMIT University Melbourne Victoria Australia",
+            "ARC Centre of Excellence in Optical Microcombs for Breakthrough Science (COMBS) Melbourne Victoria Australia"
+          ]
+        },
+        {
+          "name": "Thach Giang Nguyen",
+          "orcid": null,
+          "affiliations": [
+            "Integrated Photonics and Applications Centre (InPAC) School of Engineering RMIT University Melbourne Victoria Australia",
+            "ARC Centre of Excellence in Optical Microcombs for Breakthrough Science (COMBS) Melbourne Victoria Australia"
+          ]
+        },
+        {
+          "name": "Guanghui Ren",
+          "orcid": "https://orcid.org/0000-0002-9867-8279",
+          "affiliations": [
+            "Integrated Photonics and Applications Centre (InPAC) School of Engineering RMIT University Melbourne Victoria Australia",
+            "ARC Centre of Excellence in Optical Microcombs for Breakthrough Science (COMBS) Melbourne Victoria Australia"
+          ]
+        },
+        {
+          "name": "Arnan Mitchell",
+          "orcid": "https://orcid.org/0000-0002-2463-2956",
+          "affiliations": [
+            "Integrated Photonics and Applications Centre (InPAC) School of Engineering RMIT University Melbourne Victoria Australia",
+            "ARC Centre of Excellence in Optical Microcombs for Breakthrough Science (COMBS) Melbourne Victoria Australia"
+          ]
+        },
+        {
+          "name": "Yonghui Tian",
+          "orcid": "https://orcid.org/0000-0003-2762-4932",
+          "affiliations": [
+            "School of Physical Science and Technology Lanzhou University Lanzhou Gansu China",
+            "School of Mathematics and Physics North China Electric Power University Beijing China"
+          ]
+        }
+      ],
+      "content": {
+        "author_keywords": [],
+        "source_subjects": [],
+        "topic_tags": [
+          "调制器",
+          "铌酸锂"
+        ],
+        "directions": [
+          "通信光子器件与集成"
+        ],
+        "direction_basis": "title-session-rule",
+        "tag_basis": "title-session-rule"
+      },
+      "conference": {
+        "session": null,
+        "presentation_type": null
+      },
+      "ratings": {
+        "cie": null,
+        "cie_year": 2023,
+        "hust_reference": null,
+        "hust_confirmed": null,
+        "hust_status": "unverified",
+        "hust_year": 2020,
+        "exchange": null,
+        "exchange_year": null,
+        "focus": "P1"
+      },
+      "reading": {
+        "priority": "B",
+        "relevance": "enabling",
+        "evidence": "abstract-only"
+      },
+      "access": {
+        "oa_status": "unknown",
+        "licenses": [
+          {
+            "start": "2026-12-30",
+            "url": "http://onlinelibrary.wiley.com/termsAndConditions#vor",
+            "version": "vor"
+          },
+          {
+            "start": "2026-12-30",
+            "url": "http://doi.wiley.com/10.1002/tdm_license_1.1",
+            "version": "tdm"
+          }
+        ]
+      },
+      "citation_counts": {
+        "references": 48,
+        "cited_by": 0,
+        "source": "Crossref",
+        "observed_at": "2027-01-01T00:21:05.763705+00:00"
+      },
+      "provenance": {
+        "source_url": "https://doi.org/10.1002/lpor.72434",
+        "normalizer": "paper-attributes-v1",
+        "metadata_source": "https://api.crossref.org/works/10.1002/lpor.72434",
+        "metadata_observed_at": "2027-01-01T00:21:05.763705+00:00",
+        "missing": [
+          "author_keywords",
+          "open_access"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": 1,
+    "record_id": "54b84918-39f3-440b-958a-e3c5422f7401",
+    "revision": 3,
+    "is_demo": false,
+    "kind": "paper",
+    "title": "Scalable 3D hybrid integrated photonic computing chiplets",
+    "authors": [
+      "Hang Song",
+      "Chao-Qian Li",
+      "Yun-Long Nie",
+      "Yu-Xuan Fu",
+      "De-Hui Huang",
+      "Yi Xie",
+      "Yu-Lin Yu",
+      "Chao-Yang Zhang",
+      "Chun-Yan Jin",
+      "Yang Shu",
+      "Zhe-Han Li",
+      "Kuan Huang",
+      "Hao Long Tang",
+      "Xian‐Min Jin"
+    ],
+    "doi": "10.1038/s41467-026-79044-0",
+    "venue": "Nature Communications",
+    "venue_info": {
+      "catalog_version": "optical-venues-2026-10-22-v2",
+      "id": "91444c745ca4ec26",
+      "name": "Nature Communications",
+      "original_name": "Nature Communications",
+      "abbr": "Nat. Commun.",
+      "kind": "journal",
+      "match_status": "matched",
+      "aliases": [
+        "Nature Communications",
+        "Nat. Commun."
+      ],
+      "rank_scheme": "cie-electronics-communications-2023",
+      "rank_source": "中国电子学会 2023",
+      "rank_version": "2023",
+      "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
+      "rank_grade": null,
+      "rank_label": "未匹配 CIE 2023",
+      "rank_order": 99,
+      "focus_tier": "P1",
+      "focus_label": "知流 P1 · 前沿重点",
+      "focus_order": 1,
+      "hust_grade": null,
+      "hust_rule_grade": null,
+      "hust_status": "unverified",
+      "hust_label": "院规待核 · 2020",
+      "hust_note": "需补近三年中科院大类分区证据，按最高等级匹配。",
+      "hust_source": "",
+      "hust_page": null,
+      "hust_year": 2020,
+      "hust_order": 99,
+      "exchange_grade": null,
+      "exchange_year": null,
+      "exchange_code": "",
+      "exchange_page": null,
+      "exchange_label": "",
+      "exchange_source": ""
+    },
+    "published_at": "2026-12-30",
+    "topics": [
+      "通信光子器件与集成"
+    ],
+    "summary_zh": "针对单片光子芯片扩展、调制效率和多芯片集成方面的限制，研究人员提出混合可扩展光子芯粒架构（HyPec）。该架构采用薄膜铌酸锂芯粒实现有源调制，采用飞秒激光直写的三维功能芯粒构建光路由网络，通过增加功能芯粒扩展系统。研究人员实验搭建了共封装光子计算系统，实现了可扩展的图求解器，并用于识别结构生物学网络中的关键蛋白质残基。作者指出，该架构还具有用于高密度光互连的潜力。",
+    "title_zh": "薄膜铌酸锂与三维光子芯粒混合集成架构",
+    "missing_evidence": [
+      "仅提供摘要，未核对全文及实验数据。",
+      "摘要未报告芯粒间耦合损耗、调制带宽、通信速率或误码率，也未提供光通信链路验证结果。"
+    ],
+    "facts": [
+      {
+        "locator": "abstract",
+        "source_url": "https://doi.org/10.1038/s41467-026-79044-0",
+        "text": "针对单片光子芯片扩展、调制效率和多芯片集成方面的限制，研究人员提出混合可扩展光子芯粒架构（HyPec）。该架构采用薄膜铌酸锂芯粒实现有源调制，采用飞秒激光直写的三维功能芯粒构建光路由网络，通过增加功能芯粒扩展系统。研究人员实验搭建了共封装光子计算系统，实现了可扩展的图求解器，并用于识别结构生物学网络中的关键蛋白质残基。作者指出，该架构还具有用于高密度光互连的潜力。"
+      }
+    ],
+    "ai_inference": [
+      "将有源调制与三维光路由分开设计，可为跨材料平台的高密度光互连提供架构参考。",
+      "可进一步研究芯粒间耦合损耗、光路串扰及调制带宽对互连扩展能力的影响。"
+    ],
+    "metrics": [],
+    "evidence_status": "abstract+pdf-link",
+    "source_url": "https://doi.org/10.1038/s41467-026-79044-0",
+    "related_ids": [],
+    "relevance_class": "enabling",
+    "reading_level": "B",
+    "news_priority": null,
+    "review_note": "AI 审核通过 · 摘要范围 · 2027-01-01T00:41:02.194553+00:00",
+    "attributes": {
+      "schema": "paperflow.paper-attributes/v1",
+      "id": "54b84918-39f3-440b-958a-e3c5422f7401",
+      "work_key": "doi:10.1038/s41467-026-79044-0",
+      "identifiers": {
+        "doi": "10.1038/s41467-026-79044-0",
+        "arxiv": null,
+        "paper_code": null,
+        "issn": [
+          "2041-1723"
+        ]
+      },
+      "bibliography": {
+        "title": "Scalable 3D hybrid integrated photonic computing chiplets",
+        "type": "journal-article",
+        "venue_id": "91444c745ca4ec26",
+        "venue_name": "Nature Communications",
+        "venue_abbr": "Nat. Commun.",
+        "date": "2026-12-30",
+        "date_precision": "day",
+        "year": 2026,
+        "volume": null,
+        "issue": null,
+        "pages": "20289",
+        "article_number": null,
+        "publisher": null,
+        "language": null,
+        "published_online": null,
+        "published_print": null
+      },
+      "authors": [
+        "Hang Song",
+        "Chao-Qian Li",
+        "Yun-Long Nie",
+        "Yu-Xuan Fu",
+        "De-Hui Huang",
+        "Yi Xie",
+        "Yu-Lin Yu",
+        "Chao-Yang Zhang",
+        "Chun-Yan Jin",
+        "Yang Shu",
+        "Zhe-Han Li",
+        "Kuan Huang",
+        "Hao Long Tang",
+        "Xian‐Min Jin"
+      ],
+      "first_author": "Hang Song",
+      "author_count": 14,
+      "contributors": [],
+      "content": {
+        "author_keywords": [],
+        "source_subjects": [
+          "Neural Networks and Reservoir Computing",
+          "Photonic and Optical Devices",
+          "Semiconductor Lasers and Optical Devices"
+        ],
+        "topic_tags": [
+          "光子集成",
+          "光计算"
+        ],
+        "directions": [
+          "通信光子器件与集成"
+        ],
+        "direction_basis": "source-classification",
+        "tag_basis": "title-session-rule"
+      },
+      "conference": {
+        "session": null,
+        "presentation_type": null
+      },
+      "ratings": {
+        "cie": null,
+        "cie_year": 2023,
+        "hust_reference": null,
+        "hust_confirmed": null,
+        "hust_status": "unverified",
+        "hust_year": 2020,
+        "exchange": null,
+        "exchange_year": null,
+        "focus": "P1"
+      },
+      "reading": {
+        "priority": "B",
+        "relevance": "enabling",
+        "evidence": "abstract+pdf-link"
+      },
+      "access": {
+        "oa_status": "unknown",
+        "licenses": []
+      },
+      "citation_counts": {
+        "references": null,
+        "cited_by": null,
+        "source": null,
+        "observed_at": null
+      },
+      "provenance": {
+        "source_url": "https://doi.org/10.1038/s41467-026-79044-0",
+        "normalizer": "paper-attributes-v1",
+        "metadata_source": null,
+        "metadata_observed_at": null,
+        "missing": [
+          "author_keywords",
+          "open_access"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": 1,
+    "record_id": "26acea12-3dcb-4362-b223-38fc9772a18f",
+    "revision": 3,
+    "is_demo": false,
+    "kind": "paper",
+    "title": "A spectral-spatial interweaver for hyperdimensional photonic computing",
+    "authors": [
+      "Yun-Long Nie",
+      "Hang Song",
+      "De-Hui Huang",
+      "Yi Xie",
+      "Chao-Qian Li",
+      "Yu-Xuan Fu",
+      "Yixuan Chen",
+      "Xiao-Wen Shang",
+      "Feng Lu",
+      "Chao-Yang Zhang",
+      "Yu-Quan Peng",
+      "Chen-Ming Zhao",
+      "Chun-Yan Jin",
+      "Ya-Sen Yu",
+      "Chen-Shuo Xia",
+      "Yu-Lin Yu",
+      "Hai Yan",
+      "Yong-Xing Zhan",
+      "Jian-Peng Dou",
+      "Xiao-Yun Xu",
+      "Hao Long Tang",
+      "Xian‐Min Jin"
+    ],
+    "doi": "10.1038/s41467-026-78734-z",
+    "venue": "Nature Communications",
+    "venue_info": {
+      "catalog_version": "optical-venues-2026-10-22-v2",
+      "id": "91444c745ca4ec26",
+      "name": "Nature Communications",
+      "original_name": "Nature Communications",
+      "abbr": "Nat. Commun.",
+      "kind": "journal",
+      "match_status": "matched",
+      "aliases": [
+        "Nature Communications",
+        "Nat. Commun."
+      ],
+      "rank_scheme": "cie-electronics-communications-2023",
+      "rank_source": "中国电子学会 2023",
+      "rank_version": "2023",
+      "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
+      "rank_grade": null,
+      "rank_label": "未匹配 CIE 2023",
+      "rank_order": 99,
+      "focus_tier": "P1",
+      "focus_label": "知流 P1 · 前沿重点",
+      "focus_order": 1,
+      "hust_grade": null,
+      "hust_rule_grade": null,
+      "hust_status": "unverified",
+      "hust_label": "院规待核 · 2020",
+      "hust_note": "需补近三年中科院大类分区证据，按最高等级匹配。",
+      "hust_source": "",
+      "hust_page": null,
+      "hust_year": 2020,
+      "hust_order": 99,
+      "exchange_grade": null,
+      "exchange_year": null,
+      "exchange_code": "",
+      "exchange_page": null,
+      "exchange_label": "",
+      "exchange_source": ""
+    },
+    "published_at": "2026-12-30",
+    "topics": [
+      "通信光子器件与集成"
+    ],
+    "summary_zh": "针对光计算系统中光学器件体积大、集成扩展困难的问题，研究团队在薄膜铌酸锂（TFLN）平台上研制了HyperON光计算芯片。其无源光谱-空间交织器结合波分复用与空间复制，使每个空间输出端都能获得全部波长。16 × 16交织器在1523.40–1568.85 nm范围内的平均损耗为1.30 dB，输出端口间差异为0.196 dB，波长间差异为0.414 dB。集成波长并行调制器经过大规模光路布线后，系统级带宽仍为53–67 GHz，独立器件带宽超过67 GHz。团队开展了图像卷积、手写数字识别和64模式并行计算实验。芯片峰值吞吐量32.8 TMAC/s（每秒万亿次乘累加运算）为预测值，能效7.04 TMAC/s/W和面积效率0.163 TMAC/s/mm²均为估算值。",
+    "title_zh": "薄膜铌酸锂芯片实现低损耗波长与空间并行分配",
+    "missing_evidence": [
+      "仅有摘要，缺少损耗的参考基准、测试方法及各端口的完整测量数据。",
+      "未提供光通信链路的误码率、传输距离和通道串扰等验证结果。",
+      "缺少峰值吞吐量、能效及面积效率的直接实测证据。"
+    ],
+    "facts": [
+      {
+        "locator": "abstract",
+        "source_url": "https://doi.org/10.1038/s41467-026-78734-z",
+        "text": "针对光计算系统中光学器件体积大、集成扩展困难的问题，研究团队在薄膜铌酸锂（TFLN）平台上研制了HyperON光计算芯片。其无源光谱-空间交织器结合波分复用与空间复制，使每个空间输出端都能获得全部波长。16 × 16交织器在1523.40–1568.85 nm范围内的平均损耗为1.30 dB，输出端口间差异为0.196 dB，波长间差异为0.414 dB。集成波长并行调制器经过大规模光路布线后，系统级带宽仍为53–67 GHz，独立器件带宽超过67 GHz。团队开展了图像卷积、手写数字识别和64模式并行计算实验。芯片峰值吞吐量32.8 TMAC/s（每秒万亿次乘累加运算）为预测值，能效7.04 TMAC/s/W和面积效率0.163 TMAC/s/mm²均为估算值。"
+      }
+    ],
+    "ai_inference": [
+      "低损耗、端口间差异小的多波长分配网络可为波分复用光互连中的共享光源分配提供设计参考。",
+      "大规模布线后的调制器带宽值得关注，可进一步研究其用于高速多波长光发射机时的链路性能。"
+    ],
+    "metrics": [],
+    "evidence_status": "abstract+pdf-link",
+    "source_url": "https://doi.org/10.1038/s41467-026-78734-z",
+    "related_ids": [],
+    "relevance_class": "direct",
+    "reading_level": "B",
+    "news_priority": null,
+    "review_note": "AI 审核通过 · 摘要范围 · 2027-01-01T00:38:49.741694+00:00",
+    "attributes": {
+      "schema": "paperflow.paper-attributes/v1",
+      "id": "26acea12-3dcb-4362-b223-38fc9772a18f",
+      "work_key": "doi:10.1038/s41467-026-78734-z",
+      "identifiers": {
+        "doi": "10.1038/s41467-026-78734-z",
+        "arxiv": null,
+        "paper_code": null,
+        "issn": [
+          "2041-1723"
+        ]
+      },
+      "bibliography": {
+        "title": "A spectral-spatial interweaver for hyperdimensional photonic computing",
+        "type": "journal-article",
+        "venue_id": "91444c745ca4ec26",
+        "venue_name": "Nature Communications",
+        "venue_abbr": "Nat. Commun.",
+        "date": "2026-12-30",
+        "date_precision": "day",
+        "year": 2026,
+        "volume": null,
+        "issue": null,
+        "pages": "20306",
+        "article_number": null,
+        "publisher": null,
+        "language": null,
+        "published_online": null,
+        "published_print": null
+      },
+      "authors": [
+        "Yun-Long Nie",
+        "Hang Song",
+        "De-Hui Huang",
+        "Yi Xie",
+        "Chao-Qian Li",
+        "Yu-Xuan Fu",
+        "Yixuan Chen",
+        "Xiao-Wen Shang",
+        "Feng Lu",
+        "Chao-Yang Zhang",
+        "Yu-Quan Peng",
+        "Chen-Ming Zhao",
+        "Chun-Yan Jin",
+        "Ya-Sen Yu",
+        "Chen-Shuo Xia",
+        "Yu-Lin Yu",
+        "Hai Yan",
+        "Yong-Xing Zhan",
+        "Jian-Peng Dou",
+        "Xiao-Yun Xu",
+        "Hao Long Tang",
+        "Xian‐Min Jin"
+      ],
+      "first_author": "Yun-Long Nie",
+      "author_count": 22,
+      "contributors": [],
+      "content": {
+        "author_keywords": [],
+        "source_subjects": [
+          "Neural Networks and Reservoir Computing",
+          "Photorefractive and Nonlinear Optics",
+          "Photonic and Optical Devices"
+        ],
+        "topic_tags": [
+          "光计算"
+        ],
+        "directions": [
+          "通信光子器件与集成"
+        ],
+        "direction_basis": "source-classification",
+        "tag_basis": "title-session-rule"
+      },
+      "conference": {
+        "session": null,
+        "presentation_type": null
+      },
+      "ratings": {
+        "cie": null,
+        "cie_year": 2023,
+        "hust_reference": null,
+        "hust_confirmed": null,
+        "hust_status": "unverified",
+        "hust_year": 2020,
+        "exchange": null,
+        "exchange_year": null,
+        "focus": "P1"
+      },
+      "reading": {
+        "priority": "B",
+        "relevance": "direct",
+        "evidence": "abstract+pdf-link"
+      },
+      "access": {
+        "oa_status": "unknown",
+        "licenses": []
+      },
+      "citation_counts": {
+        "references": null,
+        "cited_by": null,
+        "source": null,
+        "observed_at": null
+      },
+      "provenance": {
+        "source_url": "https://doi.org/10.1038/s41467-026-78734-z",
+        "normalizer": "paper-attributes-v1",
+        "metadata_source": null,
+        "metadata_observed_at": null,
+        "missing": [
+          "author_keywords",
+          "open_access"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": 1,
+    "record_id": "014c1af3-1530-418c-93c2-2fc1934fb41e",
+    "revision": 4,
+    "is_demo": false,
+    "kind": "preprint",
+    "title": "Tunable dissipative solitons in a parametric oscillator based on atomic four-wave mixing",
+    "authors": [
+      "Sutapa Ghosh",
+      "Brielle E. Anderson",
+      "Gregory Moille",
+      "Zhifan Zhou",
+      "Kevin Jones",
+      "Paul D. Lett"
+    ],
+    "doi": "10.1063/5.0343035",
+    "venue": "arXiv",
+    "venue_info": {
+      "catalog_version": "optical-venues-2026-10-22-v2",
+      "id": "43ef3159143b717e",
+      "name": "arXiv",
+      "original_name": "arXiv",
+      "abbr": "arXiv",
+      "kind": "preprint",
+      "match_status": "platform",
+      "aliases": [
+        "arXiv",
+        "arXiv"
+      ],
+      "rank_scheme": "cie-electronics-communications-2023",
+      "rank_source": "中国电子学会 2023",
+      "rank_version": "2023",
+      "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
+      "rank_grade": null,
+      "rank_label": "不适用期刊等级",
+      "rank_order": 99,
+      "focus_tier": null,
+      "focus_label": "知流关注级未定",
+      "focus_order": 99,
+      "hust_grade": null,
+      "hust_rule_grade": null,
+      "hust_status": "not-applicable",
+      "hust_label": "不适用院规等级",
+      "hust_note": "",
+      "hust_source": "",
+      "hust_page": null,
+      "hust_year": 2020,
+      "hust_order": 99,
+      "exchange_grade": null,
+      "exchange_year": null,
+      "exchange_code": "",
+      "exchange_page": null,
+      "exchange_label": "",
+      "exchange_source": ""
+    },
+    "published_at": "2026-12-30",
+    "topics": [
+      "待分类"
+    ],
+    "summary_zh": "针对传统光纤和微谐振器色散调节范围有限、非线性较弱的问题，研究团队在铷蒸气光学参量振荡器中开展了实验。连续波泵浦通过四波混频产生探测光和共轭光，其中一路经光纤环路反馈。研究人员调节泵浦强度和失谐量，控制介质的色散与三阶非线性，获得亮孤子、暗孤子、孤子晶体等多种状态。孤子无需扫描腔长或脉冲激励即可自发形成。实验测得的输出光强功率谱线宽不随腔长变化，且受仪器限制。作者据此推断孤子具有较高的相位相干性。孤子脉冲持续时间约为100 ns，由四波混频增益带宽决定，可直接探测。",
+    "title_zh": "基于铷蒸气四波混频的可调谐耗散孤子振荡器",
+    "missing_evidence": [
+      "仅提供预印本摘要，尚未核对全文中的实验装置、测量方法和数据。",
+      "仪器限制了线宽测量，摘要未给出本征线宽或独立的相位相干性测量结果。",
+      "未报告通信传输实验、误码率或长期运行稳定性。"
+    ],
+    "facts": [
+      {
+        "locator": "abstract",
+        "source_url": "https://arxiv.org/abs/2612.48668v1",
+        "text": "针对传统光纤和微谐振器色散调节范围有限、非线性较弱的问题，研究团队在铷蒸气光学参量振荡器中开展了实验。连续波泵浦通过四波混频产生探测光和共轭光，其中一路经光纤环路反馈。研究人员调节泵浦强度和失谐量，控制介质的色散与三阶非线性，获得亮孤子、暗孤子、孤子晶体等多种状态。孤子无需扫描腔长或脉冲激励即可自发形成。实验测得的输出光强功率谱线宽不随腔长变化，且受仪器限制。作者据此推断孤子具有较高的相位相干性。孤子脉冲持续时间约为100 ns，由四波混频增益带宽决定，可直接探测。"
+      }
+    ],
+    "ai_inference": [
+      "可探索利用原子介质的色散和非线性调控能力，开发可重构的光通信脉冲源。",
+      "可进一步研究输出光强功率谱线宽与通信光源相干性、定时稳定性之间的关系。"
+    ],
+    "metrics": [],
+    "evidence_status": "abstract+pdf-link",
+    "source_url": "https://arxiv.org/abs/2612.48668v1",
+    "related_ids": [],
+    "relevance_class": "enabling",
+    "reading_level": "B",
+    "news_priority": null,
+    "review_note": "AI 审核通过 · 摘要范围 · 2027-01-01T00:47:36.960369+00:00",
+    "attributes": {
+      "schema": "paperflow.paper-attributes/v1",
+      "id": "014c1af3-1530-418c-93c2-2fc1934fb41e",
+      "work_key": "doi:10.1063/5.0343035",
+      "identifiers": {
+        "doi": "10.1063/5.0343035",
+        "arxiv": "2612.48668",
+        "paper_code": null,
+        "issn": []
+      },
+      "bibliography": {
+        "title": "Tunable dissipative solitons in a parametric oscillator based on atomic four-wave mixing",
+        "type": "preprint",
+        "venue_id": "43ef3159143b717e",
+        "venue_name": "arXiv",
+        "venue_abbr": "arXiv",
+        "date": "2026-12-30",
+        "date_precision": "day",
+        "year": 2026,
+        "volume": null,
+        "issue": null,
+        "pages": null,
+        "article_number": null,
+        "publisher": null,
+        "language": null,
+        "published_online": null,
+        "published_print": null
+      },
+      "authors": [
+        "Sutapa Ghosh",
+        "Brielle E. Anderson",
+        "Gregory Moille",
+        "Zhifan Zhou",
+        "Kevin Jones",
+        "Paul D. Lett"
+      ],
+      "first_author": "Sutapa Ghosh",
+      "author_count": 6,
+      "contributors": [],
+      "content": {
+        "author_keywords": [],
+        "source_subjects": [
+          "physics.atom-ph"
+        ],
+        "topic_tags": [],
+        "directions": [
+          "待分类"
+        ],
+        "direction_basis": "unclassified",
+        "tag_basis": "title-session-rule"
+      },
+      "conference": {
+        "session": null,
+        "presentation_type": null
+      },
+      "ratings": {
+        "cie": null,
+        "cie_year": 2023,
+        "hust_reference": null,
+        "hust_confirmed": null,
+        "hust_status": "not-applicable",
+        "hust_year": 2020,
+        "exchange": null,
+        "exchange_year": null,
+        "focus": null
+      },
+      "reading": {
+        "priority": "B",
+        "relevance": "enabling",
+        "evidence": "abstract+pdf-link"
+      },
+      "access": {
+        "oa_status": "unknown",
+        "licenses": []
+      },
+      "citation_counts": {
+        "references": null,
+        "cited_by": null,
+        "source": null,
+        "observed_at": null
+      },
+      "provenance": {
+        "source_url": "https://arxiv.org/abs/2612.48668v1",
         "normalizer": "paper-attributes-v1",
         "metadata_source": null,
         "metadata_observed_at": null,
@@ -5126,186 +6054,6 @@
   },
   {
     "schema_version": 1,
-    "record_id": "e3e4e751-aefc-4a7f-b82c-d6c96c1e97d4",
-    "revision": 2,
-    "is_demo": false,
-    "kind": "paper",
-    "title": "Atmospheric turbulence simulation model in free-space optical communication based on hybrid refractive-index screens and the Monte Carlo method",
-    "authors": [
-      "Yang Wang",
-      "Yuhan Wang",
-      "Lingbao Kong",
-      "Shixiang Wang"
-    ],
-    "doi": "10.1364/josaa.618980",
-    "venue": "Journal of the Optical Society of America A",
-    "venue_info": {
-      "catalog_version": "optical-venues-2026-10-22-v2",
-      "id": "784555055812d7e2",
-      "name": "Journal of the Optical Society of America A",
-      "original_name": "Journal of the Optical Society of America A",
-      "abbr": "Journal of the Optical Society of America A",
-      "kind": "journal",
-      "match_status": "unmatched",
-      "aliases": [
-        "Journal of the Optical Society of America A",
-        "Journal of the Optical Society of America A"
-      ],
-      "rank_scheme": "cie-electronics-communications-2023",
-      "rank_source": "中国电子学会 2023",
-      "rank_version": "2023",
-      "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
-      "rank_grade": null,
-      "rank_label": "未匹配 CIE 2023",
-      "rank_order": 99,
-      "focus_tier": null,
-      "focus_label": "知流关注级未定",
-      "focus_order": 99,
-      "hust_grade": null,
-      "hust_rule_grade": null,
-      "hust_status": "unverified",
-      "hust_label": "院规待核 · 2020",
-      "hust_note": "需补近三年中科院大类分区证据，按最高等级匹配。",
-      "hust_source": "",
-      "hust_page": null,
-      "hust_year": 2020,
-      "hust_order": 99,
-      "exchange_grade": null,
-      "exchange_year": null,
-      "exchange_code": "",
-      "exchange_page": null,
-      "exchange_label": "",
-      "exchange_source": ""
-    },
-    "published_at": "2026-12-22",
-    "topics": [
-      "自由空间、可见光与空间光通信"
-    ],
-    "summary_zh": "自由空间光通信同时受到大气湍流和气溶胶消光的影响。现有模型通常将两者分阶段处理。作者提出事件驱动的蒙特卡洛仿真框架，沿每条光子轨迹按实际发生顺序模拟吸收、气溶胶散射和湍流折射。模型利用米氏散射理论描述气溶胶特性，结合功率谱反演和泽尼克多项式展开构建混合折射率屏。数值仿真表明，当各传播层的扰动较弱时，接收光强的概率密度分布与对数正态参考分布相符。随着光子穿过的折射率屏增多、积分相干长度减小，光强分布逐渐偏离该参考分布。",
-    "title_zh": "基于混合折射率屏与蒙特卡洛方法的自由空间光通信大气湍流仿真",
-    "missing_evidence": [
-      "仅有摘要，未提供完整仿真参数、模型适用范围及分布偏差的定量结果。",
-      "摘要未报告实测大气光链路验证，也未给出相对于现有模型的精度提升。"
-    ],
-    "facts": [
-      {
-        "locator": "abstract",
-        "source_url": "https://doi.org/10.1364/josaa.618980",
-        "text": "自由空间光通信同时受到大气湍流和气溶胶消光的影响。现有模型通常将两者分阶段处理。作者提出事件驱动的蒙特卡洛仿真框架，沿每条光子轨迹按实际发生顺序模拟吸收、气溶胶散射和湍流折射。模型利用米氏散射理论描述气溶胶特性，结合功率谱反演和泽尼克多项式展开构建混合折射率屏。数值仿真表明，当各传播层的扰动较弱时，接收光强的概率密度分布与对数正态参考分布相符。随着光子穿过的折射率屏增多、积分相干长度减小，光强分布逐渐偏离该参考分布。"
-      }
-    ],
-    "ai_inference": [
-      "可研究湍流与气溶胶共同作用时，对数正态分布模型的适用范围。",
-      "可将该模型与分阶段仿真方法进行对比，评估传播事件顺序对光链路性能预测的影响。"
-    ],
-    "metrics": [],
-    "evidence_status": "abstract-only",
-    "source_url": "https://doi.org/10.1364/josaa.618980",
-    "related_ids": [],
-    "relevance_class": "direct",
-    "reading_level": "B",
-    "news_priority": null,
-    "review_note": "AI 审核通过 · 摘要范围 · 2026-12-27T00:56:20.911590+00:00",
-    "attributes": {
-      "schema": "paperflow.paper-attributes/v1",
-      "id": "e3e4e751-aefc-4a7f-b82c-d6c96c1e97d4",
-      "work_key": "doi:10.1364/josaa.618980",
-      "identifiers": {
-        "doi": "10.1364/josaa.618980",
-        "arxiv": null,
-        "paper_code": null,
-        "issn": [
-          "1084-7529",
-          "1520-8532"
-        ]
-      },
-      "bibliography": {
-        "title": "Atmospheric turbulence simulation model in free-space optical communication based on hybrid refractive-index screens and the Monte Carlo method",
-        "type": "journal-article",
-        "venue_id": "784555055812d7e2",
-        "venue_name": "Journal of the Optical Society of America A",
-        "venue_abbr": "Journal of the Optical Society of America A",
-        "date": "2026-12-22",
-        "date_precision": "day",
-        "year": 2026,
-        "volume": "44",
-        "issue": "1",
-        "pages": "154",
-        "article_number": null,
-        "publisher": "Optica Publishing Group",
-        "language": null,
-        "published_online": null,
-        "published_print": null
-      },
-      "authors": [
-        "Yang Wang",
-        "Yuhan Wang",
-        "Lingbao Kong",
-        "Shixiang Wang"
-      ],
-      "first_author": "Yang Wang",
-      "author_count": 4,
-      "contributors": [],
-      "content": {
-        "author_keywords": [],
-        "source_subjects": [
-          "Optical Wireless Communication Technologies",
-          "Adaptive optics and wavefront sensing",
-          "Random lasers and scattering media"
-        ],
-        "topic_tags": [
-          "自由空间光通信"
-        ],
-        "directions": [
-          "自由空间、可见光与空间光通信"
-        ],
-        "direction_basis": "source-classification",
-        "tag_basis": "title-session-rule"
-      },
-      "conference": {
-        "session": null,
-        "presentation_type": null
-      },
-      "ratings": {
-        "cie": null,
-        "cie_year": 2023,
-        "hust_reference": null,
-        "hust_confirmed": null,
-        "hust_status": "unverified",
-        "hust_year": 2020,
-        "exchange": null,
-        "exchange_year": null,
-        "focus": null
-      },
-      "reading": {
-        "priority": "B",
-        "relevance": "direct",
-        "evidence": "abstract-only"
-      },
-      "access": {
-        "oa_status": "unknown",
-        "licenses": []
-      },
-      "citation_counts": {
-        "references": null,
-        "cited_by": null,
-        "source": null,
-        "observed_at": null
-      },
-      "provenance": {
-        "source_url": "https://doi.org/10.1364/josaa.618980",
-        "normalizer": "paper-attributes-v1",
-        "metadata_source": null,
-        "metadata_observed_at": null,
-        "missing": [
-          "author_keywords",
-          "open_access"
-        ]
-      }
-    }
-  },
-  {
-    "schema_version": 1,
     "record_id": "d0e85ddd-50e8-403a-ba20-a0b5d4cf44f2",
     "revision": 2,
     "is_demo": false,
@@ -6253,6 +7001,176 @@
   },
   {
     "schema_version": 1,
+    "record_id": "b752a365-374d-4290-ad73-8163582a6930",
+    "revision": 6,
+    "is_demo": false,
+    "kind": "preprint",
+    "title": "Sub-Harmonic Electro-Optic Driving and Multi-Harmonic Vernier Cavities for 150 GHz Photonic Interferometry (Numerical Study)",
+    "authors": [
+      "Robert Kadlec"
+    ],
+    "doi": "10.5281/zenodo.25480249",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_info": {
+      "catalog_version": "optical-venues-2026-10-22-v2",
+      "id": "eab1cd9801e50ca2",
+      "name": "Zenodo (CERN European Organization for Nuclear Research)",
+      "original_name": "Zenodo (CERN European Organization for Nuclear Research)",
+      "abbr": "Zenodo (CERN European Organization for Nuclear Research)",
+      "kind": "preprint",
+      "match_status": "platform",
+      "aliases": [
+        "Zenodo (CERN European Organization for Nuclear Research)",
+        "Zenodo (CERN European Organization for Nuclear Research)"
+      ],
+      "rank_scheme": "cie-electronics-communications-2023",
+      "rank_source": "中国电子学会 2023",
+      "rank_version": "2023",
+      "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
+      "rank_grade": null,
+      "rank_label": "不适用期刊等级",
+      "rank_order": 99,
+      "focus_tier": null,
+      "focus_label": "知流关注级未定",
+      "focus_order": 99,
+      "hust_grade": null,
+      "hust_rule_grade": null,
+      "hust_status": "not-applicable",
+      "hust_label": "不适用院规等级",
+      "hust_note": "",
+      "hust_source": "",
+      "hust_page": null,
+      "hust_year": 2020,
+      "hust_order": 99,
+      "exchange_grade": null,
+      "exchange_year": null,
+      "exchange_code": "",
+      "exchange_page": null,
+      "exchange_label": "",
+      "exchange_source": ""
+    },
+    "published_at": "2026-12-21",
+    "topics": [
+      "通信光子器件与集成"
+    ],
+    "summary_zh": "这篇数值研究探讨如何在电光调制器带宽受限时实现150 GHz光子干涉。作者采用薄膜铌酸锂（TFLN）光子器件的传输矩阵模型，用50 GHz连续射频信号驱动电光调制器，产生150 GHz三阶边带。仿真显示，最优调制条件下，正负三阶边带合计效率为37.74%，在40 GHz带宽的调制器模型中为33.66%。作者还模拟了三个不同长度的法布里–珀罗腔级联。在激光相干时间为500 ps、传播损耗为0.05 dB/cm的条件下，无歧义相位范围达到1080°，但相干时间降至20 ps及以下时出现明显性能衰退。另一个16阵元光学相控阵仿真中，面对两个空间干扰源，信号与干扰加噪声功率比（SINR）达到22.02 dB。以上结果均来自数值模拟。",
+    "title_zh": "薄膜铌酸锂150 GHz光子干涉的次谐波驱动与游标腔仿真",
+    "missing_evidence": [
+      "仅提供摘要和PDF链接，未核查全文中的模型假设、参数选择及数值验证过程。",
+      "缺少实际器件测试及通信链路误码率等实验结果。",
+      "摘要仅报告16个光学相控阵阵元，未交代发射和接收射频链数量、光通道数量及独立空间流数量，无法认定为多输入多输出（MIMO）或16发16收系统。"
+    ],
+    "facts": [
+      {
+        "locator": "abstract",
+        "source_url": "https://doi.org/10.5281/zenodo.25480249",
+        "text": "这篇数值研究探讨如何在电光调制器带宽受限时实现150 GHz光子干涉。作者采用薄膜铌酸锂（TFLN）光子器件的传输矩阵模型，用50 GHz连续射频信号驱动电光调制器，产生150 GHz三阶边带。仿真显示，最优调制条件下，正负三阶边带合计效率为37.74%，在40 GHz带宽的调制器模型中为33.66%。作者还模拟了三个不同长度的法布里–珀罗腔级联。在激光相干时间为500 ps、传播损耗为0.05 dB/cm的条件下，无歧义相位范围达到1080°，但相干时间降至20 ps及以下时出现明显性能衰退。另一个16阵元光学相控阵仿真中，面对两个空间干扰源，信号与干扰加噪声功率比（SINR）达到22.02 dB。以上结果均来自数值模拟。"
+      }
+    ],
+    "ai_inference": [
+      "次谐波驱动可作为研究带宽受限条件下高频光边带生成的候选方案，值得进一步验证其在光载无线通信链路中的适用性。",
+      "级联游标腔的相干时间限制提示，设计宽范围光子干涉系统时需要同时考虑激光相干性与最长腔的传播延迟。"
+    ],
+    "metrics": [],
+    "evidence_status": "abstract+pdf-link",
+    "source_url": "https://doi.org/10.5281/zenodo.25480249",
+    "related_ids": [],
+    "relevance_class": "enabling",
+    "reading_level": "C",
+    "news_priority": null,
+    "review_note": "AI 审核通过 · 摘要范围 · 2027-01-01T00:27:43.474697+00:00",
+    "attributes": {
+      "schema": "paperflow.paper-attributes/v1",
+      "id": "b752a365-374d-4290-ad73-8163582a6930",
+      "work_key": "doi:10.5281/zenodo.25480249",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25480249",
+        "arxiv": null,
+        "paper_code": null,
+        "issn": []
+      },
+      "bibliography": {
+        "title": "Sub-Harmonic Electro-Optic Driving and Multi-Harmonic Vernier Cavities for 150 GHz Photonic Interferometry (Numerical Study)",
+        "type": "preprint",
+        "venue_id": "eab1cd9801e50ca2",
+        "venue_name": "Zenodo (CERN European Organization for Nuclear Research)",
+        "venue_abbr": "Zenodo (CERN European Organization for Nuclear Research)",
+        "date": "2026-12-21",
+        "date_precision": "day",
+        "year": 2026,
+        "volume": null,
+        "issue": null,
+        "pages": null,
+        "article_number": null,
+        "publisher": null,
+        "language": null,
+        "published_online": null,
+        "published_print": null
+      },
+      "authors": [
+        "Robert Kadlec"
+      ],
+      "first_author": "Robert Kadlec",
+      "author_count": 1,
+      "contributors": [],
+      "content": {
+        "author_keywords": [],
+        "source_subjects": [
+          "Quantum Information and Cryptography",
+          "Photorefractive and Nonlinear Optics",
+          "Advanced Photonic Communication Systems"
+        ],
+        "topic_tags": [],
+        "directions": [
+          "通信光子器件与集成"
+        ],
+        "direction_basis": "source-classification",
+        "tag_basis": "title-session-rule"
+      },
+      "conference": {
+        "session": null,
+        "presentation_type": null
+      },
+      "ratings": {
+        "cie": null,
+        "cie_year": 2023,
+        "hust_reference": null,
+        "hust_confirmed": null,
+        "hust_status": "not-applicable",
+        "hust_year": 2020,
+        "exchange": null,
+        "exchange_year": null,
+        "focus": null
+      },
+      "reading": {
+        "priority": "C",
+        "relevance": "enabling",
+        "evidence": "abstract+pdf-link"
+      },
+      "access": {
+        "oa_status": "unknown",
+        "licenses": []
+      },
+      "citation_counts": {
+        "references": null,
+        "cited_by": null,
+        "source": null,
+        "observed_at": null
+      },
+      "provenance": {
+        "source_url": "https://doi.org/10.5281/zenodo.25480249",
+        "normalizer": "paper-attributes-v1",
+        "metadata_source": null,
+        "metadata_observed_at": null,
+        "missing": [
+          "author_keywords",
+          "open_access"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": 1,
     "record_id": "51cdea26-88c8-49ee-82e5-cac45133bded",
     "revision": 2,
     "is_demo": false,
@@ -7020,279 +7938,6 @@
         "normalizer": "paper-attributes-v1",
         "metadata_source": "https://api.crossref.org/works/10.1364/ol.618912",
         "metadata_observed_at": "2026-12-22T00:23:11.758674+00:00",
-        "missing": [
-          "author_keywords",
-          "open_access"
-        ]
-      }
-    }
-  },
-  {
-    "schema_version": 1,
-    "record_id": "1650ac6d-92ee-42b6-8f4c-d6c8785a765e",
-    "revision": 2,
-    "is_demo": false,
-    "kind": "paper",
-    "title": "Bilayer Graphene Terahertz Detector for Single‐Device Reconfigurable Optoelectronic Logic and Full‐Adder Computing",
-    "authors": [
-      "Zijie Dai",
-      "Qi Wang",
-      "Xuanqi Zhong",
-      "Ying Liang",
-      "Jingjing Zhang",
-      "Haiting Zhang",
-      "Yunxia Ye",
-      "Xiaoxian Song",
-      "Wei Zhou",
-      "Zhiming Huang"
-    ],
-    "doi": "10.1002/lpor.72386",
-    "venue": "Laser & Photonics Reviews",
-    "venue_info": {
-      "catalog_version": "optical-venues-2026-10-22-v2",
-      "id": "4d348a50e2c95ba5",
-      "name": "Laser & Photonics Reviews",
-      "original_name": "Laser & Photonics Reviews",
-      "abbr": "LPR",
-      "kind": "journal",
-      "match_status": "matched",
-      "aliases": [
-        "Laser & Photonics Reviews",
-        "LPR",
-        "Laser & Photonics Review",
-        "Laser Photonics Rev."
-      ],
-      "rank_scheme": "cie-electronics-communications-2023",
-      "rank_source": "中国电子学会 2023",
-      "rank_version": "2023",
-      "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
-      "rank_grade": null,
-      "rank_label": "未匹配 CIE 2023",
-      "rank_order": 99,
-      "focus_tier": "P1",
-      "focus_label": "知流 P1 · 前沿重点",
-      "focus_order": 1,
-      "hust_grade": null,
-      "hust_rule_grade": null,
-      "hust_status": "unverified",
-      "hust_label": "院规待核 · 2020",
-      "hust_note": "需补近三年中科院大类分区证据，按最高等级匹配。",
-      "hust_source": "",
-      "hust_page": null,
-      "hust_year": 2020,
-      "hust_order": 99,
-      "exchange_grade": null,
-      "exchange_year": null,
-      "exchange_code": "",
-      "exchange_page": null,
-      "exchange_label": "",
-      "exchange_source": ""
-    },
-    "published_at": "2026-12-21",
-    "topics": [
-      "微波与太赫兹光子学"
-    ],
-    "summary_zh": "研究人员利用双层石墨烯和蝴蝶结天线构建太赫兹（THz）探测器。器件对0.1 THz辐射、405 nm光照和源漏偏置电压具有不同的响应。作者报告，单个器件可实现与、或、与非、或非和非五种逻辑运算，并可在电控和光控模式之间动态切换。研究还利用或逻辑解码实现太赫兹信号的掩蔽与恢复，并将偏置电压作为第三个输入，在同一器件上实现全加器。",
-    "title_zh": "双层石墨烯太赫兹探测器实现可重构光电逻辑与全加器",
-    "missing_evidence": [
-      "仅有摘要，缺少器件实验配置、原始测量数据及逻辑运算验证细节。",
-      "未报告探测带宽、响应时间、功耗、通信速率和误码率。",
-      "未验证通信波段光信号的适用性，也未展示完整光通信链路。"
-    ],
-    "facts": [
-      {
-        "locator": "abstract",
-        "source_url": "https://doi.org/10.1002/lpor.72386",
-        "text": "研究人员利用双层石墨烯和蝴蝶结天线构建太赫兹（THz）探测器。器件对0.1 THz辐射、405 nm光照和源漏偏置电压具有不同的响应。作者报告，单个器件可实现与、或、与非、或非和非五种逻辑运算，并可在电控和光控模式之间动态切换。研究还利用或逻辑解码实现太赫兹信号的掩蔽与恢复，并将偏置电压作为第三个输入，在同一器件上实现全加器。"
-      }
-    ],
-    "ai_inference": [
-      "这种将探测与逻辑运算集成在单个器件中的思路，可供光控太赫兹接收前端和光电融合信号处理研究参考。",
-      "可进一步考察器件在通信波段光照下的响应，以及逻辑切换速度和误码性能。"
-    ],
-    "metrics": [],
-    "evidence_status": "abstract-only",
-    "source_url": "https://doi.org/10.1002/lpor.72386",
-    "related_ids": [],
-    "relevance_class": "enabling",
-    "reading_level": "D",
-    "news_priority": null,
-    "review_note": "AI 审核通过 · 摘要范围 · 2026-12-29T00:50:57.726067+00:00",
-    "attributes": {
-      "schema": "paperflow.paper-attributes/v1",
-      "id": "1650ac6d-92ee-42b6-8f4c-d6c8785a765e",
-      "work_key": "doi:10.1002/lpor.72386",
-      "identifiers": {
-        "doi": "10.1002/lpor.72386",
-        "arxiv": null,
-        "paper_code": null,
-        "issn": [
-          "1863-8880",
-          "1863-8899"
-        ]
-      },
-      "bibliography": {
-        "title": "Bilayer Graphene Terahertz Detector for Single‐Device Reconfigurable Optoelectronic Logic and Full‐Adder Computing",
-        "type": "journal-article",
-        "venue_id": "4d348a50e2c95ba5",
-        "venue_name": "Laser & Photonics Reviews",
-        "venue_abbr": "LPR",
-        "date": "2026-12-21",
-        "date_precision": "day",
-        "year": 2026,
-        "volume": null,
-        "issue": null,
-        "pages": null,
-        "article_number": "e72386",
-        "publisher": "Wiley",
-        "language": "en",
-        "published_online": "2026-12-21",
-        "published_print": null
-      },
-      "authors": [
-        "Zijie Dai",
-        "Qi Wang",
-        "Xuanqi Zhong",
-        "Ying Liang",
-        "Jingjing Zhang",
-        "Haiting Zhang",
-        "Yunxia Ye",
-        "Xiaoxian Song",
-        "Wei Zhou",
-        "Zhiming Huang"
-      ],
-      "first_author": "Zijie Dai",
-      "author_count": 10,
-      "contributors": [
-        {
-          "name": "Zijie Dai",
-          "orcid": "https://orcid.org/0009-0002-3528-099X",
-          "affiliations": [
-            "School of Mechanical Engineering Jiangsu University Zhenjiang P. R. China"
-          ]
-        },
-        {
-          "name": "Qi Wang",
-          "orcid": null,
-          "affiliations": [
-            "School of Mechanical Engineering Jiangsu University Zhenjiang P. R. China"
-          ]
-        },
-        {
-          "name": "Xuanqi Zhong",
-          "orcid": null,
-          "affiliations": [
-            "School of Mechanical Engineering Jiangsu University Zhenjiang P. R. China"
-          ]
-        },
-        {
-          "name": "Ying Liang",
-          "orcid": null,
-          "affiliations": [
-            "School of Mechanical Engineering Jiangsu University Zhenjiang P. R. China"
-          ]
-        },
-        {
-          "name": "Jingjing Zhang",
-          "orcid": "https://orcid.org/0009-0005-7823-8427",
-          "affiliations": [
-            "School of Mechanical Engineering Jiangsu University Zhenjiang P. R. China"
-          ]
-        },
-        {
-          "name": "Haiting Zhang",
-          "orcid": "https://orcid.org/0000-0002-0174-8315",
-          "affiliations": [
-            "School of Mechanical Engineering Jiangsu University Zhenjiang P. R. China"
-          ]
-        },
-        {
-          "name": "Yunxia Ye",
-          "orcid": null,
-          "affiliations": [
-            "School of Mechanical Engineering Jiangsu University Zhenjiang P. R. China"
-          ]
-        },
-        {
-          "name": "Xiaoxian Song",
-          "orcid": "https://orcid.org/0000-0002-1341-1656",
-          "affiliations": [
-            "School of Mechanical Engineering Jiangsu University Zhenjiang P. R. China"
-          ]
-        },
-        {
-          "name": "Wei Zhou",
-          "orcid": null,
-          "affiliations": [
-            "State Key Laboratory of Infrared Physics Shanghai Institute of Technical Physics Chinese Academy of Sciences Shanghai P. R. China"
-          ]
-        },
-        {
-          "name": "Zhiming Huang",
-          "orcid": "https://orcid.org/0000-0001-7509-7677",
-          "affiliations": [
-            "State Key Laboratory of Infrared Physics Shanghai Institute of Technical Physics Chinese Academy of Sciences Shanghai P. R. China"
-          ]
-        }
-      ],
-      "content": {
-        "author_keywords": [],
-        "source_subjects": [],
-        "topic_tags": [
-          "太赫兹"
-        ],
-        "directions": [
-          "微波与太赫兹光子学"
-        ],
-        "direction_basis": "source-classification",
-        "tag_basis": "title-session-rule"
-      },
-      "conference": {
-        "session": null,
-        "presentation_type": null
-      },
-      "ratings": {
-        "cie": null,
-        "cie_year": 2023,
-        "hust_reference": null,
-        "hust_confirmed": null,
-        "hust_status": "unverified",
-        "hust_year": 2020,
-        "exchange": null,
-        "exchange_year": null,
-        "focus": "P1"
-      },
-      "reading": {
-        "priority": "D",
-        "relevance": "enabling",
-        "evidence": "abstract-only"
-      },
-      "access": {
-        "oa_status": "unknown",
-        "licenses": [
-          {
-            "start": "2026-12-21",
-            "url": "http://onlinelibrary.wiley.com/termsAndConditions#vor",
-            "version": "vor"
-          },
-          {
-            "start": "2026-12-21",
-            "url": "http://doi.wiley.com/10.1002/tdm_license_1.1",
-            "version": "tdm"
-          }
-        ]
-      },
-      "citation_counts": {
-        "references": 32,
-        "cited_by": 0,
-        "source": "Crossref",
-        "observed_at": "2026-12-25T00:30:00.123780+00:00"
-      },
-      "provenance": {
-        "source_url": "https://doi.org/10.1002/lpor.72386",
-        "normalizer": "paper-attributes-v1",
-        "metadata_source": "https://api.crossref.org/works/10.1002/lpor.72386",
-        "metadata_observed_at": "2026-12-25T00:30:00.123780+00:00",
         "missing": [
           "author_keywords",
           "open_access"
@@ -18623,6 +19268,287 @@
         "normalizer": "paper-attributes-v1",
         "metadata_source": "https://api.crossref.org/works/10.1002/adom.72148",
         "metadata_observed_at": "2026-12-09T00:19:37.084188+00:00",
+        "missing": [
+          "author_keywords",
+          "open_access"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": 1,
+    "record_id": "705abea3-a8e2-45f2-9481-c07befe3d149",
+    "revision": 2,
+    "is_demo": false,
+    "kind": "paper",
+    "title": "Low-crosstalk resonant-cavity structured micro-LED arrays for multi-core fiber-coupled optical interconnects",
+    "authors": [
+      "Xiaolong Liu",
+      "Teng Zhan",
+      "Jin Lin",
+      "Ruoxing Wang",
+      "Yiyun Zhang",
+      "Hua Yang",
+      "Zhengkai Jia",
+      "Jiahui Hu",
+      "Junxi Wang",
+      "Jinmin Li",
+      "Xiaoyan Yi"
+    ],
+    "doi": "10.1063/5.0361408",
+    "venue": "Applied Physics Letters",
+    "venue_info": {
+      "catalog_version": "optical-venues-2026-10-22-v2",
+      "id": "b2ec04237afa0fba",
+      "name": "Applied Physics Letters",
+      "original_name": "Applied Physics Letters",
+      "abbr": "Appl. Phys. Lett.",
+      "kind": "journal",
+      "match_status": "matched",
+      "aliases": [
+        "Applied Physics Letters",
+        "Appl. Phys. Lett.",
+        "APL"
+      ],
+      "rank_scheme": "cie-electronics-communications-2023",
+      "rank_source": "中国电子学会 2023",
+      "rank_version": "2023",
+      "rank_source_url": "https://www.cie.org.cn/list_42/11930.html",
+      "rank_grade": "T2",
+      "rank_label": "CIE T2 · 2023",
+      "rank_order": 2,
+      "focus_tier": "P3",
+      "focus_label": "知流 P3 · 扩展关注",
+      "focus_order": 3,
+      "hust_grade": null,
+      "hust_rule_grade": null,
+      "hust_status": "unverified",
+      "hust_label": "院规待核 · 2020",
+      "hust_note": "需补近三年中科院大类分区证据，按最高等级匹配。",
+      "hust_source": "",
+      "hust_page": null,
+      "hust_year": 2020,
+      "hust_order": 99,
+      "exchange_grade": null,
+      "exchange_year": null,
+      "exchange_code": "",
+      "exchange_page": null,
+      "exchange_label": "",
+      "exchange_source": ""
+    },
+    "published_at": "2026-12-07",
+    "topics": [
+      "光纤与传输介质"
+    ],
+    "summary_zh": "传统发光二极管（LED）的出光发散角较大，容易造成相邻光通道串扰。研究人员将7通道微型谐振腔LED阵列与7芯光纤束耦合。每个发光单元的发光区直径为50 μm，采用上下分布式布拉格反射镜（DBR）构成双法布里–珀罗谐振腔，以增强轴向出光并抑制偏轴发光。在30–50 A/cm²的电流密度下，远场发散角从超过135°缩小至低于110°。光场仿真和光纤耦合测量表明，双DBR结构可延迟串扰出现。实验测得，点亮中心通道时，其余六个通道的光功率串扰为−12.29至−22.82 dB。点亮边缘通道时，串扰为−21.02至−33.53 dB。作者报告，两种情况下的串扰表现均优于传统参考器件。",
+    "title_zh": "双谐振腔微型LED阵列降低多芯光纤互连串扰",
+    "missing_evidence": [
+      "仅有摘要，无法核对串扰测量装置、计算方法及传统参考器件的具体数据。",
+      "摘要称最小无串扰间距从38.38 μm增至67.76 μm，但未明确间距的几何定义及串扰判定阈值，不能据此认定阵元间距可以缩小。",
+      "未提供耦合效率的定量改善幅度，也未报告数据传输速率、误码率或多通道同时传输结果。"
+    ],
+    "facts": [
+      {
+        "locator": "abstract",
+        "source_url": "https://doi.org/10.1063/5.0361408",
+        "text": "传统发光二极管（LED）的出光发散角较大，容易造成相邻光通道串扰。研究人员将7通道微型谐振腔LED阵列与7芯光纤束耦合。每个发光单元的发光区直径为50 μm，采用上下分布式布拉格反射镜（DBR）构成双法布里–珀罗谐振腔，以增强轴向出光并抑制偏轴发光。在30–50 A/cm²的电流密度下，远场发散角从超过135°缩小至低于110°。光场仿真和光纤耦合测量表明，双DBR结构可延迟串扰出现。实验测得，点亮中心通道时，其余六个通道的光功率串扰为−12.29至−22.82 dB。点亮边缘通道时，串扰为−21.02至−33.53 dB。作者报告，两种情况下的串扰表现均优于传统参考器件。"
+      }
+    ],
+    "ai_inference": [
+      "可将谐振腔参数与光纤耦合几何条件联合优化，进一步研究发散角和通道串扰的关系。",
+      "中心通道与边缘通道的串扰差异提示，阵列设计和测试应分别评估不同位置的通道。"
+    ],
+    "metrics": [],
+    "evidence_status": "abstract-only",
+    "source_url": "https://doi.org/10.1063/5.0361408",
+    "related_ids": [],
+    "relevance_class": "direct",
+    "reading_level": "B",
+    "news_priority": null,
+    "review_note": "AI 审核通过 · 摘要范围 · 2027-01-01T00:32:11.504523+00:00",
+    "attributes": {
+      "schema": "paperflow.paper-attributes/v1",
+      "id": "705abea3-a8e2-45f2-9481-c07befe3d149",
+      "work_key": "doi:10.1063/5.0361408",
+      "identifiers": {
+        "doi": "10.1063/5.0361408",
+        "arxiv": null,
+        "paper_code": null,
+        "issn": [
+          "0003-6951",
+          "1077-3118"
+        ]
+      },
+      "bibliography": {
+        "title": "Low-crosstalk resonant-cavity structured micro-LED arrays for multi-core fiber-coupled optical interconnects",
+        "type": "journal-article",
+        "venue_id": "b2ec04237afa0fba",
+        "venue_name": "Applied Physics Letters",
+        "venue_abbr": "Appl. Phys. Lett.",
+        "date": "2026-12-07",
+        "date_precision": "day",
+        "year": 2026,
+        "volume": "129",
+        "issue": "23",
+        "pages": null,
+        "article_number": "233306",
+        "publisher": "AIP Publishing",
+        "language": "en",
+        "published_online": "2026-12-09",
+        "published_print": "2026-12-07"
+      },
+      "authors": [
+        "Xiaolong Liu",
+        "Teng Zhan",
+        "Jin Lin",
+        "Ruoxing Wang",
+        "Yiyun Zhang",
+        "Hua Yang",
+        "Zhengkai Jia",
+        "Jiahui Hu",
+        "Junxi Wang",
+        "Jinmin Li",
+        "Xiaoyan Yi"
+      ],
+      "first_author": "Xiaolong Liu",
+      "author_count": 11,
+      "contributors": [
+        {
+          "name": "Xiaolong Liu",
+          "orcid": "https://orcid.org/0009-0004-7335-3162",
+          "affiliations": [
+            "Research & Development Center for Wide Bandgap Semiconductors, Institute of Semiconductors, Chinese Academy of Sciences 1 , Beijing 100083,",
+            "College of Materials Science and Opto-Electronic Technology, University of Chinese Academy of Sciences 2 , Beijing 100049,"
+          ]
+        },
+        {
+          "name": "Teng Zhan",
+          "orcid": "https://orcid.org/0000-0003-2644-7727",
+          "affiliations": [
+            "Research & Development Center for Wide Bandgap Semiconductors, Institute of Semiconductors, Chinese Academy of Sciences 1 , Beijing 100083,",
+            "College of Materials Science and Opto-Electronic Technology, University of Chinese Academy of Sciences 2 , Beijing 100049,"
+          ]
+        },
+        {
+          "name": "Jin Lin",
+          "orcid": "https://orcid.org/0009-0007-4592-4134",
+          "affiliations": [
+            "Research & Development Center for Wide Bandgap Semiconductors, Institute of Semiconductors, Chinese Academy of Sciences 1 , Beijing 100083,",
+            "College of Materials Science and Opto-Electronic Technology, University of Chinese Academy of Sciences 2 , Beijing 100049,"
+          ]
+        },
+        {
+          "name": "Ruoxing Wang",
+          "orcid": null,
+          "affiliations": [
+            "Research & Development Center for Wide Bandgap Semiconductors, Institute of Semiconductors, Chinese Academy of Sciences 1 , Beijing 100083,",
+            "College of Materials Science and Opto-Electronic Technology, University of Chinese Academy of Sciences 2 , Beijing 100049,"
+          ]
+        },
+        {
+          "name": "Yiyun Zhang",
+          "orcid": "https://orcid.org/0000-0002-1419-485X",
+          "affiliations": [
+            "Research & Development Center for Wide Bandgap Semiconductors, Institute of Semiconductors, Chinese Academy of Sciences 1 , Beijing 100083,",
+            "College of Materials Science and Opto-Electronic Technology, University of Chinese Academy of Sciences 2 , Beijing 100049,"
+          ]
+        },
+        {
+          "name": "Hua Yang",
+          "orcid": "https://orcid.org/0009-0006-1640-9566",
+          "affiliations": [
+            "College of Materials Science and Opto-Electronic Technology, University of Chinese Academy of Sciences 2 , Beijing 100049,",
+            "State Key Laboratory of Optoelectronic Materials and Devices, Institute of Semiconductors, Chinese Academy of Sciences 3 , Beijing 100083,"
+          ]
+        },
+        {
+          "name": "Zhengkai Jia",
+          "orcid": "https://orcid.org/0000-0001-7604-207X",
+          "affiliations": [
+            "College of Materials Science and Opto-Electronic Technology, University of Chinese Academy of Sciences 2 , Beijing 100049,",
+            "State Key Laboratory of Optoelectronic Materials and Devices, Institute of Semiconductors, Chinese Academy of Sciences 3 , Beijing 100083,"
+          ]
+        },
+        {
+          "name": "Jiahui Hu",
+          "orcid": null,
+          "affiliations": [
+            "Jiangxi MTC Semiconductor Co., Ltd. 4 , Nanchang 330224,"
+          ]
+        },
+        {
+          "name": "Junxi Wang",
+          "orcid": null,
+          "affiliations": [
+            "Research & Development Center for Wide Bandgap Semiconductors, Institute of Semiconductors, Chinese Academy of Sciences 1 , Beijing 100083,",
+            "College of Materials Science and Opto-Electronic Technology, University of Chinese Academy of Sciences 2 , Beijing 100049,"
+          ]
+        },
+        {
+          "name": "Jinmin Li",
+          "orcid": null,
+          "affiliations": [
+            "Research & Development Center for Wide Bandgap Semiconductors, Institute of Semiconductors, Chinese Academy of Sciences 1 , Beijing 100083,",
+            "College of Materials Science and Opto-Electronic Technology, University of Chinese Academy of Sciences 2 , Beijing 100049,"
+          ]
+        },
+        {
+          "name": "Xiaoyan Yi",
+          "orcid": null,
+          "affiliations": [
+            "Research & Development Center for Wide Bandgap Semiconductors, Institute of Semiconductors, Chinese Academy of Sciences 1 , Beijing 100083,",
+            "College of Materials Science and Opto-Electronic Technology, University of Chinese Academy of Sciences 2 , Beijing 100049,"
+          ]
+        }
+      ],
+      "content": {
+        "author_keywords": [],
+        "source_subjects": [],
+        "topic_tags": [
+          "光互连",
+          "多芯光纤"
+        ],
+        "directions": [
+          "光纤与传输介质"
+        ],
+        "direction_basis": "source-classification",
+        "tag_basis": "title-session-rule"
+      },
+      "conference": {
+        "session": null,
+        "presentation_type": null
+      },
+      "ratings": {
+        "cie": "T2",
+        "cie_year": 2023,
+        "hust_reference": null,
+        "hust_confirmed": null,
+        "hust_status": "unverified",
+        "hust_year": 2020,
+        "exchange": null,
+        "exchange_year": null,
+        "focus": "P3"
+      },
+      "reading": {
+        "priority": "B",
+        "relevance": "direct",
+        "evidence": "abstract-only"
+      },
+      "access": {
+        "oa_status": "unknown",
+        "licenses": []
+      },
+      "citation_counts": {
+        "references": 26,
+        "cited_by": 0,
+        "source": "Crossref",
+        "observed_at": "2026-12-10T00:24:17.253847+00:00"
+      },
+      "provenance": {
+        "source_url": "https://doi.org/10.1063/5.0361408",
+        "normalizer": "paper-attributes-v1",
+        "metadata_source": "https://api.crossref.org/works/10.1063/5.0361408",
+        "metadata_observed_at": "2026-12-10T00:24:17.253847+00:00",
         "missing": [
           "author_keywords",
           "open_access"

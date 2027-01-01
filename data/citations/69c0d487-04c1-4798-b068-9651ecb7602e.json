@@ -1,37 +1,1073 @@
 {
   "schema": "paperflow.citation-graph/v1",
   "record_id": "69c0d487-04c1-4798-b068-9651ecb7602e",
-  "root": "doi:10.48550/arxiv.2612.18480",
-  "status": "pending",
-  "checked_at": null,
-  "coverage": {},
+  "root": "W7251656218",
+  "status": "ok",
+  "checked_at": "2027-01-01T00:54:16.102163+00:00",
+  "coverage": {
+    "references_found": 17,
+    "citing_found": 0,
+    "reference_limit": 100,
+    "citing_limit": 30,
+    "display_limit": 41,
+    "references_status": "ok",
+    "citing_status": "ok",
+    "candidates_resolved": 17,
+    "displayed": 17
+  },
   "issues": [],
   "refresh_failed": false,
   "nodes": [
     {
-      "id": "doi:10.48550/arxiv.2612.18480",
+      "id": "W7251656218",
       "doi": "10.48550/arxiv.2612.18480",
       "title": "Phase-Quadrant Tracking: Transmission- and Storage-Efficient Acoustic Sensing over Coherent Optical Transceivers",
       "authors": [
         "Max Brenner",
         "Alice V. Drozdov",
         "Mikael Mazur",
-        "Mitchell A. Cox"
+        "Mitchell Arij Cox"
       ],
-      "year": "2026",
+      "year": 2026,
       "venue": "arXiv",
       "venue_abbr": "arXiv",
       "rank_label": "不适用期刊等级",
-      "keywords": [],
-      "url": "https://arxiv.org/abs/2612.18480v1",
-      "cited_by_count": null,
+      "keywords": [
+        "acoustic sensing",
+        "coherent optical transceivers",
+        "self-homodyne detection",
+        "adaptive equalization",
+        "carrier phase estimation",
+        "polarization sensing"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2612.18480",
+      "cited_by_count": 0,
       "importance": 1,
       "score_basis": {},
       "role": "root",
       "reading_url": "items/69c0d487-04c1-4798-b068-9651ecb7602e.html",
       "summary": "利用相干光收发机进行声学感知时，完整记录载波相位或偏振态会产生大量数据。作者提出仅用2比特记录恢复载波相位所在的象限，作为声学感知的读出信号。在基于现场可编程门阵列（FPGA）的实验室相干光收发机上，作者搭建了20 m自零差链路。三项独立实验表明，在读出信号的奈奎斯特频率上限以内，象限跟踪的检测性能与全分辨率相位读出相当，所需数据量明显更少。作者指出，微弱声学扰动会改变噪声引起的象限边界跨越概率，降采样读出可将这种时序偏差转换为幅度信号。依据实测量进行标定的仿真复现了这一行为。该方法可检测单音信号是否存在及其频率。",
       "summary_basis": "本站解读 · abstract+pdf-link"
+    },
+    {
+      "id": "W4405105111",
+      "doi": "10.1364/jocn.537881",
+      "title": "Overview on the state of polarization sensing: application scenarios and anomaly detection algorithms",
+      "authors": [
+        "Saverio Pellegrini",
+        "Leonardo Minelli",
+        "Lorenzo Andrenacci",
+        "Giuseppe Rizzelli",
+        "Dario Pilori",
+        "Gabriella Bosco",
+        "Luca Della Chiesa",
+        "Claudio Crognale",
+        "Stefano Piciaccia",
+        "Roberto Gaudino"
+      ],
+      "year": 2025,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "polarization sensing",
+        "polarization state",
+        "optical fiber communication",
+        "anomaly detection",
+        "distributed acoustic sensing",
+        "coherent optical receivers",
+        "Stokes vector",
+        "vibration sensing"
+      ],
+      "url": "https://doi.org/10.1364/jocn.537881",
+      "cited_by_count": 66,
+      "importance": 0.6032,
+      "score_basis": {
+        "topic_overlap": 0.452,
+        "shared_references": 4,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3199606298",
+      "doi": "10.1364/ofc.2022.m2f.2",
+      "title": "Transoceanic Phase and Polarization Fiber Sensing using Real-Time Coherent Transceiver",
+      "authors": [
+        "Mikael Mazur",
+        "Jorge C. Castellanos",
+        "Roland R. Ryf",
+        "Erik Börjeson",
+        "Tracy Chodkiewicz",
+        "Valey F. Kamalov",
+        "Shuang Yin",
+        "Nicolas Keith Fontaine",
+        "H. Chen",
+        "Lauren Dallachiesa",
+        "Stephen Corteselli",
+        "Philip Copping",
+        "Jurgen Gripp",
+        "Aurélien Mortelette",
+        "B. Kowalski",
+        "R. Dellinger",
+        "David T. Neilson",
+        "Per Larsson-Edefors"
+      ],
+      "year": 2022,
+      "venue": "Optical Fiber Communication Conference",
+      "venue_abbr": "OFC",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "submarine cables",
+        "polarization sensing",
+        "phase detection",
+        "coherent transceivers",
+        "time-resolved interferometry",
+        "real-time data streaming",
+        "environmental sensing",
+        "optical equalization"
+      ],
+      "url": "https://doi.org/10.1364/ofc.2022.m2f.2",
+      "cited_by_count": 41,
+      "importance": 0.5935,
+      "score_basis": {
+        "topic_overlap": 0.497,
+        "shared_references": 3,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4294982636",
+      "doi": "10.1109/jproc.2022.3199742",
+      "title": "Using Global Existing Fiber Networks for Environmental Sensing",
+      "authors": [
+        "Ezra Ip",
+        "Fabien Ravet",
+        "Hugo Fidalgo Martins",
+        "Ming-Fang Huang",
+        "Tatsuya Okamoto",
+        "Shaobo Han",
+        "Chaitnaya Narisetty",
+        "Jian Fang",
+        "Yue-Kai Huang",
+        "Milad Salemi",
+        "Etienne Rochat",
+        "Fabien Briffod",
+        "Alexandre S. Goy",
+        "Maria Rosario Fernandez-Ruiz",
+        "Miguel González‐Herráez"
+      ],
+      "year": 2022,
+      "venue": "Proceedings of the IEEE",
+      "venue_abbr": "Proceedings of the IEEE",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "distributed fiber optic sensing",
+        "environmental sensing",
+        "Rayleigh scattering",
+        "Brillouin scattering",
+        "Raman scattering",
+        "strain and temperature measurement",
+        "geohazard monitoring",
+        "seismic monitoring",
+        "traffic monitoring",
+        "infrastructure health monitoring",
+        "machine learning",
+        "smart cities"
+      ],
+      "url": "https://doi.org/10.1109/jproc.2022.3199742",
+      "cited_by_count": 117,
+      "importance": 0.5318,
+      "score_basis": {
+        "topic_overlap": 0.248,
+        "shared_references": 4,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4396891968",
+      "doi": "10.1364/ofc.2024.tu3j.6",
+      "title": "Real-Time Monitoring of Cable Break in a Live Network using a Coherent Transceiver Prototype",
+      "authors": [
+        "Mikael Mazur",
+        "Dennis Wallberg",
+        "Lauren Dallachiesa",
+        "Erik Börjeson",
+        "Roland R. Ryf",
+        "Magnus Bergroth",
+        "Börje Josefsson",
+        "Nicolas Keith Fontaine",
+        "Haoshuo Chen",
+        "David T. Neilson",
+        "Jochen Schröder",
+        "Per Larsson-Edefors",
+        "Magnus Karlsson"
+      ],
+      "year": 2024,
+      "venue": "Optical Fiber Communication Conference",
+      "venue_abbr": "OFC",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "coherent transceivers",
+        "polarization sensing",
+        "optical fiber links"
+      ],
+      "url": "https://doi.org/10.1364/ofc.2024.tu3j.6",
+      "cited_by_count": 21,
+      "importance": 0.4965,
+      "score_basis": {
+        "topic_overlap": 0.437,
+        "shared_references": 2,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4396892816",
+      "doi": "10.1364/ofc.2024.m2k.2",
+      "title": "Comparison between Phase and Polarization Sensing using Coherent Transceivers over Deployed Metro Fibers",
+      "authors": [
+        "Lorenzo Andrenacci",
+        "Dario Pilori",
+        "Saverio Pellegrini",
+        "Leonardo Minelli",
+        "Gabriella Bosco",
+        "Claudio Crognale",
+        "Stefano Piciaccia",
+        "Roberto Gaudino"
+      ],
+      "year": 2024,
+      "venue": "Optical Fiber Communication Conference",
+      "venue_abbr": "OFC",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "polarization sensing",
+        "phase detection",
+        "coherent transceivers",
+        "coherent optical receivers",
+        "vibration sensing",
+        "polarization mode dispersion",
+        "fiber optic sensing"
+      ],
+      "url": "https://doi.org/10.1364/ofc.2024.m2k.2",
+      "cited_by_count": 22,
+      "importance": 0.4958,
+      "score_basis": {
+        "topic_overlap": 0.502,
+        "shared_references": 1,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3158152860",
+      "doi": "10.1364/optica.424307",
+      "title": "Polarization sensing using submarine optical cables",
+      "authors": [
+        "Antonio Mecozzi",
+        "Mattia Cantono",
+        "Jorge C. Castellanos",
+        "Valey F. Kamalov",
+        "Rafael Muller",
+        "Zhongwen Zhan"
+      ],
+      "year": 2021,
+      "venue": "Optica",
+      "venue_abbr": "Optica",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "polarization sensing",
+        "submarine optical cable",
+        "polarization modulation",
+        "strain-induced birefringence",
+        "ocean waves",
+        "earthquake detection",
+        "single-mode fiber",
+        "fiber optic sensing"
+      ],
+      "url": "https://doi.org/10.1364/optica.424307",
+      "cited_by_count": 159,
+      "importance": 0.4616,
+      "score_basis": {
+        "topic_overlap": 0.292,
+        "shared_references": 1,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3129547096",
+      "doi": "10.1126/science.abe6648",
+      "title": "Optical polarization–based seismic and water wave sensing on transoceanic cables",
+      "authors": [
+        "Zhongwen Zhan",
+        "Mattia Cantono",
+        "Valey F. Kamalov",
+        "Antonio Mecozzi",
+        "Rafael Müller",
+        "Shuang Yin",
+        "Jorge C. Castellanos"
+      ],
+      "year": 2021,
+      "venue": "Science",
+      "venue_abbr": "Science",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "fiber optic sensing",
+        "submarine telecommunication cables",
+        "seismic sensing",
+        "swell",
+        "microseisms",
+        "submarine earthquakes"
+      ],
+      "url": "https://doi.org/10.1126/science.abe6648",
+      "cited_by_count": 382,
+      "importance": 0.4214,
+      "score_basis": {
+        "topic_overlap": 0.159,
+        "shared_references": 1,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4379933522",
+      "doi": "10.48550/arxiv.2306.04199",
+      "title": "Acoustic Sensing with Correlation and Coherent Detection using an Integrated Coherent Transceiver",
+      "authors": [
+        "André Sandmann",
+        "Florian Azendorf",
+        "Saif Alnairat",
+        "Michael H. Eiselt"
+      ],
+      "year": 2023,
+      "venue": "arXiv",
+      "venue_abbr": "arXiv",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "coherent optical transceivers",
+        "silicon photonics",
+        "optical time-domain reflectometry",
+        "coherent detection",
+        "IQ modulator",
+        "balanced photodiodes",
+        "transimpedance amplifier",
+        "single-chip integration"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2306.04199",
+      "cited_by_count": 3,
+      "importance": 0.3993,
+      "score_basis": {
+        "topic_overlap": 0.443,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3000576005",
+      "doi": "10.1038/s41467-019-14010-7",
+      "title": "Phase-coherent lightwave communications with frequency combs",
+      "authors": [
+        "Lars Lundberg",
+        "Mikael Mazur",
+        "Ali Mirani",
+        "Benjamin Foo",
+        "Jochen Schröder",
+        "Víctor Torres–Company",
+        "Magnus Karlsson",
+        "Peter A. Andrekson"
+      ],
+      "year": 2020,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "optical frequency combs",
+        "coherent optical communication",
+        "wavelength division multiplexing",
+        "phase tracking",
+        "fiber optic transmission"
+      ],
+      "url": "https://doi.org/10.1038/s41467-019-14010-7",
+      "cited_by_count": 167,
+      "importance": 0.3953,
+      "score_basis": {
+        "topic_overlap": 0.323,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3131859389",
+      "doi": "10.1109/jlt.2021.3059771",
+      "title": "Optical Fiber Distributed Acoustic Sensors: A Review",
+      "authors": [
+        "Zuyuan He",
+        "Qingwen Liu"
+      ],
+      "year": 2021,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "distributed acoustic sensing",
+        "fiber optic sensing",
+        "Rayleigh backscattering",
+        "reflectometry",
+        "vibration sensing",
+        "phase retrieval",
+        "spectral analysis",
+        "long-range sensing"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2021.3059771",
+      "cited_by_count": 579,
+      "importance": 0.3816,
+      "score_basis": {
+        "topic_overlap": 0.292,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2585188371",
+      "doi": "10.1109/jlt.2017.2662319",
+      "title": "Digital Signal Processing for Coherent Transceivers Employing Multilevel Formats",
+      "authors": [
+        "Md. Saifuddin Faruk",
+        "Seb J. Savory"
+      ],
+      "year": 2017,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "coherent transceivers",
+        "digital signal processing",
+        "multilevel modulation",
+        "optical fiber communication",
+        "I/Q imbalance",
+        "timing skew",
+        "channel equalization",
+        "oscillator synchronization",
+        "symbol decoding",
+        "polarization multiplexing",
+        "QPSK",
+        "high-order modulation"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2017.2662319",
+      "cited_by_count": 362,
+      "importance": 0.3543,
+      "score_basis": {
+        "topic_overlap": 0.298,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2074940483",
+      "doi": "10.1109/jqe.1981.1071213",
+      "title": "Birefringence and polarization characteristics of single-mode optical fibers under elastic deformations",
+      "authors": [
+        "Jun-ichi Sakai",
+        "T. Kimura"
+      ],
+      "year": 1981,
+      "venue": "IEEE Journal of Quantum Electronics",
+      "venue_abbr": "JQE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "single-mode fiber",
+        "birefringence",
+        "polarization dispersion",
+        "elastic deformation",
+        "elliptical core fiber",
+        "fiber twist",
+        "bending",
+        "transverse pressure",
+        "axial tension",
+        "step-index fiber",
+        "perturbation theory",
+        "polarization performance"
+      ],
+      "url": "https://doi.org/10.1109/jqe.1981.1071213",
+      "cited_by_count": 197,
+      "importance": 0.3318,
+      "score_basis": {
+        "topic_overlap": 0.248,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1974333095",
+      "doi": "10.1364/ol.25.000384",
+      "title": "Measurements of beat length and perturbation length in long single-mode fibers",
+      "authors": [
+        "Andrea Galtarossa",
+        "Luca Palmieri",
+        "Marco Schiano",
+        "Tiziana Tambosso"
+      ],
+      "year": 2000,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "beat length",
+        "differential group delay",
+        "single-mode fiber",
+        "random birefringence",
+        "backscattered signal",
+        "correlation length",
+        "long optical fibers"
+      ],
+      "url": "https://doi.org/10.1364/ol.25.000384",
+      "cited_by_count": 90,
+      "importance": 0.325,
+      "score_basis": {
+        "topic_overlap": 0.233,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3089799209",
+      "doi": "10.1109/jlt.2020.3027781",
+      "title": "Energy-Efficient Implementation of Carrier Phase Recovery for Higher-Order Modulation Formats",
+      "authors": [
+        "Erik Börjeson",
+        "Per Larsson-Edefors"
+      ],
+      "year": 2020,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "carrier phase recovery",
+        "high-order modulation",
+        "256-QAM",
+        "coherent optical receivers",
+        "energy efficiency",
+        "blind phase search",
+        "fixed-point arithmetic",
+        "SNR penalty",
+        "energy per bit",
+        "22nm CMOS",
+        "circuit design"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2020.3027781",
+      "cited_by_count": 13,
+      "importance": 0.2991,
+      "score_basis": {
+        "topic_overlap": 0.176,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2129097402",
+      "doi": "10.1364/ao.18.001445",
+      "title": "Fiber-optic sensing of pressure and temperature",
+      "authors": [
+        "G. Benjamin Hocker"
+      ],
+      "year": 1979,
+      "venue": "Applied Optics",
+      "venue_abbr": "AO",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "fiber optic sensors",
+        "Mach-Zehnder interferometer",
+        "pressure measurement",
+        "temperature measurement",
+        "single-mode fiber",
+        "interference fringes",
+        "sensor sensitivity"
+      ],
+      "url": "https://doi.org/10.1364/ao.18.001445",
+      "cited_by_count": 801,
+      "importance": 0.2811,
+      "score_basis": {
+        "topic_overlap": 0.136,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2224156778",
+      "doi": "10.1063/1.4939482",
+      "title": "Contributed Review: Distributed optical fibre dynamic strain sensing",
+      "authors": [
+        "Ali Masoudi",
+        "Trevor P. Newson"
+      ],
+      "year": 2016,
+      "venue": "Review of Scientific Instruments",
+      "venue_abbr": "Review of Scientific Instruments",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "distributed optical fiber sensors",
+        "dynamic strain sensing",
+        "Brillouin scattering",
+        "Rayleigh scattering",
+        "Raman scattering",
+        "Brillouin optical time domain reflectometry",
+        "spatial resolution",
+        "sensing range",
+        "frequency range"
+      ],
+      "url": "https://doi.org/10.1063/1.4939482",
+      "cited_by_count": 306,
+      "importance": 0.2802,
+      "score_basis": {
+        "topic_overlap": 0.134,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4299908858",
+      "doi": "10.1002/0471213748",
+      "title": "Fundamentals of Photonics",
+      "authors": [
+        "Bahaa E. A. Saleh",
+        "Malvin Carl Teich"
+      ],
+      "year": 1991,
+      "venue": "Wiley eBooks",
+      "venue_abbr": "Wiley eBooks",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "photonics",
+        "light",
+        "electromagnetic radiation",
+        "optical fibers",
+        "lasers",
+        "optical communication"
+      ],
+      "url": "https://doi.org/10.1002/0471213748",
+      "cited_by_count": 5020,
+      "importance": 0.2,
+      "score_basis": {
+        "topic_overlap": 0.0,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "W3000576005",
+      "to": "W2585188371",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3000576005"
+        }
+      ]
+    },
+    {
+      "from": "W3129547096",
+      "to": "W1974333095",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3129547096"
+        }
+      ]
+    },
+    {
+      "from": "W3131859389",
+      "to": "W2224156778",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3131859389"
+        }
+      ]
+    },
+    {
+      "from": "W3158152860",
+      "to": "W3129547096",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3158152860"
+        }
+      ]
+    },
+    {
+      "from": "W3199606298",
+      "to": "W3089799209",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3199606298"
+        }
+      ]
+    },
+    {
+      "from": "W3199606298",
+      "to": "W3129547096",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3199606298"
+        }
+      ]
+    },
+    {
+      "from": "W3199606298",
+      "to": "W3158152860",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3199606298"
+        }
+      ]
+    },
+    {
+      "from": "W4294982636",
+      "to": "W2129097402",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4294982636"
+        }
+      ]
+    },
+    {
+      "from": "W4294982636",
+      "to": "W3129547096",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4294982636"
+        }
+      ]
+    },
+    {
+      "from": "W4294982636",
+      "to": "W3158152860",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4294982636"
+        }
+      ]
+    },
+    {
+      "from": "W4294982636",
+      "to": "W3199606298",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4294982636"
+        }
+      ]
+    },
+    {
+      "from": "W4396891968",
+      "to": "W3129547096",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4396891968"
+        }
+      ]
+    },
+    {
+      "from": "W4396891968",
+      "to": "W3158152860",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4396891968"
+        }
+      ]
+    },
+    {
+      "from": "W4396892816",
+      "to": "W4294982636",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4396892816"
+        }
+      ]
+    },
+    {
+      "from": "W4405105111",
+      "to": "W2074940483",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405105111"
+        }
+      ]
+    },
+    {
+      "from": "W4405105111",
+      "to": "W3129547096",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405105111"
+        }
+      ]
+    },
+    {
+      "from": "W4405105111",
+      "to": "W3158152860",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405105111"
+        }
+      ]
+    },
+    {
+      "from": "W4405105111",
+      "to": "W4396892816",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405105111"
+        }
+      ]
+    },
+    {
+      "from": "W7251656218",
+      "to": "W1974333095",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7251656218"
+        }
+      ]
+    },
+    {
+      "from": "W7251656218",
+      "to": "W2074940483",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7251656218"
+        }
+      ]
+    },
+    {
+      "from": "W7251656218",
+      "to": "W2129097402",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7251656218"
+        }
+      ]
+    },
+    {
+      "from": "W7251656218",
+      "to": "W2224156778",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7251656218"
+        }
+      ]
+    },
+    {
+      "from": "W7251656218",
+      "to": "W2585188371",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7251656218"
+        }
+      ]
+    },
+    {
+      "from": "W7251656218",
+      "to": "W3000576005",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7251656218"
+        }
+      ]
+    },
+    {
+      "from": "W7251656218",
+      "to": "W3089799209",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7251656218"
+        }
+      ]
+    },
+    {
+      "from": "W7251656218",
+      "to": "W3129547096",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7251656218"
+        }
+      ]
+    },
+    {
+      "from": "W7251656218",
+      "to": "W3131859389",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7251656218"
+        }
+      ]
+    },
+    {
+      "from": "W7251656218",
+      "to": "W3158152860",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7251656218"
+        }
+      ]
+    },
+    {
+      "from": "W7251656218",
+      "to": "W3199606298",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7251656218"
+        }
+      ]
+    },
+    {
+      "from": "W7251656218",
+      "to": "W4294982636",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7251656218"
+        }
+      ]
+    },
+    {
+      "from": "W7251656218",
+      "to": "W4299908858",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7251656218"
+        }
+      ]
+    },
+    {
+      "from": "W7251656218",
+      "to": "W4379933522",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7251656218"
+        }
+      ]
+    },
+    {
+      "from": "W7251656218",
+      "to": "W4396891968",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7251656218"
+        }
+      ]
+    },
+    {
+      "from": "W7251656218",
+      "to": "W4396892816",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7251656218"
+        }
+      ]
+    },
+    {
+      "from": "W7251656218",
+      "to": "W4405105111",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7251656218"
+        }
+      ]
+    }
+  ]
 }

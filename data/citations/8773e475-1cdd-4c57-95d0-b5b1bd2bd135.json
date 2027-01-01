@@ -1,34 +1,3016 @@
 {
   "schema": "paperflow.citation-graph/v1",
   "record_id": "8773e475-1cdd-4c57-95d0-b5b1bd2bd135",
-  "root": "doi:10.1364/jocn.609898",
-  "status": "pending",
-  "checked_at": null,
-  "coverage": {},
+  "root": "W7221019017",
+  "status": "ok",
+  "checked_at": "2027-01-01T00:54:16.849324+00:00",
+  "coverage": {
+    "references_found": 75,
+    "citing_found": 0,
+    "reference_limit": 100,
+    "citing_limit": 30,
+    "display_limit": 41,
+    "references_status": "ok",
+    "citing_status": "ok",
+    "candidates_resolved": 75,
+    "displayed": 40
+  },
   "issues": [],
   "refresh_failed": false,
   "nodes": [
     {
-      "id": "doi:10.1364/jocn.609898",
+      "id": "W7221019017",
       "doi": "10.1364/jocn.609898",
       "title": "Physics-first architecture for safe, uncertainty-aware, and explainable optical network automation [Invited]",
       "authors": [
         "Camille Delezoide"
       ],
-      "year": "2026",
+      "year": 2026,
       "venue": "Journal of Optical Communications and Networking",
       "venue_abbr": "JOCN",
       "rank_label": "CIE T2 · 2023",
-      "keywords": [],
+      "keywords": [
+        "autonomic computing",
+        "decision making under uncertainty",
+        "explainable AI",
+        "network monitoring",
+        "evaluation standards"
+      ],
       "url": "https://doi.org/10.1364/jocn.609898",
-      "cited_by_count": null,
+      "cited_by_count": 0,
       "importance": 1,
       "score_basis": {},
       "role": "root",
       "reading_url": "items/8773e475-1cdd-4c57-95d0-b5b1bd2bd135.html",
       "summary": "本文是一篇受邀架构研究论文，针对光网络自主运行中不同算法、物理约束和评价标准难以统一的问题，提出光层自动化框架。作者将监测、分析、规划、执行与共享知识（MAPE-K）分层参考模型引入光层，提出四项设计约束，包括物理优先、感知不确定性、保障安全操作的嵌套控制环稳定性，以及支持决策解释的透明机制。作者还提出可信度分级体系，并汇总常见评价误区，用于规范研究结论的证据评价。",
       "summary_basis": "本站解读 · abstract-only"
+    },
+    {
+      "id": "W2969098859",
+      "doi": "10.1364/jocn.11.000c10",
+      "title": "Toward efficient, reliable, and autonomous optical networks: the ORCHESTRA solution [Invited]",
+      "authors": [
+        "Konstantinos Christodoulopoulos",
+        "Camille Delezoide",
+        "Nicola Sambo",
+        "Aristotelis Kretsis",
+        "Ippokratis Sartzetakis",
+        "Andrea Sgambelluri",
+        "Nikolaos Argyris",
+        "Giannis Kanakis",
+        "Pietro Giuseppe Giardina",
+        "Giacomo Bernini",
+        "Diego Roccato",
+        "Alessandro Percelsi",
+        "Roberto Morro",
+        "Hercules Avramopoulos",
+        "Piero Castoldi",
+        "Patricia Layec",
+        "Sebastien Bigo"
+      ],
+      "year": 2019,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "orchestras",
+        "optical networks",
+        "network automation",
+        "optical performance monitoring",
+        "digital signal processing",
+        "network observability",
+        "cross-layer optimization",
+        "data analytics",
+        "service classes"
+      ],
+      "url": "https://doi.org/10.1364/jocn.11.000c10",
+      "cited_by_count": 70,
+      "importance": 0.7183,
+      "score_basis": {
+        "topic_overlap": 0.418,
+        "shared_references": 5,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4362604592",
+      "doi": "10.1364/jocn.483600",
+      "title": "Building a digital twin for intelligent optical networks [Invited Tutorial]",
+      "authors": [
+        "Qunbi Zhuge",
+        "Xiaomin Liu",
+        "Yihao Zhang",
+        "Meng Cai",
+        "Yichen Liu",
+        "Qizhi Qiu",
+        "Xueying Zhong",
+        "Jiaping Wu",
+        "Ruoxuan Gao",
+        "Lilin Yi",
+        "Weisheng Hu"
+      ],
+      "year": 2023,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "digital twin",
+        "intelligent optical networks",
+        "telemetry",
+        "self-learning",
+        "optical impairments",
+        "transmission quality"
+      ],
+      "url": "https://doi.org/10.1364/jocn.483600",
+      "cited_by_count": 114,
+      "importance": 0.7172,
+      "score_basis": {
+        "topic_overlap": 0.372,
+        "shared_references": 9,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4396941306",
+      "doi": "10.1109/jlt.2024.3401419",
+      "title": "Digital Twin of Optical Networks: A Review of Recent Advances and Future Trends",
+      "authors": [
+        "Danshi Wang",
+        "Yuchen Song",
+        "Yao Zhang",
+        "Xiaotian Jiang",
+        "Jiawei Dong",
+        "Faisal Nadeem Khan",
+        "Takeo Sasai",
+        "Shanguo Huang",
+        "Alan Pak Tao Lau",
+        "Massimo Tornatore",
+        "Min Zhang"
+      ],
+      "year": 2024,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "digital twin",
+        "optical networks",
+        "network monitoring",
+        "automatic control",
+        "network automation",
+        "network intelligence",
+        "network troubleshooting"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2024.3401419",
+      "cited_by_count": 136,
+      "importance": 0.6768,
+      "score_basis": {
+        "topic_overlap": 0.415,
+        "shared_references": 9,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4388052837",
+      "doi": "10.1109/jlt.2023.3328765",
+      "title": "Measurement Informed Models and Digital Twins for Optical Fiber Communication Systems",
+      "authors": [
+        "Md. Saifuddin Faruk",
+        "Seb J. Savory"
+      ],
+      "year": 2023,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "digital twin",
+        "coherent transceivers",
+        "optical fiber communication systems",
+        "physical layer modeling",
+        "physics-based modeling",
+        "data-driven modeling",
+        "hybrid model",
+        "optical network monitoring"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2023.3328765",
+      "cited_by_count": 70,
+      "importance": 0.6394,
+      "score_basis": {
+        "topic_overlap": 0.287,
+        "shared_references": 9,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3084035214",
+      "doi": "10.1109/jlt.2020.3022107",
+      "title": "Leveraging Field Data for the Joint Optimization of Capacity and Availability in Low-Margin Optical Networks",
+      "authors": [
+        "Camille Delezoide",
+        "Pétros Ramantanis",
+        "Patricia Layec"
+      ],
+      "year": 2020,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "optical networks",
+        "dynamic rate adaptation",
+        "network capacity optimization",
+        "network availability"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2020.3022107",
+      "cited_by_count": 28,
+      "importance": 0.6244,
+      "score_basis": {
+        "topic_overlap": 0.254,
+        "shared_references": 7,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4392819154",
+      "doi": "10.1364/jocn.514779",
+      "title": "On the detection, modeling, and mitigation of anomalous QoT fluctuations in optical networks",
+      "authors": [
+        "Camille Delezoide",
+        "Hassan Akbari",
+        "Pétros Ramantanis",
+        "Fabien Boitier",
+        "Patricia Layec"
+      ],
+      "year": 2024,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "transmission quality",
+        "polarization-dependent loss",
+        "optical backbone networks",
+        "closed-loop automation",
+        "optical network monitoring"
+      ],
+      "url": "https://doi.org/10.1364/jocn.514779",
+      "cited_by_count": 14,
+      "importance": 0.6216,
+      "score_basis": {
+        "topic_overlap": 0.292,
+        "shared_references": 5,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7134245803",
+      "doi": "10.1364/jocn.575402",
+      "title": "Field trial of an LLM-powered AI agent for autonomous optical networks: a full-lifecycle demonstration",
+      "authors": [
+        "Xiaomin Liu",
+        "Yihao Zhang",
+        "Qizhi Qiu",
+        "Yuming Cheng",
+        "Weisheng Hu",
+        "Qunbi Zhuge"
+      ],
+      "year": 2026,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "large language models",
+        "AI agents",
+        "failure management",
+        "field trials"
+      ],
+      "url": "https://doi.org/10.1364/jocn.575402",
+      "cited_by_count": 11,
+      "importance": 0.6075,
+      "score_basis": {
+        "topic_overlap": 0.35,
+        "shared_references": 5,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7117556955",
+      "doi": "10.1109/access.2025.3649768",
+      "title": "Telemetry and Agentic AI: Foundations for Optical Network Automation",
+      "authors": [
+        "Sergio Cruzes"
+      ],
+      "year": 2025,
+      "venue": "IEEE Access",
+      "venue_abbr": "IEEE Access",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "network telemetry",
+        "agentic AI",
+        "digital twin",
+        "anomaly detection",
+        "edge processing",
+        "large language models",
+        "autonomous networks"
+      ],
+      "url": "https://doi.org/10.1109/access.2025.3649768",
+      "cited_by_count": 27,
+      "importance": 0.5933,
+      "score_basis": {
+        "topic_overlap": 0.274,
+        "shared_references": 9,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7119466769",
+      "doi": "10.1364/jocn.576017",
+      "title": "AI agent for autonomous optical networks: architectures, technologies, and prospects [Invited Tutorial]",
+      "authors": [
+        "Yihao Zhang",
+        "Qizhi Qiu",
+        "Xiaomin Liu",
+        "Xiaoshu Yu",
+        "Dianxuan Fu",
+        "Xingyu Liu",
+        "Zihang Wang",
+        "Hao Lin",
+        "Yuli Chen",
+        "Lilin Yi",
+        "Weisheng Hu",
+        "Qunbi Zhuge"
+      ],
+      "year": 2026,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "AI agents",
+        "large language models",
+        "network management",
+        "domain adaptation",
+        "prompting techniques",
+        "digital twin",
+        "service delivery",
+        "failure management",
+        "network optimization"
+      ],
+      "url": "https://doi.org/10.1364/jocn.576017",
+      "cited_by_count": 18,
+      "importance": 0.5896,
+      "score_basis": {
+        "topic_overlap": 0.266,
+        "shared_references": 7,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4404371034",
+      "doi": "10.1109/access.2024.3498704",
+      "title": "Failure Management Overview in Optical Networks",
+      "authors": [
+        "Sergio Cruzes"
+      ],
+      "year": 2024,
+      "venue": "IEEE Access",
+      "venue_abbr": "IEEE Access",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "failure prediction",
+        "bit error rate prediction",
+        "quality of transmission estimation",
+        "failure localization",
+        "convolutional neural networks",
+        "generative adversarial networks",
+        "synthetic data generation",
+        "Gaussian processes",
+        "long short-term memory",
+        "gated recurrent unit",
+        "autoencoder",
+        "large language models"
+      ],
+      "url": "https://doi.org/10.1109/access.2024.3498704",
+      "cited_by_count": 58,
+      "importance": 0.575,
+      "score_basis": {
+        "topic_overlap": 0.233,
+        "shared_references": 7,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4415048531",
+      "doi": "10.1109/jlt.2025.3620127",
+      "title": "Optical Link Tomography: First Field Trial and 4D Extension",
+      "authors": [
+        "Takeo Sasai",
+        "Giacomo Borraccini",
+        "Yue-Kai Huang",
+        "Hideki Nishizawa",
+        "Zehao Wang",
+        "Tingjun Chen",
+        "Yoshiaki Sone",
+        "M. Takahashi",
+        "Tatsuya Matsumura",
+        "Masanori Nakamura",
+        "Etsushi Yamazaki",
+        "Koichi Takasugi",
+        "Ting Wang",
+        "Yoshiaki Kisaka"
+      ],
+      "year": 2025,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "coherent optical receivers",
+        "dense wavelength division multiplexing",
+        "4D tomography",
+        "polarization-dependent loss",
+        "spectral anomalies",
+        "signal-to-noise ratio",
+        "network provisioning"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2025.3620127",
+      "cited_by_count": 11,
+      "importance": 0.5704,
+      "score_basis": {
+        "topic_overlap": 0.268,
+        "shared_references": 5,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4388206950",
+      "doi": "10.1109/jlt.2023.3327760",
+      "title": "Linear Least Squares Estimation of Fiber-Longitudinal Optical Power Profile",
+      "authors": [
+        "Takeo Sasai",
+        "Minami Takahashi",
+        "Masanori Nakamura",
+        "Etsushi Yamazaki",
+        "Yoshiaki Kisaka"
+      ],
+      "year": 2023,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "optical fiber links",
+        "coherent optical receivers",
+        "linear least squares",
+        "wavelength division multiplexing",
+        "spatial resolution",
+        "ill-posed problems",
+        "condition number"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2023.3327760",
+      "cited_by_count": 99,
+      "importance": 0.5625,
+      "score_basis": {
+        "topic_overlap": 0.117,
+        "shared_references": 5,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4381800560",
+      "doi": "10.1109/tnsm.2023.3288823",
+      "title": "Experimental Demonstration of Partially Disaggregated Optical Network Control Using the Physical Layer Digital Twin",
+      "authors": [
+        "Giacomo Borraccini",
+        "Stefano Straullu",
+        "Alessio Giorgetti",
+        "Renato Ambrosone",
+        "Emanuele Virgillito",
+        "Andrea D’Amico",
+        "Rocco D’Ingillo",
+        "Francesco Aquilino",
+        "Antonino Nespola",
+        "Nicola Sambo",
+        "Filippo Cugini",
+        "Vittorio Curri"
+      ],
+      "year": 2023,
+      "venue": "IEEE Transactions on Network and Service Management",
+      "venue_abbr": "IEEE Transactions on Network and Service Management",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "optical network control",
+        "intent-based networking",
+        "ROADM",
+        "ONOS",
+        "fault recovery",
+        "fiber cut",
+        "optical transport networks"
+      ],
+      "url": "https://doi.org/10.1109/tnsm.2023.3288823",
+      "cited_by_count": 63,
+      "importance": 0.5554,
+      "score_basis": {
+        "topic_overlap": 0.368,
+        "shared_references": 3,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2901831431",
+      "doi": "10.1109/jlt.2018.2881840",
+      "title": "Marginless Operation of Optical Networks",
+      "authors": [
+        "Camille Delezoide",
+        "Konstantinos Christodoulopoulos",
+        "Aristotelis Kretsis",
+        "Nikolaos Argyris",
+        "Giannis Kanakis",
+        "Andrea Sgambelluri",
+        "Nicola Sambo",
+        "Pietro Giuseppe Giardina",
+        "Giacomo Bernini",
+        "Diego Roccato",
+        "Alessandro Percelsi",
+        "Roberto Morro",
+        "Hercules Avramopoulos",
+        "Emmanouel Varvarigos",
+        "Piero Castoldi",
+        "Patricia Layec",
+        "Sebastien Bigo"
+      ],
+      "year": 2018,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "network automation",
+        "performance prediction",
+        "machine learning",
+        "software-defined networking"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2018.2881840",
+      "cited_by_count": 51,
+      "importance": 0.5284,
+      "score_basis": {
+        "topic_overlap": 0.396,
+        "shared_references": 1,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2949186411",
+      "doi": "10.1109/jlt.2019.2922586",
+      "title": "A Tutorial on Machine Learning for Failure Management in Optical Networks",
+      "authors": [
+        "Francesco Musumeci",
+        "Cristina Rottondi",
+        "Giorgio Corani",
+        "Shahin Shahkarami",
+        "Filippo Cugini",
+        "Massimo Tornatore"
+      ],
+      "year": 2019,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "optical networks",
+        "failure management",
+        "failure prediction",
+        "fault detection",
+        "fault location",
+        "fault identification",
+        "machine learning",
+        "service level agreements",
+        "network reliability"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2019.2922586",
+      "cited_by_count": 194,
+      "importance": 0.5264,
+      "score_basis": {
+        "topic_overlap": 0.37,
+        "shared_references": 2,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3120020704",
+      "doi": "10.1364/jocn.417434",
+      "title": "Machine learning techniques for quality of transmission estimation in optical networks",
+      "authors": [
+        "Yvan Pointurier"
+      ],
+      "year": 2021,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "transmission quality",
+        "optical networks",
+        "machine learning",
+        "optical performance monitoring",
+        "optical signal-to-noise ratio"
+      ],
+      "url": "https://doi.org/10.1364/jocn.417434",
+      "cited_by_count": 167,
+      "importance": 0.5251,
+      "score_basis": {
+        "topic_overlap": 0.256,
+        "shared_references": 3,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2912267671",
+      "doi": "10.1109/jlt.2019.2897313",
+      "title": "An Optical Communication's Perspective on Machine Learning and Its Applications",
+      "authors": [
+        "Faisal Nadeem Khan",
+        "Qirui Fan",
+        "Chao Lü",
+        "Alan Pak Tao Lau"
+      ],
+      "year": 2019,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "machine learning",
+        "optical communication",
+        "optical networking",
+        "optical performance monitoring",
+        "software-defined networking",
+        "cross-layer optimization",
+        "physical layer",
+        "mathematical foundations of machine learning",
+        "signal processing"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2019.2897313",
+      "cited_by_count": 375,
+      "importance": 0.4731,
+      "score_basis": {
+        "topic_overlap": 0.251,
+        "shared_references": 2,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4223554347",
+      "doi": "10.1364/jocn.452868",
+      "title": "GNPy model of the physical layer for open and disaggregated optical networking [Invited]",
+      "authors": [
+        "Vittorio Curri"
+      ],
+      "year": 2022,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "network disaggregation",
+        "wavelength division multiplexing",
+        "digital twin",
+        "optical amplifiers",
+        "coherent transceivers"
+      ],
+      "url": "https://doi.org/10.1364/jocn.452868",
+      "cited_by_count": 156,
+      "importance": 0.4722,
+      "score_basis": {
+        "topic_overlap": 0.272,
+        "shared_references": 1,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2767145260",
+      "doi": "10.1109/jlt.2017.2743461",
+      "title": "Network Planning With Actual Margins",
+      "authors": [
+        "Polyzois Soumplis",
+        "Konstantinos Christodoulopoulos",
+        "Marco Quagliotti",
+        "Annachiara Pagano",
+        "Emmanouel Varvarigos"
+      ],
+      "year": 2017,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "optical transport networks",
+        "lightpath provisioning",
+        "transmission quality",
+        "physical layer performance",
+        "network planning",
+        "multi-period planning",
+        "regenerator placement",
+        "launch power optimization",
+        "design margins",
+        "elastic optical networks",
+        "software-defined networking",
+        "network cost reduction"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2017.2743461",
+      "cited_by_count": 58,
+      "importance": 0.4716,
+      "score_basis": {
+        "topic_overlap": 0.248,
+        "shared_references": 2,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2786530623",
+      "doi": "10.1364/jocn.10.00a298",
+      "title": "Learning Process for Reducing Uncertainties on Network Parameters and Design Margins",
+      "authors": [
+        "Emmanuel Seve",
+        "Jelena Pesic",
+        "Camille Delezoide",
+        "Sebastien Bigo",
+        "Yvan Pointurier"
+      ],
+      "year": 2018,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "optical network design",
+        "design margins",
+        "transmission quality",
+        "signal-to-noise ratio estimation",
+        "uncertainty reduction",
+        "machine learning",
+        "coherent optical receivers",
+        "optical amplifiers"
+      ],
+      "url": "https://doi.org/10.1364/jocn.10.00a298",
+      "cited_by_count": 142,
+      "importance": 0.4713,
+      "score_basis": {
+        "topic_overlap": 0.269,
+        "shared_references": 1,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4379931578",
+      "doi": "10.1109/jlt.2023.3282447",
+      "title": "Streamlined Failure Localization Method and Application to Network Health Monitoring",
+      "authors": [
+        "Camille Delezoide",
+        "Pétros Ramantanis",
+        "Patricia Layec"
+      ],
+      "year": 2023,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "failure localization",
+        "optical networks",
+        "network health monitoring",
+        "link failure probability",
+        "mean time to repair",
+        "backbone networks"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2023.3282447",
+      "cited_by_count": 20,
+      "importance": 0.4639,
+      "score_basis": {
+        "topic_overlap": 0.275,
+        "shared_references": 2,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2972008642",
+      "doi": "10.1364/jocn.11.000c67",
+      "title": "Revisiting the calculation of performance margins in monitoring-enabled optical networks",
+      "authors": [
+        "Pétros Ramantanis",
+        "Camille Delezoide",
+        "Patricia Layec",
+        "Sebastien Bigo"
+      ],
+      "year": 2019,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "performance margin",
+        "performance uncertainty",
+        "error propagation",
+        "input parameter uncertainty",
+        "parameter correlation",
+        "Gaussian noise model",
+        "intelligent optical networks",
+        "parameter importance ranking"
+      ],
+      "url": "https://doi.org/10.1364/jocn.11.000c67",
+      "cited_by_count": 36,
+      "importance": 0.4613,
+      "score_basis": {
+        "topic_overlap": 0.269,
+        "shared_references": 2,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2323657038",
+      "doi": "10.1109/jlt.2015.2480798",
+      "title": "Optical Performance Monitoring: A Review of Current and Future Technologies",
+      "authors": [
+        "Zhenhua Dong",
+        "Faisal Nadeem Khan",
+        "Qi Sui",
+        "Kangping Zhong",
+        "Chao Lü",
+        "Alan Pak Tao Lau"
+      ],
+      "year": 2015,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "optical performance monitoring",
+        "optical network monitoring",
+        "coherent optical systems",
+        "elastic optical networks",
+        "flexible optical networks",
+        "signal parameter estimation",
+        "network operation"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2015.2480798",
+      "cited_by_count": 374,
+      "importance": 0.4533,
+      "score_basis": {
+        "topic_overlap": 0.274,
+        "shared_references": 1,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7108603389",
+      "doi": "10.1109/ecoc66593.2025.11263322",
+      "title": "Digital Twin for Estimating QoT Statistics in Presence of PDL and Transceiver Imperfections",
+      "authors": [
+        "Ambashri Purkayastha",
+        "Camille Delezoide",
+        "Vinod Bajaj",
+        "Mounia Lourdiane",
+        "Cédric Ware",
+        "Patricia Layec"
+      ],
+      "year": 2025,
+      "venue": "European Conference on Optical Communication",
+      "venue_abbr": "ECOC",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "digital twin",
+        "transmission quality",
+        "physical layer impairments",
+        "linear regime"
+      ],
+      "url": "https://doi.org/10.1109/ecoc66593.2025.11263322",
+      "cited_by_count": 4,
+      "importance": 0.4525,
+      "score_basis": {
+        "topic_overlap": 0.117,
+        "shared_references": 4,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4413320187",
+      "doi": "10.23919/oecc/psc62146.2025.11109097",
+      "title": "Power-Aware Digital Twin of Coherent Optical Receiver",
+      "authors": [
+        "Ambashri Purkayastha",
+        "Camille Delezoide",
+        "Vinod Bajaj",
+        "Fabien Boitier",
+        "Mounia Lourdiane",
+        "Cédric Ware",
+        "Patricia Layec"
+      ],
+      "year": 2025,
+      "venue": "OptoElectronics and Communications Conference and International Conference on Photonics in Switching and Computing (OECC/PSC)",
+      "venue_abbr": "OptoElectronics and Communications Conference and International Conference on Photonics in Switching and Computing (OECC/PSC)",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "digital twin",
+        "coherent optical receivers",
+        "physical model",
+        "optical communication"
+      ],
+      "url": "https://doi.org/10.23919/oecc/psc62146.2025.11109097",
+      "cited_by_count": 5,
+      "importance": 0.4333,
+      "score_basis": {
+        "topic_overlap": 0.141,
+        "shared_references": 3,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4410092605",
+      "doi": "10.1364/jocn.559990",
+      "title": "Reinforcement learning for dynamic resource allocation in optical networks: hype or hope?",
+      "authors": [
+        "Michael Doherty",
+        "Robin Matzner",
+        "Rasoul Sadeghi",
+        "Polina Bayvel",
+        "Alejandra Beghelli"
+      ],
+      "year": 2025,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "reinforcement learning",
+        "dynamic resource allocation",
+        "optical networks",
+        "benchmarking",
+        "reproducibility",
+        "path selection",
+        "blocking probability",
+        "heuristic algorithms",
+        "defragmentation",
+        "traffic load",
+        "simulation framework"
+      ],
+      "url": "https://doi.org/10.1364/jocn.559990",
+      "cited_by_count": 33,
+      "importance": 0.425,
+      "score_basis": {
+        "topic_overlap": 0.233,
+        "shared_references": 2,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7163196546",
+      "doi": "10.1364/ofc.2026.m4a.1",
+      "title": "Practical Strategies Leveraging AI and Digital Twins for the Design and Management of Future Optical Networks",
+      "authors": [
+        "Camille Delezoide",
+        "Ambashri Purkayastha",
+        "Patricia Layec"
+      ],
+      "year": 2026,
+      "venue": "Optical Fiber Communication Conference",
+      "venue_abbr": "OFC",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "digital twin",
+        "artificial intelligence",
+        "optical networks",
+        "network design",
+        "network management",
+        "network optimization",
+        "network security",
+        "scalability",
+        "network automation",
+        "sustainability"
+      ],
+      "url": "https://doi.org/10.1364/ofc.2026.m4a.1",
+      "cited_by_count": 3,
+      "importance": 0.4247,
+      "score_basis": {
+        "topic_overlap": 0.388,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2507413285",
+      "doi": "10.1364/jocn.9.0000a9",
+      "title": "Design of Low-Margin Optical Networks",
+      "authors": [
+        "Yvan Pointurier"
+      ],
+      "year": 2016,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "optical network capacity",
+        "network lifetime extension",
+        "capital cost reduction",
+        "total cost of ownership"
+      ],
+      "url": "https://doi.org/10.1364/jocn.9.0000a9",
+      "cited_by_count": 348,
+      "importance": 0.4148,
+      "score_basis": {
+        "topic_overlap": 0.255,
+        "shared_references": 0,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2964101383",
+      "doi": "10.1109/comst.2018.2880039",
+      "title": "An Overview on Application of Machine Learning Techniques in Optical Networks",
+      "authors": [
+        "Francesco Musumeci",
+        "Cristina Rottondi",
+        "Avishek Nag",
+        "Irene Macaluso",
+        "Darko Zibar",
+        "Marco Ruffini",
+        "Massimo Tornatore"
+      ],
+      "year": 2018,
+      "venue": "IEEE Communications Surveys & Tutorials",
+      "venue_abbr": "IEEE Communications Surveys & Tutorials",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "machine learning",
+        "optical networks",
+        "optical communication",
+        "network data analysis",
+        "network self-configuration",
+        "fault management",
+        "coherent optical transmission",
+        "network traces",
+        "signal quality indicators",
+        "user behavior data",
+        "network complexity"
+      ],
+      "url": "https://doi.org/10.1109/comst.2018.2880039",
+      "cited_by_count": 810,
+      "importance": 0.4123,
+      "score_basis": {
+        "topic_overlap": 0.25,
+        "shared_references": 0,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7130648243",
+      "doi": "10.1364/jocn.589201",
+      "title": "AutoONBench: a benchmark for large language model agents in autonomous optical networks",
+      "authors": [
+        "Yihao Zhang",
+        "Qizhi Qiu",
+        "Jiaping Wu",
+        "Xiaomin Liu",
+        "Weisheng Hu",
+        "Qunbi Zhuge"
+      ],
+      "year": 2026,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "LLM agents",
+        "benchmark",
+        "network management",
+        "digital twin",
+        "LLM-as-a-judge",
+        "service management",
+        "network maintenance",
+        "failure management",
+        "physical layer modeling",
+        "network optimization",
+        "context retrieval",
+        "numerical analysis"
+      ],
+      "url": "https://doi.org/10.1364/jocn.589201",
+      "cited_by_count": 8,
+      "importance": 0.412,
+      "score_basis": {
+        "topic_overlap": 0.249,
+        "shared_references": 2,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4302809583",
+      "doi": "10.1109/tnsm.2022.3198139",
+      "title": "Root Cause Analysis for Autonomous Optical Network Security Management",
+      "authors": [
+        "Carlos Natalino",
+        "Marco Schiano",
+        "Andrea Di Giglio",
+        "Marija Furdek"
+      ],
+      "year": 2022,
+      "venue": "IEEE Transactions on Network and Service Management",
+      "venue_abbr": "IEEE Transactions on Network and Service Management",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "root cause analysis",
+        "optical network security",
+        "physical layer attacks",
+        "network management system",
+        "unsupervised learning",
+        "supervised learning",
+        "attack detection",
+        "network anomaly detection"
+      ],
+      "url": "https://doi.org/10.1109/tnsm.2022.3198139",
+      "cited_by_count": 28,
+      "importance": 0.4111,
+      "score_basis": {
+        "topic_overlap": 0.136,
+        "shared_references": 3,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4312980540",
+      "doi": "10.1109/comst.2022.3215919",
+      "title": "A Survey on Intent-Based Networking",
+      "authors": [
+        "Aris Leivadeas",
+        "Matthias Falkner"
+      ],
+      "year": 2022,
+      "venue": "IEEE Communications Surveys & Tutorials",
+      "venue_abbr": "IEEE Communications Surveys & Tutorials",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "intent-based networking",
+        "network configuration automation",
+        "autonomic networks",
+        "intent translation",
+        "network management"
+      ],
+      "url": "https://doi.org/10.1109/comst.2022.3215919",
+      "cited_by_count": 546,
+      "importance": 0.3901,
+      "score_basis": {
+        "topic_overlap": 0.311,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4323355924",
+      "doi": "10.1364/jocn.482734",
+      "title": "Probabilistic low-margin optical-network design with multiple physical-layer parameter uncertainties",
+      "authors": [
+        "Oleg Karandin",
+        "Alessio Ferrari",
+        "Francesco Musumeci",
+        "Yvan Pointurier",
+        "Massimo Tornatore"
+      ],
+      "year": 2023,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "optical network design",
+        "transmission quality",
+        "connector loss",
+        "machine learning",
+        "spectral efficiency"
+      ],
+      "url": "https://doi.org/10.1364/jocn.482734",
+      "cited_by_count": 35,
+      "importance": 0.3834,
+      "score_basis": {
+        "topic_overlap": 0.252,
+        "shared_references": 1,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2131447956",
+      "doi": "10.1109/surv.2011.042711.00078",
+      "title": "A Survey of Autonomic Network Architectures and Evaluation Criteria",
+      "authors": [
+        "Zeinab Movahedi",
+        "Mouna Ayari",
+        "Rami Langar",
+        "Guy Pujolle"
+      ],
+      "year": 2011,
+      "venue": "IEEE Communications Surveys & Tutorials",
+      "venue_abbr": "IEEE Communications Surveys & Tutorials",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "autonomic networks",
+        "autonomic network management",
+        "network architecture",
+        "evaluation metrics",
+        "network automation",
+        "self-management"
+      ],
+      "url": "https://doi.org/10.1109/surv.2011.042711.00078",
+      "cited_by_count": 127,
+      "importance": 0.381,
+      "score_basis": {
+        "topic_overlap": 0.247,
+        "shared_references": 1,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2526612499",
+      "doi": "10.1145/2987443.2987483",
+      "title": "Optical Layer Failures in a Large Backbone",
+      "authors": [
+        "Monia Ghobadi",
+        "Ratul Mahajan"
+      ],
+      "year": 2016,
+      "venue": "ACM Internet Measurement Conference (IMC)",
+      "venue_abbr": "ACM Internet Measurement Conference (IMC)",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "optical backbone networks",
+        "fault-tolerant routing",
+        "link failure probability",
+        "outage prediction",
+        "traffic engineering",
+        "network management",
+        "IP traffic"
+      ],
+      "url": "https://doi.org/10.1145/2987443.2987483",
+      "cited_by_count": 77,
+      "importance": 0.3736,
+      "score_basis": {
+        "topic_overlap": 0.252,
+        "shared_references": 0,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4312924812",
+      "doi": "10.1109/comst.2022.3212586",
+      "title": "Zero Touch Management: A Survey of Network Automation Solutions for 5G and 6G Networks",
+      "authors": [
+        "Estefanía Coronado",
+        "Rasoul Behravesh",
+        "Tejas Subramanya",
+        "Adriana Fernández–Fernández",
+        "Muhammad Shuaib Siddiqui",
+        "Xavier Costa‐Pérez",
+        "Roberto Riggio"
+      ],
+      "year": 2022,
+      "venue": "IEEE Communications Surveys & Tutorials",
+      "venue_abbr": "IEEE Communications Surveys & Tutorials",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "network automation",
+        "5G",
+        "6G",
+        "human oversight",
+        "network standardization",
+        "radio access network",
+        "core network",
+        "network security"
+      ],
+      "url": "https://doi.org/10.1109/comst.2022.3212586",
+      "cited_by_count": 300,
+      "importance": 0.3714,
+      "score_basis": {
+        "topic_overlap": 0.159,
+        "shared_references": 2,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4410992117",
+      "doi": "10.1364/ofc.2025.w4g.5",
+      "title": "Machine Learning Based Failure Prediction for Optical Network Digital Twins",
+      "authors": [
+        "Camille Delezoide",
+        "Pétros Ramantanis",
+        "Fabien Boitier",
+        "Patricia Layec"
+      ],
+      "year": 2025,
+      "venue": "Optical Fiber Communication Conference",
+      "venue_abbr": "OFC",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "failure prediction",
+        "optical networks",
+        "digital twin",
+        "binary classification",
+        "network availability"
+      ],
+      "url": "https://doi.org/10.1364/ofc.2025.w4g.5",
+      "cited_by_count": 6,
+      "importance": 0.3651,
+      "score_basis": {
+        "topic_overlap": 0.256,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4388408755",
+      "doi": "10.1364/jocn.504549",
+      "title": "Open-source data for QoT estimation in optical networks from Alibaba",
+      "authors": [
+        "Zhiqun Zhai",
+        "Liang Dou",
+        "Yan Li He",
+        "Alan Pak Tao Lau",
+        "Chongjin Xie"
+      ],
+      "year": 2023,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "transmission quality",
+        "optical transport networks",
+        "network performance modeling",
+        "model validation",
+        "open-source data",
+        "Alibaba"
+      ],
+      "url": "https://doi.org/10.1364/jocn.504549",
+      "cited_by_count": 24,
+      "importance": 0.3541,
+      "score_basis": {
+        "topic_overlap": 0.254,
+        "shared_references": 0,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1991329089",
+      "doi": "10.1109/jlt.2012.2217729",
+      "title": "The GN Model of Non-Linear Propagation in Uncompensated Coherent Optical Systems",
+      "authors": [
+        "Pierluigi T. Poggiolini"
+      ],
+      "year": 2012,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "Gaussian noise model",
+        "nonlinear propagation",
+        "coherent optical transmission",
+        "noise spectrum",
+        "hyperbolic coordinates",
+        "analytical solution",
+        "distributed amplification",
+        "noise accumulation",
+        "bandwidth",
+        "system design optimization"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2012.2217729",
+      "cited_by_count": 960,
+      "importance": 0.3525,
+      "score_basis": {
+        "topic_overlap": 0.117,
+        "shared_references": 0,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2792056061",
+      "doi": "10.1109/jlt.2018.2818406",
+      "title": "Multi-Vendor Experimental Validation of an Open Source QoT Estimator for Optical Networks",
+      "authors": [
+        "Mark M. Filer",
+        "Mattia Cantono",
+        "Alessio Ferrari",
+        "Gert Grammel",
+        "Gabriele Maria Galimberti",
+        "Vittorio Curri"
+      ],
+      "year": 2018,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "transmission quality",
+        "Gaussian noise model",
+        "nonlinear fiber propagation",
+        "stimulated Raman scattering",
+        "amplified spontaneous emission noise",
+        "optical amplifiers",
+        "C-band"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2018.2818406",
+      "cited_by_count": 183,
+      "importance": 0.345,
+      "score_basis": {
+        "topic_overlap": 0.233,
+        "shared_references": 0,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "W2767145260",
+      "to": "W1991329089",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2767145260"
+        }
+      ]
+    },
+    {
+      "from": "W2767145260",
+      "to": "W2507413285",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2767145260"
+        }
+      ]
+    },
+    {
+      "from": "W2786530623",
+      "to": "W1991329089",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2786530623"
+        }
+      ]
+    },
+    {
+      "from": "W2901831431",
+      "to": "W2507413285",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2901831431"
+        }
+      ]
+    },
+    {
+      "from": "W2912267671",
+      "to": "W2323657038",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2912267671"
+        }
+      ]
+    },
+    {
+      "from": "W2912267671",
+      "to": "W2964101383",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2912267671"
+        }
+      ]
+    },
+    {
+      "from": "W2949186411",
+      "to": "W2912267671",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2949186411"
+        }
+      ]
+    },
+    {
+      "from": "W2949186411",
+      "to": "W2964101383",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2949186411"
+        }
+      ]
+    },
+    {
+      "from": "W2969098859",
+      "to": "W2323657038",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2969098859"
+        }
+      ]
+    },
+    {
+      "from": "W2969098859",
+      "to": "W2507413285",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2969098859"
+        }
+      ]
+    },
+    {
+      "from": "W2969098859",
+      "to": "W2767145260",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2969098859"
+        }
+      ]
+    },
+    {
+      "from": "W2969098859",
+      "to": "W2786530623",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2969098859"
+        }
+      ]
+    },
+    {
+      "from": "W2969098859",
+      "to": "W2901831431",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2969098859"
+        }
+      ]
+    },
+    {
+      "from": "W2972008642",
+      "to": "W1991329089",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2972008642"
+        }
+      ]
+    },
+    {
+      "from": "W2972008642",
+      "to": "W2507413285",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2972008642"
+        }
+      ]
+    },
+    {
+      "from": "W3084035214",
+      "to": "W2507413285",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3084035214"
+        }
+      ]
+    },
+    {
+      "from": "W3084035214",
+      "to": "W2526612499",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3084035214"
+        }
+      ]
+    },
+    {
+      "from": "W3084035214",
+      "to": "W2786530623",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3084035214"
+        }
+      ]
+    },
+    {
+      "from": "W3084035214",
+      "to": "W2901831431",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3084035214"
+        }
+      ]
+    },
+    {
+      "from": "W3084035214",
+      "to": "W2969098859",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3084035214"
+        }
+      ]
+    },
+    {
+      "from": "W3084035214",
+      "to": "W2972008642",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3084035214"
+        }
+      ]
+    },
+    {
+      "from": "W3120020704",
+      "to": "W2507413285",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3120020704"
+        }
+      ]
+    },
+    {
+      "from": "W3120020704",
+      "to": "W2786530623",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3120020704"
+        }
+      ]
+    },
+    {
+      "from": "W3120020704",
+      "to": "W2964101383",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3120020704"
+        }
+      ]
+    },
+    {
+      "from": "W4223554347",
+      "to": "W2792056061",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4223554347"
+        }
+      ]
+    },
+    {
+      "from": "W4302809583",
+      "to": "W2786530623",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4302809583"
+        }
+      ]
+    },
+    {
+      "from": "W4302809583",
+      "to": "W2949186411",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4302809583"
+        }
+      ]
+    },
+    {
+      "from": "W4312924812",
+      "to": "W2131447956",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4312924812"
+        }
+      ]
+    },
+    {
+      "from": "W4323355924",
+      "to": "W2507413285",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4323355924"
+        }
+      ]
+    },
+    {
+      "from": "W4362604592",
+      "to": "W2507413285",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4362604592"
+        }
+      ]
+    },
+    {
+      "from": "W4362604592",
+      "to": "W2767145260",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4362604592"
+        }
+      ]
+    },
+    {
+      "from": "W4362604592",
+      "to": "W2786530623",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4362604592"
+        }
+      ]
+    },
+    {
+      "from": "W4362604592",
+      "to": "W2901831431",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4362604592"
+        }
+      ]
+    },
+    {
+      "from": "W4362604592",
+      "to": "W2912267671",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4362604592"
+        }
+      ]
+    },
+    {
+      "from": "W4362604592",
+      "to": "W3084035214",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4362604592"
+        }
+      ]
+    },
+    {
+      "from": "W4362604592",
+      "to": "W3120020704",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4362604592"
+        }
+      ]
+    },
+    {
+      "from": "W4362604592",
+      "to": "W4223554347",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4362604592"
+        }
+      ]
+    },
+    {
+      "from": "W4379931578",
+      "to": "W2526612499",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4379931578"
+        }
+      ]
+    },
+    {
+      "from": "W4379931578",
+      "to": "W3084035214",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4379931578"
+        }
+      ]
+    },
+    {
+      "from": "W4381800560",
+      "to": "W2507413285",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4381800560"
+        }
+      ]
+    },
+    {
+      "from": "W4381800560",
+      "to": "W2792056061",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4381800560"
+        }
+      ]
+    },
+    {
+      "from": "W4381800560",
+      "to": "W4223554347",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4381800560"
+        }
+      ]
+    },
+    {
+      "from": "W4388052837",
+      "to": "W2786530623",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4388052837"
+        }
+      ]
+    },
+    {
+      "from": "W4388052837",
+      "to": "W2901831431",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4388052837"
+        }
+      ]
+    },
+    {
+      "from": "W4388052837",
+      "to": "W2969098859",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4388052837"
+        }
+      ]
+    },
+    {
+      "from": "W4388052837",
+      "to": "W2972008642",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4388052837"
+        }
+      ]
+    },
+    {
+      "from": "W4388052837",
+      "to": "W4223554347",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4388052837"
+        }
+      ]
+    },
+    {
+      "from": "W4388052837",
+      "to": "W4362604592",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4388052837"
+        }
+      ]
+    },
+    {
+      "from": "W4388206950",
+      "to": "W2323657038",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4388206950"
+        }
+      ]
+    },
+    {
+      "from": "W4388206950",
+      "to": "W2507413285",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4388206950"
+        }
+      ]
+    },
+    {
+      "from": "W4388206950",
+      "to": "W4223554347",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4388206950"
+        }
+      ]
+    },
+    {
+      "from": "W4388206950",
+      "to": "W4362604592",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4388206950"
+        }
+      ]
+    },
+    {
+      "from": "W4392819154",
+      "to": "W2507413285",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4392819154"
+        }
+      ]
+    },
+    {
+      "from": "W4392819154",
+      "to": "W2526612499",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4392819154"
+        }
+      ]
+    },
+    {
+      "from": "W4392819154",
+      "to": "W2901831431",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4392819154"
+        }
+      ]
+    },
+    {
+      "from": "W4392819154",
+      "to": "W3084035214",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4392819154"
+        }
+      ]
+    },
+    {
+      "from": "W4392819154",
+      "to": "W4379931578",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4392819154"
+        }
+      ]
+    },
+    {
+      "from": "W4396941306",
+      "to": "W2507413285",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4396941306"
+        }
+      ]
+    },
+    {
+      "from": "W4396941306",
+      "to": "W2912267671",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4396941306"
+        }
+      ]
+    },
+    {
+      "from": "W4396941306",
+      "to": "W4323355924",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4396941306"
+        }
+      ]
+    },
+    {
+      "from": "W4396941306",
+      "to": "W4362604592",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4396941306"
+        }
+      ]
+    },
+    {
+      "from": "W4396941306",
+      "to": "W4381800560",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4396941306"
+        }
+      ]
+    },
+    {
+      "from": "W4396941306",
+      "to": "W4388052837",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4396941306"
+        }
+      ]
+    },
+    {
+      "from": "W4396941306",
+      "to": "W4388206950",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4396941306"
+        }
+      ]
+    },
+    {
+      "from": "W4404371034",
+      "to": "W2901831431",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4404371034"
+        }
+      ]
+    },
+    {
+      "from": "W4404371034",
+      "to": "W2949186411",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4404371034"
+        }
+      ]
+    },
+    {
+      "from": "W4404371034",
+      "to": "W2964101383",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4404371034"
+        }
+      ]
+    },
+    {
+      "from": "W4404371034",
+      "to": "W3120020704",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4404371034"
+        }
+      ]
+    },
+    {
+      "from": "W4404371034",
+      "to": "W4379931578",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4404371034"
+        }
+      ]
+    },
+    {
+      "from": "W4404371034",
+      "to": "W4396941306",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4404371034"
+        }
+      ]
+    },
+    {
+      "from": "W4410092605",
+      "to": "W2507413285",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410092605"
+        }
+      ]
+    },
+    {
+      "from": "W4410092605",
+      "to": "W4223554347",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410092605"
+        }
+      ]
+    },
+    {
+      "from": "W4410992117",
+      "to": "W4392819154",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410992117"
+        }
+      ]
+    },
+    {
+      "from": "W4413320187",
+      "to": "W4362604592",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413320187"
+        }
+      ]
+    },
+    {
+      "from": "W4413320187",
+      "to": "W4388052837",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413320187"
+        }
+      ]
+    },
+    {
+      "from": "W4413320187",
+      "to": "W4388408755",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413320187"
+        }
+      ]
+    },
+    {
+      "from": "W4415048531",
+      "to": "W2323657038",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4415048531"
+        }
+      ]
+    },
+    {
+      "from": "W4415048531",
+      "to": "W2507413285",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4415048531"
+        }
+      ]
+    },
+    {
+      "from": "W4415048531",
+      "to": "W4223554347",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4415048531"
+        }
+      ]
+    },
+    {
+      "from": "W4415048531",
+      "to": "W4388206950",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4415048531"
+        }
+      ]
+    },
+    {
+      "from": "W7108603389",
+      "to": "W2507413285",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7108603389"
+        }
+      ]
+    },
+    {
+      "from": "W7108603389",
+      "to": "W4388408755",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7108603389"
+        }
+      ]
+    },
+    {
+      "from": "W7108603389",
+      "to": "W4392819154",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7108603389"
+        }
+      ]
+    },
+    {
+      "from": "W7108603389",
+      "to": "W4413320187",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7108603389"
+        }
+      ]
+    },
+    {
+      "from": "W7117556955",
+      "to": "W1991329089",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7117556955"
+        }
+      ]
+    },
+    {
+      "from": "W7117556955",
+      "to": "W2964101383",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7117556955"
+        }
+      ]
+    },
+    {
+      "from": "W7117556955",
+      "to": "W4362604592",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7117556955"
+        }
+      ]
+    },
+    {
+      "from": "W7117556955",
+      "to": "W4381800560",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7117556955"
+        }
+      ]
+    },
+    {
+      "from": "W7117556955",
+      "to": "W4388052837",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7117556955"
+        }
+      ]
+    },
+    {
+      "from": "W7117556955",
+      "to": "W4396941306",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7117556955"
+        }
+      ]
+    },
+    {
+      "from": "W7117556955",
+      "to": "W4404371034",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7117556955"
+        }
+      ]
+    },
+    {
+      "from": "W7117556955",
+      "to": "W4410092605",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7117556955"
+        }
+      ]
+    },
+    {
+      "from": "W7119466769",
+      "to": "W2786530623",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7119466769"
+        }
+      ]
+    },
+    {
+      "from": "W7119466769",
+      "to": "W2969098859",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7119466769"
+        }
+      ]
+    },
+    {
+      "from": "W7119466769",
+      "to": "W3120020704",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7119466769"
+        }
+      ]
+    },
+    {
+      "from": "W7119466769",
+      "to": "W4362604592",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7119466769"
+        }
+      ]
+    },
+    {
+      "from": "W7119466769",
+      "to": "W4388206950",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7119466769"
+        }
+      ]
+    },
+    {
+      "from": "W7130648243",
+      "to": "W2969098859",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7130648243"
+        }
+      ]
+    },
+    {
+      "from": "W7130648243",
+      "to": "W7119466769",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7130648243"
+        }
+      ]
+    },
+    {
+      "from": "W7134245803",
+      "to": "W1991329089",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7134245803"
+        }
+      ]
+    },
+    {
+      "from": "W7134245803",
+      "to": "W2507413285",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7134245803"
+        }
+      ]
+    },
+    {
+      "from": "W7134245803",
+      "to": "W2767145260",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7134245803"
+        }
+      ]
+    },
+    {
+      "from": "W7134245803",
+      "to": "W2901831431",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7134245803"
+        }
+      ]
+    },
+    {
+      "from": "W7134245803",
+      "to": "W2949186411",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7134245803"
+        }
+      ]
+    },
+    {
+      "from": "W7163196546",
+      "to": "W7117556955",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7163196546"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W1991329089",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W2131447956",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W2323657038",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W2507413285",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W2526612499",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W2767145260",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W2786530623",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W2792056061",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W2901831431",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W2912267671",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W2949186411",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W2964101383",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W2969098859",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W2972008642",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W3084035214",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W3120020704",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W4223554347",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W4302809583",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W4312924812",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W4312980540",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W4323355924",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W4362604592",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W4379931578",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W4381800560",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W4388052837",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W4388206950",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W4388408755",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W4392819154",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W4396941306",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W4404371034",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W4410092605",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W4410992117",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W4413320187",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W4415048531",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W7108603389",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W7117556955",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W7119466769",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W7130648243",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W7134245803",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    },
+    {
+      "from": "W7221019017",
+      "to": "W7163196546",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7221019017"
+        }
+      ]
+    }
+  ]
 }

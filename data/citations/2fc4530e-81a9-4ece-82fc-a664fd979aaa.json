@@ -1,21 +1,31 @@
 {
   "schema": "paperflow.citation-graph/v1",
   "record_id": "2fc4530e-81a9-4ece-82fc-a664fd979aaa",
-  "root": "doi:10.1364/ol.618912",
-  "status": "pending",
-  "checked_at": null,
-  "coverage": {},
+  "root": "W7242288996",
+  "status": "ok",
+  "checked_at": "2027-01-01T00:54:22.673599+00:00",
+  "coverage": {
+    "references_found": 16,
+    "citing_found": 0,
+    "reference_limit": 100,
+    "citing_limit": 30,
+    "display_limit": 41,
+    "references_status": "ok",
+    "citing_status": "ok",
+    "candidates_resolved": 16,
+    "displayed": 16
+  },
   "issues": [],
   "refresh_failed": false,
   "nodes": [
     {
-      "id": "doi:10.1364/ol.618912",
+      "id": "W7242288996",
       "doi": "10.1364/ol.618912",
       "title": "High-speed and energy-efficient O-band microring modulator for multi-channel high-bandwidth-density optical interconnects",
       "authors": [
         "Jie Peng",
         "Yujun Xie",
-        "Shuaihang Guo",
+        "Shanglin Guo",
         "Pu Zhang",
         "Peng Wang",
         "Yonghui Tian",
@@ -23,20 +33,1216 @@
         "Wei Li",
         "Ming Li"
       ],
-      "year": "2026",
+      "year": 2026,
       "venue": "Optics Letters",
       "venue_abbr": "OL",
       "rank_label": "CIE T2 · 2023",
-      "keywords": [],
+      "keywords": [
+        "silicon microring modulator",
+        "O-band",
+        "electro-optic modulation",
+        "PAM-4",
+        "optical interconnects",
+        "high-speed modulation",
+        "energy-efficient switching",
+        "doping profile optimization",
+        "dense wavelength division multiplexing",
+        "carrier concentration"
+      ],
       "url": "https://doi.org/10.1364/ol.618912",
-      "cited_by_count": null,
+      "cited_by_count": 0,
       "importance": 1,
       "score_basis": {},
       "role": "root",
       "reading_url": "items/2fc4530e-81a9-4ece-82fc-a664fd979aaa.html",
       "summary": "研究针对高带宽密度光互连对高速、低能耗调制器的需求，在300 mm硅光平台上设计并实验验证了L形硅微环调制器。通过优化掺杂分布和金属电极电感，器件的整体电学带宽达到111.6 GHz。在插入损耗为−6 dB时，3 dB电光带宽达到65 GHz。器件的自由光谱范围为10.26 nm，消光比最高为28 dB。实验在0.62 V峰峰值驱动电压下实现了320 Gbps四电平脉冲幅度调制（PAM-4）。在符号错误率为2 × 10⁻²时，实测发射机与色散眼图闭合代价（TDECQ）为4.31 dB，对应的结电容开关能耗为0.55 fJ/bit。作者认为该器件有望用于通道间隔为200 GHz的密集波分复用系统。",
       "summary_basis": "本站解读 · abstract-only"
+    },
+    {
+      "id": "W4412404195",
+      "doi": "10.1109/jlt.2025.3587919",
+      "title": "Whispering Gallery Mode Enhanced Broadband and High-Speed Silicon Microring Modulator",
+      "authors": [
+        "Kaihang Lu",
+        "Hao Chen",
+        "Wu Zhou",
+        "Hon Ki Tsang",
+        "Yeyu Tong"
+      ],
+      "year": 2025,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "silicon microring resonator",
+        "whispering gallery modes",
+        "electro-optic modulator",
+        "free spectral range",
+        "PAM-4",
+        "wavelength division multiplexing",
+        "short-reach optical transmission",
+        "silicon photonics"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2025.3587919",
+      "cited_by_count": 21,
+      "importance": 0.6735,
+      "score_basis": {
+        "topic_overlap": 0.408,
+        "shared_references": 5,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7134189863",
+      "doi": "10.1002/lpor.202502840",
+      "title": "400‐Gbps/λ Ultrafast Silicon Microring Modulator for Scalable Optical Compute Interconnects",
+      "authors": [
+        "Fangchen Hu",
+        "Fengxin Yu",
+        "Xingyu Liu",
+        "Aoxue Wang",
+        "Xiao Hu",
+        "Haiwen Cai",
+        "Wei Chu"
+      ],
+      "year": 2026,
+      "venue": "Laser & Photonics Reviews",
+      "venue_abbr": "LPR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "silicon microring modulator",
+        "optical interconnects",
+        "silicon photonics",
+        "electro-optic bandwidth",
+        "modulation efficiency",
+        "wafer-scale uniformity",
+        "self-biasing"
+      ],
+      "url": "https://doi.org/10.1002/lpor.202502840",
+      "cited_by_count": 25,
+      "importance": 0.6675,
+      "score_basis": {
+        "topic_overlap": 0.483,
+        "shared_references": 5,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7136332226",
+      "doi": "10.1364/oe.591496",
+      "title": "150 Gbaud high-efficiency O-band silicon microring modulator",
+      "authors": [
+        "Zhiyuan Zhou",
+        "Zhihan Sun",
+        "Huajie Wan",
+        "Qi Tian",
+        "Yuqin Yuan",
+        "Jialin He",
+        "Changyu Hu",
+        "Hao Hu",
+        "Jun Liu",
+        "Shengjiang Dai",
+        "Li Shen",
+        "Junwen Zhang",
+        "Shuang Zheng",
+        "Minming Zhang"
+      ],
+      "year": 2026,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "silicon microring modulator",
+        "O-band",
+        "carrier depletion",
+        "electro-optic bandwidth",
+        "silicon photonics",
+        "high-speed optical transmission"
+      ],
+      "url": "https://doi.org/10.1364/oe.591496",
+      "cited_by_count": 5,
+      "importance": 0.6436,
+      "score_basis": {
+        "topic_overlap": 0.43,
+        "shared_references": 6,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4409365885",
+      "doi": "10.1364/oe.560256",
+      "title": "High modulation efficiency micro-ring modulator with low driving voltage for high speed optical interconnection",
+      "authors": [
+        "Shiao Zhao",
+        "Xiaoyang Zhao",
+        "Haibo Kuang",
+        "Yu Zhang",
+        "Jian Wang"
+      ],
+      "year": 2025,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "micro-ring modulator",
+        "modulation efficiency",
+        "NRZ modulation",
+        "optical interconnects",
+        "low driving voltage",
+        "power consumption",
+        "quality factor"
+      ],
+      "url": "https://doi.org/10.1364/oe.560256",
+      "cited_by_count": 14,
+      "importance": 0.6125,
+      "score_basis": {
+        "topic_overlap": 0.317,
+        "shared_references": 6,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7128203319",
+      "doi": "10.1364/ol.585234",
+      "title": "Efficient 180 Gb/s NRZ C-band silicon microring modulator exceeding 100 GHz bandwidth",
+      "authors": [
+        "siyan He",
+        "Shuxiao Wang",
+        "Fan Xu",
+        "Aolong Sun",
+        "Gao Xiangyu",
+        "Junwen Zhang",
+        "Wei Wang",
+        "Yan Cai"
+      ],
+      "year": 2026,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "silicon microring modulator",
+        "C-band",
+        "electro-optic bandwidth",
+        "PAM-4",
+        "soft-decision forward error correction",
+        "maximum likelihood sequence estimation",
+        "silicon photonics",
+        "high-speed optical modulation"
+      ],
+      "url": "https://doi.org/10.1364/ol.585234",
+      "cited_by_count": 4,
+      "importance": 0.5886,
+      "score_basis": {
+        "topic_overlap": 0.419,
+        "shared_references": 4,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2898151429",
+      "doi": "10.1109/jlt.2018.2878327",
+      "title": "A 128 Gb/s PAM4 Silicon Microring Modulator With Integrated Thermo-Optic Resonance Tuning",
+      "authors": [
+        "Jie Sun",
+        "Ranjeet Kumar",
+        "Meer Sakib",
+        "Jeffrey B. Driscoll",
+        "Hasitha Jayatilleka",
+        "Haisheng Rong"
+      ],
+      "year": 2018,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "silicon microring resonator",
+        "electro-optic modulator",
+        "PAM4 modulation",
+        "thermo-optic tuning",
+        "integrated heater",
+        "electro-optic bandwidth",
+        "high-speed optical transmitter",
+        "free spectral range tuning"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2018.2878327",
+      "cited_by_count": 330,
+      "importance": 0.5725,
+      "score_basis": {
+        "topic_overlap": 0.383,
+        "shared_references": 2,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4214506642",
+      "doi": "10.1364/prj.441791",
+      "title": "240 Gb/s optical transmission based on an ultrafast silicon microring modulator",
+      "authors": [
+        "Yuguang Zhang",
+        "Hongguang Zhang",
+        "Junwen Zhang",
+        "Jia Liu",
+        "Lei Wang",
+        "Daigao Chen",
+        "Nan Chi",
+        "Xi Xiao",
+        "Shaohua Yu"
+      ],
+      "year": 2022,
+      "venue": "Photonics Research",
+      "venue_abbr": "PR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "silicon microring modulator",
+        "electro-optic modulation",
+        "PAM-8",
+        "PAM-4",
+        "electro-optic bandwidth",
+        "wavelength tuning",
+        "standard single-mode fiber",
+        "bit error rate",
+        "soft-decision forward error correction"
+      ],
+      "url": "https://doi.org/10.1364/prj.441791",
+      "cited_by_count": 169,
+      "importance": 0.5677,
+      "score_basis": {
+        "topic_overlap": 0.373,
+        "shared_references": 2,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4317035428",
+      "doi": "10.1364/ol.479046",
+      "title": "Efficient 330-Gb/s PAM-8 modulation using silicon microring modulators",
+      "authors": [
+        "David Weng U. Chan",
+        "Xiong Wu",
+        "Chao Lü",
+        "Alan Pak Tao Lau",
+        "Hon Ki Tsang"
+      ],
+      "year": 2023,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "silicon microring modulator",
+        "PAM-4",
+        "high-order modulation",
+        "optical transmitter",
+        "driving voltage",
+        "energy efficiency",
+        "dynamic energy consumption",
+        "short-reach optical transmission"
+      ],
+      "url": "https://doi.org/10.1364/ol.479046",
+      "cited_by_count": 85,
+      "importance": 0.545,
+      "score_basis": {
+        "topic_overlap": 0.367,
+        "shared_references": 2,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4226307488",
+      "doi": "10.1109/lpt.2022.3170554",
+      "title": "Lateral-Zigzag PN Junction Enabled High-Efficiency Silicon Micro-Ring Modulator Working at 100Gb/s",
+      "authors": [
+        "Hongjun Cai",
+        "Sidong Fu",
+        "Yu Yu",
+        "Xinliang Zhang"
+      ],
+      "year": 2022,
+      "venue": "IEEE Photonics Technology Letters",
+      "venue_abbr": "PTL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "electro-optic modulation",
+        "silicon photonics",
+        "silicon rib waveguide",
+        "buried oxide",
+        "electro-optic bandwidth",
+        "PAM-4",
+        "100 Gb/s transmission"
+      ],
+      "url": "https://doi.org/10.1109/lpt.2022.3170554",
+      "cited_by_count": 42,
+      "importance": 0.5169,
+      "score_basis": {
+        "topic_overlap": 0.238,
+        "shared_references": 3,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2419005468",
+      "doi": "10.1364/optica.3.000622",
+      "title": "Ultrafast pulse-amplitude modulation with a femtojoule silicon photonic modulator",
+      "authors": [
+        "Raphaël Dubé-Demers",
+        "Sophie LaRochelle",
+        "Wei Shi"
+      ],
+      "year": 2016,
+      "venue": "Optica",
+      "venue_abbr": "Optica",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "pulse amplitude modulation",
+        "silicon microring modulator",
+        "PAM-8",
+        "PAM-4",
+        "optical interconnects",
+        "high-speed optical transmission",
+        "low-power optical modulation"
+      ],
+      "url": "https://doi.org/10.1364/optica.3.000622",
+      "cited_by_count": 156,
+      "importance": 0.5019,
+      "score_basis": {
+        "topic_overlap": 0.382,
+        "shared_references": 1,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2019883289",
+      "doi": "10.1038/nphoton.2010.179",
+      "title": "Silicon optical modulators",
+      "authors": [
+        "Graham T. Reed",
+        "Goran Z. Mashanovich",
+        "Frédéric Y. Gardes",
+        "Dave J. Thomson"
+      ],
+      "year": 2010,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "silicon optical modulator",
+        "silicon photonics",
+        "optical interconnects",
+        "modulation bandwidth",
+        "modulation depth",
+        "energy per bit",
+        "heat tolerance",
+        "spectral bandwidth",
+        "CMOS-compatible fabrication",
+        "device footprint"
+      ],
+      "url": "https://doi.org/10.1038/nphoton.2010.179",
+      "cited_by_count": 2865,
+      "importance": 0.4489,
+      "score_basis": {
+        "topic_overlap": 0.331,
+        "shared_references": 0,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4408712329",
+      "doi": "10.1038/s41566-025-01633-0",
+      "title": "Three-dimensional photonic integration for ultra-low-energy, high-bandwidth interchip data links",
+      "authors": [
+        "Stuart Daudlin",
+        "Anthony J. Rizzo",
+        "Sunwoo Lee",
+        "Devesh Khilwani",
+        "Christine Ou",
+        "Songli Wang",
+        "Asher Novick",
+        "Vignesh Gopal",
+        "Michael J. P. Cullen",
+        "Robert Parsons",
+        "Kaylx Jang",
+        "Alyosha Christopher Molnar",
+        "K. Bergman"
+      ],
+      "year": 2025,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "photonic transceivers",
+        "300 mm wafer fabrication"
+      ],
+      "url": "https://doi.org/10.1038/s41566-025-01633-0",
+      "cited_by_count": 222,
+      "importance": 0.4469,
+      "score_basis": {
+        "topic_overlap": 0.282,
+        "shared_references": 2,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2797501353",
+      "doi": "10.1038/s41586-018-0028-z",
+      "title": "Integrating photonics with silicon nanoelectronics for the next generation of systems on a chip",
+      "authors": [
+        "Amir Hossein Atabaki",
+        "Sajjad Moazeni",
+        "Fabio Pavanello",
+        "Hayk Gevorgyan",
+        "Jelena Notaroš",
+        "Luca Alloatti",
+        "Mark T. Wade",
+        "Chen Sun",
+        "Seth A. Kruger",
+        "Huaiyu Meng",
+        "Kenaish Al Qubaisi",
+        "Imbert Wang",
+        "Bohan Zhang",
+        "Anatol N. Khilo",
+        "Christopher V. Baiocco",
+        "Miloš A. Popović",
+        "Vladimir Marko Stojanovic",
+        "Rajeev Jagga Ram"
+      ],
+      "year": 2018,
+      "venue": "Nature",
+      "venue_abbr": "Nature",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "silicon photonics",
+        "CMOS integration",
+        "polycrystalline silicon",
+        "silicon nanoelectronics",
+        "optical waveguides",
+        "optical resonators",
+        "optical modulators",
+        "avalanche photodetectors",
+        "optical transceivers",
+        "wavelength division multiplexing",
+        "optical interconnects",
+        "data centers"
+      ],
+      "url": "https://doi.org/10.1038/s41586-018-0028-z",
+      "cited_by_count": 1069,
+      "importance": 0.4175,
+      "score_basis": {
+        "topic_overlap": 0.306,
+        "shared_references": 0,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4403851926",
+      "doi": "10.1364/ol.535202",
+      "title": "Sub-volt forward-biased silicon microring modulator at 210 Gb/s",
+      "authors": [
+        "David Weng U. Chan",
+        "Hon Ki Tsang"
+      ],
+      "year": 2024,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "silicon microring modulator",
+        "forward bias",
+        "silicon photonics",
+        "PAM-4",
+        "NRZ modulation",
+        "injection locking",
+        "optical modulation amplitude",
+        "zero-bias operation",
+        "high-speed optical links",
+        "energy-efficient modulation"
+      ],
+      "url": "https://doi.org/10.1364/ol.535202",
+      "cited_by_count": 13,
+      "importance": 0.3892,
+      "score_basis": {
+        "topic_overlap": 0.376,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2053117814",
+      "doi": "10.1364/oe.22.015178",
+      "title": "Trade-off between optical modulation amplitude and modulation bandwidth of silicon micro-ring modulators",
+      "authors": [
+        "Hui Yu",
+        "Diqing Ying",
+        "Marianna Pantouvaki",
+        "Joris Van Campenhout",
+        "Philippe P. Absil",
+        "Yinlei Hao",
+        "Jianyi Yang",
+        "Xiaoqing Jiang"
+      ],
+      "year": 2014,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "optical modulation amplitude",
+        "modulation bandwidth",
+        "carrier depletion",
+        "dynamic response",
+        "small-signal frequency response",
+        "coupling strength",
+        "photon lifetime",
+        "RC time constant",
+        "analytical model"
+      ],
+      "url": "https://doi.org/10.1364/oe.22.015178",
+      "cited_by_count": 109,
+      "importance": 0.2969,
+      "score_basis": {
+        "topic_overlap": 0.171,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4391282980",
+      "doi": "10.1038/s41467-024-44950-8",
+      "title": "Intensifying rice production to reduce imports and land conversion in Africa",
+      "authors": [
+        "Shen Yuan",
+        "Kazuki Saito",
+        "P.A.J. van Oort",
+        "M.K. van Ittersum",
+        "Shaobing Peng",
+        "Patricio Grassini"
+      ],
+      "year": 2024,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "rice production",
+        "rice imports",
+        "yield gap",
+        "cropland expansion",
+        "land conversion",
+        "crop growth simulation",
+        "Africa",
+        "food security",
+        "rice demand"
+      ],
+      "url": "https://doi.org/10.1038/s41467-024-44950-8",
+      "cited_by_count": 122,
+      "importance": 0.2,
+      "score_basis": {
+        "topic_overlap": 0.0,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "W2419005468",
+      "to": "W2053117814",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2419005468"
+        }
+      ]
+    },
+    {
+      "from": "W2898151429",
+      "to": "W2419005468",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2898151429"
+        }
+      ]
+    },
+    {
+      "from": "W2898151429",
+      "to": "W2797501353",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2898151429"
+        }
+      ]
+    },
+    {
+      "from": "W4214506642",
+      "to": "W2019883289",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4214506642"
+        }
+      ]
+    },
+    {
+      "from": "W4214506642",
+      "to": "W2898151429",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4214506642"
+        }
+      ]
+    },
+    {
+      "from": "W4226307488",
+      "to": "W2019883289",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4226307488"
+        }
+      ]
+    },
+    {
+      "from": "W4226307488",
+      "to": "W2419005468",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4226307488"
+        }
+      ]
+    },
+    {
+      "from": "W4226307488",
+      "to": "W2898151429",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4226307488"
+        }
+      ]
+    },
+    {
+      "from": "W4317035428",
+      "to": "W2419005468",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4317035428"
+        }
+      ]
+    },
+    {
+      "from": "W4317035428",
+      "to": "W4214506642",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4317035428"
+        }
+      ]
+    },
+    {
+      "from": "W4408712329",
+      "to": "W2797501353",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408712329"
+        }
+      ]
+    },
+    {
+      "from": "W4408712329",
+      "to": "W2898151429",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408712329"
+        }
+      ]
+    },
+    {
+      "from": "W4409365885",
+      "to": "W2019883289",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4409365885"
+        }
+      ]
+    },
+    {
+      "from": "W4409365885",
+      "to": "W2797501353",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4409365885"
+        }
+      ]
+    },
+    {
+      "from": "W4409365885",
+      "to": "W2898151429",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4409365885"
+        }
+      ]
+    },
+    {
+      "from": "W4409365885",
+      "to": "W4214506642",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4409365885"
+        }
+      ]
+    },
+    {
+      "from": "W4409365885",
+      "to": "W4226307488",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4409365885"
+        }
+      ]
+    },
+    {
+      "from": "W4409365885",
+      "to": "W4317035428",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4409365885"
+        }
+      ]
+    },
+    {
+      "from": "W4412404195",
+      "to": "W2019883289",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4412404195"
+        }
+      ]
+    },
+    {
+      "from": "W4412404195",
+      "to": "W2419005468",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4412404195"
+        }
+      ]
+    },
+    {
+      "from": "W4412404195",
+      "to": "W2898151429",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4412404195"
+        }
+      ]
+    },
+    {
+      "from": "W4412404195",
+      "to": "W4214506642",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4412404195"
+        }
+      ]
+    },
+    {
+      "from": "W4412404195",
+      "to": "W4317035428",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4412404195"
+        }
+      ]
+    },
+    {
+      "from": "W7128203319",
+      "to": "W4214506642",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7128203319"
+        }
+      ]
+    },
+    {
+      "from": "W7128203319",
+      "to": "W4226307488",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7128203319"
+        }
+      ]
+    },
+    {
+      "from": "W7128203319",
+      "to": "W4317035428",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7128203319"
+        }
+      ]
+    },
+    {
+      "from": "W7128203319",
+      "to": "W4412404195",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7128203319"
+        }
+      ]
+    },
+    {
+      "from": "W7134189863",
+      "to": "W4214506642",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7134189863"
+        }
+      ]
+    },
+    {
+      "from": "W7134189863",
+      "to": "W4317035428",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7134189863"
+        }
+      ]
+    },
+    {
+      "from": "W7134189863",
+      "to": "W4403851926",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7134189863"
+        }
+      ]
+    },
+    {
+      "from": "W7134189863",
+      "to": "W4408712329",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7134189863"
+        }
+      ]
+    },
+    {
+      "from": "W7134189863",
+      "to": "W4412404195",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7134189863"
+        }
+      ]
+    },
+    {
+      "from": "W7136332226",
+      "to": "W2019883289",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7136332226"
+        }
+      ]
+    },
+    {
+      "from": "W7136332226",
+      "to": "W2797501353",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7136332226"
+        }
+      ]
+    },
+    {
+      "from": "W7136332226",
+      "to": "W2898151429",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7136332226"
+        }
+      ]
+    },
+    {
+      "from": "W7136332226",
+      "to": "W4214506642",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7136332226"
+        }
+      ]
+    },
+    {
+      "from": "W7136332226",
+      "to": "W4226307488",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7136332226"
+        }
+      ]
+    },
+    {
+      "from": "W7136332226",
+      "to": "W4409365885",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7136332226"
+        }
+      ]
+    },
+    {
+      "from": "W7242288996",
+      "to": "W2019883289",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242288996"
+        }
+      ]
+    },
+    {
+      "from": "W7242288996",
+      "to": "W2053117814",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242288996"
+        }
+      ]
+    },
+    {
+      "from": "W7242288996",
+      "to": "W2419005468",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242288996"
+        }
+      ]
+    },
+    {
+      "from": "W7242288996",
+      "to": "W2797501353",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242288996"
+        }
+      ]
+    },
+    {
+      "from": "W7242288996",
+      "to": "W2898151429",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242288996"
+        }
+      ]
+    },
+    {
+      "from": "W7242288996",
+      "to": "W4214506642",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242288996"
+        }
+      ]
+    },
+    {
+      "from": "W7242288996",
+      "to": "W4226307488",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242288996"
+        }
+      ]
+    },
+    {
+      "from": "W7242288996",
+      "to": "W4317035428",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242288996"
+        }
+      ]
+    },
+    {
+      "from": "W7242288996",
+      "to": "W4391282980",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242288996"
+        }
+      ]
+    },
+    {
+      "from": "W7242288996",
+      "to": "W4403851926",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242288996"
+        }
+      ]
+    },
+    {
+      "from": "W7242288996",
+      "to": "W4408712329",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242288996"
+        }
+      ]
+    },
+    {
+      "from": "W7242288996",
+      "to": "W4409365885",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242288996"
+        }
+      ]
+    },
+    {
+      "from": "W7242288996",
+      "to": "W4412404195",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242288996"
+        }
+      ]
+    },
+    {
+      "from": "W7242288996",
+      "to": "W7128203319",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242288996"
+        }
+      ]
+    },
+    {
+      "from": "W7242288996",
+      "to": "W7134189863",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242288996"
+        }
+      ]
+    },
+    {
+      "from": "W7242288996",
+      "to": "W7136332226",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242288996"
+        }
+      ]
+    }
+  ]
 }

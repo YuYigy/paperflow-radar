@@ -1,15 +1,25 @@
 {
   "schema": "paperflow.citation-graph/v1",
   "record_id": "b9512b4b-4bbf-4247-ad04-e1f6b77b1e49",
-  "root": "doi:10.1364/ol.618622",
-  "status": "pending",
-  "checked_at": null,
-  "coverage": {},
+  "root": "W7242341366",
+  "status": "ok",
+  "checked_at": "2027-01-01T00:54:20.803964+00:00",
+  "coverage": {
+    "references_found": 17,
+    "citing_found": 0,
+    "reference_limit": 100,
+    "citing_limit": 30,
+    "display_limit": 41,
+    "references_status": "ok",
+    "citing_status": "ok",
+    "candidates_resolved": 17,
+    "displayed": 17
+  },
   "issues": [],
   "refresh_failed": false,
   "nodes": [
     {
-      "id": "doi:10.1364/ol.618622",
+      "id": "W7242341366",
       "doi": "10.1364/ol.618622",
       "title": "Broadband and large extinction ratio 2 × 2 optical switch on silica platform",
       "authors": [
@@ -21,20 +31,1021 @@
         "Shiyoshi Yokoyama",
         "Yuexin Yin"
       ],
-      "year": "2026",
+      "year": 2026,
       "venue": "Optics Letters",
       "venue_abbr": "OL",
       "rank_label": "CIE T2 · 2023",
-      "keywords": [],
+      "keywords": [
+        "optical switches",
+        "extinction ratio",
+        "silica-on-silicon",
+        "silicon photonics",
+        "broadband switching",
+        "insertion loss",
+        "switching speed",
+        "C-band",
+        "quantum technologies"
+      ],
       "url": "https://doi.org/10.1364/ol.618622",
-      "cited_by_count": null,
+      "cited_by_count": 0,
       "importance": 1,
       "score_basis": {},
       "role": "root",
       "reading_url": "items/b9512b4b-4bbf-4247-ad04-e1f6b77b1e49.html",
       "summary": "研究旨在让光开关在较宽的波长范围内保持较高的消光比（ER），以抑制关断端口的漏光。作者在折射率差为2%的硅基二氧化硅平台上，用四个1×2光开关组成一个2×2光开关。摘要报告，最高消光比达到63.79 dB，C波段内最低消光比为43.95 dB。在1500至1630 nm的130 nm工作波长范围内，消光比可超过36.90 dB，插入损耗低于7.59 dB。开关的上升时间和下降时间分别为0.47 ms和0.92 ms。",
       "summary_basis": "本站解读 · abstract-only"
+    },
+    {
+      "id": "W4403232074",
+      "doi": "10.1002/adpr.202400118",
+      "title": "1 × N All‐Logic Optical Switch Based on Polymer Platform Using Multimode Interferometer",
+      "authors": [
+        "Guoyan Zeng",
+        "Daming Zhang",
+        "Fei Wang",
+        "Xibin Wang",
+        "Yuexin Yin"
+      ],
+      "year": 2024,
+      "venue": "Advanced Photonics Research",
+      "venue_abbr": "Advanced Photonics Research",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "multimode interferometer",
+        "polymer optical waveguides",
+        "transmission matrix method",
+        "crosstalk",
+        "insertion loss",
+        "operating bandwidth",
+        "C-band",
+        "integrated photonics"
+      ],
+      "url": "https://doi.org/10.1002/adpr.202400118",
+      "cited_by_count": 6,
+      "importance": 0.5135,
+      "score_basis": {
+        "topic_overlap": 0.363,
+        "shared_references": 3,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4399426042",
+      "doi": "10.1109/jlt.2024.3411028",
+      "title": "Multimode Reconfigurable Thermo-Optical Switch Array Based on Silica Platform",
+      "authors": [
+        "Yingzhi Ding",
+        "Daming Zhang",
+        "Shiyu Liao",
+        "Guoyan Zeng",
+        "Xinru Xu",
+        "Minghui Zhou",
+        "Xiaoqiang Sun",
+        "Yuexin Yin"
+      ],
+      "year": 2024,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "silica photonics",
+        "mode demultiplexer",
+        "mode multiplexer",
+        "non-blocking switch",
+        "Mach-Zehnder interferometer",
+        "directional coupler",
+        "system-on-chip",
+        "crosstalk",
+        "C-band"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2024.3411028",
+      "cited_by_count": 14,
+      "importance": 0.498,
+      "score_basis": {
+        "topic_overlap": 0.329,
+        "shared_references": 3,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4386412303",
+      "doi": "10.1109/lpt.2023.3311777",
+      "title": "3 × 3 Non-Blocking SOI Electro-Optic Switch",
+      "authors": [
+        "Yuexin Yin",
+        "Xinru Xu",
+        "Xinyu Lv",
+        "Bo Tang",
+        "Peng Zhang",
+        "Daming Zhang"
+      ],
+      "year": 2023,
+      "venue": "IEEE Photonics Technology Letters",
+      "venue_abbr": "PTL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "electro-optic switch",
+        "silicon-on-insulator",
+        "insertion loss",
+        "optical crosstalk",
+        "data center optical interconnects"
+      ],
+      "url": "https://doi.org/10.1109/lpt.2023.3311777",
+      "cited_by_count": 17,
+      "importance": 0.4383,
+      "score_basis": {
+        "topic_overlap": 0.33,
+        "shared_references": 1,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2508357146",
+      "doi": "10.1364/ol.41.005318",
+      "title": "60 dB high-extinction auto-configured Mach–Zehnder interferometer",
+      "authors": [
+        "Callum M. Wilkes",
+        "Xiaogang Qiang",
+        "J. Wang",
+        "Raffaele Santagati",
+        "Stefano Paesani",
+        "X. Zhou",
+        "D. A. B. Miller",
+        "G. D. Marshall",
+        "Mark G. Thompson",
+        "Jeremy L. O’Brien"
+      ],
+      "year": 2016,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "Mach-Zehnder interferometer",
+        "extinction ratio",
+        "cascaded interferometers",
+        "silicon photonics",
+        "automated optimization",
+        "reconfigurable photonics"
+      ],
+      "url": "https://doi.org/10.1364/ol.41.005318",
+      "cited_by_count": 171,
+      "importance": 0.4168,
+      "score_basis": {
+        "topic_overlap": 0.326,
+        "shared_references": 1,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4384501868",
+      "doi": "10.1016/j.optcom.2023.129757",
+      "title": "Mode-selective switch on silica-based PLC platform",
+      "authors": [
+        "Yingzhi Ding",
+        "Yuexin Yin",
+        "Binli Guan",
+        "Zhiyuan Xu",
+        "Xiaojie Yin",
+        "Yuanda Wu",
+        "Xiaoqiang Sun",
+        "Daming Zhang"
+      ],
+      "year": 2023,
+      "venue": "Optics Communications",
+      "venue_abbr": "Opt. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "mode-division multiplexing",
+        "Mach-Zehnder interferometer",
+        "adiabatic coupler",
+        "Y-junction",
+        "heating control",
+        "insertion loss",
+        "crosstalk",
+        "power consumption",
+        "rise and fall time"
+      ],
+      "url": "https://doi.org/10.1016/j.optcom.2023.129757",
+      "cited_by_count": 19,
+      "importance": 0.4156,
+      "score_basis": {
+        "topic_overlap": 0.324,
+        "shared_references": 1,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1967746989",
+      "doi": "10.1364/oe.23.009086",
+      "title": "Ultra-high-extinction-ratio 2 × 2 silicon optical switch with variable splitter",
+      "authors": [
+        "Keijiro Suzuki",
+        "Guangwei Cong",
+        "Ken Tanizawa",
+        "Sang-Hun Kim",
+        "Kazuhiro Ikeda",
+        "Shu Namiki",
+        "Hitoshi Kawashima"
+      ],
+      "year": 2015,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "silicon optical switch",
+        "Mach-Zehnder interferometer",
+        "extinction ratio",
+        "CMOS-compatible photonics",
+        "manufacturing tolerances"
+      ],
+      "url": "https://doi.org/10.1364/oe.23.009086",
+      "cited_by_count": 133,
+      "importance": 0.4147,
+      "score_basis": {
+        "topic_overlap": 0.233,
+        "shared_references": 1,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4394767053",
+      "doi": "10.1364/ol.520209",
+      "title": "Ultrahigh extinction ratio and a low power silicon thermo-optic switch",
+      "authors": [
+        "Jin Wang",
+        "Shangqing Shi",
+        "Hongsheng Niu",
+        "Suzhe Gao",
+        "Bo Yang",
+        "Shihao Zhang",
+        "Wei Cheng",
+        "Yifei Chen",
+        "Chen Guo",
+        "Wanghua Zhu",
+        "Guohua Hu",
+        "Yiping Cui",
+        "Binfeng Yun"
+      ],
+      "year": 2024,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "extinction ratio",
+        "cascaded Mach-Zehnder interferometer",
+        "silicon photonics integrated circuits",
+        "crosstalk reduction",
+        "figure of merit",
+        "optical switch array"
+      ],
+      "url": "https://doi.org/10.1364/ol.520209",
+      "cited_by_count": 26,
+      "importance": 0.3968,
+      "score_basis": {
+        "topic_overlap": 0.215,
+        "shared_references": 2,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4281849792",
+      "doi": "10.1364/prj.456772",
+      "title": "Silicon photonics for high-capacity data communications",
+      "authors": [
+        "Yaocheng Shi",
+        "Yong Zhang",
+        "Yating Wan",
+        "Yu Yu",
+        "Yuguang Zhang",
+        "Xiao Hu",
+        "Xi Xiao",
+        "Hongnan Xu",
+        "Long Zhang",
+        "Bingcheng Pan"
+      ],
+      "year": 2022,
+      "venue": "Photonics Research",
+      "venue_abbr": "PR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "silicon photonics",
+        "photonic integrated circuits",
+        "optical modulators",
+        "photodetectors",
+        "silicon waveguides",
+        "passive optical components",
+        "data center interconnects",
+        "network-on-chip"
+      ],
+      "url": "https://doi.org/10.1364/prj.456772",
+      "cited_by_count": 385,
+      "importance": 0.3727,
+      "score_basis": {
+        "topic_overlap": 0.273,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4412718731",
+      "doi": "10.1109/lpt.2025.3592710",
+      "title": "Multi-Band Operated and Low Power Consumption TO VOA on Silica Platform",
+      "authors": [
+        "Guoyan Zeng",
+        "Daming Zhang",
+        "Minghui Zhou",
+        "Shiyoshi Yokoyama",
+        "Yuexin Yin"
+      ],
+      "year": 2025,
+      "venue": "IEEE Photonics Technology Letters",
+      "venue_abbr": "PTL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "planar lightwave circuit",
+        "multiband operation",
+        "low power consumption",
+        "Mach-Zehnder interferometer",
+        "silica photonics",
+        "insertion loss",
+        "tunable optical filter",
+        "optical switches"
+      ],
+      "url": "https://doi.org/10.1109/lpt.2025.3592710",
+      "cited_by_count": 3,
+      "importance": 0.367,
+      "score_basis": {
+        "topic_overlap": 0.371,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3094530140",
+      "doi": "10.1109/jlt.2020.3032154",
+      "title": "Port-Alternated Switch-and-Select Optical Switches",
+      "authors": [
+        "Ryotaro Konoike",
+        "Keijiro Suzuki",
+        "Hitoshi Kawashima",
+        "Kazuhiro Ikeda"
+      ],
+      "year": 2020,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "optical switches",
+        "planar waveguides",
+        "silicon photonics",
+        "insertion loss",
+        "crosstalk",
+        "bending loss",
+        "scalability",
+        "fiber-to-fiber coupling"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2020.3032154",
+      "cited_by_count": 15,
+      "importance": 0.3375,
+      "score_basis": {
+        "topic_overlap": 0.261,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2888918761",
+      "doi": "10.1364/oe.26.024190",
+      "title": "Fiber-optic transmission and networking: the previous 20 and the next 20 years [Invited]",
+      "authors": [
+        "Peter J. Winzer",
+        "David T. Neilson",
+        "Andrew R. Chraplyvy"
+      ],
+      "year": 2018,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "optical fiber communication",
+        "optical transport networks",
+        "optical switching",
+        "spatial multiplexing",
+        "digital signal processing",
+        "optical node architecture",
+        "device scaling"
+      ],
+      "url": "https://doi.org/10.1364/oe.26.024190",
+      "cited_by_count": 1207,
+      "importance": 0.3204,
+      "score_basis": {
+        "topic_overlap": 0.134,
+        "shared_references": 0,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1985329895",
+      "doi": "10.1364/oe.18.009071",
+      "title": "Low-crosstalk 2 × 2 thermo-optic switch with silicon wire waveguides",
+      "authors": [
+        "Yuya Shoji",
+        "Kenji Kintaka",
+        "Satoshi Suda",
+        "Hitoshi Kawashima",
+        "Toshifumi Hasama",
+        "Hiroshi Ishikawa"
+      ],
+      "year": 2010,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "thermo-optic switch",
+        "2x2 switch",
+        "crosstalk",
+        "silicon wire waveguide",
+        "Mach-Zehnder interferometer",
+        "silicon photonics",
+        "low power consumption",
+        "optical switching"
+      ],
+      "url": "https://doi.org/10.1364/oe.18.009071",
+      "cited_by_count": 148,
+      "importance": 0.3115,
+      "score_basis": {
+        "topic_overlap": 0.203,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7154466931",
+      "doi": "10.29026/oet.2026.250014",
+      "title": "Integrated optical transceivers: architectures, key technologies, and applications",
+      "authors": [
+        "Peng Yan",
+        "Yunhao Zhang",
+        "Yuansheng Tao",
+        "Lei Wang",
+        "Haowen Shu",
+        "Xingjun Wang"
+      ],
+      "year": 2026,
+      "venue": "Opto-Electronic Technology",
+      "venue_abbr": "Opto-Electronic Technology",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "transceiver architecture",
+        "co-packaged optics",
+        "chiplet packaging",
+        "pluggable modules",
+        "vertical-cavity surface-emitting lasers",
+        "electro-absorption modulated laser",
+        "Mach-Zehnder modulator",
+        "micro-ring modulator",
+        "photodetectors",
+        "transimpedance amplifier",
+        "SiGe",
+        "data center interconnects"
+      ],
+      "url": "https://doi.org/10.29026/oet.2026.250014",
+      "cited_by_count": 8,
+      "importance": 0.3107,
+      "score_basis": {
+        "topic_overlap": 0.246,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3164101439",
+      "doi": "10.1364/jocn.425929",
+      "title": "High-port-count optical circuit switches for intra-datacenter networks [Invited Tutorial]",
+      "authors": [
+        "Yojiro Mori",
+        "Ken-ichi Sato"
+      ],
+      "year": 2021,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "optical circuit switches",
+        "data center interconnects",
+        "top-of-rack switches",
+        "flat network architecture",
+        "spatial dimension",
+        "optical-to-electrical conversion",
+        "power consumption",
+        "switch architecture"
+      ],
+      "url": "https://doi.org/10.1364/jocn.425929",
+      "cited_by_count": 46,
+      "importance": 0.3071,
+      "score_basis": {
+        "topic_overlap": 0.149,
+        "shared_references": 0,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2910499464",
+      "doi": "10.1088/2040-8986/ad261f",
+      "title": "Roadmap on optical communications",
+      "authors": [
+        "Erik Agrell",
+        "Magnus Karlsson",
+        "Francesco Poletti",
+        "Shu Namiki",
+        "Xi Chen",
+        "Leslie Ann Rusch",
+        "Benjamin James Puttnam",
+        "Polina Bayvel",
+        "Laurent Schmalen",
+        "Zhenning Tao",
+        "Frank R. Kschischang",
+        "Alex Alvarado",
+        "Biswanath Mukherjee",
+        "Ramon Casellas",
+        "Xiang Zhou",
+        "Dora van Veen",
+        "G. Mohs",
+        "Elaine Wong",
+        "Antonio Mecozzi",
+        "Mohamed‐Slim Alouini",
+        "Eleni Diamanti",
+        "Murat Uysal"
+      ],
+      "year": 2024,
+      "venue": "Journal of Optics",
+      "venue_abbr": "J. Opt.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "optical communication",
+        "internet infrastructure",
+        "optical signal processing",
+        "optical encoding",
+        "optical networks",
+        "future research challenges"
+      ],
+      "url": "https://doi.org/10.1088/2040-8986/ad261f",
+      "cited_by_count": 189,
+      "importance": 0.3025,
+      "score_basis": {
+        "topic_overlap": 0.117,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4323567139",
+      "doi": "10.1364/oe.482938",
+      "title": "Monolithic silicon photonic 32x32 thin-CLOS AWGR for all-to-all interconnections",
+      "authors": [
+        "Mingye Fu",
+        "Guangyao Liu",
+        "Yichi Zhang",
+        "Roberto Proietti",
+        "S. J. Ben Yoo"
+      ],
+      "year": 2023,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "silicon photonics",
+        "arrayed waveguide grating router",
+        "monolithic integration",
+        "optical interconnects",
+        "crosstalk"
+      ],
+      "url": "https://doi.org/10.1364/oe.482938",
+      "cited_by_count": 14,
+      "importance": 0.2708,
+      "score_basis": {
+        "topic_overlap": 0.157,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3127928186",
+      "doi": "10.3390/photonics8020043",
+      "title": "High-Q-Factor Silica-Based Racetrack Microring Resonators",
+      "authors": [
+        "Yuexin Yin",
+        "Xiaojie Yin",
+        "Xiao-Pei Zhang",
+        "Guanwen Yan",
+        "Yue Wang",
+        "Yuanda Wu",
+        "Junming An",
+        "Liang‐Liang Wang",
+        "Daming Zhang"
+      ],
+      "year": 2021,
+      "venue": "Photonics",
+      "venue_abbr": "Photonics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "silica planar lightwave circuit",
+        "loaded Q",
+        "notch depth",
+        "free spectral range",
+        "optical filters",
+        "external cavity laser",
+        "monolithic integration",
+        "hybrid integration"
+      ],
+      "url": "https://doi.org/10.3390/photonics8020043",
+      "cited_by_count": 20,
+      "importance": 0.2602,
+      "score_basis": {
+        "topic_overlap": 0.134,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "W1967746989",
+      "to": "W1985329895",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W1967746989"
+        }
+      ]
+    },
+    {
+      "from": "W2508357146",
+      "to": "W1967746989",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2508357146"
+        }
+      ]
+    },
+    {
+      "from": "W2910499464",
+      "to": "W2888918761",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2910499464"
+        }
+      ]
+    },
+    {
+      "from": "W4281849792",
+      "to": "W1967746989",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4281849792"
+        }
+      ]
+    },
+    {
+      "from": "W4384501868",
+      "to": "W2888918761",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4384501868"
+        }
+      ]
+    },
+    {
+      "from": "W4386412303",
+      "to": "W3164101439",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4386412303"
+        }
+      ]
+    },
+    {
+      "from": "W4394767053",
+      "to": "W1967746989",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4394767053"
+        }
+      ]
+    },
+    {
+      "from": "W4394767053",
+      "to": "W2508357146",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4394767053"
+        }
+      ]
+    },
+    {
+      "from": "W4399426042",
+      "to": "W3094530140",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4399426042"
+        }
+      ]
+    },
+    {
+      "from": "W4399426042",
+      "to": "W4384501868",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4399426042"
+        }
+      ]
+    },
+    {
+      "from": "W4399426042",
+      "to": "W4386412303",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4399426042"
+        }
+      ]
+    },
+    {
+      "from": "W4403232074",
+      "to": "W2888918761",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4403232074"
+        }
+      ]
+    },
+    {
+      "from": "W4403232074",
+      "to": "W3164101439",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4403232074"
+        }
+      ]
+    },
+    {
+      "from": "W4403232074",
+      "to": "W4386412303",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4403232074"
+        }
+      ]
+    },
+    {
+      "from": "W7242341366",
+      "to": "W1967746989",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242341366"
+        }
+      ]
+    },
+    {
+      "from": "W7242341366",
+      "to": "W1985329895",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242341366"
+        }
+      ]
+    },
+    {
+      "from": "W7242341366",
+      "to": "W2508357146",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242341366"
+        }
+      ]
+    },
+    {
+      "from": "W7242341366",
+      "to": "W2888918761",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242341366"
+        }
+      ]
+    },
+    {
+      "from": "W7242341366",
+      "to": "W2910499464",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242341366"
+        }
+      ]
+    },
+    {
+      "from": "W7242341366",
+      "to": "W3094530140",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242341366"
+        }
+      ]
+    },
+    {
+      "from": "W7242341366",
+      "to": "W3127928186",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242341366"
+        }
+      ]
+    },
+    {
+      "from": "W7242341366",
+      "to": "W3164101439",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242341366"
+        }
+      ]
+    },
+    {
+      "from": "W7242341366",
+      "to": "W4281849792",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242341366"
+        }
+      ]
+    },
+    {
+      "from": "W7242341366",
+      "to": "W4323567139",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242341366"
+        }
+      ]
+    },
+    {
+      "from": "W7242341366",
+      "to": "W4384501868",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242341366"
+        }
+      ]
+    },
+    {
+      "from": "W7242341366",
+      "to": "W4386412303",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242341366"
+        }
+      ]
+    },
+    {
+      "from": "W7242341366",
+      "to": "W4394767053",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242341366"
+        }
+      ]
+    },
+    {
+      "from": "W7242341366",
+      "to": "W4399426042",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242341366"
+        }
+      ]
+    },
+    {
+      "from": "W7242341366",
+      "to": "W4403232074",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242341366"
+        }
+      ]
+    },
+    {
+      "from": "W7242341366",
+      "to": "W4412718731",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242341366"
+        }
+      ]
+    },
+    {
+      "from": "W7242341366",
+      "to": "W7154466931",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242341366"
+        }
+      ]
+    }
+  ]
 }

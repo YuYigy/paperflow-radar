@@ -1,20 +1,30 @@
 {
   "schema": "paperflow.citation-graph/v1",
   "record_id": "15977ff6-016e-4bd8-811b-622e2eed4ac6",
-  "root": "doi:10.1021/acsphotonics.6c02444",
-  "status": "pending",
-  "checked_at": null,
-  "coverage": {},
+  "root": "W7253881388",
+  "status": "ok",
+  "checked_at": "2027-01-01T00:54:25.429655+00:00",
+  "coverage": {
+    "references_found": 48,
+    "citing_found": 0,
+    "reference_limit": 100,
+    "citing_limit": 30,
+    "display_limit": 41,
+    "references_status": "partial",
+    "citing_status": "ok",
+    "candidates_resolved": 47,
+    "displayed": 40
+  },
   "issues": [],
   "refresh_failed": false,
   "nodes": [
     {
-      "id": "doi:10.1021/acsphotonics.6c02444",
+      "id": "W7253881388",
       "doi": "10.1021/acsphotonics.6c02444",
       "title": "Bend-Loss-Engineered Ultra-Compact Microring-Based DWDM Transmitter on Thin-Film Lithium Niobate",
       "authors": [
         "Yongchang Li",
-        "Zexi Xiao",
+        "肖泽曦",
         "Ziliang Ruan",
         "Haohua Wang",
         "Shen Wang",
@@ -24,20 +34,3904 @@
         "Liu Liu",
         "Sailing He"
       ],
-      "year": "2026",
+      "year": 2026,
       "venue": "ACS Photonics",
       "venue_abbr": "ACS Photonics",
       "rank_label": "CIE T1 · 2023",
-      "keywords": [],
+      "keywords": [
+        "micro-ring modulator",
+        "thin-film lithium niobate",
+        "loaded quality factor",
+        "free spectral range",
+        "electro-optic modulation"
+      ],
       "url": "https://doi.org/10.1021/acsphotonics.6c02444",
-      "cited_by_count": null,
+      "cited_by_count": 0,
       "importance": 1,
       "score_basis": {},
       "role": "root",
       "reading_url": "items/15977ff6-016e-4bd8-811b-622e2eed4ac6.html",
       "summary": "研究团队在X切薄膜铌酸锂（TFLN）平台上，利用弯曲损耗与总线波导和微环之间的耦合，共同调控微环的加载品质因数。微环弯曲半径为22 μm，自由光谱范围为7.6 nm。团队将四个微环调制器级联，实验演示了通道间隔为200 GHz的密集波分复用（DWDM）发射机，占用面积为0.8 × 0.2 mm²。其静态消光比约为15 dB，非谐振状态下的总插入损耗为0.6 dB，电光带宽约为33 GHz。四个通道均支持100 Gb/s开关键控（OOK），总数据速率为400 Gb/s。器件级调制能耗估算为13.4 fJ/bit。",
       "summary_basis": "本站解读 · abstract-only"
+    },
+    {
+      "id": "W4296712324",
+      "doi": "10.1364/optica.470596",
+      "title": "Breaking the bandwidth limit of a high-quality-factor ring modulator based on thin-film lithium niobate",
+      "authors": [
+        "Xue Yu",
+        "Ranfeng Gan",
+        "Kaixuan Chen",
+        "Gengxin Chen",
+        "Ziliang Ruan",
+        "Junwei Zhang",
+        "Jie Liu",
+        "Daoxin Dai",
+        "Changjian Guo",
+        "Liu Liu"
+      ],
+      "year": 2022,
+      "venue": "Optica",
+      "venue_abbr": "Optica",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "thin-film lithium niobate",
+        "high quality factor",
+        "electro-optic bandwidth",
+        "on-chip loss",
+        "half-wave voltage",
+        "photon lifetime",
+        "photonic integrated circuits"
+      ],
+      "url": "https://doi.org/10.1364/optica.470596",
+      "cited_by_count": 150,
+      "importance": 0.7945,
+      "score_basis": {
+        "topic_overlap": 0.543,
+        "shared_references": 9,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4386047990",
+      "doi": "10.1515/nanoph-2023-0306",
+      "title": "Compact slow‐light waveguide and modulator on thin‐film lithium niobate platform",
+      "authors": [
+        "Gengxin Chen",
+        "Haohua Wang",
+        "Bin Chen",
+        "Ziliang Ruan",
+        "Changjian Guo",
+        "Kaixuan Chen",
+        "Liu Liu"
+      ],
+      "year": 2023,
+      "venue": "Nanophotonics",
+      "venue_abbr": "Nanophotonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "slow light",
+        "thin-film lithium niobate",
+        "Mach-Zehnder modulator",
+        "optical waveguides",
+        "electro-optic bandwidth",
+        "group index",
+        "optical interconnects",
+        "compact photonic devices"
+      ],
+      "url": "https://doi.org/10.1515/nanoph-2023-0306",
+      "cited_by_count": 68,
+      "importance": 0.7107,
+      "score_basis": {
+        "topic_overlap": 0.491,
+        "shared_references": 7,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4206101995",
+      "doi": "10.1364/prj.449172",
+      "title": "Compact electro-optic modulator on lithium niobate",
+      "authors": [
+        "Bingcheng Pan",
+        "Hongyuan Cao",
+        "Yishu Huang",
+        "Zong Wang",
+        "Kaixuan Chen",
+        "Huan Li",
+        "Zejie Yu",
+        "Daoxin Dai"
+      ],
+      "year": 2022,
+      "venue": "Photonics Research",
+      "venue_abbr": "PR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "electro-optic modulator",
+        "lithium niobate",
+        "Fabry-Perot cavity",
+        "optical interconnects",
+        "compact modulator",
+        "PAM-4",
+        "high-speed optical transmission",
+        "extinction ratio"
+      ],
+      "url": "https://doi.org/10.1364/prj.449172",
+      "cited_by_count": 90,
+      "importance": 0.7066,
+      "score_basis": {
+        "topic_overlap": 0.348,
+        "shared_references": 5,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3130725666",
+      "doi": "10.1364/aop.411024",
+      "title": "Integrated photonics on thin-film lithium niobate",
+      "authors": [
+        "Di Zhu",
+        "Linbo Shao",
+        "Mengjie Yu",
+        "Rebecca Cheng",
+        "Boris Desiatov",
+        "C. J. Xin",
+        "Yaowen Hu",
+        "Jeffrey Holzgrafe",
+        "Soumya Shankar Ghosh",
+        "Amirhassan Shams‐Ansari",
+        "Eric Puma",
+        "Neil E. Sinclair",
+        "Christian Reimer",
+        "Mian Zhang",
+        "Marko Lončar"
+      ],
+      "year": 2021,
+      "venue": "Advances in Optics and Photonics",
+      "venue_abbr": "Advances in Optics and Photonics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "lithium niobate",
+        "thin-film lithium niobate",
+        "integrated photonics",
+        "lithium niobate on insulator",
+        "optical modulators",
+        "nonlinear frequency conversion",
+        "electro-optic devices",
+        "acousto-optic devices",
+        "low-loss resonators",
+        "optical frequency combs",
+        "quantum transducers",
+        "wafer-scale thin films"
+      ],
+      "url": "https://doi.org/10.1364/aop.411024",
+      "cited_by_count": 1876,
+      "importance": 0.7049,
+      "score_basis": {
+        "topic_overlap": 0.344,
+        "shared_references": 7,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4416729944",
+      "doi": "10.1364/oe.576810",
+      "title": "Ultracompact folded racetrack modulator based on lithium niobate on insulator platform",
+      "authors": [
+        "Xin Wang",
+        "Ruoyu Shen",
+        "Fenghe Yang",
+        "Xu Wang",
+        "Bingzhou Hong",
+        "Fangchen Hu",
+        "Wei Chu",
+        "Haiwen Cai"
+      ],
+      "year": 2025,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "lithium niobate on insulator",
+        "thin-film lithium niobate",
+        "folded waveguide",
+        "electrode design",
+        "electro-optic modulation",
+        "modulation efficiency",
+        "electro-optic bandwidth",
+        "optical interconnects"
+      ],
+      "url": "https://doi.org/10.1364/oe.576810",
+      "cited_by_count": 5,
+      "importance": 0.6744,
+      "score_basis": {
+        "topic_overlap": 0.499,
+        "shared_references": 9,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4394751600",
+      "doi": "10.1021/acsphotonics.3c01869",
+      "title": "Micro-transfer Printed Thin Film Lithium Niobate (TFLN)-on-Silicon Ring Modulator",
+      "authors": [
+        "Ying Tan",
+        "Shengpu Niu",
+        "Maximilien Billet",
+        "Nishant Singh",
+        "Margot Niels",
+        "Tom Vanackere",
+        "Joris Van Kerrebrouck",
+        "Günther Roelkens",
+        "Bart Kuyken",
+        "Dries Van Thourhout"
+      ],
+      "year": 2024,
+      "venue": "ACS Photonics",
+      "venue_abbr": "ACS Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "thin-film lithium niobate",
+        "micro-transfer printing",
+        "ring modulator",
+        "electro-optic modulator",
+        "heterogeneous integration",
+        "silicon photonics",
+        "high-speed modulation",
+        "insertion loss",
+        "extinction ratio"
+      ],
+      "url": "https://doi.org/10.1021/acsphotonics.3c01869",
+      "cited_by_count": 64,
+      "importance": 0.662,
+      "score_basis": {
+        "topic_overlap": 0.427,
+        "shared_references": 5,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4210547521",
+      "doi": "10.1063/5.0077232",
+      "title": "High performance thin-film lithium niobate modulator on a silicon substrate using periodic capacitively loaded traveling-wave electrode",
+      "authors": [
+        "Gengxin Chen",
+        "Kaixuan Chen",
+        "Ranfeng Gan",
+        "Ziliang Ruan",
+        "Zong Wang",
+        "Pucheng Huang",
+        "Chao Lü",
+        "Alan Pak Tao Lau",
+        "Daoxin Dai",
+        "Changjian Guo",
+        "Liu Liu"
+      ],
+      "year": 2022,
+      "venue": "APL Photonics",
+      "venue_abbr": "APL Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "thin-film lithium niobate",
+        "silicon substrate",
+        "slow-wave effect",
+        "half-wave voltage",
+        "modulation bandwidth",
+        "optical insertion loss",
+        "PAM-4",
+        "silicon photonics integration",
+        "hybrid integration"
+      ],
+      "url": "https://doi.org/10.1063/5.0077232",
+      "cited_by_count": 167,
+      "importance": 0.6594,
+      "score_basis": {
+        "topic_overlap": 0.354,
+        "shared_references": 4,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4283026916",
+      "doi": "10.1364/oe.458431",
+      "title": "Compact 100GBaud driverless thin-film lithium niobate modulator on a silicon substrate",
+      "authors": [
+        "Gengxin Chen",
+        "Kaixuan Chen",
+        "Junwei Zhang",
+        "Ranfeng Gan",
+        "Lu Qi",
+        "Xuancong Fan",
+        "Ziliang Ruan",
+        "Zhenrui Lin",
+        "Jie Liu",
+        "Chao Lü",
+        "Alan Pak Tao Lau",
+        "Daoxin Dai",
+        "Changjian Guo",
+        "Liu Liu"
+      ],
+      "year": 2022,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "electro-optic modulator",
+        "thin-film lithium niobate",
+        "silicon photonics",
+        "low driving voltage",
+        "half-wave voltage"
+      ],
+      "url": "https://doi.org/10.1364/oe.458431",
+      "cited_by_count": 73,
+      "importance": 0.6538,
+      "score_basis": {
+        "topic_overlap": 0.386,
+        "shared_references": 4,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3094133910",
+      "doi": "10.1364/prj.403167",
+      "title": "Bias-drift-free Mach–Zehnder modulators based on a heterogeneous silicon and lithium niobate platform",
+      "authors": [
+        "Shihao Sun",
+        "Mingbo He",
+        "Mengyue Xu",
+        "Shengqian Gao",
+        "Ziyan Chen",
+        "Xian Zhang",
+        "Ziliang Ruan",
+        "Xiong Wu",
+        "Lidan Zhou",
+        "Lin Liu",
+        "Chao Lü",
+        "Changjian Guo",
+        "Liu Liu",
+        "Siyuan Yu",
+        "Xinlun Cai"
+      ],
+      "year": 2020,
+      "venue": "Photonics Research",
+      "venue_abbr": "PR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "Mach-Zehnder modulator",
+        "bias drift",
+        "heterogeneous integration",
+        "silicon photonics",
+        "lithium niobate",
+        "electro-optic modulation",
+        "insertion loss",
+        "half-wave voltage",
+        "modulation bandwidth",
+        "high-speed optical modulation"
+      ],
+      "url": "https://doi.org/10.1364/prj.403167",
+      "cited_by_count": 99,
+      "importance": 0.6521,
+      "score_basis": {
+        "topic_overlap": 0.36,
+        "shared_references": 7,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4387304208",
+      "doi": "10.1002/lpor.202200927",
+      "title": "High‐Efficiency Electro‐Optic Modulator on Thin‐Film Lithium Niobate with High‐Permittivity Cladding",
+      "authors": [
+        "Nuo Chen",
+        "Kangping Lou",
+        "Yalong Yu",
+        "Xuanjian He",
+        "Tao Chu"
+      ],
+      "year": 2023,
+      "venue": "Laser & Photonics Reviews",
+      "venue_abbr": "LPR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "electro-optic modulator",
+        "thin-film lithium niobate",
+        "Mach-Zehnder interferometer",
+        "half-wave voltage",
+        "excess loss",
+        "electro-optic bandwidth",
+        "electric field enhancement",
+        "photonic integration",
+        "photonic integrated circuits"
+      ],
+      "url": "https://doi.org/10.1002/lpor.202200927",
+      "cited_by_count": 71,
+      "importance": 0.6494,
+      "score_basis": {
+        "topic_overlap": 0.354,
+        "shared_references": 5,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4410767900",
+      "doi": "10.1002/lpor.202401998",
+      "title": "Ultra‐Low‐Loss Slow‐Light Thin‐Film Lithium Niobate Optical Modulator",
+      "authors": [
+        "Chenlei Li",
+        "Jianghao He",
+        "Ming Zhang",
+        "Yeyu Tong",
+        "Weixi Liu",
+        "Siyuan Wang",
+        "Lijia Song",
+        "Hongxuan Liu",
+        "Hengzhen Cao",
+        "Liu Liu",
+        "Yaocheng Shi",
+        "Daoxin Dai"
+      ],
+      "year": 2025,
+      "venue": "Laser & Photonics Reviews",
+      "venue_abbr": "LPR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "thin-film lithium niobate",
+        "Mach-Zehnder modulator",
+        "electro-optic modulation",
+        "apodized gratings",
+        "cascaded gratings",
+        "modulation bandwidth",
+        "optical interconnects",
+        "PAM-4",
+        "PAM-8",
+        "on-off keying",
+        "figure of merit",
+        "high-speed optical modulation"
+      ],
+      "url": "https://doi.org/10.1002/lpor.202401998",
+      "cited_by_count": 34,
+      "importance": 0.6263,
+      "score_basis": {
+        "topic_overlap": 0.392,
+        "shared_references": 11,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4401856735",
+      "doi": "10.1002/lpor.202400809",
+      "title": "Thin‐Film Lithium Niobate Modulators with Ultra‐High Modulation Efficiency",
+      "authors": [
+        "Xiangyu Meng",
+        "Can Yuan",
+        "Xingran Cheng",
+        "Shuai S. A. Yuan",
+        "Chenglin Shang",
+        "An Pan",
+        "Zhicheng Qu",
+        "Xuanhao Wang",
+        "Jun Wang",
+        "Peijie Zhang",
+        "Chengcheng Gui",
+        "Jiang Tang",
+        "Chao Chen",
+        "Cheng Zeng",
+        "Jinsong Xia"
+      ],
+      "year": 2024,
+      "venue": "Laser & Photonics Reviews",
+      "venue_abbr": "LPR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "thin-film lithium niobate",
+        "electro-optic modulator",
+        "modulation efficiency",
+        "transparent conducting oxides",
+        "composite electrodes",
+        "electro-optic bandwidth",
+        "PAM-4",
+        "low driving voltage"
+      ],
+      "url": "https://doi.org/10.1002/lpor.202400809",
+      "cited_by_count": 76,
+      "importance": 0.6261,
+      "score_basis": {
+        "topic_overlap": 0.391,
+        "shared_references": 10,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2582763176",
+      "doi": "10.1364/oe.26.001547",
+      "title": "Nanophotonic lithium niobate electro-optic modulators",
+      "authors": [
+        "Cheng Wang",
+        "Mian Zhang",
+        "Brian Stern",
+        "Michal F. Lipson",
+        "Marko Lončar"
+      ],
+      "year": 2018,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "lithium niobate",
+        "electro-optic modulator",
+        "nanophotonics",
+        "monolithic integration",
+        "thin-film lithium niobate",
+        "nanoscale waveguides",
+        "microring resonators",
+        "Mach-Zehnder interferometer",
+        "low-loss waveguides",
+        "high-speed optical transmission",
+        "optical communication links"
+      ],
+      "url": "https://doi.org/10.1364/oe.26.001547",
+      "cited_by_count": 740,
+      "importance": 0.6217,
+      "score_basis": {
+        "topic_overlap": 0.493,
+        "shared_references": 2,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3009653279",
+      "doi": "10.1038/s41467-020-17950-7",
+      "title": "Lithium niobate photonic-crystal electro-optic modulator",
+      "authors": [
+        "Mingxiao Li",
+        "Jingwei Ling",
+        "Yang He",
+        "Usman A. Javid",
+        "Shixin Xue",
+        "Qiang Lin"
+      ],
+      "year": 2020,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "lithium niobate",
+        "electro-optic modulator",
+        "thin-film lithium niobate",
+        "photonic integrated circuits",
+        "high-speed modulation",
+        "low-power optical switching",
+        "microwave photonics",
+        "quantum photonics"
+      ],
+      "url": "https://doi.org/10.1038/s41467-020-17950-7",
+      "cited_by_count": 539,
+      "importance": 0.62,
+      "score_basis": {
+        "topic_overlap": 0.378,
+        "shared_references": 3,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4391401152",
+      "doi": "10.1038/s41467-024-45301-3",
+      "title": "A 5 × 200 Gbps microring modulator silicon chip empowered by two-segment Z-shape junctions",
+      "authors": [
+        "Yuan Yuan",
+        "Yiwei Peng",
+        "Wayne Victor Sorin",
+        "Stanley S. Cheung",
+        "Zhihong Huang",
+        "Di Liang",
+        "Marco Fiorentino",
+        "Raymond G. Beausoleil"
+      ],
+      "year": 2024,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "dense wavelength division multiplexing",
+        "optical interconnects",
+        "silicon photonics"
+      ],
+      "url": "https://doi.org/10.1038/s41467-024-45301-3",
+      "cited_by_count": 212,
+      "importance": 0.62,
+      "score_basis": {
+        "topic_overlap": 0.267,
+        "shared_references": 4,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4410903934",
+      "doi": "10.1002/lpor.202500018",
+      "title": "First Demonstration of Differential‐Drive Push‐Pull Modulators on Thin‐Film Lithium Niobate",
+      "authors": [
+        "Gengxin Chen",
+        "Ziliang Ruan",
+        "Haiqiang Wei",
+        "Haohua Wang",
+        "Yanting Zhou",
+        "Kaixuan Chen",
+        "Kangping Zhong",
+        "Changjian Guo",
+        "Liu Liu"
+      ],
+      "year": 2025,
+      "venue": "Laser & Photonics Reviews",
+      "venue_abbr": "LPR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "thin-film lithium niobate",
+        "Mach-Zehnder modulator",
+        "differential drive",
+        "push-pull configuration",
+        "electro-optic modulation",
+        "electro-optic bandwidth",
+        "coherent optical modulation",
+        "intensity modulation",
+        "high-speed optical transmission"
+      ],
+      "url": "https://doi.org/10.1002/lpor.202500018",
+      "cited_by_count": 13,
+      "importance": 0.6135,
+      "score_basis": {
+        "topic_overlap": 0.363,
+        "shared_references": 7,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2914041700",
+      "doi": "10.1364/ol.44.000618",
+      "title": "Tunable hybrid silicon nitride and thin-film lithium niobate electro-optic microresonator",
+      "authors": [
+        "Abu Naim R. Ahmed",
+        "Shouyuan Shi",
+        "Mathew J. Zablocki",
+        "Peng L. Yao",
+        "Dennis W. Prather"
+      ],
+      "year": 2019,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "silicon nitride",
+        "thin-film lithium niobate",
+        "electro-optic effect",
+        "tunable optical resonators",
+        "quality factor",
+        "path loss",
+        "resonance width",
+        "extinction ratio",
+        "C-band",
+        "X-cut lithium niobate",
+        "integrated photonics"
+      ],
+      "url": "https://doi.org/10.1364/ol.44.000618",
+      "cited_by_count": 134,
+      "importance": 0.6133,
+      "score_basis": {
+        "topic_overlap": 0.496,
+        "shared_references": 3,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2883358148",
+      "doi": "10.1038/s41566-019-0378-6",
+      "title": "High-performance hybrid silicon and lithium niobate Mach–Zehnder modulators for 100 Gbit s−1 and beyond",
+      "authors": [
+        "Mingbo He",
+        "Mengyue Xu",
+        "Yuxuan Ren",
+        "Jian Jian",
+        "Ziliang Ruan",
+        "Yongsheng Xu",
+        "Shengqian Gao",
+        "Shihao Sun",
+        "Xueqin Wen",
+        "Lidan Zhou",
+        "Lin Liu",
+        "Changjian Guo",
+        "Hui Chen",
+        "Siyuan Yu",
+        "Liu Liu",
+        "Xinlun Cai"
+      ],
+      "year": 2019,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "Mach-Zehnder modulator",
+        "lithium niobate",
+        "silicon photonics",
+        "high-speed optical modulation",
+        "100 Gb/s",
+        "electro-optic bandwidth",
+        "insertion loss",
+        "voltage-length product",
+        "modulation linearity",
+        "optical communication"
+      ],
+      "url": "https://doi.org/10.1038/s41566-019-0378-6",
+      "cited_by_count": 1338,
+      "importance": 0.6026,
+      "score_basis": {
+        "topic_overlap": 0.339,
+        "shared_references": 3,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4409337690",
+      "doi": "10.1364/ol.559207",
+      "title": "Large free spectral range, high Q-factor microring resonator in thin-film lithium niobate photonics",
+      "authors": [
+        "Jingyi Wang",
+        "Qi Wang",
+        "Weihua Yan",
+        "Shuxin Wang",
+        "Yifei Wang",
+        "Junlie Hu",
+        "Wei Ke",
+        "Yuntao Zhu",
+        "Bing Wang",
+        "Zhongjin Lin",
+        "Xinlun Cai"
+      ],
+      "year": 2025,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "microring resonators",
+        "thin-film lithium niobate",
+        "free spectral range",
+        "quality factor",
+        "refractive index contrast"
+      ],
+      "url": "https://doi.org/10.1364/ol.559207",
+      "cited_by_count": 7,
+      "importance": 0.5989,
+      "score_basis": {
+        "topic_overlap": 0.553,
+        "shared_references": 3,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4405831620",
+      "doi": "10.1002/lpor.202401330",
+      "title": "Ultra‐Low‐Loss and Athermalized Lithium‐Niobate‐on‐Insulator Photonic Chip for Next‐Generation PONs",
+      "authors": [
+        "Jianghao He",
+        "Dajian Liu",
+        "Ming Zhang",
+        "Hongxuan Liu",
+        "Yaoxin Bao",
+        "Chenlei Li",
+        "Weike Zhao",
+        "Bingcheng Pan",
+        "Yishu Huang",
+        "Zejie Yu",
+        "Liu Liu",
+        "Yaocheng Shi",
+        "Daoxin Dai"
+      ],
+      "year": 2024,
+      "venue": "Laser & Photonics Reviews",
+      "venue_abbr": "LPR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "lithium niobate on insulator",
+        "passive optical networks",
+        "athermalization",
+        "thermo-optic coefficient",
+        "wavelength division multiplexing",
+        "mode demultiplexer",
+        "electro-optic modulator",
+        "excess loss",
+        "channel crosstalk",
+        "PAM-4",
+        "100 Gb/s transmission"
+      ],
+      "url": "https://doi.org/10.1002/lpor.202401330",
+      "cited_by_count": 11,
+      "importance": 0.5977,
+      "score_basis": {
+        "topic_overlap": 0.328,
+        "shared_references": 10,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7160056754",
+      "doi": "10.1021/acsphotonics.6c00573",
+      "title": "Polarization-Insensitive Wavelength Demultiplexer in Thin-Film Lithium Niobate Photonics Using Deep-Ultraviolet Lithography",
+      "authors": [
+        "Xuejie Mu",
+        "Binneng Li",
+        "曹建德",
+        "Yue Wang",
+        "Weihua Yan",
+        "Zhiwen Zheng",
+        "Shuxin Wang",
+        "Zhongjin Lin",
+        "Xinlun Cai"
+      ],
+      "year": 2026,
+      "venue": "ACS Photonics",
+      "venue_abbr": "ACS Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "wavelength demultiplexer",
+        "thin-film lithium niobate",
+        "deep ultraviolet lithography",
+        "polarization splitter-rotator",
+        "polarization diversity",
+        "diffraction limit",
+        "channel crosstalk",
+        "polarization-dependent loss",
+        "optical communication"
+      ],
+      "url": "https://doi.org/10.1021/acsphotonics.6c00573",
+      "cited_by_count": 4,
+      "importance": 0.5932,
+      "score_basis": {
+        "topic_overlap": 0.429,
+        "shared_references": 4,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4403620148",
+      "doi": "10.1117/1.ap.6.6.066001",
+      "title": "First demonstration of lithium niobate photonic chip for dense wavelength-division multiplexing transmitters",
+      "authors": [
+        "Hongxuan Liu",
+        "Bingcheng Pan",
+        "Huan Li",
+        "Zejie Yu",
+        "Liu Liu",
+        "Yaocheng Shi",
+        "Daoxin Dai"
+      ],
+      "year": 2024,
+      "venue": "Advanced Photonics",
+      "venue_abbr": "Adv. Photonics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "lithium niobate on insulator",
+        "photonic chip",
+        "dense wavelength division multiplexing",
+        "electro-optic modulator",
+        "Fabry-Perot cavity",
+        "optical transmitter",
+        "narrow channel spacing",
+        "electro-optic bandwidth",
+        "PAM-4",
+        "on-off keying",
+        "power consumption",
+        "optical waveguides"
+      ],
+      "url": "https://doi.org/10.1117/1.ap.6.6.066001",
+      "cited_by_count": 43,
+      "importance": 0.5923,
+      "score_basis": {
+        "topic_overlap": 0.316,
+        "shared_references": 9,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4309329295",
+      "doi": "10.1088/1674-4926/43/11/112301",
+      "title": "Four-channel CWDM transmitter chip based on thin-film lithium niobate platform",
+      "authors": [
+        "Kaixuan Chen",
+        "Gengxin Chen",
+        "Ziliang Ruan",
+        "Xuancong Fan",
+        "Junwei Zhang",
+        "Ranfeng Gan",
+        "Jie Liu",
+        "Daoxin Dai",
+        "Changjian Guo",
+        "Liu Liu"
+      ],
+      "year": 2022,
+      "venue": "Journal of Semiconductors",
+      "venue_abbr": "J. Semicond.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "thin-film lithium niobate",
+        "coarse wavelength division multiplexing",
+        "electro-optic modulator",
+        "optical interconnects",
+        "100 Gb/s transmission",
+        "optical module"
+      ],
+      "url": "https://doi.org/10.1088/1674-4926/43/11/112301",
+      "cited_by_count": 26,
+      "importance": 0.5882,
+      "score_basis": {
+        "topic_overlap": 0.374,
+        "shared_references": 4,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4382726075",
+      "doi": "10.1038/s41566-023-01244-7",
+      "title": "Massively scalable Kerr comb-driven silicon photonic link",
+      "authors": [
+        "Anthony J. Rizzo",
+        "Asher Novick",
+        "Vignesh Gopal",
+        "Bok Young Kim",
+        "Xingchen Ji",
+        "Stuart Daudlin",
+        "Yoshitomo Okawachi",
+        "Qixiang Cheng",
+        "Michal F. Lipson",
+        "Alexander L. Gaeta",
+        "K. Bergman"
+      ],
+      "year": 2023,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "Kerr frequency combs",
+        "silicon photonics",
+        "optical interconnects",
+        "wavelength division multiplexing",
+        "microresonators",
+        "energy-efficient data transmission"
+      ],
+      "url": "https://doi.org/10.1038/s41566-023-01244-7",
+      "cited_by_count": 291,
+      "importance": 0.5825,
+      "score_basis": {
+        "topic_overlap": 0.117,
+        "shared_references": 5,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3093715662",
+      "doi": "10.1109/jlt.2020.3032786",
+      "title": "High-Speed Modulator With Integrated Termination Resistor Based on Hybrid Silicon and Lithium Niobate Platform",
+      "authors": [
+        "Shihao Sun",
+        "Mingbo He",
+        "Mengyue Xu",
+        "Xian Zhang",
+        "Ziliang Ruan",
+        "Lidan Zhou",
+        "Lin Liu",
+        "Liu Liu",
+        "Siyuan Yu",
+        "Xinlun Cai"
+      ],
+      "year": 2020,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "Mach-Zehnder modulator",
+        "half-wave voltage",
+        "silicon photonics",
+        "lithium niobate photonics"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2020.3032786",
+      "cited_by_count": 36,
+      "importance": 0.5781,
+      "score_basis": {
+        "topic_overlap": 0.285,
+        "shared_references": 6,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3047301857",
+      "doi": "10.1038/s41467-020-17806-0",
+      "title": "High-performance coherent optical modulators based on thin-film lithium niobate platform",
+      "authors": [
+        "Mengyue Xu",
+        "Mingbo He",
+        "Hongguang Zhang",
+        "Jian Jian",
+        "Ying Pan",
+        "Xiaoyue Liu",
+        "Lifeng Chen",
+        "Xiangyu Meng",
+        "Hui Chen",
+        "Zhaohui Li",
+        "Xi Xiao",
+        "Shaohua Yu",
+        "Siyuan Yu",
+        "Xinlun Cai"
+      ],
+      "year": 2020,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "coherent optical transmission",
+        "electro-optic modulator",
+        "thin-film lithium niobate",
+        "integrated photonics",
+        "half-wave voltage",
+        "modulation bandwidth",
+        "optical loss",
+        "chirp",
+        "digital signal processing",
+        "Shannon limit"
+      ],
+      "url": "https://doi.org/10.1038/s41467-020-17806-0",
+      "cited_by_count": 679,
+      "importance": 0.5677,
+      "score_basis": {
+        "topic_overlap": 0.373,
+        "shared_references": 2,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4413759633",
+      "doi": "10.1038/s41586-025-09451-8",
+      "title": "Ultrabroadband on-chip photonics for full-spectrum wireless communications",
+      "authors": [
+        "Zihan Tao",
+        "Haoyu Wang",
+        "Hanke Feng",
+        "Yijun Guo",
+        "Bitao Shen",
+        "Dan Sun",
+        "Yuansheng Tao",
+        "Changhao Han",
+        "Yandong He",
+        "John Edward Bowers",
+        "Haowen Shu",
+        "Cheng Wang",
+        "Xingjun Wang"
+      ],
+      "year": 2025,
+      "venue": "Nature",
+      "venue_abbr": "Nature",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "thin-film lithium niobate",
+        "Pockels effect",
+        "terahertz communication",
+        "millimeter wave",
+        "monolithic integration",
+        "baseband modulation"
+      ],
+      "url": "https://doi.org/10.1038/s41586-025-09451-8",
+      "cited_by_count": 129,
+      "importance": 0.5591,
+      "score_basis": {
+        "topic_overlap": 0.198,
+        "shared_references": 5,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4397020518",
+      "doi": "10.3788/col202422.050601",
+      "title": "Robust thin-film lithium niobate modulator on a silicon substrate with backside holes",
+      "authors": [
+        "Mai Wang",
+        "Lu Qi",
+        "Haohua Wang",
+        "Ziliang Ruan",
+        "Gengxin Chen",
+        "Bin Chen",
+        "Shengqi Gong",
+        "Kaixuan Chen",
+        "Liu Liu"
+      ],
+      "year": 2024,
+      "venue": "Chinese Optics Letters",
+      "venue_abbr": "COL",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "thin-film lithium niobate",
+        "Mach-Zehnder modulator",
+        "silicon substrate",
+        "velocity mismatch",
+        "microwave modulation",
+        "high-speed optical transmission",
+        "heterogeneous integration",
+        "monolithic integration"
+      ],
+      "url": "https://doi.org/10.3788/col202422.050601",
+      "cited_by_count": 31,
+      "importance": 0.5464,
+      "score_basis": {
+        "topic_overlap": 0.214,
+        "shared_references": 5,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2892135951",
+      "doi": "10.1038/s41586-018-0551-y",
+      "title": "Integrated lithium niobate electro-optic modulators operating at CMOS-compatible voltages",
+      "authors": [
+        "Cheng Wang",
+        "Mian Zhang",
+        "Xi Chen",
+        "Maxime Bertrand",
+        "Amirhassan Shams‐Ansari",
+        "Sethumadhavan Chandrasekhar",
+        "Peter J. Winzer",
+        "Marko Lončar"
+      ],
+      "year": 2018,
+      "venue": "Nature",
+      "venue_abbr": "Nature",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "lithium niobate",
+        "electro-optic modulator",
+        "monolithic integration",
+        "group velocity matching",
+        "reconfigurable photonic circuits",
+        "optical networks"
+      ],
+      "url": "https://doi.org/10.1038/s41586-018-0551-y",
+      "cited_by_count": 3005,
+      "importance": 0.5425,
+      "score_basis": {
+        "topic_overlap": 0.317,
+        "shared_references": 2,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7134189863",
+      "doi": "10.1002/lpor.202502840",
+      "title": "400‐Gbps/λ Ultrafast Silicon Microring Modulator for Scalable Optical Compute Interconnects",
+      "authors": [
+        "Fangchen Hu",
+        "Fengxin Yu",
+        "Xingyu Liu",
+        "Aoxue Wang",
+        "Xiao Hu",
+        "Haiwen Cai",
+        "Wei Chu"
+      ],
+      "year": 2026,
+      "venue": "Laser & Photonics Reviews",
+      "venue_abbr": "LPR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "silicon microring modulator",
+        "optical interconnects",
+        "silicon photonics",
+        "electro-optic bandwidth",
+        "modulation efficiency",
+        "wafer-scale uniformity",
+        "self-biasing"
+      ],
+      "url": "https://doi.org/10.1002/lpor.202502840",
+      "cited_by_count": 25,
+      "importance": 0.54,
+      "score_basis": {
+        "topic_overlap": 0.2,
+        "shared_references": 6,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2111721632",
+      "doi": "10.1038/ncomms5008",
+      "title": "An ultralow power athermal silicon modulator",
+      "authors": [
+        "Erman Timurdogan",
+        "Cheryl M. Sorace-Agaskar",
+        "Jie Sun",
+        "Ehsan Shah Hosseini",
+        "Aleksandr Biberman",
+        "Michael R. Watts"
+      ],
+      "year": 2014,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "silicon modulators",
+        "electro-optic effect",
+        "ultra-low power",
+        "temperature drift compensation",
+        "wavelength division multiplexing",
+        "silicon photonics"
+      ],
+      "url": "https://doi.org/10.1038/ncomms5008",
+      "cited_by_count": 491,
+      "importance": 0.5358,
+      "score_basis": {
+        "topic_overlap": 0.302,
+        "shared_references": 2,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4405783599",
+      "doi": "10.1038/s41566-025-01686-1",
+      "title": "Ultrafast coherent dynamics of microring modulators",
+      "authors": [
+        "Alireza Geravand",
+        "Zibo Zheng",
+        "Farshid Shateri",
+        "Simon Levasseur",
+        "Leslie Ann Rusch",
+        "Wei Shi"
+      ],
+      "year": 2025,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "micro-ring modulator",
+        "coherent optical transmission",
+        "phase modulation",
+        "intensity modulation",
+        "frequency chirp",
+        "Mach-Zehnder interferometer",
+        "push-pull configuration",
+        "amplitude-frequency response",
+        "silicon photonics",
+        "optical interconnects",
+        "high-speed data transmission",
+        "energy-efficient modulation"
+      ],
+      "url": "https://doi.org/10.1038/s41566-025-01686-1",
+      "cited_by_count": 48,
+      "importance": 0.5323,
+      "score_basis": {
+        "topic_overlap": 0.183,
+        "shared_references": 8,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3127881187",
+      "doi": "10.1364/optica.416155",
+      "title": "Breaking voltage–bandwidth limits in integrated lithium niobate modulators using micro-structured electrodes",
+      "authors": [
+        "Prashanta Kharel",
+        "Christian Reimer",
+        "Kevin J. Luke",
+        "Lingyan He",
+        "Mian Zhang"
+      ],
+      "year": 2021,
+      "venue": "Optica",
+      "venue_abbr": "Optica",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "lithium niobate modulator",
+        "thin-film lithium niobate",
+        "electro-optic modulator",
+        "half-wave voltage",
+        "microwave loss",
+        "integrated photonics",
+        "high-frequency modulation"
+      ],
+      "url": "https://doi.org/10.1364/optica.416155",
+      "cited_by_count": 498,
+      "importance": 0.5295,
+      "score_basis": {
+        "topic_overlap": 0.288,
+        "shared_references": 2,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2898151429",
+      "doi": "10.1109/jlt.2018.2878327",
+      "title": "A 128 Gb/s PAM4 Silicon Microring Modulator With Integrated Thermo-Optic Resonance Tuning",
+      "authors": [
+        "Jie Sun",
+        "Ranjeet Kumar",
+        "Meer Sakib",
+        "Jeffrey B. Driscoll",
+        "Hasitha Jayatilleka",
+        "Haisheng Rong"
+      ],
+      "year": 2018,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "silicon microring resonator",
+        "electro-optic modulator",
+        "PAM4 modulation",
+        "thermo-optic tuning",
+        "integrated heater",
+        "electro-optic bandwidth",
+        "high-speed optical transmitter",
+        "free spectral range tuning"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2018.2878327",
+      "cited_by_count": 330,
+      "importance": 0.5256,
+      "score_basis": {
+        "topic_overlap": 0.279,
+        "shared_references": 2,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7119513243",
+      "doi": "10.1038/s41467-025-67902-2",
+      "title": "Ultra-broadband near- to mid-infrared electro-optic modulator on thin-film lithium niobate",
+      "authors": [
+        "Q. X. Li",
+        "Qiyuan Yi",
+        "Aolong Sun",
+        "Chenglin Shang",
+        "Yiqi Dai",
+        "Sizhe Xing",
+        "Jinlai Cui",
+        "Yupeng Zhu",
+        "Jiayi Li",
+        "J. Zheng",
+        "Junwen Zhang",
+        "Nan Chi",
+        "An Pan",
+        "Cheng Zeng",
+        "Jinsong Xia",
+        "Shuang Zheng",
+        "Li Shen",
+        "Minming Zhang"
+      ],
+      "year": 2026,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "electro-optic modulator",
+        "thin-film lithium niobate",
+        "near-infrared",
+        "mid-infrared",
+        "broadband optical transmission",
+        "PAM-4",
+        "2 μm wavelength",
+        "waveguide dispersion",
+        "velocity mismatch",
+        "optical interconnects"
+      ],
+      "url": "https://doi.org/10.1038/s41467-025-67902-2",
+      "cited_by_count": 37,
+      "importance": 0.52,
+      "score_basis": {
+        "topic_overlap": 0.378,
+        "shared_references": 3,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2786064755",
+      "doi": "10.1109/jphot.2018.2797244",
+      "title": "Lithium Niobate Electro-Optic Racetrack Modulator Etched in Y-Cut LNOI Platform",
+      "authors": [
+        "Mohamed Mahmoud",
+        "Lutong Cai",
+        "Christian G. Bottenfield",
+        "Gianluca Piazza"
+      ],
+      "year": 2018,
+      "venue": "IEEE Photonics Journal",
+      "venue_abbr": "IEEE Photon. J.",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "lithium niobate",
+        "electro-optic modulator",
+        "racetrack resonator",
+        "thin film etching",
+        "inductively coupled plasma reactive ion etching",
+        "critical coupling",
+        "extinction ratio",
+        "quality factor",
+        "modulation bandwidth",
+        "wavelength tuning"
+      ],
+      "url": "https://doi.org/10.1109/jphot.2018.2797244",
+      "cited_by_count": 84,
+      "importance": 0.513,
+      "score_basis": {
+        "topic_overlap": 0.384,
+        "shared_references": 2,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7154957573",
+      "doi": "10.1021/acsphotonics.6c00117",
+      "title": "Generalized Model of Anisotropic Thermo-Optic Response on Thin-Film Lithium Niobate Platform",
+      "authors": [
+        "Joonsup Shim",
+        "S. J. Kim",
+        "Shengyuan Lu",
+        "Jiayu Yang",
+        "Seongjin Jeon",
+        "Sanghyeon Kim",
+        "Marko Lončar",
+        "Young-Ik Sohn"
+      ],
+      "year": 2026,
+      "venue": "ACS Photonics",
+      "venue_abbr": "ACS Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "thermo-optic effect",
+        "thin-film lithium niobate",
+        "X-cut lithium niobate",
+        "polarization dependence",
+        "analytical model",
+        "photonic integrated circuits",
+        "temperature tuning",
+        "electro-optic modulation"
+      ],
+      "url": "https://doi.org/10.1021/acsphotonics.6c00117",
+      "cited_by_count": 4,
+      "importance": 0.5062,
+      "score_basis": {
+        "topic_overlap": 0.347,
+        "shared_references": 3,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4408712329",
+      "doi": "10.1038/s41566-025-01633-0",
+      "title": "Three-dimensional photonic integration for ultra-low-energy, high-bandwidth interchip data links",
+      "authors": [
+        "Stuart Daudlin",
+        "Anthony J. Rizzo",
+        "Sunwoo Lee",
+        "Devesh Khilwani",
+        "Christine Ou",
+        "Songli Wang",
+        "Asher Novick",
+        "Vignesh Gopal",
+        "Michael J. P. Cullen",
+        "Robert Parsons",
+        "Kaylx Jang",
+        "Alyosha Christopher Molnar",
+        "K. Bergman"
+      ],
+      "year": 2025,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "photonic transceivers",
+        "300 mm wafer fabrication"
+      ],
+      "url": "https://doi.org/10.1038/s41566-025-01633-0",
+      "cited_by_count": 222,
+      "importance": 0.5,
+      "score_basis": {
+        "topic_overlap": 0.133,
+        "shared_references": 4,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2096934953",
+      "doi": "10.1038/nature03569",
+      "title": "Micrometre-scale silicon electro-optic modulator",
+      "authors": [
+        "Qianfan Xu",
+        "Bradley S. Schmidt",
+        "Sameer Pradhan",
+        "Michal F. Lipson"
+      ],
+      "year": 2005,
+      "venue": "Nature",
+      "venue_abbr": "Nature",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "electro-optic modulator",
+        "silicon photonics",
+        "optical interconnects",
+        "chip-scale integration",
+        "refractive index sensitivity",
+        "optoelectronic integration",
+        "high-speed modulation"
+      ],
+      "url": "https://doi.org/10.1038/nature03569",
+      "cited_by_count": 2687,
+      "importance": 0.4366,
+      "score_basis": {
+        "topic_overlap": 0.304,
+        "shared_references": 0,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2099610951",
+      "doi": "10.1109/jstqe.2006.883151",
+      "title": "The Past, Present, and Future of Silicon Photonics",
+      "authors": [
+        "Richard A. Soref"
+      ],
+      "year": 2006,
+      "venue": "IEEE Journal of Selected Topics in Quantum Electronics",
+      "venue_abbr": "JSTQE",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "silicon photonics",
+        "silicon-on-insulator",
+        "CMOS compatibility",
+        "monolithic optoelectronic integration",
+        "electro-optic modulator",
+        "Ge-on-Si photodetectors",
+        "fiber-to-chip coupling",
+        "photonic integrated circuits"
+      ],
+      "url": "https://doi.org/10.1109/jstqe.2006.883151",
+      "cited_by_count": 2321,
+      "importance": 0.4159,
+      "score_basis": {
+        "topic_overlap": 0.28,
+        "shared_references": 1,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "W2099610951",
+      "to": "W2096934953",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2099610951"
+        }
+      ]
+    },
+    {
+      "from": "W2111721632",
+      "to": "W2096934953",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2111721632"
+        }
+      ]
+    },
+    {
+      "from": "W2582763176",
+      "to": "W2096934953",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2582763176"
+        }
+      ]
+    },
+    {
+      "from": "W2582763176",
+      "to": "W2111721632",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2582763176"
+        }
+      ]
+    },
+    {
+      "from": "W2786064755",
+      "to": "W2096934953",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2786064755"
+        }
+      ]
+    },
+    {
+      "from": "W2786064755",
+      "to": "W2582763176",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2786064755"
+        }
+      ]
+    },
+    {
+      "from": "W2883358148",
+      "to": "W2096934953",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2883358148"
+        }
+      ]
+    },
+    {
+      "from": "W2883358148",
+      "to": "W2111721632",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2883358148"
+        }
+      ]
+    },
+    {
+      "from": "W2883358148",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2883358148"
+        }
+      ]
+    },
+    {
+      "from": "W2892135951",
+      "to": "W2096934953",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2892135951"
+        }
+      ]
+    },
+    {
+      "from": "W2892135951",
+      "to": "W2582763176",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2892135951"
+        }
+      ]
+    },
+    {
+      "from": "W2898151429",
+      "to": "W2096934953",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2898151429"
+        }
+      ]
+    },
+    {
+      "from": "W2898151429",
+      "to": "W2111721632",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2898151429"
+        }
+      ]
+    },
+    {
+      "from": "W2914041700",
+      "to": "W2582763176",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2914041700"
+        }
+      ]
+    },
+    {
+      "from": "W2914041700",
+      "to": "W2786064755",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2914041700"
+        }
+      ]
+    },
+    {
+      "from": "W2914041700",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2914041700"
+        }
+      ]
+    },
+    {
+      "from": "W3009653279",
+      "to": "W2582763176",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3009653279"
+        }
+      ]
+    },
+    {
+      "from": "W3009653279",
+      "to": "W2883358148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3009653279"
+        }
+      ]
+    },
+    {
+      "from": "W3009653279",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3009653279"
+        }
+      ]
+    },
+    {
+      "from": "W3047301857",
+      "to": "W2883358148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3047301857"
+        }
+      ]
+    },
+    {
+      "from": "W3047301857",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3047301857"
+        }
+      ]
+    },
+    {
+      "from": "W3093715662",
+      "to": "W2096934953",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3093715662"
+        }
+      ]
+    },
+    {
+      "from": "W3093715662",
+      "to": "W2099610951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3093715662"
+        }
+      ]
+    },
+    {
+      "from": "W3093715662",
+      "to": "W2111721632",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3093715662"
+        }
+      ]
+    },
+    {
+      "from": "W3093715662",
+      "to": "W2883358148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3093715662"
+        }
+      ]
+    },
+    {
+      "from": "W3093715662",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3093715662"
+        }
+      ]
+    },
+    {
+      "from": "W3094133910",
+      "to": "W2096934953",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3094133910"
+        }
+      ]
+    },
+    {
+      "from": "W3094133910",
+      "to": "W2099610951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3094133910"
+        }
+      ]
+    },
+    {
+      "from": "W3094133910",
+      "to": "W2111721632",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3094133910"
+        }
+      ]
+    },
+    {
+      "from": "W3094133910",
+      "to": "W2883358148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3094133910"
+        }
+      ]
+    },
+    {
+      "from": "W3094133910",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3094133910"
+        }
+      ]
+    },
+    {
+      "from": "W3094133910",
+      "to": "W3047301857",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3094133910"
+        }
+      ]
+    },
+    {
+      "from": "W3127881187",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3127881187"
+        }
+      ]
+    },
+    {
+      "from": "W3127881187",
+      "to": "W3047301857",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3127881187"
+        }
+      ]
+    },
+    {
+      "from": "W3130725666",
+      "to": "W2582763176",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3130725666"
+        }
+      ]
+    },
+    {
+      "from": "W3130725666",
+      "to": "W2883358148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3130725666"
+        }
+      ]
+    },
+    {
+      "from": "W3130725666",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3130725666"
+        }
+      ]
+    },
+    {
+      "from": "W3130725666",
+      "to": "W2914041700",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3130725666"
+        }
+      ]
+    },
+    {
+      "from": "W3130725666",
+      "to": "W3009653279",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3130725666"
+        }
+      ]
+    },
+    {
+      "from": "W3130725666",
+      "to": "W3047301857",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3130725666"
+        }
+      ]
+    },
+    {
+      "from": "W3130725666",
+      "to": "W3094133910",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3130725666"
+        }
+      ]
+    },
+    {
+      "from": "W4206101995",
+      "to": "W2582763176",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4206101995"
+        }
+      ]
+    },
+    {
+      "from": "W4206101995",
+      "to": "W2883358148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4206101995"
+        }
+      ]
+    },
+    {
+      "from": "W4206101995",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4206101995"
+        }
+      ]
+    },
+    {
+      "from": "W4206101995",
+      "to": "W3009653279",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4206101995"
+        }
+      ]
+    },
+    {
+      "from": "W4206101995",
+      "to": "W3127881187",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4206101995"
+        }
+      ]
+    },
+    {
+      "from": "W4210547521",
+      "to": "W2883358148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4210547521"
+        }
+      ]
+    },
+    {
+      "from": "W4210547521",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4210547521"
+        }
+      ]
+    },
+    {
+      "from": "W4210547521",
+      "to": "W3127881187",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4210547521"
+        }
+      ]
+    },
+    {
+      "from": "W4283026916",
+      "to": "W2883358148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4283026916"
+        }
+      ]
+    },
+    {
+      "from": "W4283026916",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4283026916"
+        }
+      ]
+    },
+    {
+      "from": "W4283026916",
+      "to": "W3127881187",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4283026916"
+        }
+      ]
+    },
+    {
+      "from": "W4283026916",
+      "to": "W4210547521",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4283026916"
+        }
+      ]
+    },
+    {
+      "from": "W4296712324",
+      "to": "W2096934953",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4296712324"
+        }
+      ]
+    },
+    {
+      "from": "W4296712324",
+      "to": "W2582763176",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4296712324"
+        }
+      ]
+    },
+    {
+      "from": "W4296712324",
+      "to": "W2883358148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4296712324"
+        }
+      ]
+    },
+    {
+      "from": "W4296712324",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4296712324"
+        }
+      ]
+    },
+    {
+      "from": "W4296712324",
+      "to": "W3009653279",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4296712324"
+        }
+      ]
+    },
+    {
+      "from": "W4296712324",
+      "to": "W3127881187",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4296712324"
+        }
+      ]
+    },
+    {
+      "from": "W4296712324",
+      "to": "W4206101995",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4296712324"
+        }
+      ]
+    },
+    {
+      "from": "W4296712324",
+      "to": "W4210547521",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4296712324"
+        }
+      ]
+    },
+    {
+      "from": "W4296712324",
+      "to": "W4283026916",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4296712324"
+        }
+      ]
+    },
+    {
+      "from": "W4309329295",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4309329295"
+        }
+      ]
+    },
+    {
+      "from": "W4309329295",
+      "to": "W3127881187",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4309329295"
+        }
+      ]
+    },
+    {
+      "from": "W4309329295",
+      "to": "W3130725666",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4309329295"
+        }
+      ]
+    },
+    {
+      "from": "W4309329295",
+      "to": "W4210547521",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4309329295"
+        }
+      ]
+    },
+    {
+      "from": "W4382726075",
+      "to": "W2111721632",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4382726075"
+        }
+      ]
+    },
+    {
+      "from": "W4382726075",
+      "to": "W2898151429",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4382726075"
+        }
+      ]
+    },
+    {
+      "from": "W4386047990",
+      "to": "W2582763176",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4386047990"
+        }
+      ]
+    },
+    {
+      "from": "W4386047990",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4386047990"
+        }
+      ]
+    },
+    {
+      "from": "W4386047990",
+      "to": "W3009653279",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4386047990"
+        }
+      ]
+    },
+    {
+      "from": "W4386047990",
+      "to": "W4206101995",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4386047990"
+        }
+      ]
+    },
+    {
+      "from": "W4386047990",
+      "to": "W4210547521",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4386047990"
+        }
+      ]
+    },
+    {
+      "from": "W4386047990",
+      "to": "W4283026916",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4386047990"
+        }
+      ]
+    },
+    {
+      "from": "W4386047990",
+      "to": "W4296712324",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4386047990"
+        }
+      ]
+    },
+    {
+      "from": "W4387304208",
+      "to": "W2883358148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387304208"
+        }
+      ]
+    },
+    {
+      "from": "W4387304208",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387304208"
+        }
+      ]
+    },
+    {
+      "from": "W4387304208",
+      "to": "W3047301857",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387304208"
+        }
+      ]
+    },
+    {
+      "from": "W4387304208",
+      "to": "W3130725666",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387304208"
+        }
+      ]
+    },
+    {
+      "from": "W4387304208",
+      "to": "W4206101995",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387304208"
+        }
+      ]
+    },
+    {
+      "from": "W4391401152",
+      "to": "W2096934953",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391401152"
+        }
+      ]
+    },
+    {
+      "from": "W4391401152",
+      "to": "W2111721632",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391401152"
+        }
+      ]
+    },
+    {
+      "from": "W4391401152",
+      "to": "W2898151429",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391401152"
+        }
+      ]
+    },
+    {
+      "from": "W4394751600",
+      "to": "W2096934953",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4394751600"
+        }
+      ]
+    },
+    {
+      "from": "W4394751600",
+      "to": "W2883358148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4394751600"
+        }
+      ]
+    },
+    {
+      "from": "W4394751600",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4394751600"
+        }
+      ]
+    },
+    {
+      "from": "W4394751600",
+      "to": "W3047301857",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4394751600"
+        }
+      ]
+    },
+    {
+      "from": "W4394751600",
+      "to": "W3130725666",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4394751600"
+        }
+      ]
+    },
+    {
+      "from": "W4397020518",
+      "to": "W2883358148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4397020518"
+        }
+      ]
+    },
+    {
+      "from": "W4397020518",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4397020518"
+        }
+      ]
+    },
+    {
+      "from": "W4397020518",
+      "to": "W3127881187",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4397020518"
+        }
+      ]
+    },
+    {
+      "from": "W4397020518",
+      "to": "W4210547521",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4397020518"
+        }
+      ]
+    },
+    {
+      "from": "W4397020518",
+      "to": "W4296712324",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4397020518"
+        }
+      ]
+    },
+    {
+      "from": "W4401856735",
+      "to": "W2883358148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4401856735"
+        }
+      ]
+    },
+    {
+      "from": "W4401856735",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4401856735"
+        }
+      ]
+    },
+    {
+      "from": "W4401856735",
+      "to": "W3047301857",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4401856735"
+        }
+      ]
+    },
+    {
+      "from": "W4401856735",
+      "to": "W3094133910",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4401856735"
+        }
+      ]
+    },
+    {
+      "from": "W4401856735",
+      "to": "W3127881187",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4401856735"
+        }
+      ]
+    },
+    {
+      "from": "W4401856735",
+      "to": "W3130725666",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4401856735"
+        }
+      ]
+    },
+    {
+      "from": "W4401856735",
+      "to": "W4206101995",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4401856735"
+        }
+      ]
+    },
+    {
+      "from": "W4401856735",
+      "to": "W4210547521",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4401856735"
+        }
+      ]
+    },
+    {
+      "from": "W4401856735",
+      "to": "W4386047990",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4401856735"
+        }
+      ]
+    },
+    {
+      "from": "W4401856735",
+      "to": "W4387304208",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4401856735"
+        }
+      ]
+    },
+    {
+      "from": "W4403620148",
+      "to": "W2582763176",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4403620148"
+        }
+      ]
+    },
+    {
+      "from": "W4403620148",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4403620148"
+        }
+      ]
+    },
+    {
+      "from": "W4403620148",
+      "to": "W3009653279",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4403620148"
+        }
+      ]
+    },
+    {
+      "from": "W4403620148",
+      "to": "W3127881187",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4403620148"
+        }
+      ]
+    },
+    {
+      "from": "W4403620148",
+      "to": "W3130725666",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4403620148"
+        }
+      ]
+    },
+    {
+      "from": "W4403620148",
+      "to": "W4206101995",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4403620148"
+        }
+      ]
+    },
+    {
+      "from": "W4403620148",
+      "to": "W4210547521",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4403620148"
+        }
+      ]
+    },
+    {
+      "from": "W4403620148",
+      "to": "W4296712324",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4403620148"
+        }
+      ]
+    },
+    {
+      "from": "W4403620148",
+      "to": "W4391401152",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4403620148"
+        }
+      ]
+    },
+    {
+      "from": "W4405783599",
+      "to": "W2096934953",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405783599"
+        }
+      ]
+    },
+    {
+      "from": "W4405783599",
+      "to": "W2898151429",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405783599"
+        }
+      ]
+    },
+    {
+      "from": "W4405783599",
+      "to": "W4382726075",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405783599"
+        }
+      ]
+    },
+    {
+      "from": "W4405783599",
+      "to": "W4391401152",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405783599"
+        }
+      ]
+    },
+    {
+      "from": "W4405783599",
+      "to": "W4408712329",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405783599"
+        }
+      ]
+    },
+    {
+      "from": "W4405831620",
+      "to": "W2883358148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405831620"
+        }
+      ]
+    },
+    {
+      "from": "W4405831620",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405831620"
+        }
+      ]
+    },
+    {
+      "from": "W4405831620",
+      "to": "W3009653279",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405831620"
+        }
+      ]
+    },
+    {
+      "from": "W4405831620",
+      "to": "W3047301857",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405831620"
+        }
+      ]
+    },
+    {
+      "from": "W4405831620",
+      "to": "W3130725666",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405831620"
+        }
+      ]
+    },
+    {
+      "from": "W4405831620",
+      "to": "W4206101995",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405831620"
+        }
+      ]
+    },
+    {
+      "from": "W4405831620",
+      "to": "W4210547521",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405831620"
+        }
+      ]
+    },
+    {
+      "from": "W4405831620",
+      "to": "W4296712324",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405831620"
+        }
+      ]
+    },
+    {
+      "from": "W4405831620",
+      "to": "W4309329295",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405831620"
+        }
+      ]
+    },
+    {
+      "from": "W4405831620",
+      "to": "W4391401152",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405831620"
+        }
+      ]
+    },
+    {
+      "from": "W4408712329",
+      "to": "W2096934953",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408712329"
+        }
+      ]
+    },
+    {
+      "from": "W4408712329",
+      "to": "W2111721632",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408712329"
+        }
+      ]
+    },
+    {
+      "from": "W4408712329",
+      "to": "W2898151429",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408712329"
+        }
+      ]
+    },
+    {
+      "from": "W4408712329",
+      "to": "W4382726075",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408712329"
+        }
+      ]
+    },
+    {
+      "from": "W4409337690",
+      "to": "W2582763176",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4409337690"
+        }
+      ]
+    },
+    {
+      "from": "W4409337690",
+      "to": "W2883358148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4409337690"
+        }
+      ]
+    },
+    {
+      "from": "W4409337690",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4409337690"
+        }
+      ]
+    },
+    {
+      "from": "W4410767900",
+      "to": "W2582763176",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410767900"
+        }
+      ]
+    },
+    {
+      "from": "W4410767900",
+      "to": "W2883358148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410767900"
+        }
+      ]
+    },
+    {
+      "from": "W4410767900",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410767900"
+        }
+      ]
+    },
+    {
+      "from": "W4410767900",
+      "to": "W2898151429",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410767900"
+        }
+      ]
+    },
+    {
+      "from": "W4410767900",
+      "to": "W3009653279",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410767900"
+        }
+      ]
+    },
+    {
+      "from": "W4410767900",
+      "to": "W3127881187",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410767900"
+        }
+      ]
+    },
+    {
+      "from": "W4410767900",
+      "to": "W4206101995",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410767900"
+        }
+      ]
+    },
+    {
+      "from": "W4410767900",
+      "to": "W4296712324",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410767900"
+        }
+      ]
+    },
+    {
+      "from": "W4410767900",
+      "to": "W4382726075",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410767900"
+        }
+      ]
+    },
+    {
+      "from": "W4410767900",
+      "to": "W4386047990",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410767900"
+        }
+      ]
+    },
+    {
+      "from": "W4410903934",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410903934"
+        }
+      ]
+    },
+    {
+      "from": "W4410903934",
+      "to": "W3047301857",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410903934"
+        }
+      ]
+    },
+    {
+      "from": "W4410903934",
+      "to": "W3127881187",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410903934"
+        }
+      ]
+    },
+    {
+      "from": "W4410903934",
+      "to": "W4210547521",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410903934"
+        }
+      ]
+    },
+    {
+      "from": "W4410903934",
+      "to": "W4283026916",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410903934"
+        }
+      ]
+    },
+    {
+      "from": "W4410903934",
+      "to": "W4296712324",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410903934"
+        }
+      ]
+    },
+    {
+      "from": "W4410903934",
+      "to": "W4387304208",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4410903934"
+        }
+      ]
+    },
+    {
+      "from": "W4413759633",
+      "to": "W2883358148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413759633"
+        }
+      ]
+    },
+    {
+      "from": "W4413759633",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413759633"
+        }
+      ]
+    },
+    {
+      "from": "W4413759633",
+      "to": "W3047301857",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413759633"
+        }
+      ]
+    },
+    {
+      "from": "W4413759633",
+      "to": "W3127881187",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413759633"
+        }
+      ]
+    },
+    {
+      "from": "W4413759633",
+      "to": "W3130725666",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4413759633"
+        }
+      ]
+    },
+    {
+      "from": "W4416729944",
+      "to": "W2582763176",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4416729944"
+        }
+      ]
+    },
+    {
+      "from": "W4416729944",
+      "to": "W2786064755",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4416729944"
+        }
+      ]
+    },
+    {
+      "from": "W4416729944",
+      "to": "W2883358148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4416729944"
+        }
+      ]
+    },
+    {
+      "from": "W4416729944",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4416729944"
+        }
+      ]
+    },
+    {
+      "from": "W4416729944",
+      "to": "W2914041700",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4416729944"
+        }
+      ]
+    },
+    {
+      "from": "W4416729944",
+      "to": "W4283026916",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4416729944"
+        }
+      ]
+    },
+    {
+      "from": "W4416729944",
+      "to": "W4391401152",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4416729944"
+        }
+      ]
+    },
+    {
+      "from": "W4416729944",
+      "to": "W4394751600",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4416729944"
+        }
+      ]
+    },
+    {
+      "from": "W7119513243",
+      "to": "W2883358148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7119513243"
+        }
+      ]
+    },
+    {
+      "from": "W7119513243",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7119513243"
+        }
+      ]
+    },
+    {
+      "from": "W7119513243",
+      "to": "W3127881187",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7119513243"
+        }
+      ]
+    },
+    {
+      "from": "W7134189863",
+      "to": "W2111721632",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7134189863"
+        }
+      ]
+    },
+    {
+      "from": "W7134189863",
+      "to": "W4382726075",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7134189863"
+        }
+      ]
+    },
+    {
+      "from": "W7134189863",
+      "to": "W4391401152",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7134189863"
+        }
+      ]
+    },
+    {
+      "from": "W7134189863",
+      "to": "W4408712329",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7134189863"
+        }
+      ]
+    },
+    {
+      "from": "W7154957573",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7154957573"
+        }
+      ]
+    },
+    {
+      "from": "W7154957573",
+      "to": "W3047301857",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7154957573"
+        }
+      ]
+    },
+    {
+      "from": "W7154957573",
+      "to": "W3130725666",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7154957573"
+        }
+      ]
+    },
+    {
+      "from": "W7160056754",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7160056754"
+        }
+      ]
+    },
+    {
+      "from": "W7160056754",
+      "to": "W3047301857",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7160056754"
+        }
+      ]
+    },
+    {
+      "from": "W7160056754",
+      "to": "W3127881187",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7160056754"
+        }
+      ]
+    },
+    {
+      "from": "W7160056754",
+      "to": "W4413759633",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7160056754"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W2096934953",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W2099610951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W2111721632",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W2582763176",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W2786064755",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W2883358148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W2898151429",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W2914041700",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W3009653279",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W3047301857",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W3093715662",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W3094133910",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W3127881187",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W3130725666",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4206101995",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4210547521",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4283026916",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4296712324",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4309329295",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4382726075",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4386047990",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4387304208",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4391401152",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4394751600",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4397020518",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4401856735",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4403620148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4405783599",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4405831620",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4408712329",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4409337690",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4410767900",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4410903934",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4413759633",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W4416729944",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W7119513243",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W7134189863",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W7154957573",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    },
+    {
+      "from": "W7253881388",
+      "to": "W7160056754",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253881388"
+        }
+      ]
+    }
+  ]
 }

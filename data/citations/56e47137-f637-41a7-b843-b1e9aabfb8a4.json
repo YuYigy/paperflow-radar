@@ -1,37 +1,3541 @@
 {
   "schema": "paperflow.citation-graph/v1",
   "record_id": "56e47137-f637-41a7-b843-b1e9aabfb8a4",
-  "root": "doi:10.1364/oe.624116",
-  "status": "pending",
-  "checked_at": null,
-  "coverage": {},
+  "root": "W7253864675",
+  "status": "ok",
+  "checked_at": "2027-01-02T00:53:48.391611+00:00",
+  "coverage": {
+    "references_found": 69,
+    "citing_found": 0,
+    "reference_limit": 100,
+    "citing_limit": 30,
+    "display_limit": 41,
+    "references_status": "ok",
+    "citing_status": "ok",
+    "candidates_resolved": 69,
+    "displayed": 40
+  },
   "issues": [],
   "refresh_failed": false,
   "nodes": [
     {
-      "id": "doi:10.1364/oe.624116",
+      "id": "W7253864675",
       "doi": "10.1364/oe.624116",
       "title": "Deterministic preparation of high-dimensional nonlocal entangled states",
       "authors": [
-        "Zhi-Jin Yang",
+        "Yang Zhi-jin",
         "Hua-Jie Wang",
-        "Shi-Wei Deng",
-        "Fang-Fang Du"
+        "邓世炜",
+        "Fang‐Fang Du"
       ],
-      "year": "2026",
+      "year": 2026,
       "venue": "Optics Express",
       "venue_abbr": "OE",
       "rank_label": "CIE T2 · 2023",
-      "keywords": [],
+      "keywords": [
+        "high-dimensional entanglement",
+        "deterministic entanglement generation",
+        "polarization encoding",
+        "quantum dot spin qubits",
+        "optical resonators",
+        "quantum memory",
+        "entanglement distribution",
+        "time-bin entanglement"
+      ],
       "url": "https://doi.org/10.1364/oe.624116",
-      "cited_by_count": null,
+      "cited_by_count": 0,
       "importance": 1,
       "score_basis": {},
       "role": "root",
       "reading_url": "items/56e47137-f637-41a7-b843-b1e9aabfb8a4.html",
       "summary": "研究提出一种在有损光信道中分发多对纠缠的理论方案。研究者利用单光子的空间模式和偏振进行编码，使其依次与两个远程节点光腔中的量子点自旋相互作用。光子只需在节点间传输一次，联合测量其路径和偏振即可确定所制备的多对贝尔态。理想无损条件下，所有测量结果均可用，因此能够确定性制备。存在收集、探测和信道损耗时，需要通过测量结果确认制备成功。在光损耗相同的条件下，该方案的生成效率与单光子时间分箱方案相近，优于要求同一次尝试中全部成功的独立链路方案。随着存储器对数增加，光腔和路由损耗累积，存储器退相干及路径误判还会降低整体纠缠态的保真度。",
       "summary_basis": "本站解读 · abstract-only"
+    },
+    {
+      "id": "W2318562357",
+      "doi": "10.1103/physreva.85.062311",
+      "title": "Quantum repeater based on spatial entanglement of photons and quantum-dot spins in optical microcavities",
+      "authors": [
+        "Tie-Jun Wang",
+        "Siyu Song",
+        "Gui‐Lu Long"
+      ],
+      "year": 2012,
+      "venue": "Physical Review A",
+      "venue_abbr": "Physical Review A",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum repeaters",
+        "spatial entanglement",
+        "photon entanglement",
+        "quantum dot spin",
+        "optical microcavities",
+        "polarization entanglement",
+        "electron spin entanglement",
+        "long-distance quantum communication"
+      ],
+      "url": "https://doi.org/10.1103/physreva.85.062311",
+      "cited_by_count": 204,
+      "importance": 0.7547,
+      "score_basis": {
+        "topic_overlap": 0.455,
+        "shared_references": 5,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2792917032",
+      "doi": "10.1103/physreva.97.062318",
+      "title": "Quantum memory and gates using a Λ -type quantum emitter coupled to a chiral waveguide",
+      "authors": [
+        "Tao Li",
+        "Adam Miranowicz",
+        "Xuedong Hu",
+        "Keyu Xia",
+        "Franco Nori"
+      ],
+      "year": 2018,
+      "venue": "Physical Review A",
+      "venue_abbr": "Physical Review A",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum memory",
+        "chiral waveguide",
+        "SWAP gate",
+        "quantum networks"
+      ],
+      "url": "https://doi.org/10.1103/physreva.97.062318",
+      "cited_by_count": 97,
+      "importance": 0.7277,
+      "score_basis": {
+        "topic_overlap": 0.395,
+        "shared_references": 5,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2040719832",
+      "doi": "10.1038/nphoton.2014.53",
+      "title": "Quantum information transfer using photons",
+      "authors": [
+        "Tracy E. Northup",
+        "Rainer Blatt"
+      ],
+      "year": 2014,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "quantum information transfer",
+        "quantum networks",
+        "atom-atom entanglement",
+        "hybrid quantum systems",
+        "light-matter interface",
+        "quantum computing",
+        "optical communication channels"
+      ],
+      "url": "https://doi.org/10.1038/nphoton.2014.53",
+      "cited_by_count": 561,
+      "importance": 0.7252,
+      "score_basis": {
+        "topic_overlap": 0.389,
+        "shared_references": 5,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4200216657",
+      "doi": "10.1103/physreva.104.062409",
+      "title": "Quantum entanglement creation for distant quantum memories via time-bin multiplexing",
+      "authors": [
+        "Zhihao Xie",
+        "Yijie Liu",
+        "Xiang Mo",
+        "Tao Li",
+        "Zhenhua Li"
+      ],
+      "year": 2021,
+      "venue": "Physical Review A",
+      "venue_abbr": "Physical Review A",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum entanglement generation",
+        "quantum memory",
+        "quantum networks",
+        "hybrid entanglement",
+        "heralded entanglement",
+        "transmission loss reduction",
+        "multiplexing"
+      ],
+      "url": "https://doi.org/10.1103/physreva.104.062409",
+      "cited_by_count": 55,
+      "importance": 0.7135,
+      "score_basis": {
+        "topic_overlap": 0.363,
+        "shared_references": 23,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1912452675",
+      "doi": "10.1103/revmodphys.87.1379",
+      "title": "Cavity-based quantum networks with single atoms and optical photons",
+      "authors": [
+        "Andreas Reiserer",
+        "Gerhard Rempe"
+      ],
+      "year": 2015,
+      "venue": "Reviews of Modern Physics",
+      "venue_abbr": "Reviews of Modern Physics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "cavity quantum electrodynamics",
+        "quantum networks",
+        "trapped atoms",
+        "optical resonators",
+        "atomic qubits",
+        "light-matter coupling",
+        "quantum memory",
+        "quantum communication"
+      ],
+      "url": "https://doi.org/10.1103/revmodphys.87.1379",
+      "cited_by_count": 1308,
+      "importance": 0.6916,
+      "score_basis": {
+        "topic_overlap": 0.315,
+        "shared_references": 8,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4321443503",
+      "doi": "10.1103/physreva.107.022428",
+      "title": "Parallel and heralded multiqubit entanglement generation for quantum networks",
+      "authors": [
+        "Hui Zhou",
+        "Tao Li",
+        "Keyu Xia"
+      ],
+      "year": 2023,
+      "venue": "Physical Review A",
+      "venue_abbr": "Physical Review A",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "multiqubit entanglement",
+        "heralded entanglement",
+        "quantum networks",
+        "silicon-vacancy centers",
+        "distributed quantum networks"
+      ],
+      "url": "https://doi.org/10.1103/physreva.107.022428",
+      "cited_by_count": 67,
+      "importance": 0.6863,
+      "score_basis": {
+        "topic_overlap": 0.303,
+        "shared_references": 14,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4387377463",
+      "doi": "10.1364/oe.504383",
+      "title": "Heralded quantum multiplexing entanglement between stationary qubits via distribution of high-dimensional optical entanglement",
+      "authors": [
+        "Zhihao Xie",
+        "Guan-Yu Wang",
+        "Zehui Guo",
+        "Zhenhua Li",
+        "Tao Li"
+      ],
+      "year": 2023,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "entanglement distribution",
+        "quantum memory",
+        "high-dimensional entanglement",
+        "time-bin entanglement",
+        "heralded entanglement",
+        "optical resonators",
+        "single photons",
+        "quantum networks",
+        "long-distance quantum communication"
+      ],
+      "url": "https://doi.org/10.1364/oe.504383",
+      "cited_by_count": 18,
+      "importance": 0.6725,
+      "score_basis": {
+        "topic_overlap": 0.45,
+        "shared_references": 16,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7111133107",
+      "doi": "10.1103/vww1-c983",
+      "title": "Heralded qudit-based high-dimensional entanglement generation for hybrid photon-emitter system by waveguide-mediated scattering",
+      "authors": [
+        "Fang‐Fang Du",
+        "Ling‐Hui Li",
+        "Qiu-Lin Tan",
+        "Zhuo-Ya Bai"
+      ],
+      "year": 2025,
+      "venue": "Physical Review A",
+      "venue_abbr": "Physical Review A",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "qudits",
+        "high-dimensional entanglement",
+        "error detection"
+      ],
+      "url": "https://doi.org/10.1103/vww1-c983",
+      "cited_by_count": 6,
+      "importance": 0.6641,
+      "score_basis": {
+        "topic_overlap": 0.431,
+        "shared_references": 6,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7162758407",
+      "doi": "10.1063/5.0336696",
+      "title": "Resource-efficient parallel entanglement generation for multinode quantum networks via time-bin multiplexing",
+      "authors": [
+        "Wenbo Zhang",
+        "Jing Zheng",
+        "Y Wang",
+        "Tao Li"
+      ],
+      "year": 2026,
+      "venue": "Applied Physics Letters",
+      "venue_abbr": "Appl. Phys. Lett.",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "multipartite entanglement",
+        "qudits",
+        "photon loss",
+        "quantum interface",
+        "coherence time"
+      ],
+      "url": "https://doi.org/10.1063/5.0336696",
+      "cited_by_count": 2,
+      "importance": 0.6532,
+      "score_basis": {
+        "topic_overlap": 0.452,
+        "shared_references": 13,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4391616161",
+      "doi": "10.1364/ol.518336",
+      "title": "Qudit-based high-dimensional controlled-not gate",
+      "authors": [
+        "Fang‐Fang Du",
+        "Xue‐Mei Ren",
+        "Ming Ma",
+        "Gang Fan"
+      ],
+      "year": 2024,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "CNOT gate",
+        "qudits",
+        "hybrid quantum systems",
+        "nitrogen-vacancy centers",
+        "electron spin qubits",
+        "spatial modes",
+        "deterministic quantum gates",
+        "gate fidelity"
+      ],
+      "url": "https://doi.org/10.1364/ol.518336",
+      "cited_by_count": 75,
+      "importance": 0.6313,
+      "score_basis": {
+        "topic_overlap": 0.225,
+        "shared_references": 7,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2897264299",
+      "doi": "10.1126/science.aam9288",
+      "title": "Quantum internet: A vision for the road ahead",
+      "authors": [
+        "Stephanie D. C. Wehner",
+        "David Elkouss",
+        "Ronald Hanson"
+      ],
+      "year": 2018,
+      "venue": "Science",
+      "venue_abbr": "Science",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum internet",
+        "quantum communication",
+        "quantum networks",
+        "quantum processors"
+      ],
+      "url": "https://doi.org/10.1126/science.aam9288",
+      "cited_by_count": 3570,
+      "importance": 0.6133,
+      "score_basis": {
+        "topic_overlap": 0.141,
+        "shared_references": 5,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4404568838",
+      "doi": "10.1103/physreva.110.052612",
+      "title": "Heralded nonlocal quantum gates for distributed quantum computation in a decoherence-free subspace",
+      "authors": [
+        "Wanhua Su",
+        "Wei Qin",
+        "Adam Miranowicz",
+        "Tao Li",
+        "Franco Nori"
+      ],
+      "year": 2024,
+      "venue": "Physical Review A",
+      "venue_abbr": "Physical Review A",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "decoherence-free subspace",
+        "distributed quantum computing",
+        "cavity quantum electrodynamics",
+        "two-qubit gates",
+        "CNOT gate",
+        "post-selection",
+        "collective dephasing noise",
+        "quantum networks",
+        "energy dissipation"
+      ],
+      "url": "https://doi.org/10.1103/physreva.110.052612",
+      "cited_by_count": 31,
+      "importance": 0.6089,
+      "score_basis": {
+        "topic_overlap": 0.264,
+        "shared_references": 12,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4408186418",
+      "doi": "10.1103/physreva.111.032604",
+      "title": "Generation of arbitrary high-dimensional qudit-based entangled states",
+      "authors": [
+        "Fang‐Fang Du",
+        "Ming Ma",
+        "Zhuoya Bai",
+        "Qiulin Tan"
+      ],
+      "year": 2025,
+      "venue": "Physical Review A",
+      "venue_abbr": "Physical Review A",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "qudits",
+        "high-dimensional entanglement",
+        "cross-Kerr nonlinearity",
+        "single-photon entanglement",
+        "deterministic entanglement generation",
+        "linear optics",
+        "noise robustness"
+      ],
+      "url": "https://doi.org/10.1103/physreva.111.032604",
+      "cited_by_count": 39,
+      "importance": 0.6065,
+      "score_basis": {
+        "topic_overlap": 0.259,
+        "shared_references": 7,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4411042282",
+      "doi": "10.7498/aps.74.20250589",
+      "title": "Research progress of nonlocal quantum entanglement preparation based on quantum multiplexing",
+      "authors": [
+        "Tao Li",
+        "WANG Xueqi",
+        "XIE Zhihao"
+      ],
+      "year": 2025,
+      "venue": "Acta Physica Sinica",
+      "venue_abbr": "Acta Physica Sinica",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum networks",
+        "quantum gates"
+      ],
+      "url": "https://doi.org/10.7498/aps.74.20250589",
+      "cited_by_count": 2,
+      "importance": 0.6018,
+      "score_basis": {
+        "topic_overlap": 0.337,
+        "shared_references": 19,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7116670820",
+      "doi": "10.1016/j.optlastec.2025.114549",
+      "title": "Robust-fidelity high-dimensional qudit-dependent entanglement creation for photon systems with balanced state-selective reflection",
+      "authors": [
+        "Ling‐Hui Li",
+        "Zhuoya Bai",
+        "Fang‐Fang Du"
+      ],
+      "year": 2025,
+      "venue": "Optics & Laser Technology",
+      "venue_abbr": "Opt. Laser Technol.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "high-dimensional entanglement",
+        "maximally entangled states",
+        "qudits",
+        "nitrogen-vacancy centers",
+        "cavity quantum electrodynamics",
+        "entanglement fidelity",
+        "loss tolerance"
+      ],
+      "url": "https://doi.org/10.1016/j.optlastec.2025.114549",
+      "cited_by_count": 2,
+      "importance": 0.5989,
+      "score_basis": {
+        "topic_overlap": 0.331,
+        "shared_references": 11,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4407191415",
+      "doi": "10.1364/optica.539388",
+      "title": "Entanglement swapping with spatially multiplexed modes in an atomic-ensemble quantum memory in a single excitation regime",
+      "authors": [
+        "Minjie Wang",
+        "Haole Jiao",
+        "Jiajin Lu",
+        "Wenxin Fan",
+        "Shujing Li",
+        "Hai Wang"
+      ],
+      "year": 2025,
+      "venue": "Optica",
+      "venue_abbr": "Optica",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "entanglement swapping",
+        "cold atoms",
+        "quantum repeaters",
+        "quantum networks",
+        "concurrence",
+        "cross correlation function",
+        "cavity quantum electrodynamics"
+      ],
+      "url": "https://doi.org/10.1364/optica.539388",
+      "cited_by_count": 14,
+      "importance": 0.5975,
+      "score_basis": {
+        "topic_overlap": 0.283,
+        "shared_references": 5,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1988750967",
+      "doi": "10.1103/physreva.88.022302",
+      "title": "Hybrid entanglement purification for quantum repeaters",
+      "authors": [
+        "Yu‐Bo Sheng",
+        "Lan Zhou",
+        "Gui‐Lu Long"
+      ],
+      "year": 2013,
+      "venue": "Physical Review A",
+      "venue_abbr": "Physical Review A",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "entanglement distillation",
+        "quantum repeaters",
+        "polarization beam splitter",
+        "beam splitter",
+        "photon loss",
+        "dissipation error",
+        "multi-photon entanglement",
+        "linear optical elements"
+      ],
+      "url": "https://doi.org/10.1103/physreva.88.022302",
+      "cited_by_count": 144,
+      "importance": 0.5791,
+      "score_basis": {
+        "topic_overlap": 0.176,
+        "shared_references": 4,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2910006476",
+      "doi": "10.1103/physrevlett.123.023603",
+      "title": "Generating Maximal Entanglement between Spectrally Distinct Solid-State Emitters",
+      "authors": [
+        "David L. Hurst",
+        "Kristoffer B. Joanesarson",
+        "Jake Iles-Smith",
+        "Jesper Mørk",
+        "Pieter Kok"
+      ],
+      "year": 2019,
+      "venue": "Physical Review Letters",
+      "venue_abbr": "Physical Review Letters",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "maximal entanglement",
+        "solid-state emitters",
+        "waveguide interferometer",
+        "spectral overlap",
+        "entanglement generation",
+        "photon number"
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.123.023603",
+      "cited_by_count": 20,
+      "importance": 0.5747,
+      "score_basis": {
+        "topic_overlap": 0.388,
+        "shared_references": 2,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2133157165",
+      "doi": "10.1038/35106500",
+      "title": "Long-distance quantum communication with atomic ensembles and linear optics",
+      "authors": [
+        "L.-M. Duan",
+        "Mikhail D. Lukin",
+        "Juan Ignacio Cirac",
+        "P. Zoller"
+      ],
+      "year": 2001,
+      "venue": "Nature",
+      "venue_abbr": "Nature",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "long-distance quantum communication",
+        "atomic ensembles",
+        "linear optics",
+        "lossy channels",
+        "decoherence",
+        "quantum state transfer",
+        "beam splitter",
+        "single-photon detectors",
+        "communication efficiency",
+        "quantum repeaters"
+      ],
+      "url": "https://doi.org/10.1038/35106500",
+      "cited_by_count": 4333,
+      "importance": 0.565,
+      "score_basis": {
+        "topic_overlap": 0.367,
+        "shared_references": 2,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4365458346",
+      "doi": "10.1007/s11433-022-2065-x",
+      "title": "Advances in quantum entanglement purification",
+      "authors": [
+        "Peishun Yan",
+        "Lan Zhou",
+        "Wei Zhong",
+        "Yu‐Bo Sheng"
+      ],
+      "year": 2023,
+      "venue": "Science China Physics Mechanics and Astronomy",
+      "venue_abbr": "Science China Physics Mechanics and Astronomy",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "entanglement distillation",
+        "linear optics",
+        "cross-Kerr nonlinearity",
+        "hyperentanglement",
+        "quantum channel noise",
+        "long-distance quantum communication",
+        "quantum networks"
+      ],
+      "url": "https://doi.org/10.1007/s11433-022-2065-x",
+      "cited_by_count": 138,
+      "importance": 0.5492,
+      "score_basis": {
+        "topic_overlap": 0.154,
+        "shared_references": 4,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2079764574",
+      "doi": "10.1103/physreva.79.032303",
+      "title": "Quantum-information processing with a single photon by an input-output process with respect to low- Q cavities",
+      "authors": [
+        "Jun‐Hong An",
+        "Mang Feng",
+        "C. H. Oh"
+      ],
+      "year": 2009,
+      "venue": "Physical Review A",
+      "venue_abbr": "Physical Review A",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum information processing",
+        "single photons",
+        "input-output processes",
+        "low-Q cavity",
+        "cavity quantum electrodynamics",
+        "Faraday rotation",
+        "weak coupling"
+      ],
+      "url": "https://doi.org/10.1103/physreva.79.032303",
+      "cited_by_count": 198,
+      "importance": 0.5427,
+      "score_basis": {
+        "topic_overlap": 0.25,
+        "shared_references": 3,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4391948471",
+      "doi": "10.1109/comst.2024.3367535",
+      "title": "The Evolution of Quantum Secure Direct Communication: On the Road to the Qinternet",
+      "authors": [
+        "Dong Pan",
+        "Gui‐Lu Long",
+        "Liuguo Yin",
+        "Yu‐Bo Sheng",
+        "Dong Ruan",
+        "Soon Xin Ng",
+        "Jianhua Lü",
+        "Lajos Hanzo"
+      ],
+      "year": 2024,
+      "venue": "IEEE Communications Surveys & Tutorials",
+      "venue_abbr": "IEEE Communications Surveys & Tutorials",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum secure direct communication",
+        "quantum communication networks",
+        "secret message transmission",
+        "quantum computing threats",
+        "quantum key distribution"
+      ],
+      "url": "https://doi.org/10.1109/comst.2024.3367535",
+      "cited_by_count": 259,
+      "importance": 0.5302,
+      "score_basis": {
+        "topic_overlap": 0.156,
+        "shared_references": 4,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4281686593",
+      "doi": "10.1103/physreva.105.062418",
+      "title": "Measurement-based logical qubit entanglement purification",
+      "authors": [
+        "Peishun Yan",
+        "Lan Zhou",
+        "Wei Zhong",
+        "Yu‐Bo Sheng"
+      ],
+      "year": 2022,
+      "venue": "Physical Review A",
+      "venue_abbr": "Physical Review A",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "entanglement distillation",
+        "logical qubits",
+        "quantum nondemolition detection",
+        "Bell state measurement",
+        "photon loss",
+        "error threshold",
+        "quantum repeaters",
+        "quantum error correction",
+        "long-distance quantum communication"
+      ],
+      "url": "https://doi.org/10.1103/physreva.105.062418",
+      "cited_by_count": 46,
+      "importance": 0.5156,
+      "score_basis": {
+        "topic_overlap": 0.168,
+        "shared_references": 4,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1975496152",
+      "doi": "10.1103/physrevlett.104.160503",
+      "title": "CNOT and Bell-state analysis in the weak-coupling cavity QED regime",
+      "authors": [
+        "Cristian Bonato",
+        "Florian Haupt",
+        "Sumant S. R. Oemrawsingh",
+        "Jan Gudat",
+        "Dapeng Ding",
+        "Martin P. van Exter",
+        "Dirk Bouwmeester"
+      ],
+      "year": 2010,
+      "venue": "Physical Review Letters",
+      "venue_abbr": "Physical Review Letters",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "CNOT gate",
+        "cavity quantum electrodynamics",
+        "weak coupling",
+        "quantum dots",
+        "microcavities",
+        "multi-photon entanglement",
+        "photonic quantum computing"
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.104.160503",
+      "cited_by_count": 301,
+      "importance": 0.5108,
+      "score_basis": {
+        "topic_overlap": 0.268,
+        "shared_references": 3,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2488446542",
+      "doi": "10.1038/nature21037",
+      "title": "Chiral quantum optics",
+      "authors": [
+        "Peter Lodahl",
+        "Sahand Mahmoodian",
+        "Søren Stobbe",
+        "Arno Rauschenbeutel",
+        "Philipp Schneeweiß",
+        "Jürgen Volz",
+        "Hannes Pichler",
+        "P. Zoller"
+      ],
+      "year": 2017,
+      "venue": "Nature",
+      "venue_abbr": "Nature",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "chiral quantum optics",
+        "photonic nanostructures",
+        "light-matter interaction",
+        "spin-photon interface",
+        "quantum networks",
+        "quantum simulation",
+        "quantum emitters"
+      ],
+      "url": "https://doi.org/10.1038/nature21037",
+      "cited_by_count": 1920,
+      "importance": 0.5033,
+      "score_basis": {
+        "topic_overlap": 0.274,
+        "shared_references": 2,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2144056677",
+      "doi": "10.1038/nature09256",
+      "title": "Quantum entanglement between an optical photon and a solid-state spin qubit",
+      "authors": [
+        "Emre Togan",
+        "Yiwen Chu",
+        "Alexei S. Trifonov",
+        "Liang Jiang",
+        "Jeronimo R. Maze",
+        "Lilian I. Childress",
+        "M. V. G. Dutt",
+        "Anders Søndberg Sørensen",
+        "Philip R. Hemmer",
+        "Alexander S. Zibrov",
+        "Mikhail D. Lukin"
+      ],
+      "year": 2010,
+      "venue": "Nature",
+      "venue_abbr": "Nature",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum entanglement",
+        "solid-state qubits",
+        "nitrogen-vacancy centers",
+        "diamond",
+        "electron spin",
+        "photon polarization",
+        "quantum eraser",
+        "quantum optical networks",
+        "entanglement verification"
+      ],
+      "url": "https://doi.org/10.1038/nature09256",
+      "cited_by_count": 1432,
+      "importance": 0.4993,
+      "score_basis": {
+        "topic_overlap": 0.332,
+        "shared_references": 1,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4404060054",
+      "doi": "10.1103/physreva.110.052603",
+      "title": "Entanglement swapping via lossy channels using photon-number-encoded states",
+      "authors": [
+        "Wan Zo",
+        "Bohdan Bilash",
+        "Donghwa Lee",
+        "Yosep Kim",
+        "Hyang‐Tag Lim",
+        "Kyunghwan Oh",
+        "Syed M. Assad",
+        "Yong‐Su Kim"
+      ],
+      "year": 2024,
+      "venue": "Physical Review A",
+      "venue_abbr": "Physical Review A",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "entanglement swapping",
+        "lossy quantum channels",
+        "quantum repeaters",
+        "quantum networks",
+        "entanglement distribution"
+      ],
+      "url": "https://doi.org/10.1103/physreva.110.052603",
+      "cited_by_count": 14,
+      "importance": 0.4968,
+      "score_basis": {
+        "topic_overlap": 0.326,
+        "shared_references": 3,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2266638132",
+      "doi": "10.1038/ncomms1951",
+      "title": "Complete experimental toolbox for alignment-free quantum communication",
+      "authors": [
+        "Vincenzo D’Ambrosio",
+        "Eleonora Nagali",
+        "Stephen Patrick Walborn",
+        "Leandro Aolita",
+        "Sergei Slussarenko",
+        "Lorenzo Marrucci",
+        "Fabio Sciarrino"
+      ],
+      "year": 2012,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "single photons",
+        "photonic qubits",
+        "quantum key distribution",
+        "entanglement distribution",
+        "Bell inequality violation",
+        "satellite-based quantum communication",
+        "quantum foundations"
+      ],
+      "url": "https://doi.org/10.1038/ncomms1951",
+      "cited_by_count": 350,
+      "importance": 0.4809,
+      "score_basis": {
+        "topic_overlap": 0.424,
+        "shared_references": 1,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3038067977",
+      "doi": "10.1103/revmodphys.74.145",
+      "title": "Quantum cryptography",
+      "authors": [
+        "Nicolas Gisin",
+        "Grégoire Ribordy",
+        "Wolfgang Tittel",
+        "Hugo Zbinden"
+      ],
+      "year": 2002,
+      "venue": "Reviews of Modern Physics",
+      "venue_abbr": "Reviews of Modern Physics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum cryptography",
+        "quantum key distribution",
+        "applications of quantum mechanics",
+        "open problems",
+        "quantum technologies"
+      ],
+      "url": "https://doi.org/10.1103/revmodphys.74.145",
+      "cited_by_count": 10297,
+      "importance": 0.4767,
+      "score_basis": {
+        "topic_overlap": 0.281,
+        "shared_references": 1,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2079362577",
+      "doi": "10.1103/physrevb.78.085307",
+      "title": "Giant optical Faraday rotation induced by a single-electron spin in a quantum dot: Applications to entangling remote spins via a single photon",
+      "authors": [
+        "C. Y. Hu",
+        "A. B. Young",
+        "Jeremy L. O’Brien",
+        "William John Munro",
+        "John Rarity"
+      ],
+      "year": 2008,
+      "venue": "Physical Review B",
+      "venue_abbr": "Physical Review B",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum dots",
+        "microcavities",
+        "negatively charged excitons",
+        "cavity quantum electrodynamics",
+        "quantum non-demolition measurement",
+        "single photons"
+      ],
+      "url": "https://doi.org/10.1103/physrevb.78.085307",
+      "cited_by_count": 341,
+      "importance": 0.4759,
+      "score_basis": {
+        "topic_overlap": 0.28,
+        "shared_references": 1,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3134094277",
+      "doi": "10.1038/s41534-021-00398-y",
+      "title": "Path-encoded high-dimensional quantum communication over a 2-km multicore fiber",
+      "authors": [
+        "Beatrice Da Lio",
+        "Daniele Cozzolino",
+        "Nicola Biagi",
+        "Yunhong Ding",
+        "Karsten K. Rottwitt",
+        "Alessandro Zavatta",
+        "Davide Bacco",
+        "Leif Katsuo Oxenløwe"
+      ],
+      "year": 2021,
+      "venue": "npj Quantum Information",
+      "venue_abbr": "npj Quantum Information",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum key distribution",
+        "high-dimensional quantum states",
+        "path encoding",
+        "multicore fiber",
+        "fiber transmission",
+        "phase-locked loop",
+        "interferometric detection",
+        "secret key rate"
+      ],
+      "url": "https://doi.org/10.1038/s41534-021-00398-y",
+      "cited_by_count": 76,
+      "importance": 0.4751,
+      "score_basis": {
+        "topic_overlap": 0.345,
+        "shared_references": 2,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2888610405",
+      "doi": "10.1038/s41566-018-0232-2",
+      "title": "Quantum technologies with optically interfaced solid-state spins",
+      "authors": [
+        "David D. Awschalom",
+        "Ronald Hanson",
+        "Jörg Wrachtrup",
+        "Brian B. Zhou"
+      ],
+      "year": 2018,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "solid-state spins",
+        "impurity spin",
+        "quantum memory",
+        "quantum networks",
+        "color centers",
+        "diamond",
+        "silicon carbide",
+        "rare-earth ions",
+        "silicon donors",
+        "spin-photon interface",
+        "quantum control",
+        "nanofabrication"
+      ],
+      "url": "https://doi.org/10.1038/s41566-018-0232-2",
+      "cited_by_count": 1382,
+      "importance": 0.4739,
+      "score_basis": {
+        "topic_overlap": 0.164,
+        "shared_references": 2,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4315644969",
+      "doi": "10.1103/physrevapplied.19.014036",
+      "title": "Device-Independent Quantum Secure Direct Communication with Single-Photon Sources",
+      "authors": [
+        "Lan Zhou",
+        "Bao-Wen Xu",
+        "Wei Zhong",
+        "Yu‐Bo Sheng"
+      ],
+      "year": 2023,
+      "venue": "Physical Review Applied",
+      "venue_abbr": "Phys. Rev. Applied",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "single-photon sources",
+        "Bell inequality violation",
+        "entanglement distillation",
+        "communication efficiency"
+      ],
+      "url": "https://doi.org/10.1103/physrevapplied.19.014036",
+      "cited_by_count": 144,
+      "importance": 0.4727,
+      "score_basis": {
+        "topic_overlap": 0.273,
+        "shared_references": 1,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1991665619",
+      "doi": "10.1103/physrevlett.92.127902",
+      "title": "Scalable Photonic Quantum Computation through Cavity-Assisted Interactions",
+      "authors": [
+        "Luming Duan",
+        "Harry J. Kimble"
+      ],
+      "year": 2004,
+      "venue": "Physical Review Letters",
+      "venue_abbr": "Physical Review Letters",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "single-photon pulses",
+        "optical resonators",
+        "trapped atoms",
+        "cavity quantum electrodynamics",
+        "scalability",
+        "noise robustness"
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.92.127902",
+      "cited_by_count": 1051,
+      "importance": 0.4713,
+      "score_basis": {
+        "topic_overlap": 0.269,
+        "shared_references": 1,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4411866263",
+      "doi": "10.1103/kbw2-fdqn",
+      "title": "Observation of Residual Entanglement in Entanglement Purification",
+      "authors": [
+        "Lan Zhou",
+        "Cen-Xiao Huang",
+        "Yu‐Bo Sheng",
+        "Yu Guo",
+        "Xiao‐Min Hu",
+        "Yun‐Feng Huang",
+        "Chuan‐Feng Li",
+        "Guang‐Can Guo",
+        "Bi‐Heng Liu"
+      ],
+      "year": 2025,
+      "venue": "Physical Review Letters",
+      "venue_abbr": "Physical Review Letters",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "entanglement distillation",
+        "residual entanglement",
+        "hyperentanglement",
+        "purification yield",
+        "entanglement fidelity",
+        "quantum repeaters",
+        "long-distance quantum communication",
+        "error model"
+      ],
+      "url": "https://doi.org/10.1103/kbw2-fdqn",
+      "cited_by_count": 26,
+      "importance": 0.4702,
+      "score_basis": {
+        "topic_overlap": 0.156,
+        "shared_references": 4,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4401541818",
+      "doi": "10.1103/physrevapplied.22.024040",
+      "title": "Passive decoy-state quantum secure direct communication with a heralded single-photon source",
+      "authors": [
+        "Jia‐Wei Ying",
+        "Peng Zhao",
+        "Wei Zhong",
+        "Ming‐Ming Du",
+        "Xi‐Yun Li",
+        "Shu-Ting Shen",
+        "An-Lei Zhang",
+        "Lan Zhou",
+        "Yu‐Bo Sheng"
+      ],
+      "year": 2024,
+      "venue": "Physical Review Applied",
+      "venue_abbr": "Phys. Rev. Applied",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum secure direct communication",
+        "heralded single-photon source",
+        "spontaneous parametric down-conversion",
+        "entangled photon pairs",
+        "spatial mode entanglement",
+        "side-channel attacks",
+        "communication distance"
+      ],
+      "url": "https://doi.org/10.1103/physrevapplied.22.024040",
+      "cited_by_count": 54,
+      "importance": 0.4664,
+      "score_basis": {
+        "topic_overlap": 0.281,
+        "shared_references": 2,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4407748756",
+      "doi": "10.1007/s11433-024-2578-0",
+      "title": "Passive-state preparation for quantum secure direct communication",
+      "authors": [
+        "Jia‐Wei Ying",
+        "Jinyu Wang",
+        "Yu-Xiang Xiao",
+        "Shi‐Pu Gu",
+        "Xing-Fu Wang",
+        "Wei Zhong",
+        "Ming‐Ming Du",
+        "Xi‐Yun Li",
+        "Shu-Ting Shen",
+        "An-Lei Zhang",
+        "Lan Zhou",
+        "Yu‐Bo Sheng"
+      ],
+      "year": 2025,
+      "venue": "Science China Physics Mechanics and Astronomy",
+      "venue_abbr": "Science China Physics Mechanics and Astronomy",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum secure direct communication",
+        "single-photon sources",
+        "side-channel attacks",
+        "decoy-state method",
+        "coherent light sources",
+        "transmission rate optimization",
+        "quantum key distribution"
+      ],
+      "url": "https://doi.org/10.1007/s11433-024-2578-0",
+      "cited_by_count": 46,
+      "importance": 0.465,
+      "score_basis": {
+        "topic_overlap": 0.167,
+        "shared_references": 3,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4282960258",
+      "doi": "10.1103/physrevlett.128.240402",
+      "title": "Retrieving High-Dimensional Quantum Steering from a Noisy Environment with N Measurement Settings",
+      "authors": [
+        "Rui Qu",
+        "Yunlong Wang",
+        "Min An",
+        "Feiran Wang",
+        "Quan Quan",
+        "Hongrong Li",
+        "Hong Gao",
+        "LI Fu-li",
+        "Pei Zhang"
+      ],
+      "year": 2022,
+      "venue": "Physical Review Letters",
+      "venue_abbr": "Physical Review Letters",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum steering",
+        "high-dimensional quantum systems",
+        "steering inequalities",
+        "noise robustness",
+        "isotropic noise",
+        "entanglement",
+        "measurement settings"
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.128.240402",
+      "cited_by_count": 54,
+      "importance": 0.4627,
+      "score_basis": {
+        "topic_overlap": 0.317,
+        "shared_references": 2,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1987390099",
+      "doi": "10.1103/physreva.59.1025",
+      "title": "Creation of entangled states of distant atoms by interference",
+      "authors": [
+        "C. Cabrillo",
+        "Juan Ignacio Cirac",
+        "P. García-Fernández",
+        "P. Zoller"
+      ],
+      "year": 1999,
+      "venue": "Physical Review A",
+      "venue_abbr": "Physical Review A",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum interference",
+        "entanglement fidelity",
+        "multi-atom entanglement"
+      ],
+      "url": "https://doi.org/10.1103/physreva.59.1025",
+      "cited_by_count": 759,
+      "importance": 0.4483,
+      "score_basis": {
+        "topic_overlap": 0.33,
+        "shared_references": 0,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2991100542",
+      "doi": "10.1103/physrevx.9.041042",
+      "title": "Overcoming Noise in Entanglement Distribution",
+      "authors": [
+        "Sebastian Ecker",
+        "Frédéric Bouchard",
+        "Lukas Bulla",
+        "Florian Brandt",
+        "Oskar Kohout",
+        "Fabian Steinlechner",
+        "Robert Fickler",
+        "Mehul Malik",
+        "Yelena Guryanova",
+        "Rupert Ursin",
+        "Marcus Huber"
+      ],
+      "year": 2019,
+      "venue": "Physical Review X",
+      "venue_abbr": "Physical Review X",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "entanglement distribution",
+        "noise robustness",
+        "high-dimensional entanglement",
+        "entanglement certification",
+        "orbital angular momentum",
+        "energy-time entanglement",
+        "entangled photon pairs",
+        "discretization",
+        "quantum communication",
+        "device independence"
+      ],
+      "url": "https://doi.org/10.1103/physrevx.9.041042",
+      "cited_by_count": 332,
+      "importance": 0.4427,
+      "score_basis": {
+        "topic_overlap": 0.25,
+        "shared_references": 1,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "W1912452675",
+      "to": "W1975496152",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W1912452675"
+        }
+      ]
+    },
+    {
+      "from": "W1912452675",
+      "to": "W1991665619",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W1912452675"
+        }
+      ]
+    },
+    {
+      "from": "W1912452675",
+      "to": "W2079362577",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W1912452675"
+        }
+      ]
+    },
+    {
+      "from": "W1912452675",
+      "to": "W2133157165",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W1912452675"
+        }
+      ]
+    },
+    {
+      "from": "W1912452675",
+      "to": "W2144056677",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W1912452675"
+        }
+      ]
+    },
+    {
+      "from": "W1975496152",
+      "to": "W1991665619",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W1975496152"
+        }
+      ]
+    },
+    {
+      "from": "W1975496152",
+      "to": "W2079362577",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W1975496152"
+        }
+      ]
+    },
+    {
+      "from": "W1988750967",
+      "to": "W2133157165",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W1988750967"
+        }
+      ]
+    },
+    {
+      "from": "W1988750967",
+      "to": "W2318562357",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W1988750967"
+        }
+      ]
+    },
+    {
+      "from": "W1988750967",
+      "to": "W3038067977",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W1988750967"
+        }
+      ]
+    },
+    {
+      "from": "W1991665619",
+      "to": "W2133157165",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W1991665619"
+        }
+      ]
+    },
+    {
+      "from": "W2040719832",
+      "to": "W1987390099",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2040719832"
+        }
+      ]
+    },
+    {
+      "from": "W2040719832",
+      "to": "W2133157165",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2040719832"
+        }
+      ]
+    },
+    {
+      "from": "W2040719832",
+      "to": "W2144056677",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2040719832"
+        }
+      ]
+    },
+    {
+      "from": "W2040719832",
+      "to": "W3038067977",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2040719832"
+        }
+      ]
+    },
+    {
+      "from": "W2079764574",
+      "to": "W1991665619",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2079764574"
+        }
+      ]
+    },
+    {
+      "from": "W2079764574",
+      "to": "W2079362577",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2079764574"
+        }
+      ]
+    },
+    {
+      "from": "W2133157165",
+      "to": "W1987390099",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2133157165"
+        }
+      ]
+    },
+    {
+      "from": "W2144056677",
+      "to": "W1987390099",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2144056677"
+        }
+      ]
+    },
+    {
+      "from": "W2266638132",
+      "to": "W3038067977",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2266638132"
+        }
+      ]
+    },
+    {
+      "from": "W2318562357",
+      "to": "W1975496152",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2318562357"
+        }
+      ]
+    },
+    {
+      "from": "W2318562357",
+      "to": "W2079362577",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2318562357"
+        }
+      ]
+    },
+    {
+      "from": "W2318562357",
+      "to": "W2133157165",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2318562357"
+        }
+      ]
+    },
+    {
+      "from": "W2488446542",
+      "to": "W1912452675",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2488446542"
+        }
+      ]
+    },
+    {
+      "from": "W2488446542",
+      "to": "W1991665619",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2488446542"
+        }
+      ]
+    },
+    {
+      "from": "W2792917032",
+      "to": "W1912452675",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2792917032"
+        }
+      ]
+    },
+    {
+      "from": "W2792917032",
+      "to": "W1988750967",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2792917032"
+        }
+      ]
+    },
+    {
+      "from": "W2792917032",
+      "to": "W1991665619",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2792917032"
+        }
+      ]
+    },
+    {
+      "from": "W2792917032",
+      "to": "W2144056677",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2792917032"
+        }
+      ]
+    },
+    {
+      "from": "W2792917032",
+      "to": "W2488446542",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2792917032"
+        }
+      ]
+    },
+    {
+      "from": "W2888610405",
+      "to": "W2144056677",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2888610405"
+        }
+      ]
+    },
+    {
+      "from": "W2897264299",
+      "to": "W1912452675",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2897264299"
+        }
+      ]
+    },
+    {
+      "from": "W2897264299",
+      "to": "W2040719832",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2897264299"
+        }
+      ]
+    },
+    {
+      "from": "W2897264299",
+      "to": "W2133157165",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2897264299"
+        }
+      ]
+    },
+    {
+      "from": "W2897264299",
+      "to": "W2888610405",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2897264299"
+        }
+      ]
+    },
+    {
+      "from": "W2910006476",
+      "to": "W2488446542",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2910006476"
+        }
+      ]
+    },
+    {
+      "from": "W3134094277",
+      "to": "W2897264299",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3134094277"
+        }
+      ]
+    },
+    {
+      "from": "W3134094277",
+      "to": "W2991100542",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3134094277"
+        }
+      ]
+    },
+    {
+      "from": "W4200216657",
+      "to": "W1912452675",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4200216657"
+        }
+      ]
+    },
+    {
+      "from": "W4200216657",
+      "to": "W1987390099",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4200216657"
+        }
+      ]
+    },
+    {
+      "from": "W4200216657",
+      "to": "W1988750967",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4200216657"
+        }
+      ]
+    },
+    {
+      "from": "W4200216657",
+      "to": "W2040719832",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4200216657"
+        }
+      ]
+    },
+    {
+      "from": "W4200216657",
+      "to": "W2079362577",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4200216657"
+        }
+      ]
+    },
+    {
+      "from": "W4200216657",
+      "to": "W2079764574",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4200216657"
+        }
+      ]
+    },
+    {
+      "from": "W4200216657",
+      "to": "W2133157165",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4200216657"
+        }
+      ]
+    },
+    {
+      "from": "W4200216657",
+      "to": "W2144056677",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4200216657"
+        }
+      ]
+    },
+    {
+      "from": "W4200216657",
+      "to": "W2318562357",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4200216657"
+        }
+      ]
+    },
+    {
+      "from": "W4200216657",
+      "to": "W2792917032",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4200216657"
+        }
+      ]
+    },
+    {
+      "from": "W4200216657",
+      "to": "W2888610405",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4200216657"
+        }
+      ]
+    },
+    {
+      "from": "W4200216657",
+      "to": "W2897264299",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4200216657"
+        }
+      ]
+    },
+    {
+      "from": "W4200216657",
+      "to": "W2910006476",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4200216657"
+        }
+      ]
+    },
+    {
+      "from": "W4200216657",
+      "to": "W2991100542",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4200216657"
+        }
+      ]
+    },
+    {
+      "from": "W4200216657",
+      "to": "W3038067977",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4200216657"
+        }
+      ]
+    },
+    {
+      "from": "W4281686593",
+      "to": "W2133157165",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4281686593"
+        }
+      ]
+    },
+    {
+      "from": "W4281686593",
+      "to": "W2318562357",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4281686593"
+        }
+      ]
+    },
+    {
+      "from": "W4282960258",
+      "to": "W2991100542",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4282960258"
+        }
+      ]
+    },
+    {
+      "from": "W4321443503",
+      "to": "W1912452675",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4321443503"
+        }
+      ]
+    },
+    {
+      "from": "W4321443503",
+      "to": "W2040719832",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4321443503"
+        }
+      ]
+    },
+    {
+      "from": "W4321443503",
+      "to": "W2079362577",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4321443503"
+        }
+      ]
+    },
+    {
+      "from": "W4321443503",
+      "to": "W2079764574",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4321443503"
+        }
+      ]
+    },
+    {
+      "from": "W4321443503",
+      "to": "W2318562357",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4321443503"
+        }
+      ]
+    },
+    {
+      "from": "W4321443503",
+      "to": "W2792917032",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4321443503"
+        }
+      ]
+    },
+    {
+      "from": "W4321443503",
+      "to": "W2888610405",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4321443503"
+        }
+      ]
+    },
+    {
+      "from": "W4321443503",
+      "to": "W2897264299",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4321443503"
+        }
+      ]
+    },
+    {
+      "from": "W4321443503",
+      "to": "W2910006476",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4321443503"
+        }
+      ]
+    },
+    {
+      "from": "W4365458346",
+      "to": "W1988750967",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4365458346"
+        }
+      ]
+    },
+    {
+      "from": "W4365458346",
+      "to": "W4281686593",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4365458346"
+        }
+      ]
+    },
+    {
+      "from": "W4387377463",
+      "to": "W1912452675",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387377463"
+        }
+      ]
+    },
+    {
+      "from": "W4387377463",
+      "to": "W1987390099",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387377463"
+        }
+      ]
+    },
+    {
+      "from": "W4387377463",
+      "to": "W1988750967",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387377463"
+        }
+      ]
+    },
+    {
+      "from": "W4387377463",
+      "to": "W2040719832",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387377463"
+        }
+      ]
+    },
+    {
+      "from": "W4387377463",
+      "to": "W2144056677",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387377463"
+        }
+      ]
+    },
+    {
+      "from": "W4387377463",
+      "to": "W2318562357",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387377463"
+        }
+      ]
+    },
+    {
+      "from": "W4387377463",
+      "to": "W2792917032",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387377463"
+        }
+      ]
+    },
+    {
+      "from": "W4387377463",
+      "to": "W2897264299",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387377463"
+        }
+      ]
+    },
+    {
+      "from": "W4387377463",
+      "to": "W2910006476",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387377463"
+        }
+      ]
+    },
+    {
+      "from": "W4387377463",
+      "to": "W3038067977",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387377463"
+        }
+      ]
+    },
+    {
+      "from": "W4387377463",
+      "to": "W4200216657",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387377463"
+        }
+      ]
+    },
+    {
+      "from": "W4387377463",
+      "to": "W4282960258",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387377463"
+        }
+      ]
+    },
+    {
+      "from": "W4387377463",
+      "to": "W4321443503",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387377463"
+        }
+      ]
+    },
+    {
+      "from": "W4387377463",
+      "to": "W4365458346",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4387377463"
+        }
+      ]
+    },
+    {
+      "from": "W4391616161",
+      "to": "W1991665619",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391616161"
+        }
+      ]
+    },
+    {
+      "from": "W4391616161",
+      "to": "W2079362577",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391616161"
+        }
+      ]
+    },
+    {
+      "from": "W4391616161",
+      "to": "W2079764574",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391616161"
+        }
+      ]
+    },
+    {
+      "from": "W4391616161",
+      "to": "W2144056677",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391616161"
+        }
+      ]
+    },
+    {
+      "from": "W4391616161",
+      "to": "W4200216657",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391616161"
+        }
+      ]
+    },
+    {
+      "from": "W4391616161",
+      "to": "W4321443503",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391616161"
+        }
+      ]
+    },
+    {
+      "from": "W4391948471",
+      "to": "W2266638132",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391948471"
+        }
+      ]
+    },
+    {
+      "from": "W4391948471",
+      "to": "W2897264299",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391948471"
+        }
+      ]
+    },
+    {
+      "from": "W4391948471",
+      "to": "W3038067977",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391948471"
+        }
+      ]
+    },
+    {
+      "from": "W4391948471",
+      "to": "W4315644969",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4391948471"
+        }
+      ]
+    },
+    {
+      "from": "W4401541818",
+      "to": "W4315644969",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4401541818"
+        }
+      ]
+    },
+    {
+      "from": "W4401541818",
+      "to": "W4391948471",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4401541818"
+        }
+      ]
+    },
+    {
+      "from": "W4404060054",
+      "to": "W1987390099",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4404060054"
+        }
+      ]
+    },
+    {
+      "from": "W4404060054",
+      "to": "W2133157165",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4404060054"
+        }
+      ]
+    },
+    {
+      "from": "W4404568838",
+      "to": "W1912452675",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4404568838"
+        }
+      ]
+    },
+    {
+      "from": "W4404568838",
+      "to": "W1988750967",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4404568838"
+        }
+      ]
+    },
+    {
+      "from": "W4404568838",
+      "to": "W1991665619",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4404568838"
+        }
+      ]
+    },
+    {
+      "from": "W4404568838",
+      "to": "W2079362577",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4404568838"
+        }
+      ]
+    },
+    {
+      "from": "W4404568838",
+      "to": "W2318562357",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4404568838"
+        }
+      ]
+    },
+    {
+      "from": "W4404568838",
+      "to": "W2897264299",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4404568838"
+        }
+      ]
+    },
+    {
+      "from": "W4404568838",
+      "to": "W4321443503",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4404568838"
+        }
+      ]
+    },
+    {
+      "from": "W4407191415",
+      "to": "W2133157165",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4407191415"
+        }
+      ]
+    },
+    {
+      "from": "W4407191415",
+      "to": "W2897264299",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4407191415"
+        }
+      ]
+    },
+    {
+      "from": "W4407748756",
+      "to": "W4315644969",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4407748756"
+        }
+      ]
+    },
+    {
+      "from": "W4407748756",
+      "to": "W4391948471",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4407748756"
+        }
+      ]
+    },
+    {
+      "from": "W4407748756",
+      "to": "W4401541818",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4407748756"
+        }
+      ]
+    },
+    {
+      "from": "W4408186418",
+      "to": "W2888610405",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408186418"
+        }
+      ]
+    },
+    {
+      "from": "W4408186418",
+      "to": "W4200216657",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408186418"
+        }
+      ]
+    },
+    {
+      "from": "W4408186418",
+      "to": "W4281686593",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408186418"
+        }
+      ]
+    },
+    {
+      "from": "W4408186418",
+      "to": "W4315644969",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408186418"
+        }
+      ]
+    },
+    {
+      "from": "W4408186418",
+      "to": "W4321443503",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408186418"
+        }
+      ]
+    },
+    {
+      "from": "W4408186418",
+      "to": "W4391616161",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408186418"
+        }
+      ]
+    },
+    {
+      "from": "W4411042282",
+      "to": "W1912452675",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4411042282"
+        }
+      ]
+    },
+    {
+      "from": "W4411042282",
+      "to": "W1987390099",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4411042282"
+        }
+      ]
+    },
+    {
+      "from": "W4411042282",
+      "to": "W1988750967",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4411042282"
+        }
+      ]
+    },
+    {
+      "from": "W4411042282",
+      "to": "W2144056677",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4411042282"
+        }
+      ]
+    },
+    {
+      "from": "W4411042282",
+      "to": "W2318562357",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4411042282"
+        }
+      ]
+    },
+    {
+      "from": "W4411042282",
+      "to": "W2792917032",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4411042282"
+        }
+      ]
+    },
+    {
+      "from": "W4411042282",
+      "to": "W2897264299",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4411042282"
+        }
+      ]
+    },
+    {
+      "from": "W4411042282",
+      "to": "W2910006476",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4411042282"
+        }
+      ]
+    },
+    {
+      "from": "W4411042282",
+      "to": "W4200216657",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4411042282"
+        }
+      ]
+    },
+    {
+      "from": "W4411042282",
+      "to": "W4321443503",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4411042282"
+        }
+      ]
+    },
+    {
+      "from": "W4411042282",
+      "to": "W4365458346",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4411042282"
+        }
+      ]
+    },
+    {
+      "from": "W4411042282",
+      "to": "W4387377463",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4411042282"
+        }
+      ]
+    },
+    {
+      "from": "W4411042282",
+      "to": "W4391616161",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4411042282"
+        }
+      ]
+    },
+    {
+      "from": "W4411042282",
+      "to": "W4404568838",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4411042282"
+        }
+      ]
+    },
+    {
+      "from": "W4411042282",
+      "to": "W4407191415",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4411042282"
+        }
+      ]
+    },
+    {
+      "from": "W4411042282",
+      "to": "W4407748756",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4411042282"
+        }
+      ]
+    },
+    {
+      "from": "W4411042282",
+      "to": "W4408186418",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4411042282"
+        }
+      ]
+    },
+    {
+      "from": "W4411866263",
+      "to": "W1988750967",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4411866263"
+        }
+      ]
+    },
+    {
+      "from": "W4411866263",
+      "to": "W4365458346",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4411866263"
+        }
+      ]
+    },
+    {
+      "from": "W7111133107",
+      "to": "W2079362577",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7111133107"
+        }
+      ]
+    },
+    {
+      "from": "W7111133107",
+      "to": "W2488446542",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7111133107"
+        }
+      ]
+    },
+    {
+      "from": "W7111133107",
+      "to": "W2792917032",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7111133107"
+        }
+      ]
+    },
+    {
+      "from": "W7111133107",
+      "to": "W2888610405",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7111133107"
+        }
+      ]
+    },
+    {
+      "from": "W7111133107",
+      "to": "W4315644969",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7111133107"
+        }
+      ]
+    },
+    {
+      "from": "W7111133107",
+      "to": "W4391616161",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7111133107"
+        }
+      ]
+    },
+    {
+      "from": "W7116670820",
+      "to": "W2079362577",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7116670820"
+        }
+      ]
+    },
+    {
+      "from": "W7116670820",
+      "to": "W2079764574",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7116670820"
+        }
+      ]
+    },
+    {
+      "from": "W7116670820",
+      "to": "W2144056677",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7116670820"
+        }
+      ]
+    },
+    {
+      "from": "W7116670820",
+      "to": "W2888610405",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7116670820"
+        }
+      ]
+    },
+    {
+      "from": "W7116670820",
+      "to": "W4391616161",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7116670820"
+        }
+      ]
+    },
+    {
+      "from": "W7116670820",
+      "to": "W4391948471",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7116670820"
+        }
+      ]
+    },
+    {
+      "from": "W7116670820",
+      "to": "W4401541818",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7116670820"
+        }
+      ]
+    },
+    {
+      "from": "W7116670820",
+      "to": "W4407748756",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7116670820"
+        }
+      ]
+    },
+    {
+      "from": "W7116670820",
+      "to": "W4408186418",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7116670820"
+        }
+      ]
+    },
+    {
+      "from": "W7116670820",
+      "to": "W7111133107",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7116670820"
+        }
+      ]
+    },
+    {
+      "from": "W7162758407",
+      "to": "W1912452675",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7162758407"
+        }
+      ]
+    },
+    {
+      "from": "W7162758407",
+      "to": "W1987390099",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7162758407"
+        }
+      ]
+    },
+    {
+      "from": "W7162758407",
+      "to": "W1988750967",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7162758407"
+        }
+      ]
+    },
+    {
+      "from": "W7162758407",
+      "to": "W1991665619",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7162758407"
+        }
+      ]
+    },
+    {
+      "from": "W7162758407",
+      "to": "W2040719832",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7162758407"
+        }
+      ]
+    },
+    {
+      "from": "W7162758407",
+      "to": "W2079362577",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7162758407"
+        }
+      ]
+    },
+    {
+      "from": "W7162758407",
+      "to": "W2792917032",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7162758407"
+        }
+      ]
+    },
+    {
+      "from": "W7162758407",
+      "to": "W2897264299",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7162758407"
+        }
+      ]
+    },
+    {
+      "from": "W7162758407",
+      "to": "W2910006476",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7162758407"
+        }
+      ]
+    },
+    {
+      "from": "W7162758407",
+      "to": "W4200216657",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7162758407"
+        }
+      ]
+    },
+    {
+      "from": "W7162758407",
+      "to": "W4321443503",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7162758407"
+        }
+      ]
+    },
+    {
+      "from": "W7162758407",
+      "to": "W4404568838",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7162758407"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W1912452675",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W1975496152",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W1987390099",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W1988750967",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W1991665619",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W2040719832",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W2079362577",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W2079764574",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W2133157165",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W2144056677",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W2266638132",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W2318562357",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W2488446542",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W2792917032",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W2888610405",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W2897264299",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W2910006476",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W2991100542",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W3038067977",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W3134094277",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W4200216657",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W4281686593",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W4282960258",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W4315644969",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W4321443503",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W4365458346",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W4387377463",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W4391616161",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W4391948471",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W4401541818",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W4404060054",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W4404568838",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W4407191415",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W4407748756",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W4408186418",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W4411042282",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W4411866263",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W7111133107",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W7116670820",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    },
+    {
+      "from": "W7253864675",
+      "to": "W7162758407",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253864675"
+        }
+      ]
+    }
+  ]
 }

@@ -1,15 +1,25 @@
 {
   "schema": "paperflow.citation-graph/v1",
   "record_id": "bd02c216-b729-430e-8ce9-aaa20aac9bb2",
-  "root": "doi:10.1364/ofc.2026.m2i.5",
-  "status": "pending",
-  "checked_at": null,
-  "coverage": {},
+  "root": "W7163259696",
+  "status": "ok",
+  "checked_at": "2027-01-02T00:53:52.064616+00:00",
+  "coverage": {
+    "references_found": 7,
+    "citing_found": 1,
+    "reference_limit": 100,
+    "citing_limit": 30,
+    "display_limit": 41,
+    "references_status": "ok",
+    "citing_status": "ok",
+    "candidates_resolved": 8,
+    "displayed": 8
+  },
   "issues": [],
   "refresh_failed": false,
   "nodes": [
     {
-      "id": "doi:10.1364/ofc.2026.m2i.5",
+      "id": "W7163259696",
       "doi": "10.1364/ofc.2026.m2i.5",
       "title": "Experimental Demonstration of Lightweight Linear Filter-Based Nonlinear Precompensation in Analog Radio-over-Fiber Transmission",
       "authors": [
@@ -20,20 +30,423 @@
         "Akihiro Maruta",
         "Ken Mishina"
       ],
-      "year": "2026",
+      "year": 2026,
       "venue": "Optical Fiber Communication Conference",
       "venue_abbr": "OFC",
       "rank_label": "不适用期刊等级",
-      "keywords": [],
+      "keywords": [
+        "analog radio-over-fiber",
+        "linear filters",
+        "nonlinear distortion compensation",
+        "high-frequency wireless communication"
+      ],
       "url": "https://doi.org/10.1364/ofc.2026.m2i.5",
-      "cited_by_count": null,
+      "cited_by_count": 1,
       "importance": 1,
       "score_basis": {},
       "role": "root",
       "reading_url": "items/bd02c216-b729-430e-8ce9-aaa20aac9bb2.html",
       "summary": "研究针对高频段无线通信中模拟光纤无线传输的非线性失真问题，提出一种基于线性滤波器的预补偿方法。作者报告通过数值仿真和实验验证了该方法的有效性。摘要未给出具体性能改善幅度。",
       "summary_basis": "本站解读 · abstract-only"
+    },
+    {
+      "id": "W7242651839",
+      "doi": "10.1109/psc70689.2026.11805385",
+      "title": "Inter-Channel Nonlinear Phase Shift Pre-Compensation for High-Power WDM Analog Radio-over-Fiber Transmission",
+      "authors": [
+        "Ryoji Ito",
+        "Takaki Sugiyama",
+        "Daisuke Hisano",
+        "Hirofumi Sasaki",
+        "Akihiro Maruta",
+        "Ken Mishina"
+      ],
+      "year": 2026,
+      "venue": "OptoElectronics and Communications Conference and International Conference on Photonics in Switching and Computing (OECC/PSC)",
+      "venue_abbr": "OptoElectronics and Communications Conference and International Conference on Photonics in Switching and Computing (OECC/PSC)",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "radio-over-fiber",
+        "wavelength division multiplexing",
+        "high input power",
+        "error vector magnitude"
+      ],
+      "url": "https://doi.org/10.1109/psc70689.2026.11805385",
+      "cited_by_count": 0,
+      "importance": 0.3759,
+      "score_basis": {
+        "topic_overlap": 0.391,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "citing",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W569573148",
+      "doi": "10.1109/jphot.2015.2438437",
+      "title": "100 Gb/s Multicarrier THz Wireless Transmission System With High Frequency Stability Based on A Gain-Switched Laser Comb Source",
+      "authors": [
+        "Haymen Shams",
+        "Tong Shao",
+        "Martyn J. Fice",
+        "Prince M. Anandarajah",
+        "Cyril C. Renaud",
+        "Frederic V. Dijk",
+        "Liam P. Barry",
+        "Alwyn J. Seeds"
+      ],
+      "year": 2015,
+      "venue": "IEEE Photonics Journal",
+      "venue_abbr": "IEEE Photon. J.",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "terahertz communication",
+        "multicarrier transmission",
+        "gain-switched lasers",
+        "optical frequency combs",
+        "frequency stability",
+        "phase noise",
+        "heterodyne detection",
+        "QPSK",
+        "100 Gb/s transmission",
+        "fiber transmission"
+      ],
+      "url": "https://doi.org/10.1109/jphot.2015.2438437",
+      "cited_by_count": 116,
+      "importance": 0.3724,
+      "score_basis": {
+        "topic_overlap": 0.339,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2579921839",
+      "doi": "10.1364/oe.25.001916",
+      "title": "Digital signal processing for fiber nonlinearities [Invited]",
+      "authors": [
+        "John C. Cartledge",
+        "Fernando P. Guiomar",
+        "Frank R. Kschischang",
+        "Gabriele Liga",
+        "Metodi Plamenov Yankov"
+      ],
+      "year": 2017,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "digital signal processing",
+        "fiber nonlinearity",
+        "coherent optical fiber transmission",
+        "nonlinear distortion compensation",
+        "chromatic dispersion"
+      ],
+      "url": "https://doi.org/10.1364/oe.25.001916",
+      "cited_by_count": 200,
+      "importance": 0.3572,
+      "score_basis": {
+        "topic_overlap": 0.349,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3092394357",
+      "doi": "10.1109/jlt.2020.3029608",
+      "title": "A 5G Fiber Wireless 4Gb/s WDM Fronthaul for Flexible 360° Coverage in V-Band massive MIMO Small Cells",
+      "authors": [
+        "Eugenio Ruggeri",
+        "Apostolos Tsakyridis",
+        "Christos Vagionas",
+        "George A. Kalfas",
+        "Ruud M. Oldenbeuving",
+        "Paul W. L. van Dijk",
+        "Chris G. H. Roeloffzen",
+        "Yigal Leiba",
+        "Nikos Pleros",
+        "Amalia N. Miliou"
+      ],
+      "year": 2020,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "5G fronthaul",
+        "small cells",
+        "V-band",
+        "millimeter wave",
+        "phased array antenna",
+        "beam steering",
+        "wavelength division multiplexing",
+        "intermediate frequency over fiber",
+        "optical add-drop multiplexer",
+        "massive MIMO",
+        "5.8 GHz"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2020.3029608",
+      "cited_by_count": 38,
+      "importance": 0.331,
+      "score_basis": {
+        "topic_overlap": 0.291,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2914322847",
+      "doi": "10.1109/jlt.2019.2897042",
+      "title": "THz and Photonic Seamless Communications",
+      "authors": [
+        "Tetsuya Kawanishi"
+      ],
+      "year": 2019,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "terahertz communication",
+        "spectral efficiency",
+        "transmission capacity",
+        "power consumption",
+        "modulation schemes",
+        "millimeter wave",
+        "optical fiber transmission",
+        "low latency"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2019.2897042",
+      "cited_by_count": 140,
+      "importance": 0.3276,
+      "score_basis": {
+        "topic_overlap": 0.172,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2585034481",
+      "doi": "10.1364/jocn.9.000c12",
+      "title": "Beyond 100 Gb/s: Capacity, Flexibility, and Network Optimization",
+      "authors": [
+        "Kim Roberts",
+        "Qunbi Zhuge",
+        "Inder Monga",
+        "Sebastien Gareau",
+        "Charles Laperle"
+      ],
+      "year": 2017,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "coherent optical transceivers",
+        "optical network capacity",
+        "400 Gb/s transmission",
+        "indium phosphide",
+        "silicon photonics",
+        "digital signal processing",
+        "multidimensional modulation",
+        "constellation shaping",
+        "fiber nonlinearity",
+        "frequency division multiplexing",
+        "forward error correction",
+        "Shannon limit"
+      ],
+      "url": "https://doi.org/10.1364/jocn.9.000c12",
+      "cited_by_count": 174,
+      "importance": 0.3237,
+      "score_basis": {
+        "topic_overlap": 0.275,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3107433796",
+      "doi": "10.1109/mcom.001.2000254",
+      "title": "Beyond 100 Gb/s Optoelectronic Terahertz Communications: Key Technologies and Directions",
+      "authors": [
+        "Lu Zhang",
+        "Xiaodan Pang",
+        "Shi Jia",
+        "Shiwei Wang",
+        "Xianbin Yu"
+      ],
+      "year": 2020,
+      "venue": "IEEE Communications Magazine",
+      "venue_abbr": "IEEE Communications Magazine",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "terahertz band",
+        "6G communication",
+        "baseband processing",
+        "noise immunity"
+      ],
+      "url": "https://doi.org/10.1109/mcom.001.2000254",
+      "cited_by_count": 94,
+      "importance": 0.3141,
+      "score_basis": {
+        "topic_overlap": 0.254,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2127270720",
+      "doi": "10.1109/lpt.2006.874708",
+      "title": "Simplified WDM optical beamforming network for large antenna arrays",
+      "authors": [
+        "Borja Vidal",
+        "Teresa Mengual",
+        "Cristina Ibáñez‐López",
+        "J. Martí",
+        "Iain A. McKenzie",
+        "Emilio Vez",
+        "Javier Santamaría",
+        "Francesc Dalmases",
+        "L. Jofre"
+      ],
+      "year": 2006,
+      "venue": "IEEE Photonics Technology Letters",
+      "venue_abbr": "PTL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "optical beamforming",
+        "wavelength division multiplexing",
+        "large antenna arrays",
+        "optical phased array"
+      ],
+      "url": "https://doi.org/10.1109/lpt.2006.874708",
+      "cited_by_count": 18,
+      "importance": 0.305,
+      "score_basis": {
+        "topic_overlap": 0.233,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "W2914322847",
+      "to": "W569573148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2914322847"
+        }
+      ]
+    },
+    {
+      "from": "W7163259696",
+      "to": "W2127270720",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7163259696"
+        }
+      ]
+    },
+    {
+      "from": "W7163259696",
+      "to": "W2579921839",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7163259696"
+        }
+      ]
+    },
+    {
+      "from": "W7163259696",
+      "to": "W2585034481",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7163259696"
+        }
+      ]
+    },
+    {
+      "from": "W7163259696",
+      "to": "W2914322847",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7163259696"
+        }
+      ]
+    },
+    {
+      "from": "W7163259696",
+      "to": "W3092394357",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7163259696"
+        }
+      ]
+    },
+    {
+      "from": "W7163259696",
+      "to": "W3107433796",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7163259696"
+        }
+      ]
+    },
+    {
+      "from": "W7163259696",
+      "to": "W569573148",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7163259696"
+        }
+      ]
+    },
+    {
+      "from": "W7242651839",
+      "to": "W7163259696",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7242651839"
+        }
+      ]
+    }
+  ]
 }

@@ -1,38 +1,105 @@
 {
   "schema": "paperflow.citation-graph/v1",
   "record_id": "1439b0a6-2c2e-4947-981d-41d4a7b9c7ef",
-  "root": "doi:10.1364/ofc.2026.tu2h.6",
-  "status": "pending",
-  "checked_at": null,
-  "coverage": {},
+  "root": "W7163243166",
+  "status": "ok",
+  "checked_at": "2027-01-02T00:53:55.393109+00:00",
+  "coverage": {
+    "references_found": 1,
+    "citing_found": 0,
+    "reference_limit": 100,
+    "citing_limit": 30,
+    "display_limit": 41,
+    "references_status": "ok",
+    "citing_status": "ok",
+    "candidates_resolved": 1,
+    "displayed": 1
+  },
   "issues": [],
   "refresh_failed": false,
   "nodes": [
     {
-      "id": "doi:10.1364/ofc.2026.tu2h.6",
+      "id": "W7163243166",
       "doi": "10.1364/ofc.2026.tu2h.6",
       "title": "Semi-Transparent CdTe Solar Panels for Optical Wireless Communications",
       "authors": [
-        "Matthew P.J. Anderson",
+        "Matthew Anderson",
         "Isaac N. O. Osahon",
         "Martyn Rush",
         "Harald Haas",
         "Iman Tavakkolnia"
       ],
-      "year": "2026",
+      "year": 2026,
       "venue": "Optical Fiber Communication Conference",
       "venue_abbr": "OFC",
       "rank_label": "不适用期刊等级",
-      "keywords": [],
+      "keywords": [
+        "semitransparent solar cells",
+        "CdTe solar cells",
+        "optical wireless communication",
+        "optical receiver",
+        "angular misalignment",
+        "lateral misalignment",
+        "photovoltaic receivers"
+      ],
       "url": "https://doi.org/10.1364/ofc.2026.tu2h.6",
-      "cited_by_count": null,
+      "cited_by_count": 0,
       "importance": 1,
       "score_basis": {},
       "role": "root",
       "reading_url": "items/1439b0a6-2c2e-4947-981d-41d4a7b9c7ef.html",
       "summary": "研究人员将尺寸为30×30厘米、透明度分别为20%和50%的碲化镉（CdTe）太阳能板用作光无线通信接收器。作者称这是首次此类演示。实验结果表明，该系统对收发端之间的角度偏差和横向错位具有一定的容忍能力。",
       "summary_basis": "本站解读 · abstract-only"
+    },
+    {
+      "id": "W3119458388",
+      "doi": "10.1038/s41377-021-00487-9",
+      "title": "Organic photovoltaics for simultaneous energy harvesting and high-speed MIMO optical wireless communications",
+      "authors": [
+        "Iman Tavakkolnia",
+        "Lethy Krishnan Jagadamma",
+        "Rui Bian",
+        "Pavlos P. Manousiadis",
+        "Stefan Videv",
+        "Graham A. Turnbull",
+        "Ifor D. W. Samuel",
+        "Harald Haas"
+      ],
+      "year": 2021,
+      "venue": "Light: Science & Applications",
+      "venue_abbr": "LSA",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "organic solar cells",
+        "non-fullerene acceptors",
+        "indoor lighting",
+        "power conversion efficiency",
+        "optical transmission"
+      ],
+      "url": "https://doi.org/10.1038/s41377-021-00487-9",
+      "cited_by_count": 100,
+      "importance": 0.288,
+      "score_basis": {
+        "topic_overlap": 0.195,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "W7163243166",
+      "to": "W3119458388",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7163243166"
+        }
+      ]
+    }
+  ]
 }

@@ -1,15 +1,25 @@
 {
   "schema": "paperflow.citation-graph/v1",
   "record_id": "e508db49-151b-4220-89d6-8ea69447dfaa",
-  "root": "doi:10.48550/arxiv.2612.43253",
-  "status": "pending",
-  "checked_at": null,
-  "coverage": {},
+  "root": "W7255070378",
+  "status": "ok",
+  "checked_at": "2027-01-02T00:53:58.169041+00:00",
+  "coverage": {
+    "references_found": 37,
+    "citing_found": 0,
+    "reference_limit": 100,
+    "citing_limit": 30,
+    "display_limit": 41,
+    "references_status": "ok",
+    "citing_status": "ok",
+    "candidates_resolved": 37,
+    "displayed": 37
+  },
   "issues": [],
   "refresh_failed": false,
   "nodes": [
     {
-      "id": "doi:10.48550/arxiv.2612.43253",
+      "id": "W7255070378",
       "doi": "10.48550/arxiv.2612.43253",
       "title": "Optical field prediction via physics-guided intensity-only atmospheric turbulence channel estimation",
       "authors": [
@@ -17,22 +27,2169 @@
         "Jingnan Cao",
         "Keyu Huang",
         "Xinyu Zhang",
-        "Xiao-Yu Chen"
+        "Xiaoyu Chen"
       ],
-      "year": "2026",
+      "year": 2026,
       "venue": "arXiv",
       "venue_abbr": "arXiv",
       "rank_label": "不适用期刊等级",
-      "keywords": [],
-      "url": "https://arxiv.org/abs/2612.43253v1",
-      "cited_by_count": null,
+      "keywords": [
+        "atmospheric turbulence",
+        "channel estimation",
+        "intensity-only measurements",
+        "propagation operator",
+        "spatial covariance",
+        "phase diversity",
+        "multi-start optimization",
+        "Laguerre-Gaussian beams",
+        "vector beams",
+        "free-space optical communication",
+        "amplitude fidelity"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2612.43253",
+      "cited_by_count": 0,
       "importance": 1,
       "score_basis": {},
       "role": "root",
       "reading_url": "items/e508db49-151b-4220-89d6-8ea69447dfaa.html",
       "summary": "大气湍流会扭曲光场，限制自由空间光通信性能。作者提出一种物理引导的信道估计方法，利用湍流相位屏的空间协方差降低估计维度，并结合发射端相干探测、接收端相位多样性和概率多起点优化。研究在2 km链路上开展数值仿真，使用28幅光强图像估计信道。在弱至中等湍流下，该方法对未参与估计的标量和矢量拉盖尔–高斯光束表现出较高的复光场预测保真度。当折射率结构常数 Cₙ² 为10⁻¹³ m⁻²ᐟ³时，标量光束的平均振幅保真度为0.62至0.88。",
       "summary_basis": "本站解读 · abstract+pdf-link"
+    },
+    {
+      "id": "W4407194953",
+      "doi": "10.1364/aop.538883",
+      "title": "Structured light in atmospheric turbulence—a guide to its digital implementation: tutorial",
+      "authors": [
+        "Cade Peters",
+        "Vasilios Cocotos",
+        "Andrew Forbes"
+      ],
+      "year": 2025,
+      "venue": "Advances in Optics and Photonics",
+      "venue_abbr": "Advances in Optics and Photonics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "structured light",
+        "atmospheric turbulence",
+        "turbulent flow simulation",
+        "digital micromirror device",
+        "liquid crystal spatial light modulator",
+        "free-space optical communication",
+        "quantum communication",
+        "turbulence suppression",
+        "complex media"
+      ],
+      "url": "https://doi.org/10.1364/aop.538883",
+      "cited_by_count": 85,
+      "importance": 0.6641,
+      "score_basis": {
+        "topic_overlap": 0.431,
+        "shared_references": 8,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4319789490",
+      "doi": "10.1117/1.ap.5.1.016006",
+      "title": "Robust structured light in atmospheric turbulence",
+      "authors": [
+        "Asher Klug",
+        "Cade Peters",
+        "Andrew Forbes"
+      ],
+      "year": 2023,
+      "venue": "Advanced Photonics",
+      "venue_abbr": "Adv. Photonics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "structured light",
+        "atmospheric turbulence",
+        "free-space optical communication",
+        "quantum communication",
+        "underwater optics",
+        "optical fiber channel"
+      ],
+      "url": "https://doi.org/10.1117/1.ap.5.1.016006",
+      "cited_by_count": 173,
+      "importance": 0.6638,
+      "score_basis": {
+        "topic_overlap": 0.342,
+        "shared_references": 5,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7203793366",
+      "doi": "10.48550/arxiv.2608.17696",
+      "title": "Real-time estimation of the transmission matrix of an atmospheric channel",
+      "authors": [
+        "Cade Peters",
+        "Raphaël Bellossi",
+        "Douglas Corry McDonald",
+        "Andrew Forbes",
+        "Szymon Gładysz",
+        "Giacomo Sorelli"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "venue_abbr": "arXiv",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "atmospheric turbulence",
+        "free-space optical communication",
+        "single-mode fiber coupling",
+        "power outage reduction",
+        "quantum communication",
+        "crosstalk"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2608.17696",
+      "cited_by_count": 1,
+      "importance": 0.6038,
+      "score_basis": {
+        "topic_overlap": 0.342,
+        "shared_references": 5,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": "items/212827d5-e6c7-4d56-a51b-a907108c312b.html",
+      "summary": "预印本摘要通过递归优化实时估计大气信道传输矩阵，并以数值与实验结果讨论湍流下的光纤耦合。",
+      "summary_basis": "本站解读 · abstract+pdf-link"
+    },
+    {
+      "id": "W3134824964",
+      "doi": "10.1038/s41467-021-21793-1",
+      "title": "Compensation-free high-dimensional free-space optical communication using turbulence-resilient vector beams",
+      "authors": [
+        "Ziyi Zhu",
+        "Molly Janasik",
+        "Alexander Fyffe",
+        "Darrick Hay",
+        "Yiyu Zhou",
+        "Brian Kantor",
+        "Taylor Winder",
+        "Robert W. Boyd",
+        "Gerd Leuchs",
+        "Zhimin Shi"
+      ],
+      "year": 2021,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "free-space optical communication",
+        "atmospheric turbulence",
+        "vector beams",
+        "channel capacity",
+        "scintillation index",
+        "spatial modes"
+      ],
+      "url": "https://doi.org/10.1038/s41467-021-21793-1",
+      "cited_by_count": 307,
+      "importance": 0.5686,
+      "score_basis": {
+        "topic_overlap": 0.508,
+        "shared_references": 2,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4417228603",
+      "doi": "10.48550/arxiv.2504.00736",
+      "title": "Online estimation of the transmission matrix of an atmospheric channel",
+      "authors": [
+        "Giacomo Sorelli",
+        "Douglas Corry McDonald",
+        "Szymon Gładysz"
+      ],
+      "year": 2025,
+      "venue": "arXiv",
+      "venue_abbr": "arXiv",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "atmospheric channel",
+        "transmission matrix",
+        "online estimation",
+        "recursive optimization",
+        "wave optics simulation",
+        "atmospheric turbulence",
+        "free-space optical communication",
+        "single-mode fiber coupling",
+        "power outages",
+        "measurement noise robustness"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2504.00736",
+      "cited_by_count": 1,
+      "importance": 0.557,
+      "score_basis": {
+        "topic_overlap": 0.349,
+        "shared_references": 4,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2581473943",
+      "doi": "10.1038/nphys4003",
+      "title": "Characterizing quantum channels with non-separable states of classical light",
+      "authors": [
+        "Bienvenu I. Ndagano",
+        "Benjamin Perez-García",
+        "Filippus Stefanus Roux",
+        "Melanie G. McLaren",
+        "Carmelo Rosales‐Guzmán",
+        "Yingwen Zhang",
+        "Othmane Mouane",
+        "Raúl I. Hernández-Aranda",
+        "Thomas Konrad",
+        "Andrew Forbes"
+      ],
+      "year": 2017,
+      "venue": "Nature Physics",
+      "venue_abbr": "Nature Physics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum channel characterization",
+        "classical light",
+        "spatial entanglement",
+        "free-space optical communication",
+        "atmospheric turbulence",
+        "quantum error correction",
+        "quantum state tomography",
+        "stochastic dynamics",
+        "entanglement decay",
+        "optical fiber communication"
+      ],
+      "url": "https://doi.org/10.1038/nphys4003",
+      "cited_by_count": 366,
+      "importance": 0.4586,
+      "score_basis": {
+        "topic_overlap": 0.33,
+        "shared_references": 1,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2073645893",
+      "doi": "10.1364/optica.1.000376",
+      "title": "Adaptive-optics-based simultaneous pre- and post-turbulence compensation of multiple orbital-angular-momentum beams in a bidirectional free-space optical link",
+      "authors": [
+        "Yongxiong Ren",
+        "Guodong Xie",
+        "Hao Huang",
+        "Nisar Ahmed",
+        "Yan Yan",
+        "Long Li",
+        "Changjing Bao",
+        "Martin P. J. Lavery",
+        "Moshe Tur",
+        "Mark Allen Neifeld",
+        "Robert W. Boyd",
+        "Jeffrey H. Shapiro",
+        "Alan Eli Willner"
+      ],
+      "year": 2014,
+      "venue": "Optica",
+      "venue_abbr": "Optica",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "orbital angular momentum",
+        "free-space optical communication",
+        "atmospheric turbulence correction",
+        "adaptive optics",
+        "OAM multiplexing",
+        "bidirectional optical link",
+        "crosstalk reduction",
+        "wavefront sensing",
+        "100 Gb/s transmission"
+      ],
+      "url": "https://doi.org/10.1364/optica.1.000376",
+      "cited_by_count": 277,
+      "importance": 0.4526,
+      "score_basis": {
+        "topic_overlap": 0.428,
+        "shared_references": 0,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4415099033",
+      "doi": "10.1007/s11082-025-08505-5",
+      "title": "Atmospheric modeling of free-space optical transmission: satellite downlinks and horizontal channels",
+      "authors": [
+        "Artur Czerwiński"
+      ],
+      "year": 2025,
+      "venue": "Optical and Quantum Electronics",
+      "venue_abbr": "Optical and Quantum Electronics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "free-space optical communication",
+        "satellite downlink",
+        "atmospheric absorption and scattering",
+        "atmospheric turbulence",
+        "intensity fluctuations",
+        "optical transmittance",
+        "quantum communication"
+      ],
+      "url": "https://doi.org/10.1007/s11082-025-08505-5",
+      "cited_by_count": 25,
+      "importance": 0.4503,
+      "score_basis": {
+        "topic_overlap": 0.445,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1556909464",
+      "doi": "10.1117/3.626196",
+      "title": "Laser Beam Propagation through Random Media",
+      "authors": [
+        "Larry C. Andrews",
+        "Ronald L. Phillips"
+      ],
+      "year": 2005,
+      "venue": "SPIE eBooks",
+      "venue_abbr": "SPIE eBooks",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "laser beam propagation",
+        "random media",
+        "atmospheric turbulence",
+        "scintillation index",
+        "irradiance fluctuations",
+        "aperture averaging",
+        "beam wander",
+        "partial coherence",
+        "LADAR",
+        "phase fluctuations",
+        "free-space optical communication",
+        "imaging systems"
+      ],
+      "url": "https://doi.org/10.1117/3.626196",
+      "cited_by_count": 4694,
+      "importance": 0.4495,
+      "score_basis": {
+        "topic_overlap": 0.332,
+        "shared_references": 0,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4407901697",
+      "doi": "10.1038/s42005-025-01986-6",
+      "title": "Fast adaptive optics for high-dimensional quantum communications in turbulent channels",
+      "authors": [
+        "Lukas Scarfe",
+        "Felix Hufnagel",
+        "Manuel F. Ferrer-Garcia",
+        "Alessio D’Errico",
+        "Khabat Heshami",
+        "Ebrahim Karimi"
+      ],
+      "year": 2025,
+      "venue": "Communications Physics",
+      "venue_abbr": "Communications Physics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "adaptive optics",
+        "high-dimensional quantum key distribution",
+        "atmospheric turbulence",
+        "free-space quantum key distribution",
+        "orbital angular momentum",
+        "spatial modes",
+        "wavefront correction",
+        "process tomography",
+        "mode crosstalk",
+        "quantum bit error rate",
+        "long-distance quantum communication"
+      ],
+      "url": "https://doi.org/10.1038/s42005-025-01986-6",
+      "cited_by_count": 52,
+      "importance": 0.4369,
+      "score_basis": {
+        "topic_overlap": 0.304,
+        "shared_references": 2,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4400207942",
+      "doi": "10.1038/s41566-024-01466-3",
+      "title": "Direct observation of atmospheric turbulence with a video-rate wide-field wavefront sensor",
+      "authors": [
+        "Yuduo Guo",
+        "Yuhan Hao",
+        "Sen Wan",
+        "Hao Zhang",
+        "Laiyu Zhu",
+        "Yi Zhang",
+        "Jiamin Wu",
+        "Qionghai Dai",
+        "Lu Fang"
+      ],
+      "year": 2024,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "atmospheric turbulence",
+        "anisoplanatism",
+        "von Karman turbulence model",
+        "differential image motion monitor",
+        "aberration correction",
+        "free-space optical communication",
+        "convolutional recurrent neural network",
+        "turbulence prediction",
+        "atmospheric optics"
+      ],
+      "url": "https://doi.org/10.1038/s41566-024-01466-3",
+      "cited_by_count": 97,
+      "importance": 0.3951,
+      "score_basis": {
+        "topic_overlap": 0.323,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2916627377",
+      "doi": "10.34133/2019/8326701",
+      "title": "Single-End Adaptive Optics Compensation for Emulated Turbulence in a Bi-Directional 10-Mbit/s per Channel Free-Space Quantum Communication Link Using Orbital-Angular-Momentum Encoding",
+      "authors": [
+        "Cong Liu",
+        "Kai Pang",
+        "Zhe Zhao",
+        "Peicheng Liao",
+        "Runzhou Zhang",
+        "Haoqian Song",
+        "Yinwen Cao",
+        "Jing Du",
+        "Long Li",
+        "Hao Ran Song",
+        "Yongxiong Ren",
+        "Guodong Xie",
+        "Yifan Zhao",
+        "Jiapeng Zhao",
+        "Seyed Mohammad Hashemi Rafsanjani",
+        "Ari N. Willner",
+        "Jeffrey H. Shapiro",
+        "Robert W. Boyd",
+        "Moshe Tur",
+        "Alan Eli Willner"
+      ],
+      "year": 2019,
+      "venue": "Research",
+      "venue_abbr": "Research",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "atmospheric turbulence correction",
+        "orbital angular momentum",
+        "free-space quantum communication",
+        "wavefront distortion",
+        "mode purity",
+        "OAM multiplexing"
+      ],
+      "url": "https://doi.org/10.34133/2019/8326701",
+      "cited_by_count": 32,
+      "importance": 0.3894,
+      "score_basis": {
+        "topic_overlap": 0.31,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4385741518",
+      "doi": "10.1038/s43588-023-00498-z",
+      "title": "Revelation of hidden 2D atmospheric turbulence strength fields from turbulence effects in infrared imaging",
+      "authors": [
+        "Yadong Wang",
+        "Darui Jin",
+        "Junzhang Chen",
+        "Xiangzhi Bai"
+      ],
+      "year": 2023,
+      "venue": "Nature Computational Science",
+      "venue_abbr": "Nature Computational Science",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "atmospheric turbulence",
+        "infrared imaging",
+        "cooperative learning",
+        "image denoising",
+        "turbulence measurement"
+      ],
+      "url": "https://doi.org/10.1038/s43588-023-00498-z",
+      "cited_by_count": 30,
+      "importance": 0.3893,
+      "score_basis": {
+        "topic_overlap": 0.265,
+        "shared_references": 1,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2108618635",
+      "doi": "10.1088/0959-7174/2/3/003",
+      "title": "Simulation of a Kolmogorov phase screen",
+      "authors": [
+        "Richard G. Lane",
+        "Andreas Glindemann",
+        "John Christopher Dainty"
+      ],
+      "year": 1992,
+      "venue": "Waves in Random Media",
+      "venue_abbr": "Waves in Random Media",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "phase screen simulation",
+        "atmospheric turbulence",
+        "Kolmogorov spectrum",
+        "subharmonics",
+        "finite aperture",
+        "wavefront simulation"
+      ],
+      "url": "https://doi.org/10.1088/0959-7174/2/3/003",
+      "cited_by_count": 658,
+      "importance": 0.3887,
+      "score_basis": {
+        "topic_overlap": 0.286,
+        "shared_references": 0,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W565239305",
+      "doi": "10.1117/3.866274",
+      "title": "Numerical Simulation of Optical Wave Propagation with Examples in MATLAB",
+      "authors": [
+        "Jason D. Schmidt"
+      ],
+      "year": 2010,
+      "venue": "SPIE eBooks",
+      "venue_abbr": "SPIE eBooks",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "optical wave propagation",
+        "scalar diffraction theory",
+        "Fourier transform",
+        "Fraunhofer diffraction",
+        "Fresnel diffraction",
+        "optical aberrations",
+        "atmospheric turbulence",
+        "sampling requirements",
+        "MATLAB"
+      ],
+      "url": "https://doi.org/10.1117/3.866274",
+      "cited_by_count": 1050,
+      "importance": 0.3849,
+      "score_basis": {
+        "topic_overlap": 0.278,
+        "shared_references": 0,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2054631241",
+      "doi": "10.1364/josa.56.001372",
+      "title": "Optical Resolution Through a Randomly Inhomogeneous Medium for Very Long and Very Short Exposures",
+      "authors": [
+        "David L. Fried"
+      ],
+      "year": 1966,
+      "venue": "Journal of the Optical Society of America",
+      "venue_abbr": "Journal of the Optical Society of America",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "optical resolution",
+        "atmospheric turbulence",
+        "wavefront distortion",
+        "structure functions",
+        "phase structure function",
+        "wave structure function",
+        "short-exposure images",
+        "modulation transfer function",
+        "image statistics"
+      ],
+      "url": "https://doi.org/10.1364/josa.56.001372",
+      "cited_by_count": 1965,
+      "importance": 0.3826,
+      "score_basis": {
+        "topic_overlap": 0.272,
+        "shared_references": 0,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7160963157",
+      "doi": "10.1038/s41467-026-72364-1",
+      "title": "An end-to-end hybrid deep-learning approach for single-shot wavefront sensing and correction",
+      "authors": [
+        "Sina Moayed Baharlou",
+        "Muhammad Waleed Khalid",
+        "Guli Gulinihali",
+        "Jeong-Ho Ha",
+        "Li Yi Hsu",
+        "Samantha C. Lewis",
+        "Lei Tian",
+        "Yeshaiahu Fainman",
+        "Alexander V. Sergienko",
+        "Abdoulaye Ndao"
+      ],
+      "year": 2026,
+      "venue": "Nature Communications",
+      "venue_abbr": "Nat. Commun.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "wavefront sensing",
+        "wavefront correction",
+        "single-shot phase retrieval",
+        "optical aberrations",
+        "hybrid deep learning model",
+        "structured light",
+        "noise robustness"
+      ],
+      "url": "https://doi.org/10.1038/s41467-026-72364-1",
+      "cited_by_count": 6,
+      "importance": 0.3589,
+      "score_basis": {
+        "topic_overlap": 0.131,
+        "shared_references": 2,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2008452388",
+      "doi": "10.1007/bf00896333",
+      "title": "Time-dependent propagation of high energy laser beams through the atmosphere",
+      "authors": [
+        "Joseph A. Fleck Jr.",
+        "J. R. Morris",
+        "Michael D. Feit"
+      ],
+      "year": 1976,
+      "venue": "Applied Physics A",
+      "venue_abbr": "Applied Physics A",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "atmospheric propagation",
+        "atmospheric turbulence",
+        "horizontal wind",
+        "random phase screen",
+        "Fresnel diffraction",
+        "discrete Fourier transform",
+        "stagnation region",
+        "hydrodynamic equations"
+      ],
+      "url": "https://doi.org/10.1007/bf00896333",
+      "cited_by_count": 1362,
+      "importance": 0.3548,
+      "score_basis": {
+        "topic_overlap": 0.3,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2971982265",
+      "doi": "10.1038/s42005-020-00444-9",
+      "title": "Generative machine learning for robust free-space communication",
+      "authors": [
+        "Sanjaya Lohani",
+        "Erin M. Knutson",
+        "Ryan T. Glasser"
+      ],
+      "year": 2020,
+      "venue": "Communications Physics",
+      "venue_abbr": "Communications Physics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "free-space optical communication",
+        "atmospheric turbulence",
+        "generative neural networks",
+        "convolutional neural networks",
+        "mode classification",
+        "crosstalk reduction",
+        "long-range optical links"
+      ],
+      "url": "https://doi.org/10.1038/s42005-020-00444-9",
+      "cited_by_count": 60,
+      "importance": 0.339,
+      "score_basis": {
+        "topic_overlap": 0.309,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3204444058",
+      "doi": "10.1038/s41566-021-00877-w",
+      "title": "Turbulence-resilient pilot-assisted self-coherent free-space optical communications using automatic optoelectronic mixing of many modes",
+      "authors": [
+        "Runzhou Zhang",
+        "Nanzhe Hu",
+        "Huibin Zhou",
+        "Kaiheng Zou",
+        "Xinzhou Su",
+        "Yiyu Zhou",
+        "Haoqian Song",
+        "Kai Pang",
+        "Hao Ran Song",
+        "Amir Minoofar",
+        "Zhe Zhao",
+        "Cong Liu",
+        "Karapet Manukyan",
+        "Ahmed S. Almaiman",
+        "Brittany Lynn",
+        "Robert W. Boyd",
+        "Moshe Tur",
+        "Alan Eli Willner"
+      ],
+      "year": 2021,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "free-space optical communication",
+        "atmospheric turbulence",
+        "self-coherent detection",
+        "modal coupling",
+        "higher-order modes",
+        "16-QAM",
+        "polarization multiplexing"
+      ],
+      "url": "https://doi.org/10.1038/s41566-021-00877-w",
+      "cited_by_count": 149,
+      "importance": 0.333,
+      "score_basis": {
+        "topic_overlap": 0.184,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4211200453",
+      "doi": "10.1038/s41566-021-00780-4",
+      "title": "Structured light",
+      "authors": [
+        "Andrew Forbes",
+        "Michael De Oliveira",
+        "Mark R. Dennis"
+      ],
+      "year": 2021,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "structured light",
+        "orbital angular momentum",
+        "nonlinear optics",
+        "high harmonic generation",
+        "degrees of freedom",
+        "interference"
+      ],
+      "url": "https://doi.org/10.1038/s41566-021-00780-4",
+      "cited_by_count": 1858,
+      "importance": 0.3325,
+      "score_basis": {
+        "topic_overlap": 0.117,
+        "shared_references": 0,
+        "local_citations": 4
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4416458372",
+      "doi": "10.1038/s41566-025-01795-x",
+      "title": "Progress in quantum structured light",
+      "authors": [
+        "Andrew Forbes",
+        "Fazilah Nothlawala",
+        "Adam Vallés"
+      ],
+      "year": 2025,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "high-dimensional entanglement",
+        "degrees of freedom",
+        "integrated photonics",
+        "quantum imaging",
+        "quantum sensing",
+        "quantum communication",
+        "quantum networks",
+        "Hilbert space dimensionality"
+      ],
+      "url": "https://doi.org/10.1038/s41566-025-01795-x",
+      "cited_by_count": 76,
+      "importance": 0.3155,
+      "score_basis": {
+        "topic_overlap": 0.146,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4396579249",
+      "doi": "10.1364/optica.518559",
+      "title": "Phase-diversity-based wavefront sensing for fluorescence microscopy",
+      "authors": [
+        "Courtney C. Johnson",
+        "Min Yi Guo",
+        "Magdalena C. Schneider",
+        "Yijun P. Su",
+        "Satya Khuon",
+        "Nikolaj Reiser",
+        "Yicong Wu",
+        "Patrick J. La Rivière",
+        "Hari Shroff"
+      ],
+      "year": 2024,
+      "venue": "Optica",
+      "venue_abbr": "Optica",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "phase diversity",
+        "wavefront sensing",
+        "fluorescence microscopy",
+        "adaptive optics",
+        "wavefront aberration correction",
+        "diffraction-limited imaging",
+        "optical aberrations"
+      ],
+      "url": "https://doi.org/10.1364/optica.518559",
+      "cited_by_count": 47,
+      "importance": 0.2868,
+      "score_basis": {
+        "topic_overlap": 0.148,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4402737214",
+      "doi": "10.1088/2515-7647/ad7e8c",
+      "title": "The compact cookbook of structured modes of light",
+      "authors": [
+        "Carmelo Rosales‐Guzmán",
+        "Benjamin Perez-García",
+        "Mitchell Arij Cox"
+      ],
+      "year": 2024,
+      "venue": "Journal of Physics: Photonics",
+      "venue_abbr": "Journal of Physics: Photonics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "structured light",
+        "Hermite-Gaussian modes",
+        "Laguerre-Gaussian beams",
+        "orbital angular momentum",
+        "vector beams",
+        "liquid crystal spatial light modulator",
+        "digital micromirror device",
+        "modal decomposition",
+        "Stokes polarimetry",
+        "coherence effects"
+      ],
+      "url": "https://doi.org/10.1088/2515-7647/ad7e8c",
+      "cited_by_count": 17,
+      "importance": 0.2818,
+      "score_basis": {
+        "topic_overlap": 0.182,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2053246981",
+      "doi": "10.1364/oe.21.013450",
+      "title": "Direct characterization of linear-optical networks",
+      "authors": [
+        "Saleh Rahimi-Keshari",
+        "Matthew A. Broome",
+        "Robert Fickler",
+        "Alessandro Fedrizzi",
+        "Timothy C. Ralph",
+        "Andrew G. White"
+      ],
+      "year": 2013,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "linear optical networks",
+        "network characterization",
+        "intensity measurement",
+        "two-photon interference",
+        "quantum optics"
+      ],
+      "url": "https://doi.org/10.1364/oe.21.013450",
+      "cited_by_count": 157,
+      "importance": 0.2598,
+      "score_basis": {
+        "topic_overlap": 0.133,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2016273902",
+      "doi": "10.1103/physrevlett.114.096102",
+      "title": "Unveiling the Orbital Angular Momentum and Acceleration of Electron Beams",
+      "authors": [
+        "Roy Shiloh",
+        "Yuval Tsur",
+        "Roei Remez",
+        "Yossi Lereah",
+        "Boris A. Malomed",
+        "Vladlen G. Shvedov",
+        "Cyril Hnatovsky",
+        "Wieslaw Z. Krolikowski",
+        "Ady Arie"
+      ],
+      "year": 2015,
+      "venue": "Physical Review Letters",
+      "venue_abbr": "Physical Review Letters",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "electron beam",
+        "orbital angular momentum",
+        "optical vortices",
+        "Airy beams",
+        "electron beam acceleration",
+        "beam parameter measurement",
+        "parabolic trajectory",
+        "electron microscopy"
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.114.096102",
+      "cited_by_count": 55,
+      "importance": 0.2593,
+      "score_basis": {
+        "topic_overlap": 0.132,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7126189054",
+      "doi": "10.1109/tit.2026.3653055",
+      "title": "Random Multiplexing",
+      "authors": [
+        "Lei Liu",
+        "Yuhao Chi",
+        "Shunqi Huang",
+        "Zhaoyang Zhang"
+      ],
+      "year": 2026,
+      "venue": "IEEE Transactions on Information Theory",
+      "venue_abbr": "IEEE Transactions on Information Theory",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "power allocation",
+        "capacity constraints",
+        "optimal coding",
+        "high-mobility wireless communication",
+        "doubly selective channels"
+      ],
+      "url": "https://doi.org/10.1109/tit.2026.3653055",
+      "cited_by_count": 17,
+      "importance": 0.2568,
+      "score_basis": {
+        "topic_overlap": 0.015,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2072184935",
+      "doi": "10.1561/9781933019505",
+      "title": "Random Matrix Theory and Wireless Communications",
+      "authors": [
+        "Antonia Maria Tulino",
+        "Sergio Verdú"
+      ],
+      "year": 2004,
+      "venue": "now publishers, Inc. eBooks",
+      "venue_abbr": "now publishers, Inc. eBooks",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "random matrix theory",
+        "wireless communication",
+        "wireless channel capacity",
+        "information theory",
+        "signal processing",
+        "multivariate analysis",
+        "numerical linear algebra",
+        "small-world networks",
+        "chaotic systems"
+      ],
+      "url": "https://doi.org/10.1561/9781933019505",
+      "cited_by_count": 2574,
+      "importance": 0.2322,
+      "score_basis": {
+        "topic_overlap": 0.027,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4321195186",
+      "doi": "10.1109/tsp.2023.3246226",
+      "title": "Mitigating Smart Jammers in Multi-User MIMO",
+      "authors": [
+        "Gian Marti",
+        "Torben Kölle",
+        "Christoph Studer"
+      ],
+      "year": 2023,
+      "venue": "IEEE Transactions on Signal Processing",
+      "venue_abbr": "IEEE Transactions on Signal Processing",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "smart jamming",
+        "anti-jamming",
+        "multi-user MIMO",
+        "channel estimation",
+        "data detection",
+        "forward-backward splitting",
+        "deep unfolding",
+        "iterative methods"
+      ],
+      "url": "https://doi.org/10.1109/tsp.2023.3246226",
+      "cited_by_count": 40,
+      "importance": 0.2195,
+      "score_basis": {
+        "topic_overlap": 0.043,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2080162860",
+      "doi": "10.1007/bf02592071",
+      "title": "Stochastic global optimization methods part II: Multi level methods",
+      "authors": [
+        "A. H. G. Rinnooy Kan",
+        "Gerrit T. Timmer"
+      ],
+      "year": 1987,
+      "venue": "Mathematical Programming",
+      "venue_abbr": "Mathematical Programming",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "stochastic global optimization",
+        "multilevel methods",
+        "local minima",
+        "local search",
+        "computational performance"
+      ],
+      "url": "https://doi.org/10.1007/bf02592071",
+      "cited_by_count": 443,
+      "importance": 0.2146,
+      "score_basis": {
+        "topic_overlap": 0.033,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7163050623",
+      "doi": "10.1109/tcomm.2026.3698937",
+      "title": "Reducing Pilots in Channel Estimation With Predictive Foundation Models",
+      "authors": [
+        "Xingyu Zhou",
+        "Le Liang",
+        "Hao Ye",
+        "J Zhang",
+        "Chao-Kai Wen",
+        "Shi Jin"
+      ],
+      "year": 2026,
+      "venue": "IEEE Transactions on Communications",
+      "venue_abbr": "IEEE Trans. Commun.",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "channel state information estimation",
+        "pilot overhead reduction",
+        "vision transformer",
+        "large antenna arrays",
+        "CSI reconstruction",
+        "generalization"
+      ],
+      "url": "https://doi.org/10.1109/tcomm.2026.3698937",
+      "cited_by_count": 12,
+      "importance": 0.2124,
+      "score_basis": {
+        "topic_overlap": 0.028,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4390916194",
+      "doi": "10.1515/nanoph-2023-0636",
+      "title": "High‐fidelity and polarization‐insensitive universal photonic processors fabricated by femtosecond laser writing",
+      "authors": [
+        "Ciro Pentangelo",
+        "Niki Di Giano",
+        "Simone Piacentini",
+        "Riccardo Arpe",
+        "Francesco Ceccarelli",
+        "Andrea Crespi",
+        "Roberto Osellame"
+      ],
+      "year": 2024,
+      "venue": "Nanophotonics",
+      "venue_abbr": "Nanophotonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "femtosecond laser direct writing",
+        "programmable photonic integrated circuits",
+        "amplitude fidelity",
+        "785 nm",
+        "1550 nm",
+        "quantum photonics",
+        "reconfigurable photonic circuits"
+      ],
+      "url": "https://doi.org/10.1515/nanoph-2023-0636",
+      "cited_by_count": 62,
+      "importance": 0.2122,
+      "score_basis": {
+        "topic_overlap": 0.027,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4407414294",
+      "doi": "10.1021/acsphotonics.4c02081",
+      "title": "Inverse Design of Unitary Transmission Matrices in Silicon Photonic Coupled Waveguide Arrays Using a Neural Adjoint Model",
+      "authors": [
+        "Thomas W. Radford",
+        "Peter R. Wiecha",
+        "Alberto Politi",
+        "Ioannis Zeimpekis",
+        "Otto L. Muskens"
+      ],
+      "year": 2025,
+      "venue": "ACS Photonics",
+      "venue_abbr": "ACS Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "inverse design",
+        "coupled waveguide arrays",
+        "silicon photonics",
+        "phase change materials",
+        "refractive index perturbation",
+        "quantum simulation",
+        "optical neural networks",
+        "amplitude and phase control"
+      ],
+      "url": "https://doi.org/10.1021/acsphotonics.4c02081",
+      "cited_by_count": 22,
+      "importance": 0.2113,
+      "score_basis": {
+        "topic_overlap": 0.025,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2087070363",
+      "doi": "10.1137/0111030",
+      "title": "An Algorithm for Least-Squares Estimation of Nonlinear Parameters",
+      "authors": [
+        "Donald W. Marquardt"
+      ],
+      "year": 1963,
+      "venue": "Journal of the Society for Industrial and Applied Mathematics",
+      "venue_abbr": "Journal of the Society for Industrial and Applied Mathematics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "nonlinear least squares",
+        "parameter estimation",
+        "nonlinear parameter estimation",
+        "estimation algorithms"
+      ],
+      "url": "https://doi.org/10.1137/0111030",
+      "cited_by_count": 37364,
+      "importance": 0.2081,
+      "score_basis": {
+        "topic_overlap": 0.018,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2028442015",
+      "doi": "10.1007/s002200000264",
+      "title": "On the Law of Addition of Random Matrices",
+      "authors": [
+        "Leonid Andreevich Pastur",
+        "Vladimir Vasilchuk"
+      ],
+      "year": 2000,
+      "venue": "Communications in Mathematical Physics",
+      "venue_abbr": "Communications in Mathematical Physics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "random matrix theory",
+        "Hermitian matrices",
+        "real symmetric matrices",
+        "convergence in probability",
+        "Stieltjes transform",
+        "functional equations"
+      ],
+      "url": "https://doi.org/10.1007/s002200000264",
+      "cited_by_count": 75,
+      "importance": 0.2,
+      "score_basis": {
+        "topic_overlap": 0.0,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2990961515",
+      "doi": "10.1017/cbo9780511976667",
+      "title": "Quantum Computation and Quantum Information: 10th Anniversary Edition",
+      "authors": [
+        "Michael A. Nielsen",
+        "Isaac L. Chuang"
+      ],
+      "year": 2012,
+      "venue": "Cambridge University Press eBooks",
+      "venue_abbr": "Cambridge University Press eBooks",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum computing",
+        "quantum information",
+        "quantum algorithms",
+        "quantum teleportation",
+        "quantum cryptography",
+        "quantum error correction",
+        "quantum computing hardware",
+        "quantum mechanics"
+      ],
+      "url": "https://doi.org/10.1017/cbo9780511976667",
+      "cited_by_count": 11170,
+      "importance": 0.2,
+      "score_basis": {
+        "topic_overlap": 0.0,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4387144846",
+      "doi": "10.1017/9781108938426",
+      "title": "Matrix Mathematics: A Second Course in Linear Algebra",
+      "authors": [
+        "Stephan Ramon Garcia",
+        "Roger A. Horn"
+      ],
+      "year": 2023,
+      "venue": "Cambridge University Press eBooks",
+      "venue_abbr": "Cambridge University Press eBooks",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "matrix algebra",
+        "linear algebra",
+        "singular value decomposition",
+        "Jordan canonical form",
+        "spectral theorem",
+        "QR decomposition",
+        "normal matrices",
+        "Hermitian matrices",
+        "positive definite matrices",
+        "matrix norms",
+        "positive matrices",
+        "LU decomposition"
+      ],
+      "url": "https://doi.org/10.1017/9781108938426",
+      "cited_by_count": 13,
+      "importance": 0.2,
+      "score_basis": {
+        "topic_overlap": 0.0,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "W2581473943",
+      "to": "W2054631241",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2581473943"
+        }
+      ]
+    },
+    {
+      "from": "W2916627377",
+      "to": "W2073645893",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2916627377"
+        }
+      ]
+    },
+    {
+      "from": "W3134824964",
+      "to": "W1556909464",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3134824964"
+        }
+      ]
+    },
+    {
+      "from": "W3134824964",
+      "to": "W2581473943",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3134824964"
+        }
+      ]
+    },
+    {
+      "from": "W3204444058",
+      "to": "W1556909464",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3204444058"
+        }
+      ]
+    },
+    {
+      "from": "W4319789490",
+      "to": "W1556909464",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4319789490"
+        }
+      ]
+    },
+    {
+      "from": "W4319789490",
+      "to": "W2073645893",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4319789490"
+        }
+      ]
+    },
+    {
+      "from": "W4319789490",
+      "to": "W3134824964",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4319789490"
+        }
+      ]
+    },
+    {
+      "from": "W4319789490",
+      "to": "W4211200453",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4319789490"
+        }
+      ]
+    },
+    {
+      "from": "W4319789490",
+      "to": "W565239305",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4319789490"
+        }
+      ]
+    },
+    {
+      "from": "W4385741518",
+      "to": "W1556909464",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4385741518"
+        }
+      ]
+    },
+    {
+      "from": "W4400207942",
+      "to": "W4385741518",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4400207942"
+        }
+      ]
+    },
+    {
+      "from": "W4407194953",
+      "to": "W2008452388",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4407194953"
+        }
+      ]
+    },
+    {
+      "from": "W4407194953",
+      "to": "W2054631241",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4407194953"
+        }
+      ]
+    },
+    {
+      "from": "W4407194953",
+      "to": "W2073645893",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4407194953"
+        }
+      ]
+    },
+    {
+      "from": "W4407194953",
+      "to": "W2108618635",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4407194953"
+        }
+      ]
+    },
+    {
+      "from": "W4407194953",
+      "to": "W2581473943",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4407194953"
+        }
+      ]
+    },
+    {
+      "from": "W4407194953",
+      "to": "W3134824964",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4407194953"
+        }
+      ]
+    },
+    {
+      "from": "W4407194953",
+      "to": "W4211200453",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4407194953"
+        }
+      ]
+    },
+    {
+      "from": "W4407194953",
+      "to": "W4319789490",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4407194953"
+        }
+      ]
+    },
+    {
+      "from": "W4407901697",
+      "to": "W2054631241",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4407901697"
+        }
+      ]
+    },
+    {
+      "from": "W4407901697",
+      "to": "W2581473943",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4407901697"
+        }
+      ]
+    },
+    {
+      "from": "W4415099033",
+      "to": "W1556909464",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4415099033"
+        }
+      ]
+    },
+    {
+      "from": "W4416458372",
+      "to": "W4211200453",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4416458372"
+        }
+      ]
+    },
+    {
+      "from": "W4417228603",
+      "to": "W1556909464",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4417228603"
+        }
+      ]
+    },
+    {
+      "from": "W4417228603",
+      "to": "W2108618635",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4417228603"
+        }
+      ]
+    },
+    {
+      "from": "W4417228603",
+      "to": "W4319789490",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4417228603"
+        }
+      ]
+    },
+    {
+      "from": "W4417228603",
+      "to": "W565239305",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4417228603"
+        }
+      ]
+    },
+    {
+      "from": "W7126189054",
+      "to": "W2072184935",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7126189054"
+        }
+      ]
+    },
+    {
+      "from": "W7160963157",
+      "to": "W4211200453",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7160963157"
+        }
+      ]
+    },
+    {
+      "from": "W7160963157",
+      "to": "W4396579249",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7160963157"
+        }
+      ]
+    },
+    {
+      "from": "W7203793366",
+      "to": "W1556909464",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203793366"
+        }
+      ]
+    },
+    {
+      "from": "W7203793366",
+      "to": "W2108618635",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203793366"
+        }
+      ]
+    },
+    {
+      "from": "W7203793366",
+      "to": "W4319789490",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203793366"
+        }
+      ]
+    },
+    {
+      "from": "W7203793366",
+      "to": "W4407194953",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203793366"
+        }
+      ]
+    },
+    {
+      "from": "W7203793366",
+      "to": "W565239305",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7203793366"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W1556909464",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W2008452388",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W2016273902",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W2028442015",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W2053246981",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W2054631241",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W2072184935",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W2073645893",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W2080162860",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W2087070363",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W2108618635",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W2581473943",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W2916627377",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W2971982265",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W2990961515",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W3134824964",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W3204444058",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W4211200453",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W4319789490",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W4321195186",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W4385741518",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W4387144846",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W4390916194",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W4396579249",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W4400207942",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W4402737214",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W4407194953",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W4407414294",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W4407901697",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W4415099033",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W4416458372",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W4417228603",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W565239305",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W7126189054",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W7160963157",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W7163050623",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    },
+    {
+      "from": "W7255070378",
+      "to": "W7203793366",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7255070378"
+        }
+      ]
+    }
+  ]
 }

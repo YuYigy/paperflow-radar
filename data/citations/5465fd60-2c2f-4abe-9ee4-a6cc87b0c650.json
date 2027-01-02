@@ -1,15 +1,25 @@
 {
   "schema": "paperflow.citation-graph/v1",
   "record_id": "5465fd60-2c2f-4abe-9ee4-a6cc87b0c650",
-  "root": "doi:10.1063/5.0361175",
-  "status": "pending",
-  "checked_at": null,
-  "coverage": {},
+  "root": "W7254908864",
+  "status": "ok",
+  "checked_at": "2027-01-02T00:53:58.161733+00:00",
+  "coverage": {
+    "references_found": 38,
+    "citing_found": 0,
+    "reference_limit": 100,
+    "citing_limit": 30,
+    "display_limit": 41,
+    "references_status": "ok",
+    "citing_status": "ok",
+    "candidates_resolved": 38,
+    "displayed": 38
+  },
   "issues": [],
   "refresh_failed": false,
   "nodes": [
     {
-      "id": "doi:10.1063/5.0361175",
+      "id": "W7254908864",
       "doi": "10.1063/5.0361175",
       "title": "Record-high-speed on–off keying communication in quantum-dot light-emitting diodes through communication-layer optimization",
       "authors": [
@@ -21,20 +31,2370 @@
         "Yang Li",
         "Lingju Meng"
       ],
-      "year": "2026",
+      "year": 2026,
       "venue": "Applied Physics Letters",
       "venue_abbr": "Appl. Phys. Lett.",
       "rank_label": "CIE T2 · 2023",
-      "keywords": [],
+      "keywords": [
+        "quantum dot light-emitting diodes",
+        "on-off keying",
+        "visible light communication",
+        "non-return-to-zero modulation",
+        "feed-forward equalization",
+        "decision feedback equalization",
+        "intersymbol interference",
+        "forward error correction",
+        "high-definition video transmission"
+      ],
       "url": "https://doi.org/10.1063/5.0361175",
-      "cited_by_count": null,
+      "cited_by_count": 0,
       "importance": 1,
       "score_basis": {},
       "role": "root",
       "reading_url": "items/5465fd60-2c2f-4abe-9ee4-a6cc87b0c650.html",
       "summary": "量子点发光二极管（QLED）的电光带宽有限，容易造成信号失真和码间干扰。研究团队采用兼容显示应用的红色QLED，搭建了自由空间可见光通信（VLC）实验系统，使用不归零开关键控（OOK）调制。研究结合根升余弦滤波、前馈均衡和判决反馈均衡，减轻带宽受限造成的信号失真。器件实测调制带宽为2.074 MHz。按前向纠错（FEC）门限估算，数据速率可达47 Mb/s，扣除7%的硬判决FEC开销后，净速率为43.9 Mb/s。根据作者调研的文献，这是已报道的QLED可见光通信系统中最高的OOK传输速率。",
       "summary_basis": "本站解读 · abstract-only"
+    },
+    {
+      "id": "W3000611534",
+      "doi": "10.1364/ol.386175",
+      "title": "4 Mb/s under a 3 m transmission distance using a quantum dot light-emitting diode and NRZ-OOK modulation",
+      "authors": [
+        "Hua Xiao",
+        "Rui Wang",
+        "Gui He",
+        "Zhijian Lv",
+        "Zhaojun Liu",
+        "Kai Wang"
+      ],
+      "year": 2020,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "visible light communication",
+        "CdSe/ZnS quantum dots",
+        "free-space optical communication",
+        "bit error rate",
+        "forward error correction",
+        "data rate"
+      ],
+      "url": "https://doi.org/10.1364/ol.386175",
+      "cited_by_count": 11,
+      "importance": 0.6006,
+      "score_basis": {
+        "topic_overlap": 0.512,
+        "shared_references": 3,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3196098433",
+      "doi": "10.1038/s41928-021-00624-7",
+      "title": "Emerging light-emitting diodes for next-generation data communications",
+      "authors": [
+        "Aobo Ren",
+        "Hao Wang",
+        "Wei Zhang",
+        "Jiang Wu",
+        "Zhiming M. Wang",
+        "Richard V. Penty",
+        "Ian H. White"
+      ],
+      "year": 2021,
+      "venue": "Nature Electronics",
+      "venue_abbr": "Nat. Electron.",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "light-emitting diodes",
+        "optical data communication",
+        "free-space optical links",
+        "optical interconnects",
+        "organic semiconductors",
+        "colloidal quantum dots",
+        "halide perovskites",
+        "device efficiency",
+        "on-chip interconnects",
+        "Li-Fi"
+      ],
+      "url": "https://doi.org/10.1038/s41928-021-00624-7",
+      "cited_by_count": 288,
+      "importance": 0.5948,
+      "score_basis": {
+        "topic_overlap": 0.3,
+        "shared_references": 4,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4408119838",
+      "doi": "10.1038/s41928-025-01350-0",
+      "title": "Accelerated response speed of quantum-dot light-emitting diodes by hole-trap-induced excitation memory",
+      "authors": [
+        "Xiuyuan Lu",
+        "Yunzhou Deng",
+        "Siyu He",
+        "Xitong Zhu",
+        "Szymon J. Zelewski",
+        "Hao Wang",
+        "Aobo Ren",
+        "Xiangyu Zhou",
+        "Jiang Wu",
+        "Xiang Li",
+        "Jiejun Zeng",
+        "Xingliang Dai",
+        "Qibin Shen",
+        "Desui Chen",
+        "Richard V. Penty",
+        "Richard Henry Friend",
+        "Yizheng Jin"
+      ],
+      "year": 2025,
+      "venue": "Nature Electronics",
+      "venue_abbr": "Nat. Electron.",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "quantum dot light-emitting diodes",
+        "response speed",
+        "hole traps",
+        "deep traps",
+        "charge trapping and detrapping",
+        "organic hole transport layer",
+        "pulsed operation",
+        "transient electroluminescence",
+        "high-speed modulation",
+        "data transmission"
+      ],
+      "url": "https://doi.org/10.1038/s41928-025-01350-0",
+      "cited_by_count": 39,
+      "importance": 0.5085,
+      "score_basis": {
+        "topic_overlap": 0.13,
+        "shared_references": 6,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2088646181",
+      "doi": "10.1109/lpt.2014.2343692",
+      "title": "A 20-Mb/s VLC Link With a Polymer LED and a Multilayer Perceptron Equalizer",
+      "authors": [
+        "Paul Anthony Haigh",
+        "Francesco Bausi",
+        "Thavamaran Kanesan",
+        "Son Thai Le",
+        "Sujan Rajbhandari",
+        "Zabih F. Ghassemlooy",
+        "Ioannis Papakonstantinou",
+        "Wasiu O. Popoola",
+        "Andrew Burton",
+        "Hoa Le Minh",
+        "Andrew D. Ellis",
+        "Franco Cacialli"
+      ],
+      "year": 2014,
+      "venue": "IEEE Photonics Technology Letters",
+      "venue_abbr": "PTL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "visible light communication",
+        "on-off keying",
+        "bit error rate",
+        "forward error correction",
+        "data rate enhancement",
+        "neural network classifier"
+      ],
+      "url": "https://doi.org/10.1109/lpt.2014.2343692",
+      "cited_by_count": 43,
+      "importance": 0.457,
+      "score_basis": {
+        "topic_overlap": 0.349,
+        "shared_references": 2,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3191171424",
+      "doi": "10.1126/science.aaz8541",
+      "title": "Semiconductor quantum dots: Technological progress and future challenges",
+      "authors": [
+        "Francisco Pelayo García de Arquer",
+        "Dmitri V. Talapin",
+        "Victor Ivanovich Klimov",
+        "Yasuhiko Arakawa",
+        "Manfred Bayer",
+        "Edward Hartley Sargent"
+      ],
+      "year": 2021,
+      "venue": "Science",
+      "venue_abbr": "Science",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "semiconductor quantum dots",
+        "colloidal quantum dots",
+        "quantum confinement",
+        "nanomaterial synthesis",
+        "narrowband emission",
+        "optical gain",
+        "laser oscillation",
+        "solar energy conversion",
+        "photocatalysis",
+        "quantum information",
+        "sensing"
+      ],
+      "url": "https://doi.org/10.1126/science.aaz8541",
+      "cited_by_count": 2309,
+      "importance": 0.4556,
+      "score_basis": {
+        "topic_overlap": 0.013,
+        "shared_references": 3,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4403690679",
+      "doi": "10.1002/advs.202410041",
+      "title": "Quantifying Efficiency Roll‐Off Factors in Quantum‐Dot Light‐Emitting Diodes",
+      "authors": [
+        "Xianchang Yan",
+        "Xitong Zhu",
+        "Boning Wu",
+        "Yizheng Jin",
+        "Wenming Tian",
+        "Shengye Jin"
+      ],
+      "year": 2024,
+      "venue": "Advanced Science",
+      "venue_abbr": "Advanced Science",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum dot light-emitting diodes",
+        "efficiency roll-off",
+        "external quantum efficiency",
+        "electron leakage",
+        "Auger recombination",
+        "Joule heating",
+        "transient absorption spectroscopy",
+        "hole transport layer"
+      ],
+      "url": "https://doi.org/10.1002/advs.202410041",
+      "cited_by_count": 28,
+      "importance": 0.4436,
+      "score_basis": {
+        "topic_overlap": 0.097,
+        "shared_references": 4,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2070032115",
+      "doi": "10.1109/jlt.2013.2284247",
+      "title": "A Study of Illumination and Communication using Organic Light Emitting Diodes",
+      "authors": [
+        "Hyunchae Chun",
+        "Chien‐Jung Chiang",
+        "Andrew P. Monkman",
+        "Dominic C. O'Brien"
+      ],
+      "year": 2013,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "organic light-emitting diodes",
+        "OLED lighting",
+        "indoor optical communication",
+        "equalization"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2013.2284247",
+      "cited_by_count": 62,
+      "importance": 0.4345,
+      "score_basis": {
+        "topic_overlap": 0.321,
+        "shared_references": 1,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2085935117",
+      "doi": "10.1364/oe.22.002830",
+      "title": "Visible light communications: real time 10 Mb/s link with a low bandwidth polymer light-emitting diode",
+      "authors": [
+        "Paul Anthony Haigh",
+        "Francesco Bausi",
+        "Zabih F. Ghassemlooy",
+        "Ioannis Papakonstantinou",
+        "Hoa Le Minh",
+        "Charlotte Fléchon",
+        "Franco Cacialli"
+      ],
+      "year": 2014,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "visible light communication",
+        "on-off keying",
+        "FPGA",
+        "bit error rate",
+        "low-bandwidth transmission"
+      ],
+      "url": "https://doi.org/10.1364/oe.22.002830",
+      "cited_by_count": 91,
+      "importance": 0.4207,
+      "score_basis": {
+        "topic_overlap": 0.357,
+        "shared_references": 0,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4384935664",
+      "doi": "10.1038/s41566-023-01242-9",
+      "title": "High-bandwidth perovskite photonic sources on silicon",
+      "authors": [
+        "Aobo Ren",
+        "Hao Wang",
+        "Linjie Dai",
+        "Junfei Xia",
+        "Xinyu Bai",
+        "Edward Butler‐Caddle",
+        "Joel A. Smith",
+        "Huagui Lai",
+        "Junzhi Ye",
+        "Xiang Li",
+        "Shijie Zhan",
+        "Chunhui Yao",
+        "Zewei Li",
+        "Mingchu Tang",
+        "Xueping Liu",
+        "Jinxin Bi",
+        "Bowei Li",
+        "Kai Shen",
+        "Rui Chen",
+        "Han Yan",
+        "Jintao Hong",
+        "Liming Yuan",
+        "Igor Pavlovich Marko",
+        "Adrian Wonfor",
+        "Fan Fu",
+        "Steven A. Hindmarsh",
+        "Ana M. Sánchez",
+        "James Lloyd‐Hughes",
+        "Stephen John Sweeney",
+        "Akshay Rao",
+        "Neil C. Greenham",
+        "Jiang Wu",
+        "Yanrong Li",
+        "Qixiang Cheng",
+        "Richard Henry Friend",
+        "Richard V. Penty",
+        "Ian H. White",
+        "Henry James Snaith",
+        "Wei Zhang"
+      ],
+      "year": 2023,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "halide perovskites",
+        "perovskite light-emitting diodes",
+        "silicon photonics",
+        "modulation bandwidth",
+        "alkylammonium cations",
+        "Fabry-Perot microcavity",
+        "charge recombination",
+        "light extraction",
+        "optical data communication",
+        "solution-processed emitters",
+        "silicon photonics integration"
+      ],
+      "url": "https://doi.org/10.1038/s41566-023-01242-9",
+      "cited_by_count": 56,
+      "importance": 0.4062,
+      "score_basis": {
+        "topic_overlap": 0.192,
+        "shared_references": 2,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3009759501",
+      "doi": "10.1098/rsta.2019.0184",
+      "title": "Capacity of optical wireless communication channels",
+      "authors": [
+        "Anas Chaaban",
+        "Steve Hranilovic"
+      ],
+      "year": 2020,
+      "venue": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+      "venue_abbr": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "optical wireless communication",
+        "intensity modulation and direct detection",
+        "channel capacity",
+        "amplitude constraints",
+        "capacity bounds",
+        "asymptotic capacity",
+        "capacity-achieving distribution",
+        "intensity fluctuations"
+      ],
+      "url": "https://doi.org/10.1098/rsta.2019.0184",
+      "cited_by_count": 31,
+      "importance": 0.3905,
+      "score_basis": {
+        "topic_overlap": 0.379,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1985080604",
+      "doi": "10.1109/jlt.2012.2210028",
+      "title": "Exploiting Equalization Techniques for Improving Data Rates in Organic Optoelectronic Devices for Visible Light Communications",
+      "authors": [
+        "Paul Anthony Haigh",
+        "Zabih F. Ghassemlooy",
+        "Hoa Le Minh",
+        "Sujan Rajbhandari",
+        "Francesco Arca",
+        "Sandro Francesco Tedde",
+        "Oliver Hayden",
+        "Ioannis Papakonstantinou"
+      ],
+      "year": 2012,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "visible light communication",
+        "digital equalization",
+        "organic optoelectronic devices",
+        "organic light-emitting diodes",
+        "organic photodetectors",
+        "silicon photodetectors",
+        "silicon light-emitting diodes",
+        "zero-forcing equalizer",
+        "predistortion",
+        "data rate enhancement",
+        "bandwidth utilization"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2012.2210028",
+      "cited_by_count": 82,
+      "importance": 0.386,
+      "score_basis": {
+        "topic_overlap": 0.324,
+        "shared_references": 0,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2784210264",
+      "doi": "10.1109/access.2018.2792419",
+      "title": "A Comparative Survey of Optical Wireless Technologies: Architectures and Applications",
+      "authors": [
+        "Mostafa Zaman Chowdhury",
+        "Md. Tanvir Hossan",
+        "Amirul Islam",
+        "Yeong Min Jang"
+      ],
+      "year": 2018,
+      "venue": "IEEE Access",
+      "venue_abbr": "IEEE Access",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "optical wireless communication",
+        "visible light communication",
+        "Li-Fi",
+        "optical camera communication",
+        "free-space optical communication",
+        "light detection and ranging",
+        "5G",
+        "high-speed data transmission"
+      ],
+      "url": "https://doi.org/10.1109/access.2018.2792419",
+      "cited_by_count": 675,
+      "importance": 0.3658,
+      "score_basis": {
+        "topic_overlap": 0.324,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2482657654",
+      "doi": "10.1098/rsta.2020.0051",
+      "title": "Optical wireless communication",
+      "authors": [
+        "Harald Haas",
+        "Jaafar M. H. Elmirghani",
+        "Ian H. White"
+      ],
+      "year": 2020,
+      "venue": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+      "venue_abbr": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "optical wireless communication",
+        "optical wireless networks",
+        "free-space optical communication"
+      ],
+      "url": "https://doi.org/10.1098/rsta.2020.0051",
+      "cited_by_count": 175,
+      "importance": 0.3634,
+      "score_basis": {
+        "topic_overlap": 0.252,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2956616461",
+      "doi": "10.1016/j.pquantelec.2019.100225",
+      "title": "Toward high-speed visible laser lighting based optical wireless communications",
+      "authors": [
+        "Cheng-Ting Tsai",
+        "Chih‐Hsien Cheng",
+        "Hao‐Chung Kuo",
+        "Gong‐Ru Lin"
+      ],
+      "year": 2019,
+      "venue": "Progress in Quantum Electronics",
+      "venue_abbr": "Progress in Quantum Electronics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "visible light communication",
+        "optical wireless communication",
+        "laser diode",
+        "light-emitting diodes",
+        "Li-Fi",
+        "point-to-point communication",
+        "underwater optical communication",
+        "vehicle-to-vehicle communication",
+        "pulse amplitude modulation",
+        "QAM-OFDM",
+        "color rendering index",
+        "data rate"
+      ],
+      "url": "https://doi.org/10.1016/j.pquantelec.2019.100225",
+      "cited_by_count": 104,
+      "importance": 0.3528,
+      "score_basis": {
+        "topic_overlap": 0.339,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7213594818",
+      "doi": "10.1021/acs.nanolett.6c04327",
+      "title": "Voltage–Current-Emission Framework of Time-Resolved Electroluminescence",
+      "authors": [
+        "Hui Bao",
+        "Longjia Wu",
+        "Yanan Guo",
+        "Jianchang Yan",
+        "Ying Wang",
+        "Haizheng Zhong"
+      ],
+      "year": 2026,
+      "venue": "Nano Letters",
+      "venue_abbr": "Nano Letters",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "time-resolved electroluminescence",
+        "LED devices",
+        "equivalent circuit model",
+        "carrier dynamics",
+        "pulse voltage",
+        "injection current",
+        "artificial intelligence"
+      ],
+      "url": "https://doi.org/10.1021/acs.nanolett.6c04327",
+      "cited_by_count": 1,
+      "importance": 0.35,
+      "score_basis": {
+        "topic_overlap": 0.0,
+        "shared_references": 3,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4399439247",
+      "doi": "10.1038/s44287-024-00059-0",
+      "title": "Advances in understanding quantum dot light-emitting diodes",
+      "authors": [
+        "Bo Li",
+        "Fei Chen",
+        "Huaiyu Xu",
+        "Song Yang",
+        "Xiaohan Yan",
+        "Qiu‐Lei Xu",
+        "Longjia Wu",
+        "Yiran Yan",
+        "Wenjun Hou",
+        "Weiran Cao",
+        "Huaibin Shen",
+        "Fengjia Fan"
+      ],
+      "year": 2024,
+      "venue": "Nature Reviews Electrical Engineering",
+      "venue_abbr": "Nature Reviews Electrical Engineering",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum dot light-emitting diodes",
+        "positive aging",
+        "device degradation mechanisms",
+        "zinc oxide nanoparticles",
+        "cadmium-free quantum dots",
+        "external quantum efficiency",
+        "internal quantum efficiency",
+        "operating voltage",
+        "device lifetime"
+      ],
+      "url": "https://doi.org/10.1038/s44287-024-00059-0",
+      "cited_by_count": 125,
+      "importance": 0.3493,
+      "score_basis": {
+        "topic_overlap": 0.065,
+        "shared_references": 2,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4319812185",
+      "doi": "10.1021/acs.jpclett.3c00070",
+      "title": "Quantitative Determination of Charge Accumulation and Recombination in Operational Quantum Dots Light Emitting Diodes via Time-Resolved Electroluminescence Spectroscopy",
+      "authors": [
+        "Hui Bao",
+        "Cuili Chen",
+        "Yongqi Cao",
+        "Shuai Chang",
+        "Shuangpeng Wang",
+        "Haizheng Zhong"
+      ],
+      "year": 2023,
+      "venue": "The Journal of Physical Chemistry Letters",
+      "venue_abbr": "The Journal of Physical Chemistry Letters",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum dot light-emitting diodes",
+        "charge accumulation",
+        "charge recombination",
+        "time-resolved electroluminescence",
+        "equivalent circuit model",
+        "recombination rate",
+        "charge injection",
+        "series resistance",
+        "parallel resistance",
+        "capacitance"
+      ],
+      "url": "https://doi.org/10.1021/acs.jpclett.3c00070",
+      "cited_by_count": 66,
+      "importance": 0.3487,
+      "score_basis": {
+        "topic_overlap": 0.064,
+        "shared_references": 2,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2979212954",
+      "doi": "10.1109/ted.2019.2941561",
+      "title": "Effects of Injection Current on the Modulation Bandwidths of Quantum-Dot Light-Emitting Diodes",
+      "authors": [
+        "Hua Xiao",
+        "Xiangtian Xiao",
+        "Dan Wu",
+        "Rui Wang",
+        "Kai Wang",
+        "Kin Seng Chiang"
+      ],
+      "year": 2019,
+      "venue": "IEEE Transactions on Electron Devices",
+      "venue_abbr": "IEEE Transactions on Electron Devices",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum dot light-emitting diodes",
+        "modulation bandwidth",
+        "injection current",
+        "CdSe/ZnS quantum dots",
+        "carrier lifetime",
+        "RC time constant",
+        "current density",
+        "red emitters",
+        "response time"
+      ],
+      "url": "https://doi.org/10.1109/ted.2019.2941561",
+      "cited_by_count": 23,
+      "importance": 0.3473,
+      "score_basis": {
+        "topic_overlap": 0.083,
+        "shared_references": 1,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4416081522",
+      "doi": "10.1364/prj.571995",
+      "title": "How fast can a light-emitting diode be modulated?",
+      "authors": [
+        "Bo Liu",
+        "Xinran Zhang",
+        "Zhenhao Li",
+        "Zhibiao Hao",
+        "Changzheng Sun",
+        "Bing Xiong",
+        "Yanjun Han",
+        "Jian Wang",
+        "Hongtao Li",
+        "Lin Gan",
+        "Yi Luo",
+        "Lai Wang"
+      ],
+      "year": 2026,
+      "venue": "Photonics Research",
+      "venue_abbr": "PR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "micro-LEDs",
+        "modulation bandwidth",
+        "visible light communication",
+        "InGaN quantum dots",
+        "equivalent circuit model",
+        "current density",
+        "chip-to-chip optical interconnection",
+        "NRZ-OOK modulation",
+        "quantum confinement",
+        "carrier localization"
+      ],
+      "url": "https://doi.org/10.1364/prj.571995",
+      "cited_by_count": 11,
+      "importance": 0.3381,
+      "score_basis": {
+        "topic_overlap": 0.307,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2087273713",
+      "doi": "10.1038/nphoton.2012.328",
+      "title": "Emergence of colloidal quantum-dot light-emitting technologies",
+      "authors": [
+        "Yasuhiro Shirasaki",
+        "Geoffrey J. Supran",
+        "Moungi G. Bawendi",
+        "Vladimir Bulović"
+      ],
+      "year": 2012,
+      "venue": "Nature Photonics",
+      "venue_abbr": "Nat. Photonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "colloidal quantum dots",
+        "quantum dot light-emitting diodes",
+        "external quantum efficiency",
+        "solution-processed semiconductors",
+        "solid-state lighting",
+        "heavy-metal-free quantum dots",
+        "commercialization challenges"
+      ],
+      "url": "https://doi.org/10.1038/nphoton.2012.328",
+      "cited_by_count": 2917,
+      "importance": 0.3305,
+      "score_basis": {
+        "topic_overlap": 0.068,
+        "shared_references": 0,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2947522057",
+      "doi": "10.1109/comst.2020.2988615",
+      "title": "Physical Layer Security for Visible Light Communication Systems: A Survey",
+      "authors": [
+        "Mohamed Amine Arfaoui",
+        "Mohammad Dehghani Soltani",
+        "Iman Tavakkolnia",
+        "Ali Ghrayeb",
+        "Majid Safari",
+        "Chadi M. Assi",
+        "Harald Haas"
+      ],
+      "year": 2020,
+      "venue": "IEEE Communications Surveys & Tutorials",
+      "venue_abbr": "IEEE Communications Surveys & Tutorials",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "physical layer security",
+        "visible light communication",
+        "5G",
+        "secrecy capacity",
+        "channel models",
+        "precoding",
+        "signaling strategies",
+        "information rate",
+        "user mobility",
+        "device orientation",
+        "millimeter wave"
+      ],
+      "url": "https://doi.org/10.1109/comst.2020.2988615",
+      "cited_by_count": 288,
+      "importance": 0.3259,
+      "score_basis": {
+        "topic_overlap": 0.169,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3025914752",
+      "doi": "10.1002/anie.202004857",
+      "title": "Quantum Dots for Display Applications",
+      "authors": [
+        "Yufei Shu",
+        "Xing Lin",
+        "Haiyan Qin",
+        "Zhuang Hu",
+        "Yizheng Jin",
+        "Xiaogang Peng"
+      ],
+      "year": 2020,
+      "venue": "Angewandte Chemie International Edition",
+      "venue_abbr": "Angewandte Chemie International Edition",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "colloidal quantum dots",
+        "quantum dot displays",
+        "quantum dot light-emitting diodes",
+        "quantum dot synthesis",
+        "optoelectronic properties"
+      ],
+      "url": "https://doi.org/10.1002/anie.202004857",
+      "cited_by_count": 342,
+      "importance": 0.3075,
+      "score_basis": {
+        "topic_overlap": 0.083,
+        "shared_references": 1,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2299260139",
+      "doi": "10.1021/acs.chemrev.5b00063",
+      "title": "Colloidal Quantum Dot Solar Cells",
+      "authors": [
+        "Graham H. Carey",
+        "Ahmed Lutfi Abdelhady",
+        "Zhijun Ning",
+        "Susanna Mitrani Thon",
+        "Osman M. Bakr",
+        "Edward Hartley Sargent"
+      ],
+      "year": 2015,
+      "venue": "Chemical Reviews",
+      "venue_abbr": "Chemical Reviews",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "colloidal quantum dot solar cells",
+        "passivation",
+        "ligand engineering",
+        "surface engineering",
+        "core-shell quantum dots",
+        "self-healing surfaces",
+        "trap states",
+        "carrier transport",
+        "electron transport layer",
+        "electrode interface",
+        "multijunction solar cells"
+      ],
+      "url": "https://doi.org/10.1021/acs.chemrev.5b00063",
+      "cited_by_count": 1388,
+      "importance": 0.2869,
+      "score_basis": {
+        "topic_overlap": 0.038,
+        "shared_references": 1,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3132333260",
+      "doi": "10.1038/s41578-020-00274-9",
+      "title": "Colloidal quantum dot lasers",
+      "authors": [
+        "Young‐Shin Park",
+        "Jeongkyun Roh",
+        "Benjamin T. Diroll",
+        "Richard D. Schaller",
+        "Victor Ivanovich Klimov"
+      ],
+      "year": 2021,
+      "venue": "Nature Reviews Materials",
+      "venue_abbr": "Nature Reviews Materials",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "colloidal quantum dots",
+        "quantum dot lasers",
+        "quantum dots",
+        "optical gain",
+        "quantum confinement",
+        "Auger recombination suppression",
+        "exciton-exciton annihilation",
+        "electrically pumped lasers",
+        "electroluminescent devices",
+        "laser diode",
+        "solution processing"
+      ],
+      "url": "https://doi.org/10.1038/s41578-020-00274-9",
+      "cited_by_count": 496,
+      "importance": 0.2819,
+      "score_basis": {
+        "topic_overlap": 0.027,
+        "shared_references": 1,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3013535889",
+      "doi": "10.1038/s41928-020-0388-x",
+      "title": "Solution-processed upconversion photodetectors based on quantum dots",
+      "authors": [
+        "Wenjia Zhou",
+        "Yuequn Shang",
+        "Francisco Pelayo García de Arquer",
+        "Kaimin Xu",
+        "Ruili Wang",
+        "Shaobo Luo",
+        "Xiongbin Xiao",
+        "Xiaoyu Zhou",
+        "Ruimin Huang",
+        "Edward Hartley Sargent",
+        "Zhijun Ning"
+      ],
+      "year": 2020,
+      "venue": "Nature Electronics",
+      "venue_abbr": "Nat. Electron.",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "quantum dots",
+        "PbS quantum dots",
+        "solution processing",
+        "infrared detection",
+        "silver nanoparticles",
+        "electron transport layer",
+        "carrier tunneling",
+        "flexible electronics",
+        "low turn-on voltage"
+      ],
+      "url": "https://doi.org/10.1038/s41928-020-0388-x",
+      "cited_by_count": 282,
+      "importance": 0.2815,
+      "score_basis": {
+        "topic_overlap": 0.025,
+        "shared_references": 1,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4321003709",
+      "doi": "10.1021/acs.chemrev.2c00695",
+      "title": "Review: Quantum Dot Light-Emitting Diodes",
+      "authors": [
+        "Eunjoo Jang",
+        "Hyosook Jang"
+      ],
+      "year": 2023,
+      "venue": "Chemical Reviews",
+      "venue_abbr": "Chemical Reviews",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum dot light-emitting diodes",
+        "quantum dots",
+        "hole transport layer",
+        "electron transport layer",
+        "device efficiency",
+        "device lifetime",
+        "degradation mechanism",
+        "inkjet printing",
+        "flexible displays",
+        "transparent displays",
+        "color gamut",
+        "power consumption"
+      ],
+      "url": "https://doi.org/10.1021/acs.chemrev.2c00695",
+      "cited_by_count": 603,
+      "importance": 0.2751,
+      "score_basis": {
+        "topic_overlap": 0.078,
+        "shared_references": 0,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2767027396",
+      "doi": "10.1126/sciadv.aao4204",
+      "title": "Enhanced mobility CsPbI 3 quantum dot arrays for record-efficiency, high-voltage photovoltaic cells",
+      "authors": [
+        "Erin M. Sanehira",
+        "Ashley R. Marshall",
+        "Jeffrey A. Christians",
+        "Steven P. Harvey",
+        "Peter N. Ciesielski",
+        "Lance Michael Wheeler",
+        "Philip Schulz",
+        "Lih Y. Lin",
+        "Matthew C. Beard",
+        "Joseph Matthew Luther"
+      ],
+      "year": 2017,
+      "venue": "Science Advances",
+      "venue_abbr": "Sci. Adv.",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "CsPbI3 quantum dots",
+        "lead halide perovskites",
+        "quantum dot arrays",
+        "carrier mobility",
+        "open-circuit voltage",
+        "perovskite solar cells",
+        "band gap tuning",
+        "charge transport"
+      ],
+      "url": "https://doi.org/10.1126/sciadv.aao4204",
+      "cited_by_count": 1064,
+      "importance": 0.2717,
+      "score_basis": {
+        "topic_overlap": 0.048,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4405509469",
+      "doi": "10.1038/s41565-024-01831-x",
+      "title": "Ultrahigh-gain colloidal quantum dot infrared avalanche photodetectors",
+      "authors": [
+        "Byeongsu Kim",
+        "Sang Yeon Lee",
+        "Hyunseok Ko",
+        "Jihyung Lee",
+        "Hye-Jeong Song",
+        "Sungjun Cho",
+        "Yun Hoo Kim",
+        "Min‐Ho Lee",
+        "Jung-Yong Lee"
+      ],
+      "year": 2024,
+      "venue": "Nature Nanotechnology",
+      "venue_abbr": "Nature Nanotechnology",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "colloidal quantum dots",
+        "infrared detectors",
+        "avalanche photodetection",
+        "impact ionization",
+        "carrier mobility",
+        "thermal noise",
+        "high electric field",
+        "multiplication gain"
+      ],
+      "url": "https://doi.org/10.1038/s41565-024-01831-x",
+      "cited_by_count": 82,
+      "importance": 0.2679,
+      "score_basis": {
+        "topic_overlap": 0.04,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2580498825",
+      "doi": "10.1038/natrevmats.2016.100",
+      "title": "Solution-processed semiconductors for next-generation photodetectors",
+      "authors": [
+        "Francisco Pelayo García de Arquer",
+        "Ardalan Armin",
+        "Paul Meredith",
+        "Edward Hartley Sargent"
+      ],
+      "year": 2017,
+      "venue": "Nature Reviews Materials",
+      "venue_abbr": "Nature Reviews Materials",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "solution-processed semiconductors",
+        "photodetectors",
+        "organic semiconductors",
+        "halide perovskites",
+        "quantum dots",
+        "perovskite photodiodes",
+        "CMOS integration"
+      ],
+      "url": "https://doi.org/10.1038/natrevmats.2016.100",
+      "cited_by_count": 1612,
+      "importance": 0.2665,
+      "score_basis": {
+        "topic_overlap": 0.014,
+        "shared_references": 0,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4414422258",
+      "doi": "10.1038/s41377-025-02027-1",
+      "title": "Future trends of display technology: micro-LEDs toward transparent, free-form, and near-eye displays",
+      "authors": [
+        "Tae Soo Kim",
+        "Jung‐El Ryu",
+        "Jinhong Park",
+        "Rih-Jia Liu",
+        "Joonghoon Choi",
+        "Jeehwan Kim",
+        "Young Joon Hong",
+        "Dong‐Hwan Kim",
+        "Ji Ho Shin"
+      ],
+      "year": 2025,
+      "venue": "Light: Science & Applications",
+      "venue_abbr": "LSA",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "micro-LED displays",
+        "transparent displays",
+        "near-eye displays",
+        "deformable displays",
+        "quantum dot displays",
+        "OLED displays",
+        "LCD display",
+        "mass transfer",
+        "display technology trends"
+      ],
+      "url": "https://doi.org/10.1038/s41377-025-02027-1",
+      "cited_by_count": 129,
+      "importance": 0.2617,
+      "score_basis": {
+        "topic_overlap": 0.026,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4214870517",
+      "doi": "10.1002/advs.202104488",
+      "title": "Cadmium‐Doped Zinc Sulfide Shell as a Hole Injection Springboard for Red, Green, and Blue Quantum Dot Light‐Emitting Diodes",
+      "authors": [
+        "Bochen Liu",
+        "Yue Guo",
+        "Qiang Su",
+        "Yunfeng Zhan",
+        "Zhao Chen",
+        "Yang Li",
+        "Baogui You",
+        "Xiaonan Dong",
+        "Shuming Chen",
+        "Wai‐Yeung Wong"
+      ],
+      "year": 2022,
+      "venue": "Advanced Science",
+      "venue_abbr": "Advanced Science",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum dot light-emitting diodes",
+        "hole injection",
+        "core-shell quantum dots",
+        "exciton confinement",
+        "lattice matching",
+        "external quantum efficiency",
+        "power efficiency"
+      ],
+      "url": "https://doi.org/10.1002/advs.202104488",
+      "cited_by_count": 52,
+      "importance": 0.2487,
+      "score_basis": {
+        "topic_overlap": 0.064,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2078833116",
+      "doi": "10.1021/cr900137k",
+      "title": "Prospects of Colloidal Nanocrystals for Electronic and Optoelectronic Applications",
+      "authors": [
+        "Dmitri V. Talapin",
+        "Jong‐Soo Lee",
+        "Maksym V. Kovalenko",
+        "Elena V. Shevchenko"
+      ],
+      "year": 2009,
+      "venue": "Chemical Reviews",
+      "venue_abbr": "Chemical Reviews",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "colloidal nanocrystals",
+        "quantum dots",
+        "electronic applications",
+        "optoelectronic applications"
+      ],
+      "url": "https://doi.org/10.1021/cr900137k",
+      "cited_by_count": 4700,
+      "importance": 0.2477,
+      "score_basis": {
+        "topic_overlap": 0.017,
+        "shared_references": 0,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3114191169",
+      "doi": "10.37188/co.2020-0184",
+      "title": "Strategies for improving the stability of quantum dots light-emitting diodes",
+      "authors": [
+        "Mei Lyu",
+        "ZHANG Li",
+        "Yan Zhang",
+        "YUAN Ming-jian"
+      ],
+      "year": 2020,
+      "venue": "Chinese Optics",
+      "venue_abbr": "Chinese Optics",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum dot light-emitting diodes",
+        "device stability",
+        "degradation mechanism",
+        "charge transport layers",
+        "charge balance",
+        "quantum dot stability",
+        "cadmium toxicity",
+        "external quantum efficiency"
+      ],
+      "url": "https://doi.org/10.37188/co.2020-0184",
+      "cited_by_count": 1,
+      "importance": 0.2318,
+      "score_basis": {
+        "topic_overlap": 0.071,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4415988225",
+      "doi": "10.37188/lam.2025.081",
+      "title": "High-resolution, nondestructive patterning of quantum dots via rigid crosslinker-enabled direct photolithography",
+      "authors": [
+        "Haotao Li",
+        "Shuming Chen"
+      ],
+      "year": 2025,
+      "venue": "Light: Advanced Manufacturing",
+      "venue_abbr": "Light: Advanced Manufacturing",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "quantum dots",
+        "electron confinement",
+        "high-resolution patterning"
+      ],
+      "url": "https://doi.org/10.37188/lam.2025.081",
+      "cited_by_count": 6,
+      "importance": 0.2139,
+      "score_basis": {
+        "topic_overlap": 0.031,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4408450385",
+      "doi": "10.1364/prj.546383",
+      "title": "Cavity-enhanced infrared quantum dot homojunction arrays",
+      "authors": [
+        "Naiquan Yan",
+        "Feng Shi",
+        "Xiaomeng Xue",
+        "Kenan Zhang",
+        "Cheng Huo",
+        "Menglu Chen"
+      ],
+      "year": 2025,
+      "venue": "Photonics Research",
+      "venue_abbr": "PR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "infrared spectrometer",
+        "colloidal quantum dots",
+        "Fabry-Perot cavity",
+        "diffraction gratings",
+        "shortwave infrared",
+        "spectrometer miniaturization",
+        "spectral reconstruction",
+        "machine learning",
+        "detectivity"
+      ],
+      "url": "https://doi.org/10.1364/prj.546383",
+      "cited_by_count": 7,
+      "importance": 0.2117,
+      "score_basis": {
+        "topic_overlap": 0.026,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2023222227",
+      "doi": "10.1103/physrevlett.90.257404",
+      "title": "Temperature Dependence of the Luminescence Lifetime of Single CdSe/ZnS Quantum Dots",
+      "authors": [
+        "Olivier Labeau",
+        "Philippe Tamarat",
+        "Brahim Lounis"
+      ],
+      "year": 2003,
+      "venue": "Physical Review Letters",
+      "venue_abbr": "Physical Review Letters",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "CdSe/ZnS quantum dots",
+        "luminescence lifetime",
+        "temperature dependence",
+        "single quantum dots",
+        "biexponential decay",
+        "fine-structure states",
+        "band-edge photoluminescence",
+        "three-level model",
+        "energy level splitting",
+        "low-temperature luminescence"
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.90.257404",
+      "cited_by_count": 441,
+      "importance": 0.2055,
+      "score_basis": {
+        "topic_overlap": 0.012,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1997365597",
+      "doi": "10.1002/pssa.201228292",
+      "title": "Recent progress in the understanding of exciton dynamics within phosphorescent OLEDs",
+      "authors": [
+        "Sebastian Reineke",
+        "Marc A. Baldo"
+      ],
+      "year": 2012,
+      "venue": "physica status solidi (a)",
+      "venue_abbr": "physica status solidi (a)",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "exciton dynamics",
+        "phosphorescent OLEDs",
+        "triplet excitons",
+        "singlet excitons",
+        "organic semiconductors",
+        "excited state lifetime",
+        "exciton distribution",
+        "nonlinear optical effects"
+      ],
+      "url": "https://doi.org/10.1002/pssa.201228292",
+      "cited_by_count": 116,
+      "importance": 0.2,
+      "score_basis": {
+        "topic_overlap": 0.0,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4414075460",
+      "doi": "10.1186/s43593-025-00101-0",
+      "title": "Reconstructive spectrometers: hardware miniaturization and computational reconstruction",
+      "authors": [
+        "Yiru Zhang",
+        "En-Bo Yang",
+        "Hoon Hahn Yoon",
+        "Qixiang Cheng",
+        "Zhipei Sun",
+        "Tawfique Hasan",
+        "Weiwei Cai"
+      ],
+      "year": 2025,
+      "venue": "eLight",
+      "venue_abbr": "eLight",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "spectral encoding",
+        "spectral reconstruction",
+        "computational spectroscopy",
+        "encoding strategies",
+        "decoding algorithms",
+        "compact spectrometer"
+      ],
+      "url": "https://doi.org/10.1186/s43593-025-00101-0",
+      "cited_by_count": 108,
+      "importance": 0.2,
+      "score_basis": {
+        "topic_overlap": 0.0,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "W2070032115",
+      "to": "W1985080604",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2070032115"
+        }
+      ]
+    },
+    {
+      "from": "W2088646181",
+      "to": "W1985080604",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2088646181"
+        }
+      ]
+    },
+    {
+      "from": "W2088646181",
+      "to": "W2085935117",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2088646181"
+        }
+      ]
+    },
+    {
+      "from": "W2299260139",
+      "to": "W2078833116",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2299260139"
+        }
+      ]
+    },
+    {
+      "from": "W2482657654",
+      "to": "W3009759501",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2482657654"
+        }
+      ]
+    },
+    {
+      "from": "W2767027396",
+      "to": "W2087273713",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2767027396"
+        }
+      ]
+    },
+    {
+      "from": "W2947522057",
+      "to": "W2784210264",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2947522057"
+        }
+      ]
+    },
+    {
+      "from": "W2979212954",
+      "to": "W2070032115",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2979212954"
+        }
+      ]
+    },
+    {
+      "from": "W3000611534",
+      "to": "W2070032115",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3000611534"
+        }
+      ]
+    },
+    {
+      "from": "W3000611534",
+      "to": "W2085935117",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3000611534"
+        }
+      ]
+    },
+    {
+      "from": "W3000611534",
+      "to": "W2979212954",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3000611534"
+        }
+      ]
+    },
+    {
+      "from": "W3013535889",
+      "to": "W2580498825",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3013535889"
+        }
+      ]
+    },
+    {
+      "from": "W3025914752",
+      "to": "W2087273713",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3025914752"
+        }
+      ]
+    },
+    {
+      "from": "W3132333260",
+      "to": "W2299260139",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3132333260"
+        }
+      ]
+    },
+    {
+      "from": "W3191171424",
+      "to": "W2580498825",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3191171424"
+        }
+      ]
+    },
+    {
+      "from": "W3191171424",
+      "to": "W3013535889",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3191171424"
+        }
+      ]
+    },
+    {
+      "from": "W3191171424",
+      "to": "W3132333260",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3191171424"
+        }
+      ]
+    },
+    {
+      "from": "W3196098433",
+      "to": "W2085935117",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3196098433"
+        }
+      ]
+    },
+    {
+      "from": "W3196098433",
+      "to": "W2087273713",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3196098433"
+        }
+      ]
+    },
+    {
+      "from": "W3196098433",
+      "to": "W2979212954",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3196098433"
+        }
+      ]
+    },
+    {
+      "from": "W3196098433",
+      "to": "W3000611534",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3196098433"
+        }
+      ]
+    },
+    {
+      "from": "W4319812185",
+      "to": "W3025914752",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4319812185"
+        }
+      ]
+    },
+    {
+      "from": "W4319812185",
+      "to": "W3191171424",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4319812185"
+        }
+      ]
+    },
+    {
+      "from": "W4384935664",
+      "to": "W2580498825",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4384935664"
+        }
+      ]
+    },
+    {
+      "from": "W4384935664",
+      "to": "W3196098433",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4384935664"
+        }
+      ]
+    },
+    {
+      "from": "W4399439247",
+      "to": "W2087273713",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4399439247"
+        }
+      ]
+    },
+    {
+      "from": "W4399439247",
+      "to": "W4214870517",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4399439247"
+        }
+      ]
+    },
+    {
+      "from": "W4403690679",
+      "to": "W2087273713",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4403690679"
+        }
+      ]
+    },
+    {
+      "from": "W4403690679",
+      "to": "W3191171424",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4403690679"
+        }
+      ]
+    },
+    {
+      "from": "W4403690679",
+      "to": "W4321003709",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4403690679"
+        }
+      ]
+    },
+    {
+      "from": "W4403690679",
+      "to": "W4399439247",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4403690679"
+        }
+      ]
+    },
+    {
+      "from": "W4405509469",
+      "to": "W3191171424",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4405509469"
+        }
+      ]
+    },
+    {
+      "from": "W4408119838",
+      "to": "W2078833116",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408119838"
+        }
+      ]
+    },
+    {
+      "from": "W4408119838",
+      "to": "W2087273713",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408119838"
+        }
+      ]
+    },
+    {
+      "from": "W4408119838",
+      "to": "W2979212954",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408119838"
+        }
+      ]
+    },
+    {
+      "from": "W4408119838",
+      "to": "W3191171424",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408119838"
+        }
+      ]
+    },
+    {
+      "from": "W4408119838",
+      "to": "W3196098433",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408119838"
+        }
+      ]
+    },
+    {
+      "from": "W4408119838",
+      "to": "W4384935664",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4408119838"
+        }
+      ]
+    },
+    {
+      "from": "W4414422258",
+      "to": "W3191171424",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4414422258"
+        }
+      ]
+    },
+    {
+      "from": "W7213594818",
+      "to": "W3196098433",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213594818"
+        }
+      ]
+    },
+    {
+      "from": "W7213594818",
+      "to": "W4319812185",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213594818"
+        }
+      ]
+    },
+    {
+      "from": "W7213594818",
+      "to": "W4321003709",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7213594818"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W1985080604",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W1997365597",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W2023222227",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W2070032115",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W2078833116",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W2085935117",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W2087273713",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W2088646181",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W2299260139",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W2482657654",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W2580498825",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W2767027396",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W2784210264",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W2947522057",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W2956616461",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W2979212954",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W3000611534",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W3009759501",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W3013535889",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W3025914752",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W3114191169",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W3132333260",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W3191171424",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W3196098433",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W4214870517",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W4319812185",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W4321003709",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W4384935664",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W4399439247",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W4403690679",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W4405509469",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W4408119838",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W4408450385",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W4414075460",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W4414422258",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W4415988225",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W4416081522",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    },
+    {
+      "from": "W7254908864",
+      "to": "W7213594818",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7254908864"
+        }
+      ]
+    }
+  ]
 }

@@ -1,34 +1,1009 @@
 {
   "schema": "paperflow.citation-graph/v1",
   "record_id": "b752a365-374d-4290-ad73-8163582a6930",
-  "root": "doi:10.5281/zenodo.25480249",
-  "status": "pending",
-  "checked_at": null,
-  "coverage": {},
+  "root": "W7253835694",
+  "status": "ok",
+  "checked_at": "2027-01-02T00:53:51.305269+00:00",
+  "coverage": {
+    "references_found": 17,
+    "citing_found": 1,
+    "reference_limit": 100,
+    "citing_limit": 30,
+    "display_limit": 41,
+    "references_status": "ok",
+    "citing_status": "ok",
+    "candidates_resolved": 17,
+    "displayed": 17
+  },
   "issues": [],
   "refresh_failed": false,
   "nodes": [
     {
-      "id": "doi:10.5281/zenodo.25480249",
+      "id": "W7253835694",
       "doi": "10.5281/zenodo.25480249",
       "title": "Sub-Harmonic Electro-Optic Driving and Multi-Harmonic Vernier Cavities for 150 GHz Photonic Interferometry (Numerical Study)",
       "authors": [
         "Robert Kadlec"
       ],
-      "year": "2026",
+      "year": 2026,
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "venue_abbr": "Zenodo (CERN European Organization for Nuclear Research)",
       "rank_label": "不适用期刊等级",
-      "keywords": [],
+      "keywords": [
+        "Fabry-Perot cavity",
+        "thin-film lithium niobate",
+        "electro-optic modulator",
+        "coherence time",
+        "Fabry-Perot interferometer"
+      ],
       "url": "https://doi.org/10.5281/zenodo.25480249",
-      "cited_by_count": null,
+      "cited_by_count": 1,
       "importance": 1,
       "score_basis": {},
       "role": "root",
       "reading_url": "items/b752a365-374d-4290-ad73-8163582a6930.html",
       "summary": "这篇数值研究探讨如何在电光调制器带宽受限时实现150 GHz光子干涉。作者采用薄膜铌酸锂（TFLN）光子器件的传输矩阵模型，用50 GHz连续射频信号驱动电光调制器，产生150 GHz三阶边带。仿真显示，最优调制条件下，正负三阶边带合计效率为37.74%，在40 GHz带宽的调制器模型中为33.66%。作者还模拟了三个不同长度的法布里–珀罗腔级联。在激光相干时间为500 ps、传播损耗为0.05 dB/cm的条件下，无歧义相位范围达到1080°，但相干时间降至20 ps及以下时出现明显性能衰退。另一个16阵元光学相控阵仿真中，面对两个空间干扰源，信号与干扰加噪声功率比（SINR）达到22.02 dB。以上结果均来自数值模拟。",
       "summary_basis": "本站解读 · abstract+pdf-link"
+    },
+    {
+      "id": "W4283715217",
+      "doi": "10.1364/prj.468518",
+      "title": "Systematic investigation of millimeter-wave optic modulation performance in thin-film lithium niobate",
+      "authors": [
+        "Yiwen Zhang",
+        "Linbo Shao",
+        "Jingwei Yang",
+        "Zhaoxi Chen",
+        "Ke Zhang",
+        "Kam Man Shum",
+        "Di Zhu",
+        "Chi Hou Chan",
+        "Marko Lončar",
+        "Cheng Wang"
+      ],
+      "year": 2022,
+      "venue": "Photonics Research",
+      "venue_abbr": "PR",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "millimeter-wave optics",
+        "thin-film lithium niobate",
+        "electro-optic modulator",
+        "electro-optic bandwidth",
+        "half-wave voltage",
+        "transmission line losses",
+        "impedance matching",
+        "velocity matching",
+        "beyond 5G",
+        "radar applications"
+      ],
+      "url": "https://doi.org/10.1364/prj.468518",
+      "cited_by_count": 99,
+      "importance": 0.5515,
+      "score_basis": {
+        "topic_overlap": 0.337,
+        "shared_references": 4,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3127881187",
+      "doi": "10.1364/optica.416155",
+      "title": "Breaking voltage–bandwidth limits in integrated lithium niobate modulators using micro-structured electrodes",
+      "authors": [
+        "Prashanta Kharel",
+        "Christian Reimer",
+        "Kevin J. Luke",
+        "Lingyan He",
+        "Mian Zhang"
+      ],
+      "year": 2021,
+      "venue": "Optica",
+      "venue_abbr": "Optica",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "lithium niobate modulator",
+        "thin-film lithium niobate",
+        "electro-optic modulator",
+        "half-wave voltage",
+        "microwave loss",
+        "integrated photonics",
+        "high-frequency modulation"
+      ],
+      "url": "https://doi.org/10.1364/optica.416155",
+      "cited_by_count": 498,
+      "importance": 0.4612,
+      "score_basis": {
+        "topic_overlap": 0.225,
+        "shared_references": 2,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2892135951",
+      "doi": "10.1038/s41586-018-0551-y",
+      "title": "Integrated lithium niobate electro-optic modulators operating at CMOS-compatible voltages",
+      "authors": [
+        "Cheng Wang",
+        "Mian Zhang",
+        "Xi Chen",
+        "Maxime Bertrand",
+        "Amirhassan Shams‐Ansari",
+        "Sethumadhavan Chandrasekhar",
+        "Peter J. Winzer",
+        "Marko Lončar"
+      ],
+      "year": 2018,
+      "venue": "Nature",
+      "venue_abbr": "Nature",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "lithium niobate",
+        "electro-optic modulator",
+        "monolithic integration",
+        "group velocity matching",
+        "reconfigurable photonic circuits",
+        "optical networks"
+      ],
+      "url": "https://doi.org/10.1038/s41586-018-0551-y",
+      "cited_by_count": 3007,
+      "importance": 0.45,
+      "score_basis": {
+        "topic_overlap": 0.333,
+        "shared_references": 0,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4415873299",
+      "doi": "10.1364/ol.579654",
+      "title": "Tunable terahertz signal generation based on an on-chip wideband electro-optic frequency comb",
+      "authors": [
+        "Tianyi Li",
+        "Xiaozhou Ma",
+        "Zhiyao Wang",
+        "Xinhang Li",
+        "Xujia Zhang",
+        "Zichun Liu",
+        "Jingya Xie",
+        "Jianping Chen",
+        "Kan Wu"
+      ],
+      "year": 2025,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "terahertz generation",
+        "electro-optic frequency comb",
+        "lithium niobate",
+        "distributed feedback lasers",
+        "down-conversion",
+        "harmonic mixer",
+        "phase noise"
+      ],
+      "url": "https://doi.org/10.1364/ol.579654",
+      "cited_by_count": 5,
+      "importance": 0.4382,
+      "score_basis": {
+        "topic_overlap": 0.196,
+        "shared_references": 3,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2922386115",
+      "doi": "10.1038/s41586-019-1008-7",
+      "title": "Broadband electro-optic frequency comb generation in a lithium niobate microring resonator",
+      "authors": [
+        "Mian Zhang",
+        "Brandon Buscaino",
+        "Cheng Wang",
+        "Amirhassan Shams‐Ansari",
+        "Christian Reimer",
+        "Rongrong Zhu",
+        "Joseph M. Kahn",
+        "Marko Lončar"
+      ],
+      "year": 2019,
+      "venue": "Nature",
+      "venue_abbr": "Nature",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "optical frequency combs",
+        "electro-optic phase modulation",
+        "lithium niobate",
+        "microring resonators",
+        "dispersion engineering",
+        "integrated photonics",
+        "thin-film lithium niobate",
+        "dual-frequency combs",
+        "Kerr combs"
+      ],
+      "url": "https://doi.org/10.1038/s41586-019-1008-7",
+      "cited_by_count": 1120,
+      "importance": 0.4053,
+      "score_basis": {
+        "topic_overlap": 0.212,
+        "shared_references": 1,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4324344181",
+      "doi": "10.1038/s41586-023-05724-2",
+      "title": "Ultrafast tunable lasers using lithium niobate integrated photonics",
+      "authors": [
+        "Viacheslav S. Snigirev",
+        "Annina Riedhauser",
+        "Grigory V. Lihachev",
+        "Mikhail Churaev",
+        "Johann Riemensberger",
+        "Rui Ning Wang",
+        "Anat Siddharth",
+        "Guanhao Huang",
+        "Charles Möhl",
+        "Youri Popoff",
+        "Ute Drechsler",
+        "Daniele Caimi",
+        "Simon Hönl",
+        "Junqiu Liu",
+        "Paul F. Seidler",
+        "Tobias Jan Kippenberg"
+      ],
+      "year": 2023,
+      "venue": "Nature",
+      "venue_abbr": "Nature",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "tunable lasers",
+        "lithium niobate",
+        "silicon nitride",
+        "hybrid photonics",
+        "direct wafer bonding",
+        "self-injection locking",
+        "FMCW LiDAR",
+        "photonic integrated circuits"
+      ],
+      "url": "https://doi.org/10.1038/s41586-023-05724-2",
+      "cited_by_count": 379,
+      "importance": 0.3734,
+      "score_basis": {
+        "topic_overlap": 0.163,
+        "shared_references": 2,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2803638347",
+      "doi": "10.1364/oe.26.014810",
+      "title": "Thin film lithium niobate electro-optic modulator with terahertz operating bandwidth",
+      "authors": [
+        "Andrew J. Mercante",
+        "Shouyuan Shi",
+        "Peng L. Yao",
+        "Linli Xie",
+        "Robert M. Weikle",
+        "Dennis W. Prather"
+      ],
+      "year": 2018,
+      "venue": "Optics Express",
+      "venue_abbr": "OE",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "lithium niobate",
+        "electro-optic modulator",
+        "terahertz bandwidth",
+        "coplanar waveguide",
+        "refractive index matching",
+        "half-wave voltage",
+        "optical mode confinement"
+      ],
+      "url": "https://doi.org/10.1364/oe.26.014810",
+      "cited_by_count": 298,
+      "importance": 0.3464,
+      "score_basis": {
+        "topic_overlap": 0.236,
+        "shared_references": 0,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4416392458",
+      "doi": "10.1515/nanoph-2025-0476",
+      "title": "Subharmonic injection‐locked photonic integrated thin‐film lithium niobate optoelectronic oscillator",
+      "authors": [
+        "Zijun Huang",
+        "Rui Ma",
+        "Qiang Ying",
+        "Peng Hao",
+        "Wei Ke",
+        "Xinlun Cai",
+        "X. Steve Yao"
+      ],
+      "year": 2025,
+      "venue": "Nanophotonics",
+      "venue_abbr": "Nanophotonics",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "optoelectronic oscillator",
+        "subharmonic injection locking",
+        "thin-film lithium niobate",
+        "photonic integrated circuits",
+        "Mach-Zehnder modulator",
+        "phase noise",
+        "side-mode suppression ratio",
+        "RF signal generation"
+      ],
+      "url": "https://doi.org/10.1515/nanoph-2025-0476",
+      "cited_by_count": 4,
+      "importance": 0.3458,
+      "score_basis": {
+        "topic_overlap": 0.324,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4213364325",
+      "doi": "10.1364/optica.440484",
+      "title": "Breaking voltage-bandwidth limits in integrated lithium niobate modulators using micro-structured electrodes: erratum",
+      "authors": [
+        "Prashanta Kharel",
+        "Christian Reimer",
+        "Kevin J. Luke",
+        "Lingyan He",
+        "Mian Zhang"
+      ],
+      "year": 2021,
+      "venue": "Optica",
+      "venue_abbr": "Optica",
+      "rank_label": "CIE T1 · 2023",
+      "keywords": [
+        "lithium niobate modulator",
+        "integrated photonics",
+        "electro-optic modulation"
+      ],
+      "url": "https://doi.org/10.1364/optica.440484",
+      "cited_by_count": 22,
+      "importance": 0.342,
+      "score_basis": {
+        "topic_overlap": 0.205,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7253817991",
+      "doi": "10.5281/zenodo.25480114",
+      "title": "Compiled Phase-Response Filters, Parity-Resolved 1-CZ DFS Interferometry, and Quadrature-Complete 4pi Phase-Kickback Characterization on a Superconducting Processor",
+      "authors": [
+        "Robert Kadlec"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_abbr": "Zenodo (CERN European Organization for Nuclear Research)",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "quantum signal processing",
+        "decoherence-free subspace",
+        "interferometry",
+        "superconducting qubits",
+        "quantum error mitigation",
+        "bootstrap confidence intervals",
+        "minimax bounds"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.25480114",
+      "cited_by_count": 1,
+      "importance": 0.308,
+      "score_basis": {
+        "topic_overlap": 0.129,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "both",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7242277075",
+      "doi": "10.5281/zenodo.24742073",
+      "title": "Dither-Free Operating-Point Control of Thin-Film Lithium Niobate Mach–Zehnder Modulators Based on Output-Power Monitoring Minimal Dataset",
+      "authors": [
+        "Canjie Jin",
+        "Shuhan Zhu",
+        "Binshuo Hui",
+        "Cheng Zeng",
+        "Jianzhong Hao"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_abbr": "Zenodo (CERN European Organization for Nuclear Research)",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "thin-film lithium niobate",
+        "Mach-Zehnder modulator",
+        "operating point control",
+        "frequency-domain spectra",
+        "electro-optic modulation"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.24742073",
+      "cited_by_count": 1,
+      "importance": 0.3013,
+      "score_basis": {
+        "topic_overlap": 0.225,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4402632348",
+      "doi": "10.1364/ol.538158",
+      "title": "Compact low-half-wave-voltage thin film lithium niobate electro-optic phase modulator fabricated by photolithography-assisted chemo-mechanical etching (PLACE)",
+      "authors": [
+        "Lang Gao",
+        "Youting Liang",
+        "Jinming Chen",
+        "Jianping Yu",
+        "Jia Qi",
+        "Lvbin Song",
+        "Jian Liu",
+        "Zhaoxiang Liu",
+        "Zhiwei Fang",
+        "Hongxin Qi",
+        "Ya Cheng"
+      ],
+      "year": 2024,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "thin-film lithium niobate",
+        "electro-optic phase modulator",
+        "half-wave voltage",
+        "insertion loss",
+        "optical frequency combs",
+        "sideband generation",
+        "microwave photonics"
+      ],
+      "url": "https://doi.org/10.1364/ol.538158",
+      "cited_by_count": 12,
+      "importance": 0.297,
+      "score_basis": {
+        "topic_overlap": 0.216,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W7253916718",
+      "doi": "10.5281/zenodo.25479966",
+      "title": "Shortest Clocked Binary Filters for Exact Selective Harmonic Rejection in Quantum Sensing",
+      "authors": [
+        "Robert Kadlec"
+      ],
+      "year": 2026,
+      "venue": "Hexagon",
+      "venue_abbr": "Hexagon",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "binary filters",
+        "dynamical decoupling",
+        "harmonic elimination",
+        "quantum sensing",
+        "LCM",
+        "machine-checked proofs"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.25479966",
+      "cited_by_count": 2,
+      "importance": 0.2796,
+      "score_basis": {
+        "topic_overlap": 0.133,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3119211562",
+      "doi": "10.1364/ol.413579",
+      "title": "Microwave photonic notch filter with integrated phase-to-intensity modulation transformation and optical carrier suppression",
+      "authors": [
+        "Okky Daulay",
+        "Gaojian Liu",
+        "David A. I. Marpaung"
+      ],
+      "year": 2021,
+      "venue": "Optics Letters",
+      "venue_abbr": "OL",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "optical carrier suppression",
+        "ring resonator",
+        "silicon nitride photonics",
+        "stopband rejection"
+      ],
+      "url": "https://doi.org/10.1364/ol.413579",
+      "cited_by_count": 23,
+      "importance": 0.2595,
+      "score_basis": {
+        "topic_overlap": 0.132,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4383226493",
+      "doi": "10.1007/s10509-023-04212-3",
+      "title": "Fabry-Pérot etalons in solar astronomy. A review",
+      "authors": [
+        "Francisco Javier Bailén",
+        "D. Orozco Suárez",
+        "J. C. del Toro Iniesta"
+      ],
+      "year": 2023,
+      "venue": "Astrophysics and Space Science",
+      "venue_abbr": "Astrophysics and Space Science",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "Fabry-Perot etalon",
+        "solar spectroscopy",
+        "free spectral range"
+      ],
+      "url": "https://doi.org/10.1007/s10509-023-04212-3",
+      "cited_by_count": 19,
+      "importance": 0.2167,
+      "score_basis": {
+        "topic_overlap": 0.037,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2013438974",
+      "doi": "10.1109/taes.1974.307893",
+      "title": "Rapid Convergence Rate in Adaptive Arrays",
+      "authors": [
+        "I.S. Reed",
+        "J.D. Mallett",
+        "Lawrence E. Brennan"
+      ],
+      "year": 1974,
+      "venue": "IEEE Transactions on Aerospace and Electronic Systems",
+      "venue_abbr": "IEEE Transactions on Aerospace and Electronic Systems",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "adaptive arrays",
+        "convergence rate",
+        "adaptive beamforming",
+        "sample covariance matrix",
+        "radar scanning",
+        "eigenvalue distribution"
+      ],
+      "url": "https://doi.org/10.1109/taes.1974.307893",
+      "cited_by_count": 2359,
+      "importance": 0.2,
+      "score_basis": {
+        "topic_overlap": 0.0,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2066218102",
+      "doi": "10.1109/proc.1969.7278",
+      "title": "High-resolution frequency-wavenumber spectrum analysis",
+      "authors": [
+        "Jack Capon"
+      ],
+      "year": 1969,
+      "venue": "Proceedings of the IEEE",
+      "venue_abbr": "Proceedings of the IEEE",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "frequency-wavenumber spectrum",
+        "spectral estimation",
+        "high-resolution spectral estimation",
+        "sensor arrays",
+        "traveling waves",
+        "homogeneous random fields",
+        "seismic arrays",
+        "seismic data analysis"
+      ],
+      "url": "https://doi.org/10.1109/proc.1969.7278",
+      "cited_by_count": 7420,
+      "importance": 0.2,
+      "score_basis": {
+        "topic_overlap": 0.0,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "W2922386115",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2922386115"
+        }
+      ]
+    },
+    {
+      "from": "W3127881187",
+      "to": "W2803638347",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3127881187"
+        }
+      ]
+    },
+    {
+      "from": "W3127881187",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3127881187"
+        }
+      ]
+    },
+    {
+      "from": "W4213364325",
+      "to": "W3127881187",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4213364325"
+        }
+      ]
+    },
+    {
+      "from": "W4283715217",
+      "to": "W2803638347",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4283715217"
+        }
+      ]
+    },
+    {
+      "from": "W4283715217",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4283715217"
+        }
+      ]
+    },
+    {
+      "from": "W4283715217",
+      "to": "W2922386115",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4283715217"
+        }
+      ]
+    },
+    {
+      "from": "W4283715217",
+      "to": "W3127881187",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4283715217"
+        }
+      ]
+    },
+    {
+      "from": "W4324344181",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4324344181"
+        }
+      ]
+    },
+    {
+      "from": "W4324344181",
+      "to": "W2922386115",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4324344181"
+        }
+      ]
+    },
+    {
+      "from": "W4415873299",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4415873299"
+        }
+      ]
+    },
+    {
+      "from": "W4415873299",
+      "to": "W2922386115",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4415873299"
+        }
+      ]
+    },
+    {
+      "from": "W4415873299",
+      "to": "W3127881187",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4415873299"
+        }
+      ]
+    },
+    {
+      "from": "W7253817991",
+      "to": "W7253835694",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253817991"
+        }
+      ]
+    },
+    {
+      "from": "W7253817991",
+      "to": "W7253916718",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253817991"
+        }
+      ]
+    },
+    {
+      "from": "W7253835694",
+      "to": "W2013438974",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253835694"
+        }
+      ]
+    },
+    {
+      "from": "W7253835694",
+      "to": "W2066218102",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253835694"
+        }
+      ]
+    },
+    {
+      "from": "W7253835694",
+      "to": "W2803638347",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253835694"
+        }
+      ]
+    },
+    {
+      "from": "W7253835694",
+      "to": "W2892135951",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253835694"
+        }
+      ]
+    },
+    {
+      "from": "W7253835694",
+      "to": "W2922386115",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253835694"
+        }
+      ]
+    },
+    {
+      "from": "W7253835694",
+      "to": "W3119211562",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253835694"
+        }
+      ]
+    },
+    {
+      "from": "W7253835694",
+      "to": "W3127881187",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253835694"
+        }
+      ]
+    },
+    {
+      "from": "W7253835694",
+      "to": "W4213364325",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253835694"
+        }
+      ]
+    },
+    {
+      "from": "W7253835694",
+      "to": "W4283715217",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253835694"
+        }
+      ]
+    },
+    {
+      "from": "W7253835694",
+      "to": "W4324344181",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253835694"
+        }
+      ]
+    },
+    {
+      "from": "W7253835694",
+      "to": "W4383226493",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253835694"
+        }
+      ]
+    },
+    {
+      "from": "W7253835694",
+      "to": "W4402632348",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253835694"
+        }
+      ]
+    },
+    {
+      "from": "W7253835694",
+      "to": "W4415873299",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253835694"
+        }
+      ]
+    },
+    {
+      "from": "W7253835694",
+      "to": "W4416392458",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253835694"
+        }
+      ]
+    },
+    {
+      "from": "W7253835694",
+      "to": "W7242277075",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253835694"
+        }
+      ]
+    },
+    {
+      "from": "W7253835694",
+      "to": "W7253817991",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253835694"
+        }
+      ]
+    },
+    {
+      "from": "W7253835694",
+      "to": "W7253916718",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253835694"
+        }
+      ]
+    }
+  ]
 }

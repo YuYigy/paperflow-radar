@@ -1,15 +1,25 @@
 {
   "schema": "paperflow.citation-graph/v1",
   "record_id": "6501d331-703c-4597-914c-dfbb59465709",
-  "root": "doi:10.48550/arxiv.2612.32935",
-  "status": "pending",
-  "checked_at": null,
-  "coverage": {},
+  "root": "W7253975655",
+  "status": "ok",
+  "checked_at": "2027-01-02T00:53:48.391611+00:00",
+  "coverage": {
+    "references_found": 12,
+    "citing_found": 0,
+    "reference_limit": 100,
+    "citing_limit": 30,
+    "display_limit": 41,
+    "references_status": "ok",
+    "citing_status": "ok",
+    "candidates_resolved": 12,
+    "displayed": 12
+  },
   "issues": [],
   "refresh_failed": false,
   "nodes": [
     {
-      "id": "doi:10.48550/arxiv.2612.32935",
+      "id": "W7253975655",
       "doi": "10.48550/arxiv.2612.32935",
       "title": "A Dataset for Surface Defect Segmentation in Optical Communication Devices",
       "authors": [
@@ -19,20 +29,747 @@
         "Jie Zhang",
         "Bin Li"
       ],
-      "year": "2026",
+      "year": 2026,
       "venue": "arXiv",
       "venue_abbr": "arXiv",
       "rank_label": "不适用期刊等级",
-      "keywords": [],
-      "url": "https://arxiv.org/abs/2612.32935",
-      "cited_by_count": null,
+      "keywords": [
+        "surface defect segmentation",
+        "optical communication devices",
+        "reference image selection",
+        "coaxial illumination",
+        "U-Net",
+        "visual inspection"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2612.32935",
+      "cited_by_count": 0,
       "importance": 1,
       "score_basis": {},
       "role": "root",
       "reading_url": "items/6501d331-703c-4597-914c-dfbb59465709.html",
       "summary": "这篇预印本发布了一个光通信器件表面缺陷分割数据集，包含688组图像。每组包含同一区域的两张检测图像、两张参考图像和一张像素级缺陷掩膜。研究采用同轴照明和低角度环形照明采集图像。测试集中有18对含缺陷的检测图像，每对均配有三对参考图像。研究者固定检测图像和真实缺陷掩膜，仅更换参考图像。采用12通道U-Net分割网络进行基线实验时，三种参考图像组合下的前景交并比（IoU）极差中位数为0.056，四分位距为0.011–0.164。结果显示，参考图像的选择对部分缺陷的分割得分有明显影响。",
       "summary_basis": "本站解读 · abstract+pdf-link"
+    },
+    {
+      "id": "W3153381206",
+      "doi": "10.1016/j.compind.2021.103459",
+      "title": "Mixed supervision for surface-defect detection: From weakly to fully supervised learning",
+      "authors": [
+        "Jakob Božič",
+        "Domen Tabernik",
+        "Danijel Skočaj"
+      ],
+      "year": 2021,
+      "venue": "Computers in Industry",
+      "venue_abbr": "Computers in Industry",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "surface defect detection",
+        "mixed supervision",
+        "weakly supervised learning",
+        "industrial inspection",
+        "defect segmentation",
+        "defect classification",
+        "image-level labels",
+        "annotation cost reduction",
+        "steel defect detection"
+      ],
+      "url": "https://doi.org/10.1016/j.compind.2021.103459",
+      "cited_by_count": 530,
+      "importance": 0.5779,
+      "score_basis": {
+        "topic_overlap": 0.462,
+        "shared_references": 3,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4415063196",
+      "doi": "10.1007/s11263-026-02743-0",
+      "title": "The MVTec AD 2 Dataset: Advanced Scenarios for Unsupervised Anomaly Detection",
+      "authors": [
+        "Lars Heckler-Kram",
+        "Jan-Hendrik Neudeck",
+        "Ulla Scheler",
+        "Rebecca König",
+        "Carsten T. Steger"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Computer Vision",
+      "venue_abbr": "International Journal of Computer Vision",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "unsupervised anomaly detection",
+        "anomaly segmentation",
+        "industrial inspection",
+        "small defects",
+        "distribution shift robustness",
+        "benchmark dataset"
+      ],
+      "url": "https://doi.org/10.1007/s11263-026-02743-0",
+      "cited_by_count": 157,
+      "importance": 0.4875,
+      "score_basis": {
+        "topic_overlap": 0.306,
+        "shared_references": 3,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4402702916",
+      "doi": "10.1109/cvpr52733.2024.02159",
+      "title": "Real-IAD: A Real-World Multi-View Dataset for Benchmarking Versatile Industrial Anomaly Detection",
+      "authors": [
+        "Chengjie Wang",
+        "Wenbing Zhu",
+        "Bin-Bin Gao",
+        "Zhenye Gan",
+        "Jiangning Zhang",
+        "Zhihao Gu",
+        "Shuguang Qian",
+        "Mingang Chen",
+        "Lizhuang Ma"
+      ],
+      "year": 2024,
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "venue_abbr": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "industrial anomaly detection",
+        "multi-view images",
+        "benchmarking",
+        "overfitting"
+      ],
+      "url": "https://doi.org/10.1109/cvpr52733.2024.02159",
+      "cited_by_count": 433,
+      "importance": 0.4863,
+      "score_basis": {
+        "topic_overlap": 0.258,
+        "shared_references": 3,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4312605624",
+      "doi": "10.1007/978-3-031-20056-4_23",
+      "title": "SPot-the-Difference Self-supervised Pre-training for Anomaly Detection and Segmentation",
+      "authors": [
+        "Yang Zou",
+        "Jongheon Jeong",
+        "Latha Pemula",
+        "Dongqing Zhang",
+        "Onkar Dabeer"
+      ],
+      "year": 2022,
+      "venue": "Lecture Notes in Computer Science",
+      "venue_abbr": "Lecture Notes in Computer Science",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "image anomaly detection",
+        "anomaly segmentation",
+        "self-supervised pre-training",
+        "contrastive learning",
+        "industrial inspection",
+        "ImageNet pre-training",
+        "MVTec AD",
+        "one-class anomaly detection"
+      ],
+      "url": "https://doi.org/10.1007/978-3-031-20056-4_23",
+      "cited_by_count": 1473,
+      "importance": 0.4753,
+      "score_basis": {
+        "topic_overlap": 0.301,
+        "shared_references": 2,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2923486253",
+      "doi": "10.1007/s10845-019-01476-x",
+      "title": "Segmentation-based deep-learning approach for surface-defect detection",
+      "authors": [
+        "Domen Tabernik",
+        "Samo Šela",
+        "Jure Skvarč",
+        "Danijel Skočaj"
+      ],
+      "year": 2019,
+      "venue": "Journal of Intelligent Manufacturing",
+      "venue_abbr": "Journal of Intelligent Manufacturing",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "surface defect detection",
+        "surface crack detection",
+        "image segmentation",
+        "visual inspection",
+        "small training samples",
+        "quality control",
+        "computational cost",
+        "defect dataset"
+      ],
+      "url": "https://doi.org/10.1007/s10845-019-01476-x",
+      "cited_by_count": 1281,
+      "importance": 0.4738,
+      "score_basis": {
+        "topic_overlap": 0.408,
+        "shared_references": 1,
+        "local_citations": 2
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4412557849",
+      "doi": "10.3390/s25154535",
+      "title": "LCFC-Laptop: A Benchmark Dataset for Detecting Surface Defects in Consumer Electronics",
+      "authors": [
+        "Hua-Feng Dai",
+        "Jyun-Rong Wang",
+        "Quan Zhong",
+        "Qin Dong",
+        "Hao Liu",
+        "Fei Guo"
+      ],
+      "year": 2025,
+      "venue": "Sensors",
+      "venue_abbr": "Sensors",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "surface defect detection",
+        "consumer electronics",
+        "benchmark dataset",
+        "semantic segmentation",
+        "object detection",
+        "quality control",
+        "manufacturing inspection"
+      ],
+      "url": "https://doi.org/10.3390/s25154535",
+      "cited_by_count": 1,
+      "importance": 0.4617,
+      "score_basis": {
+        "topic_overlap": 0.47,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4400869835",
+      "doi": "10.1038/s41597-024-03656-8",
+      "title": "A dataset for deep learning based detection of printed circuit board surface defect",
+      "authors": [
+        "Shengping Lv",
+        "Bin Ouyang",
+        "Zhihua Deng",
+        "Tairan Liang",
+        "Shixin Jiang",
+        "Kaibin Zhang",
+        "Jianyu Chen",
+        "Zhuohui Li"
+      ],
+      "year": 2024,
+      "venue": "Scientific Data",
+      "venue_abbr": "Scientific Data",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "printed circuit boards",
+        "surface defects",
+        "defect detection",
+        "defect classification",
+        "bounding box annotation"
+      ],
+      "url": "https://doi.org/10.1038/s41597-024-03656-8",
+      "cited_by_count": 136,
+      "importance": 0.4412,
+      "score_basis": {
+        "topic_overlap": 0.425,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2948982773",
+      "doi": "10.1109/cvpr.2019.00982",
+      "title": "MVTec AD — A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection",
+      "authors": [
+        "Paul Bergmann",
+        "Michael Fauser",
+        "David Sattlegger",
+        "Carsten T. Steger"
+      ],
+      "year": 2019,
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "venue_abbr": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "unsupervised anomaly detection",
+        "defect detection",
+        "convolutional autoencoder",
+        "generative adversarial networks",
+        "pre-trained convolutional neural networks",
+        "benchmark evaluation",
+        "real-world images"
+      ],
+      "url": "https://doi.org/10.1109/cvpr.2019.00982",
+      "cited_by_count": 3818,
+      "importance": 0.4233,
+      "score_basis": {
+        "topic_overlap": 0.274,
+        "shared_references": 0,
+        "local_citations": 5
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W2914154500",
+      "doi": "10.48550/arxiv.1902.06197",
+      "title": "Online PCB Defect Detector On A New PCB Defect Dataset",
+      "authors": [
+        "Sanli Tang",
+        "Fan He",
+        "Xiaolin Huang",
+        "Jie Yang"
+      ],
+      "year": 2019,
+      "venue": "arXiv",
+      "venue_abbr": "arXiv",
+      "rank_label": "不适用期刊等级",
+      "keywords": [
+        "PCB defect detection",
+        "printed circuit board inspection",
+        "multi-scale feature extraction",
+        "image pair comparison",
+        "defect localization"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.1902.06197",
+      "cited_by_count": 345,
+      "importance": 0.4178,
+      "score_basis": {
+        "topic_overlap": 0.44,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4381853870",
+      "doi": "10.1016/j.compind.2023.103978",
+      "title": "A generalized well neural network for surface defect segmentation in Optical Communication Devices via Template-Testing comparison",
+      "authors": [
+        "Tongzhi Niu",
+        "Zhiyu Xie",
+        "Jie Zhang",
+        "Lixin Tang",
+        "Bin Li",
+        "Hao Wang"
+      ],
+      "year": 2023,
+      "venue": "Computers in Industry",
+      "venue_abbr": "Computers in Industry",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "surface defect segmentation",
+        "optical communication devices",
+        "class imbalance",
+        "dual attention mechanism",
+        "multi-scale feature fusion",
+        "noise reduction",
+        "printed circuit board defects",
+        "flexible manufacturing systems"
+      ],
+      "url": "https://doi.org/10.1016/j.compind.2023.103978",
+      "cited_by_count": 18,
+      "importance": 0.3925,
+      "score_basis": {
+        "topic_overlap": 0.317,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W1901129140",
+      "doi": "10.1007/978-3-319-24574-4_28",
+      "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+      "authors": [
+        "Olaf Ronneberger",
+        "Philipp Fischer",
+        "Thomas Brox"
+      ],
+      "year": 2015,
+      "venue": "Lecture Notes in Computer Science",
+      "venue_abbr": "Lecture Notes in Computer Science",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "U-Net",
+        "medical image segmentation",
+        "data augmentation",
+        "electron microscopy",
+        "cell tracking",
+        "transmitted light microscopy",
+        "end-to-end learning",
+        "Caffe"
+      ],
+      "url": "https://doi.org/10.1007/978-3-319-24574-4_28",
+      "cited_by_count": 122497,
+      "importance": 0.3428,
+      "score_basis": {
+        "topic_overlap": 0.184,
+        "shared_references": 0,
+        "local_citations": 3
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W4407611275",
+      "doi": "10.1038/s41597-025-04454-6",
+      "title": "A dataset for surface defect detection on complex structured parts based on photometric stereo",
+      "authors": [
+        "Lin Wu",
+        "Ran Yu",
+        "Yan Li",
+        "Yixing Liu",
+        "You Song",
+        "Dongran Han"
+      ],
+      "year": 2025,
+      "venue": "Scientific Data",
+      "venue_abbr": "Scientific Data",
+      "rank_label": "未匹配 CIE 2023",
+      "keywords": [
+        "surface defect detection",
+        "photometric stereo",
+        "metal surface defects",
+        "automated optical inspection",
+        "pseudo-color images",
+        "object detection",
+        "data augmentation",
+        "YOLOv5",
+        "YOLOv8",
+        "RT-DETR",
+        "FCOS"
+      ],
+      "url": "https://doi.org/10.1038/s41597-025-04454-6",
+      "cited_by_count": 23,
+      "importance": 0.3405,
+      "score_basis": {
+        "topic_overlap": 0.312,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "W2923486253",
+      "to": "W1901129140",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W2923486253"
+        }
+      ]
+    },
+    {
+      "from": "W3153381206",
+      "to": "W1901129140",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3153381206"
+        }
+      ]
+    },
+    {
+      "from": "W3153381206",
+      "to": "W2923486253",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3153381206"
+        }
+      ]
+    },
+    {
+      "from": "W3153381206",
+      "to": "W2948982773",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W3153381206"
+        }
+      ]
+    },
+    {
+      "from": "W4312605624",
+      "to": "W1901129140",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4312605624"
+        }
+      ]
+    },
+    {
+      "from": "W4312605624",
+      "to": "W2948982773",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4312605624"
+        }
+      ]
+    },
+    {
+      "from": "W4381853870",
+      "to": "W3153381206",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4381853870"
+        }
+      ]
+    },
+    {
+      "from": "W4400869835",
+      "to": "W2914154500",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4400869835"
+        }
+      ]
+    },
+    {
+      "from": "W4402702916",
+      "to": "W2923486253",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4402702916"
+        }
+      ]
+    },
+    {
+      "from": "W4402702916",
+      "to": "W2948982773",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4402702916"
+        }
+      ]
+    },
+    {
+      "from": "W4402702916",
+      "to": "W4312605624",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4402702916"
+        }
+      ]
+    },
+    {
+      "from": "W4412557849",
+      "to": "W2948982773",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4412557849"
+        }
+      ]
+    },
+    {
+      "from": "W4415063196",
+      "to": "W2948982773",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4415063196"
+        }
+      ]
+    },
+    {
+      "from": "W4415063196",
+      "to": "W4312605624",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4415063196"
+        }
+      ]
+    },
+    {
+      "from": "W4415063196",
+      "to": "W4402702916",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4415063196"
+        }
+      ]
+    },
+    {
+      "from": "W7253975655",
+      "to": "W1901129140",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253975655"
+        }
+      ]
+    },
+    {
+      "from": "W7253975655",
+      "to": "W2914154500",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253975655"
+        }
+      ]
+    },
+    {
+      "from": "W7253975655",
+      "to": "W2923486253",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253975655"
+        }
+      ]
+    },
+    {
+      "from": "W7253975655",
+      "to": "W2948982773",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253975655"
+        }
+      ]
+    },
+    {
+      "from": "W7253975655",
+      "to": "W3153381206",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253975655"
+        }
+      ]
+    },
+    {
+      "from": "W7253975655",
+      "to": "W4312605624",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253975655"
+        }
+      ]
+    },
+    {
+      "from": "W7253975655",
+      "to": "W4381853870",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253975655"
+        }
+      ]
+    },
+    {
+      "from": "W7253975655",
+      "to": "W4400869835",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253975655"
+        }
+      ]
+    },
+    {
+      "from": "W7253975655",
+      "to": "W4402702916",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253975655"
+        }
+      ]
+    },
+    {
+      "from": "W7253975655",
+      "to": "W4407611275",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253975655"
+        }
+      ]
+    },
+    {
+      "from": "W7253975655",
+      "to": "W4412557849",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253975655"
+        }
+      ]
+    },
+    {
+      "from": "W7253975655",
+      "to": "W4415063196",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7253975655"
+        }
+      ]
+    }
+  ]
 }

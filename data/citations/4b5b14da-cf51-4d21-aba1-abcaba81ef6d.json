@@ -1,15 +1,25 @@
 {
   "schema": "paperflow.citation-graph/v1",
   "record_id": "4b5b14da-cf51-4d21-aba1-abcaba81ef6d",
-  "root": "doi:10.1364/ofc.2026.m3a.3",
-  "status": "pending",
-  "checked_at": null,
-  "coverage": {},
+  "root": "W7163138337",
+  "status": "ok",
+  "checked_at": "2027-01-02T00:53:51.652227+00:00",
+  "coverage": {
+    "references_found": 3,
+    "citing_found": 0,
+    "reference_limit": 100,
+    "citing_limit": 30,
+    "display_limit": 41,
+    "references_status": "ok",
+    "citing_status": "ok",
+    "candidates_resolved": 3,
+    "displayed": 3
+  },
   "issues": [],
   "refresh_failed": false,
   "nodes": [
     {
-      "id": "doi:10.1364/ofc.2026.m3a.3",
+      "id": "W7163138337",
       "doi": "10.1364/ofc.2026.m3a.3",
       "title": "First Demonstration of Autonomous Fault Diagnosis with AI-Embedded Optical Modules in Passive WDM Systems for Front-Haul Network",
       "authors": [
@@ -21,20 +31,176 @@
         "Dechao Zhang",
         "Han Li"
       ],
-      "year": "2026",
+      "year": 2026,
       "venue": "Optical Fiber Communication Conference",
       "venue_abbr": "OFC",
       "rank_label": "不适用期刊等级",
-      "keywords": [],
+      "keywords": [
+        "fault classification",
+        "fault location",
+        "machine learning",
+        "optical communication module"
+      ],
       "url": "https://doi.org/10.1364/ofc.2026.m3a.3",
-      "cited_by_count": null,
+      "cited_by_count": 0,
       "importance": 1,
       "score_basis": {},
       "role": "root",
       "reading_url": "items/4b5b14da-cf51-4d21-aba1-abcaba81ef6d.html",
       "summary": "研究针对无源波分复用（WDM）前传网络的故障诊断问题，演示了内嵌人工智能（AI）的光模块级诊断方案。该方案可对四类关键故障进行分类，并辨别故障来自公共端口侧还是通道端口侧。作者报告的总体准确率为92.4%。",
       "summary_basis": "本站解读 · abstract-only"
+    },
+    {
+      "id": "W4414229910",
+      "doi": "10.1109/jlt.2025.3610489",
+      "title": "AI-Embedded Optical Modules With Millisecond-Granularity Power Analysis for Autonomous Metro Transport Network and Field Trial",
+      "authors": [
+        "Xinyu Chen",
+        "Liuyan Han",
+        "Zixi Liu",
+        "Wei He",
+        "Xuegang Ou",
+        "Dechao Zhang",
+        "Han Li"
+      ],
+      "year": 2025,
+      "venue": "Journal of Lightwave Technology",
+      "venue_abbr": "JLT",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "fiber break detection",
+        "hardware-software co-design",
+        "network automation",
+        "proactive maintenance",
+        "edge deployment"
+      ],
+      "url": "https://doi.org/10.1109/jlt.2025.3610489",
+      "cited_by_count": 1,
+      "importance": 0.4383,
+      "score_basis": {
+        "topic_overlap": 0.418,
+        "shared_references": 1,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3167769474",
+      "doi": "10.1364/jocn.426826",
+      "title": "Machine-learning-based telemetry for monitoring long-haul optical transmission impairments: methodologies and challenges [Invited]",
+      "authors": [
+        "Huazhi Lun",
+        "Xiaomin Liu",
+        "Meng Cai",
+        "Yihao Zhang",
+        "Ruoxuan Gao",
+        "Weisheng Hu",
+        "Lilin Yi",
+        "Qunbi Zhuge"
+      ],
+      "year": 2021,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "feedback control",
+        "long-haul optical networks",
+        "intelligent network management"
+      ],
+      "url": "https://doi.org/10.1364/jocn.426826",
+      "cited_by_count": 27,
+      "importance": 0.3616,
+      "score_basis": {
+        "topic_overlap": 0.315,
+        "shared_references": 0,
+        "local_citations": 1
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
+    },
+    {
+      "id": "W3030413172",
+      "doi": "10.1364/jocn.391033",
+      "title": "Advanced optical access technologies for next-generation (5G) mobile networks [Invited]",
+      "authors": [
+        "Jim Zou",
+        "Silviu Adrian Sasu",
+        "Mirko Lawin",
+        "Annika Dochhan",
+        "Jörg-Peter Elbers",
+        "Michael H. Eiselt"
+      ],
+      "year": 2020,
+      "venue": "Journal of Optical Communications and Networking",
+      "venue_abbr": "JOCN",
+      "rank_label": "CIE T2 · 2023",
+      "keywords": [
+        "5G fronthaul",
+        "optical access networks",
+        "advanced modulation formats",
+        "time-sensitive networking",
+        "packet delay",
+        "delay jitter"
+      ],
+      "url": "https://doi.org/10.1364/jocn.391033",
+      "cited_by_count": 89,
+      "importance": 0.3575,
+      "score_basis": {
+        "topic_overlap": 0.35,
+        "shared_references": 0,
+        "local_citations": 0
+      },
+      "role": "reference",
+      "reading_url": null,
+      "summary": "",
+      "summary_basis": "仅题录；摘要尚未核对"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "W4414229910",
+      "to": "W3167769474",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W4414229910"
+        }
+      ]
+    },
+    {
+      "from": "W7163138337",
+      "to": "W3030413172",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7163138337"
+        }
+      ]
+    },
+    {
+      "from": "W7163138337",
+      "to": "W3167769474",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7163138337"
+        }
+      ]
+    },
+    {
+      "from": "W7163138337",
+      "to": "W4414229910",
+      "sources": [
+        {
+          "provider": "OpenAlex",
+          "url": "https://api.openalex.org/works/W7163138337"
+        }
+      ]
+    }
+  ]
 }
